@@ -28,9 +28,9 @@ COPY extra ./extra
 COPY skills ./skills
 COPY scripts ./scripts
 COPY python ./python
-COPY web/package.json web/pnpm-lock.yaml* ./web/
+COPY web/package.json web/pnpm-lock.yaml ./web/
 
-RUN pnpm --dir web install --frozen-lockfile || pnpm --dir web install
+RUN pnpm --dir web install --frozen-lockfile
 COPY web ./web
 
 RUN npm run verify

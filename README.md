@@ -15,6 +15,13 @@
   <a href="https://atlaslogo.com/sponsor">Sponsor</a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/steveanh2203/atlaslogo/actions/workflows/ci.yml"><img src="https://github.com/steveanh2203/atlaslogo/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
+  <a href="https://github.com/steveanh2203/atlaslogo/actions/workflows/sandbox.yml"><img src="https://github.com/steveanh2203/atlaslogo/actions/workflows/sandbox.yml/badge.svg" alt="Docker Cloud Sandbox" /></a>
+  <a href="https://github.com/steveanh2203/atlaslogo/actions/workflows/codeql.yml"><img src="https://github.com/steveanh2203/atlaslogo/actions/workflows/codeql.yml/badge.svg" alt="CodeQL" /></a>
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT license" /></a>
+</p>
+
 ---
 
 Zero runtime dependencies. One source of truth compiled for **Node/TS (ESM & CJS)**, **React / Vue / Svelte**, **shadcn/ui registry**, **Python**, **AI Coding Agents (`SKILL.md`)**, **Cloudflare Workers**, and **Docker**.

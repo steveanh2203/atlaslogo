@@ -20,6 +20,22 @@ Thank you for helping expand AtlasLogo across regions and payment ecosystems.
    npm run verify
    ```
    CI rejects missing files, malformed hex colors, duplicate IDs, removed IDs (`data/removed.json`), or unsafe SVG elements (`<script>`, `on*=` attributes, external `http://` links).
+   No Node or Python on your machine? `docker compose run --rm sandbox` gives you the same environment CI uses,
+   and `sh scripts/sandbox-verify.sh <branch> <your-fork-url>` checks a pushed branch from a clean Docker build.
+
+## What CI checks on your pull request
+
+| Check | What it does |
+| --- | --- |
+| `CI / Lint workflows` | actionlint on `.github/workflows/` |
+| `CI / Core, CLI & registry` | `npm run test` and `npm run registry` on Node 20, 22, 24; fails if `registry/` is not committed |
+| `CI / Python SDK parity` | the shared statement fixtures on Python 3.10–3.13 |
+| `CI / Website typecheck & build` | `npm run web:build` |
+| `CI / Docker sandbox build & smoke test` | builds the Dockerfile (its builder stage runs `npm run verify`) and calls `/api/health` and `/api/match` |
+| `CodeQL` | static analysis for JavaScript/TypeScript, Python and the workflows |
+
+`CI passed` turns green only when every check above did. After merge, main is verified again from scratch in a
+Docker Cloud Sandbox, then deployed to atlaslogo.com.
 
 ## Adding a new Region Pack (e.g. `jp`, `sg`, `ca`, `au`)
 

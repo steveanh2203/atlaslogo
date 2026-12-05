@@ -35,6 +35,7 @@
 ### 4. DevOps, Edge API, Rebrand & Bàn giao
 - [x] Cấu hình **Cloudflare Worker** (`worker/index.js`, `wrangler.jsonc`) phục vụ SPA + `/api/health`, `/api/match`, `/api/webhooks/polar`.
 - [x] Cấu hình **Docker Cloud Sandbox** (`Dockerfile` 3-stage, `docker-compose.yml`, `.devcontainer/`) và **GitHub Actions CI/CD** (`ci.yml`, `deploy.yml`, `release.yml`).
+- [x] **CI/CD chuẩn open source**: `ci.yml` (actionlint, Node 20/22/24, Python 3.10–3.13, web, Docker build + smoke test, job gom `CI passed`), `codeql.yml`, `sandbox.yml` (kiểm tra từ đầu trong Docker Cloud Sandbox), `deploy.yml` (chỉ deploy sau khi CI xanh), `release.yml` (trusted publishing npm/PyPI), Dependabot, `SECURITY.md`, `CODE_OF_CONDUCT.md`, `CODEOWNERS`.
 - [x] Chuyển đổi toàn diện thương hiệu từ `MarkAtlas` sang **AtlasLogo (`atlaslogo.com`)**, dọn file thừa, viết `handoff.md` và `kaban.md`.
 - [x] Kiểm thử toàn hệ thống (`npm run verify` pass 100%) và đẩy mã nguồn lên GitHub (`steveanh2203/atlaslogo`).
 
@@ -44,8 +45,8 @@
 
 | ID | Đầu việc | Ưu tiên | Dự toán | Ghi chú triển khai |
 | :--- | :--- | :---: | :---: | :--- |
-| `L-01` | Mua tên miền `atlaslogo.com` & trỏ DNS vào Cloudflare Worker | `P0` | `XS` (30m) | Mua qua Cloudflare Registrar hoặc Porkbun; gắn custom domain trong `wrangler.jsonc` / Dashboard |
-| `L-02` | Cấu hình GitHub Actions Secrets (`CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`) | `P0` | `XS` (15m) | Kích hoạt auto-deploy lên `atlaslogo.com` mỗi khi push `main` |
+| ~~`L-01`~~ | ~~Mua tên miền & trỏ DNS~~ ✅ `atlaslogo.com` (Spaceship → Cloudflare), custom domain trong `wrangler.jsonc` | | | |
+| `L-02` | Thêm GitHub Secrets `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`, `DOCKER_USERNAME`, `DOCKER_PAT`; bật branch protection cho `main` (check bắt buộc: `CI passed`) | `P0` | `XS` (15m) | Auto-deploy sau khi CI xanh + kiểm tra Docker Cloud Sandbox mỗi đêm (xem `handoff.md` mục 5) |
 | `L-03` | Tạo trang **Polar.sh** (`polar.sh/atlaslogo`) + sản phẩm *Any amount* & gắn `VITE_POLAR_DONATE_URL`, `VITE_WAITLIST_URL` | `P0` | `S` (1h) | Gắn `POLAR_WEBHOOK_SECRET` trên Cloudflare Worker để nhận webhook |
 | `L-04` | Publish bản đầu tiên **`v0.1.0`** lên **npm** & **PyPI** | `P0` | `S` (1h) | Thêm `NPM_TOKEN`, `PYPI_API_TOKEN` rồi chạy `git tag v0.1.0 && git push --tags` |
 | `L-05` | Thay 3 logo màu còn là placeholder (`blue-bottle`, `lieferando`, `greggs`; website chặn tải tự động) và 16 bản mono ngân hàng có khối màu/chữ sáng | `P1` | `S` (1–2h) | Tải tay từ press kit, thêm vào `OFFICIAL_SITE` trong `scripts/sync-logos.mjs` hoặc vẽ bản một màu từ nguồn chính chủ |

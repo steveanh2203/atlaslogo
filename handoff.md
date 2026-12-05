@@ -54,7 +54,7 @@
 ├── worker/                   # Cloudflare Worker phục vụ SPA + /api/*
 ├── registry/ & registry.json # shadcn registry (tự sinh, không sửa tay)
 ├── Dockerfile & docker-compose.yml & .devcontainer/
-├── .github/workflows/        # ci.yml, deploy.yml, release.yml
+├── .github/workflows/        # ci.yml, sandbox.yml, deploy.yml, release.yml, codeql.yml (xem mục CI/CD)
 ├── handoff.md                # Tài liệu bàn giao này
 └── kaban.md                  # Bảng Kanban tiến độ & kế hoạch dự toán
 ```
@@ -108,16 +108,39 @@ docker compose up --build app
 
 ---
 
-## 5. Checklist Go-Live Production (`atlaslogo.com`)
+## 5. CI/CD
+
+| Workflow | Chạy khi | Làm gì |
+| --- | --- | --- |
+| `ci.yml` | mọi PR (kể cả fork), push `main` | actionlint; Node 20/22/24; Python 3.10–3.13; web build; build Dockerfile (stage builder chạy `npm run verify`) + smoke test. Job `CI passed` gom tất cả, dùng làm check bắt buộc của branch protection |
+| `codeql.yml` | PR, push `main`, thứ Hai hằng tuần | CodeQL cho JS/TS, Python, workflows |
+| `sandbox.yml` | push `main`, 02:17 mỗi đêm (giờ VN), chạy tay | Tạo **Docker Cloud Sandbox** (kit `shell`, 2 CPU / 4 GiB, TTL 1h), chạy `scripts/sandbox-verify.sh` (clone sạch → `docker build` → smoke test) rồi xóa sandbox. Không bao giờ chạy cho PR, để code từ fork không đụng tới tài khoản Docker |
+| `deploy.yml` | sau khi `CI` xanh trên `main` (`workflow_run`), chạy tay | Deploy Cloudflare Workers (environment `production`) + đẩy image `ghcr.io/steveanh2203/atlaslogo:latest` |
+| `release.yml` | push tag `v*` | Kiểm tra tag khớp `package.json` & `pyproject.toml` → `npm run verify` → npm (provenance) + PyPI + GHCR semver + GitHub Release |
+
+**Secrets cần thêm** (Settings → Secrets and variables → Actions); thiếu secret nào thì job đó ghi chú và bỏ qua, không làm đỏ CI:
+- `DOCKER_USERNAME`, `DOCKER_PAT` — cho `sandbox.yml` (PAT quyền Read, tạo ở app.docker.com → Account settings → Personal access tokens).
+- `CLOUDFLARE_API_TOKEN` (template "Edit Cloudflare Workers"), `CLOUDFLARE_ACCOUNT_ID` — cho `deploy.yml`.
+- npm & PyPI: ưu tiên **trusted publishing** (không cần token): đăng ký repo `steveanh2203/atlaslogo` + workflow `release.yml` (environment `npm` / `pypi`) trên npmjs.com và pypi.org. Hoặc dùng `NPM_TOKEN` / `PYPI_API_TOKEN`.
+
+Chạy kiểm tra Docker Cloud Sandbox bằng tay từ máy có `sbx`:
+```bash
+sbx --cloud create shell --name atlaslogo-check --ttl 1h --on-timeout delete
+sbx --cloud exec atlaslogo-check sh -c "curl -fsSL https://raw.githubusercontent.com/steveanh2203/atlaslogo/main/scripts/sandbox-verify.sh | sh"
+sbx --cloud rm --force atlaslogo-check
+```
+
+---
+
+## 6. Checklist Go-Live Production (`atlaslogo.com`)
 
 ### Bước 1 — Trỏ tên miền & deploy Cloudflare Workers
-1. Mua tên miền **`atlaslogo.com`** (khuyến nghị **Cloudflare Registrar** hoặc **Porkbun**).
-2. Vào **Cloudflare Dashboard → Workers & Pages** (hoặc chạy `npx wrangler deploy` lần đầu):
-   - Gắn Custom Domain `atlaslogo.com` và `www.atlaslogo.com` vào Worker `atlaslogo` (đã cấu hình sẵn trong `wrangler.jsonc`).
+1. ✅ Đã mua `atlaslogo.com` (Spaceship), nameserver trỏ về Cloudflare (`bristol` / `kellen.ns.cloudflare.com`), zone gói Free.
+2. ✅ Worker `atlaslogo` đã gắn custom domain `atlaslogo.com` và `www.atlaslogo.com` (`routes` trong `wrangler.jsonc`); `atlaslogo.thegotbiz.workers.dev` giữ làm dự phòng.
 3. Thêm GitHub Actions Secrets tại **GitHub Repo → Settings → Secrets and variables → Actions**:
    - `CLOUDFLARE_API_TOKEN` (quyền Workers Scripts Edit)
    - `CLOUDFLARE_ACCOUNT_ID`
-   - Từ đó mỗi lần push lên `main`, workflow `.github/workflows/deploy.yml` sẽ tự động build và deploy lên `atlaslogo.com`.
+   - Từ đó mỗi lần CI xanh trên `main`, workflow `.github/workflows/deploy.yml` sẽ tự động build và deploy lên `atlaslogo.com`.
 
 ### Bước 2 — Kích hoạt tài trợ Polar.sh
 1. Tạo organization **`atlaslogo`** trên [polar.sh](https://polar.sh) và một sản phẩm *Any amount* (người mua tự chọn số tiền, một lần hoặc hằng tháng). Trang `/sponsor` có 3 lựa chọn trong `extra/sponsor/tiers.json`: ô tài trợ và gói Pro hiện là "coming soon", chỉ *Any amount* mở thanh toán. Gói Pro và Match API (giá đặt lúc ra mắt) nằm ở `extra/pricing.json`, trang `/pricing`.
@@ -131,7 +154,7 @@ docker compose up --build app
    ```
 
 ### Bước 3 — Publish lên npm & PyPI (`v0.1.0`)
-1. Tạo token trên npm (`NPM_TOKEN`) và PyPI (`PYPI_API_TOKEN`), lưu vào GitHub Secrets.
+1. Cấu hình trusted publishing trên npmjs.com và pypi.org (xem mục 5), hoặc lưu `NPM_TOKEN` / `PYPI_API_TOKEN` vào GitHub Secrets.
 2. Tạo tag release đầu tiên:
    ```bash
    git tag v0.1.0
@@ -141,7 +164,7 @@ docker compose up --build app
 
 ---
 
-## 6. Các điểm tồn đọng nhỏ cần xử lý sớm
+## 7. Các điểm tồn đọng nhỏ cần xử lý sớm
 
 - **3 logo màu vẫn là placeholder monogram**: `blue-bottle`, `lieferando`, `greggs` (không có trên Commons/Simple Icons/svgl/vectorlogo.zone, website chặn tải tự động).
   → Tải SVG từ press kit chính chủ, thêm vào `OFFICIAL_SITE` trong `scripts/sync-logos.mjs` (hoặc lưu file + ghi URL nguồn vào `extra/sources.json`), chạy `npm run verify`.
