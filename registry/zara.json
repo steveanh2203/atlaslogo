@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "zara",
+  "type": "registry:component",
+  "title": "Zara",
+  "description": "Zara (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/zara.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwMDAwMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI2Ljg4IDI2Ljg4KSBzY2FsZSgzLjA5MzMpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik04LjU2MiA3bC4wMDIuMDA2IDIuNzk0IDcuNjIxdi03LjIzaC0xLjE1di0uMDdoMy45NmMxLjkwMyAwIDMuMjMxLjk3NiAzLjIzMSAyLjM3NSAwIDEuMDItLjkxIDEuODY4LTIuMjYzIDIuMTA5bC0uMjQ5LjAzMS4yNS4wMjZjLjgyMS4wOTQgMS40NzMuMzQ2IDEuOTM1Ljc1bC4wMDMuMDAzTDE5LjE0MSA3aC4wN2wuMDAyLjAwNiAzLjU1NiA5LjY5OEgyNHYuMDdoLTMuOTE4di0uMDdoMS4xNTRsLTEuMTctMy4xODloLTIuMzczdi4wMDJsLjAxMy4wMzdjLjA5NC4yODEuMTQyLjU3Ni4xMzkuODczdjEuMTk2YzAgLjYxNS4yNzEgMS4yMzguNzkgMS4yMzguMzA0IDAgLjU0Ny0uMTA3LjgzNy0uMzcybC4wNDEuMDM4Yy0uMzE0LjMzMi0uNjk1LjQ3My0xLjI2Ni40NzMtLjQzIDAtLjgtLjEwNC0xLjA5Ni0uMzA4bC0uMDU2LS4wNGMtLjM5LS4yOTYtLjY0NC0uNzc4LS43NTMtMS40MzVsLS4wMTgtLjEwNi0uMDE4LS4xNi0uMDAyLS4wMjgtLjY1NCAxLjc4aC45Mjh2LjA3aC0xLjk0MnYtLjA3aC45MzhsLjcxOC0xLjk1NHYtLjAwNWE2LjM1IDYuMzUgMCAwMS0uMDEzLS4zNDZ2LS44NTRjMC0xLjA0OS0uNzgtMS42NS0yLjE0LTEuNjVoLTEuMzM3djQuODFoMS4xNTh2LjA3SDkuNDMzdi0uMDdoMS4xNTRsLTEuMTctMy4xODlINi4xNzJsLTEuMTU4IDMuMTU0LjA0OC0uMDA4YzEuNTIxLS4yNjIgMi4yMi0xLjQyMyAyLjIzLTIuNjQ1aC4wN3YyLjc1OEgwbDUuNDY1LTkuMzc3SDMuMjY4Yy0xLjgyMiAwLTIuNjQ2IDEuNDA3LTIuNjU5IDIuODFILjU0di0yLjg4aDYuNjM0bC0uMDQuMDctNS40MjUgOS4zMDdoMi44NTRjLjA3MSAwIC4xNDEtLjAwMy4yMTItLjAwOWwuMDcyLS4wMDYuMDktLjAxTDguNDkxIDdoLjA3em05Ljg4MyAyLjA5NWwtMS4zMTMgMy41NzYuMDA3LjAwNy4wNjcuMDY2Yy4xOTMuMTk3LjM0Ny40My40NTIuNjg0bC4wMDcuMDE3aDIuMzc1bC0xLjU5NS00LjM1em0tMTAuNjQ4IDBsLTEuNTk5IDQuMzVoMy4xOTRsLTEuNTk1LTQuMzV6bTYuMDI2LTEuNjk4aC0xLjAydjQuNDI3aDEuMzM2YzEuMzUzIDAgMS43NjctLjQ5MyAxLjc2Ny0yLjEwNyAwLTEuNTE3LS43Mi0yLjMyLTIuMDgzLTIuMzJ6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface ZaraLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function ZaraLogo({ size = 40, radius = 10, alt = \"Zara\", style, ...props }: ZaraLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

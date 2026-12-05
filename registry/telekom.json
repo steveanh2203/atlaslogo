@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "telekom",
+  "type": "registry:component",
+  "title": "Deutsche Telekom",
+  "description": "Deutsche Telekom (merchant, de) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/telekom.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0UyMDA3NCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI2Ljg4IDI2Ljg4KSBzY2FsZSgzLjA5MzMpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik02LjcyMiAxNS44NGgtNC44di00LjhoNC43OTF2NC44ek0xLjkyMiAwdjguMTZIMy4zNnYtLjIzNmMwLTMuODQ0IDIuMTU5LTYuMjQgNi4yMzktNi4yNGguMjM3djE3LjI3OWMwIDIuMzk2LS45NTcgMy4zNi0zLjM2IDMuMzZoLS43MlYyNGgxMi40Nzh2LTEuNjc2aC0uNzJjLTIuMzk1IDAtMy4zNi0uOTU3LTMuMzYtMy4zNjFWMS42NzZoLjIzN2M0LjA4IDAgNi4yMzkgMi4zOTYgNi4yMzkgNi4yNHYuMjM2aDEuNDM5VjBabTE1LjM1NiAxNS44NGg0Ljh2LTQuOGgtNC43OTF2NC44eiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface TelekomLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function TelekomLogo({ size = 40, radius = 10, alt = \"Deutsche Telekom\", style, ...props }: TelekomLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

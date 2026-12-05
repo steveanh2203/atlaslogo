@@ -21,9 +21,9 @@ function sanitizeSvg(raw) {
     .replace(/<script[\s\S]*?<\/script>/gi, "")
     .replace(/<foreignObject[\s\S]*?<\/foreignObject>/gi, "")
     .replace(/\son[a-z]+\s*=\s*("[^"]*"|'[^']*')/gi, "")
-    .replace(/<(v|inkscape|sodipodi|i|rdf|cc|dc):[a-z0-9_-]+\b[^>]*\/>/gi, "")
-    .replace(/<(v|inkscape|sodipodi|i|rdf|cc|dc):[a-z0-9_-]+\b[\s\S]*?<\/\1:[a-z0-9_-]+>/gi, "")
-    .replace(/\s(v|inkscape|sodipodi|i|rdf|cc|dc):[a-z0-9_-]+\s*=\s*("[^"]*"|'[^']*')/gi, "")
+    .replace(/<(v|inkscape|sodipodi|i|rdf|cc|dc|serif):[a-z0-9_-]+\b[^>]*\/>/gi, "")
+    .replace(/<(v|inkscape|sodipodi|i|rdf|cc|dc|serif):[a-z0-9_-]+\b[\s\S]*?<\/\1:[a-z0-9_-]+>/gi, "")
+    .replace(/\s(v|inkscape|sodipodi|i|rdf|cc|dc|serif):[a-z0-9_-]+\s*=\s*("[^"]*"|'[^']*')/gi, "")
     .replace(/\bxlink:href=/g, "href=")
     .trim();
 }
@@ -99,7 +99,8 @@ function frameSimpleIconTile(raw, { background, foreground, scale = 0.56, prefix
 }
 
 // Frame a full multi-color official SVG inside a crisp 128x128 square app tile
-function frameColorSvgTile(raw, { background = "#FFFFFF", border = "#E2E8F0", padding = 20, prefix }) {
+// `foreground` repaints a one-colour mark in the brand's reverse colour (e.g. white wordmark on its blue sign).
+function frameColorSvgTile(raw, { background = "#FFFFFF", border = "#E2E8F0", padding = 20, prefix, foreground, recolor }) {
   const { vb, inner, rootFill } = parseSvg(raw);
   const [x, y, w, h] = vb;
   const tile = 128;
@@ -107,8 +108,17 @@ function frameColorSvgTile(raw, { background = "#FFFFFF", border = "#E2E8F0", pa
   const k = Math.min(avail / w, avail / h);
   const tx = (tile - w * k) / 2 - x * k;
   const ty = (tile - h * k) / 2 - y * k;
-  const namespaced = namespaceSvgIds(inner, prefix);
-  const fillAttr = rootFill ? ` fill="${rootFill}"` : "";
+  let namespaced = namespaceSvgIds(inner, prefix);
+  // `recolor` swaps single colours, e.g. a dark letter that vanishes on the brand's own dark tile.
+  for (const [from, to] of Object.entries(recolor ?? {})) {
+    namespaced = namespaced.replace(new RegExp(from, "gi"), to);
+  }
+  if (foreground) {
+    namespaced = namespaced
+      .replace(/fill:\s*#[0-9a-fA-F]{3,6}/g, `fill:${foreground}`)
+      .replace(/\bfill="(?!none)[^"]*"/g, `fill="${foreground}"`);
+  }
+  const fillAttr = rootFill ? ` fill="${foreground ?? rootFill}"` : "";
   const borderRect = border
     ? `<rect x="1" y="1" width="126" height="126" rx="27" fill="none" stroke="${border}" stroke-width="2"/>`
     : "";
@@ -142,16 +152,18 @@ function makeMonoBankFromSimpleIcon(raw, name, prefix) {
 
 // Resolve Wikimedia Commons file URLs in one batch API call
 async function resolveWikimediaUrls(fileMap) {
-  const titles = Object.values(fileMap).map((f) => `File:${f}`).join("|");
-  const api = `https://commons.wikimedia.org/w/api.php?action=query&titles=${encodeURIComponent(titles)}&prop=imageinfo&iiprop=url&format=json`;
-  const res = await fetch(api, { headers: { "User-Agent": UA } });
-  const json = await res.json();
+  const files = Object.values(fileMap);
   const out = {};
   const byTitle = new Map();
-  for (const p of Object.values(json.query?.pages || {})) {
-    const url = p.imageinfo?.[0]?.url;
-    if (url) {
-      byTitle.set(p.title.replace(/^File:/, "").replace(/ /g, "_"), url);
+  // The Commons API answers at most 50 titles per request.
+  for (let i = 0; i < files.length; i += 50) {
+    const titles = files.slice(i, i + 50).map((f) => `File:${f}`).join("|");
+    const api = `https://commons.wikimedia.org/w/api.php?action=query&titles=${encodeURIComponent(titles)}&prop=imageinfo&iiprop=url&format=json`;
+    const res = await fetch(api, { headers: { "User-Agent": UA } });
+    const json = await res.json();
+    for (const p of Object.values(json.query?.pages || {})) {
+      const url = p.imageinfo?.[0]?.url;
+      if (url) byTitle.set(p.title.replace(/^File:/, "").replace(/ /g, "_"), url);
     }
   }
   for (const [id, fname] of Object.entries(fileMap)) {
@@ -162,7 +174,12 @@ async function resolveWikimediaUrls(fileMap) {
 }
 
 async function fetchText(url) {
-  const res = await fetch(url, { headers: { "User-Agent": UA } });
+  let res = await fetch(url, { headers: { "User-Agent": UA } });
+  // Wikimedia answers 429 to bursts; back off and retry a few times.
+  for (let wait = 4000; res.status === 429 && wait <= 32000; wait *= 2) {
+    await new Promise((r) => setTimeout(r, wait));
+    res = await fetch(url, { headers: { "User-Agent": UA } });
+  }
   if (!res.ok) throw new Error(`HTTP ${res.status} for ${url}`);
   return await res.text();
 }
@@ -203,6 +220,23 @@ const WIKI_BANKS = {
   mizuho: "Mizuho_logo.svg",
   "rakuten-bank": "Rakuten_Global_Brand_Logo.svg",
   paypay: "PayPay_Bank_logo.svg",
+  "us-bank": "US Bank logo 2023 color.svg",
+  "pnc": "PNC logo.svg",
+  "ally": "Ally Financial.svg",
+  "sofi": "SoFi logo.svg",
+  "schwab": "Charles Schwab Corporation logo.svg",
+  "hsbc": "HSBC logo (2018).svg",
+  "natwest": "NatWest wordmark.svg",
+  "santander": "Banco santander logo.svg",
+  "credit-mutuel": "Cr\u00e9dit Mutuel 2022 logo.svg",
+  "la-banque-postale": "Logo La Banque postale 2022.svg",
+  "lcl": "LCL banque logo.svg",
+  "postbank": "Postbank-Logo.svg",
+  "dkb": "Deutsche Kreditbank AG Logo 2016.svg",
+  "comdirect": "Comdirect Logo 10.2019.svg",
+  "trade-republic": "Trade Republic logo 2021.svg",
+  "japan-post-bank": "Japan Post Bank Logo.svg",
+  "resona": "Resona Bank logo.svg",
 };
 
 const VLZ_BANKS = {
@@ -236,6 +270,7 @@ const SIMPLE_ICON_BANKS = {
   commerzbank: "commerzbank",
   sparkasse: "sparkasse",
   "rakuten-bank": "rakuten",
+  hsbc: "hsbc",
 };
 
 // Multi-color official icon tiles (placed on crisp white or dark square tile with optical padding)
@@ -248,7 +283,7 @@ const COLOR_MERCHANTS = {
   walmart: { url: "https://www.vectorlogo.zone/logos/walmart/walmart-icon.svg", bg: "#0071CE", border: null, pad: 22, provider: "vectorlogo.zone" },
   target: { url: "https://www.vectorlogo.zone/logos/target/target-icon.svg", bg: "#FFFFFF", border: "#FEE2E2", pad: 20, provider: "vectorlogo.zone" },
   costco: { url: "https://www.vectorlogo.zone/logos/costco/costco-icon.svg", bg: "#FFFFFF", border: "#E2E8F0", pad: 14, provider: "vectorlogo.zone" },
-  booking: { url: "https://www.vectorlogo.zone/logos/booking/booking-icon.svg", bg: "#003580", border: null, pad: 20, provider: "vectorlogo.zone" },
+  booking: { url: "https://www.vectorlogo.zone/logos/booking/booking-icon.svg", bg: "#003580", recolor: { "#273b7d": "#FFFFFF" }, border: null, pad: 20, provider: "vectorlogo.zone" },
   linear: { url: "https://svgl.app/library/linear.svg", bg: "#111322", border: null, pad: 24, provider: "svgl" },
   notion: { url: "https://svgl.app/library/notion.svg", bg: "#FFFFFF", border: "#E2E8F0", pad: 22, provider: "svgl" },
 };
@@ -261,17 +296,57 @@ const WIKI_MERCHANTS = {
   "trader-joes": { file: "Trader_Joes_Logo.svg", bg: "#FFFFFF", border: "#FEE2E2", pad: 12 },
   pret: { file: "PretAManger_logo.svg", bg: "#FFFFFF", border: "#FCE7F3", pad: 14 },
   decathlon: { file: "Decathlon_Logo.svg", bg: "#0082C3", border: null, pad: 14 },
-  fnac: { file: "Fnac_Logo.svg", bg: "#E1A925", border: null, pad: 16 },
+  fnac: { file: "Fnac_Logo.svg", bg: "#FFFFFF", border: "#FFEDD5", pad: 16 },
   "orange-fr": { file: "Orange_logo.svg", bg: "#FF7900", border: null, pad: 12 },
   "air-france": { file: "Air_France_Logo.svg", bg: "#FFFFFF", border: "#DBEAFE", pad: 12 },
   "deutsche-bahn": { file: "Deutsche_Bahn_AG-Logo.svg", bg: "#FFFFFF", border: "#FEE2E2", pad: 16 },
   "seven-eleven": { file: "7-eleven_logo.svg", bg: "#FFFFFF", border: "#DCFCE7", pad: 16 },
-  lawson: { file: "Lawson_logo.svg", bg: "#006CB7", border: null, pad: 14 },
+  lawson: { file: "Lawson_logo.svg", bg: "#006CB7", fg: "#FFFFFF", border: null, pad: 14 },
   familymart: { file: "FamilyMart_logo.svg", bg: "#FFFFFF", border: "#DCFCE7", pad: 12 },
-  uniqlo: { file: "UNIQLO_logo.svg", bg: "#FF0000", border: null, pad: 14 },
-  muji: { file: "MUJI_logo.svg", bg: "#7F0019", border: null, pad: 14 },
+  uniqlo: { file: "UNIQLO_logo.svg", bg: "#ED1D24", border: null, pad: 14 },
+  muji: { file: "MUJI_logo.svg", bg: "#7F0019", fg: "#FFFFFF", border: null, pad: 14 },
   rakuten: { file: "Rakuten_Global_Brand_Logo.svg", bg: "#FFFFFF", border: "#FEE2E2", pad: 14 },
   ana: { file: "All_Nippon_Airways_Logo.svg", bg: "#FFFFFF", border: "#DBEAFE", pad: 14 },
+  "kroger": { file: "Kroger logo.svg", bg: "#FFFFFF", border: "#E2E8F0", pad: 14 },
+  "home-depot": { file: "The Home Depot logo.svg", bg: "#FFFFFF", border: "#E2E8F0", pad: 14 },
+  "best-buy": { file: "Best Buy logo 2018.svg", bg: "#FFFFFF", border: "#E2E8F0", pad: 14 },
+  "walgreens": { file: "Walgreens 2020 primary logo.svg", bg: "#FFFFFF", border: "#E2E8F0", pad: 14 },
+  "dunkin": { file: "Dunkin' logo.svg", bg: "#FFFFFF", border: "#E2E8F0", pad: 14 },
+  "t-mobile": { file: "T-Mobile logo 2022.svg", bg: "#FFFFFF", border: "#E2E8F0", pad: 14 },
+  "waitrose": { file: "Waitrose & Partners logo.svg", bg: "#FFFFFF", border: "#E2E8F0", pad: 14 },
+  "marks-and-spencer": { file: "Marks & Spencer new logo.svg", bg: "#FFFFFF", border: "#E2E8F0", pad: 14 },
+  "octopus-energy": { file: "Octopus Energy logo (2019).svg", bg: "#FFFFFF", border: "#E2E8F0", pad: 14 },
+  "leclerc": { file: "E.Leclerc logo.svg", bg: "#FFFFFF", border: "#E2E8F0", pad: 14 },
+  "free": { file: "Free logo.svg", bg: "#FFFFFF", border: "#E2E8F0", pad: 14 },
+  "sfr": { file: "SFR-2014-logo.svg", bg: "#FFFFFF", border: "#E2E8F0", pad: 14 },
+  "bouygues-telecom": { file: "Bouygues Telecom 201x logo.svg", bg: "#FFFFFF", border: "#E2E8F0", pad: 14 },
+  "edf": { file: "Logo of \u00c9lectricit\u00e9 de France (2003).svg", bg: "#FFFFFF", border: "#E2E8F0", pad: 14 },
+  "ratp": { file: "Logo Groupe RATP (fran\u00e7ais) 2018.svg", bg: "#FFFFFF", border: "#E2E8F0", pad: 14 },
+  "blablacar": { file: "BlaBlaCar logo.svg", bg: "#FFFFFF", border: "#E2E8F0", pad: 14 },
+  "sephora": { file: "Sephora logo.svg", bg: "#FFFFFF", border: "#E2E8F0", pad: 14 },
+  "deezer": { file: "Deezer logo, 2023.svg", bg: "#FFFFFF", border: "#E2E8F0", pad: 14 },
+  "canal-plus": { file: "Logo Canal+ 1995.svg", bg: "#FFFFFF", border: "#E2E8F0", pad: 14 },
+  "aeon": { file: "Aeon logo.svg", bg: "#FFFFFF", border: "#E2E8F0", pad: 14 },
+  "don-quijote": { file: "Don quijote logo.svg", bg: "#FFFFFF", border: "#E2E8F0", pad: 14 },
+  "daiso": { file: "\u30c0\u30a4\u30bd\u30fc.svg", bg: "#FFFFFF", border: "#E2E8F0", pad: 14 },
+  "yodobashi": { file: "\u30e8\u30c9\u30d0\u30b7\u30ab\u30e1\u30e9.svg", bg: "#FFFFFF", border: "#E2E8F0", pad: 14 },
+  "bic-camera": { file: "Bic Camera Logo.svg", bg: "#FFFFFF", border: "#E2E8F0", pad: 14 },
+  "mercari": { file: "Mercari logo 2018.svg", bg: "#FFFFFF", border: "#E2E8F0", pad: 14 },
+  "yoshinoya": { file: "Yoshinoya Logo.svg", bg: "#FFFFFF", border: "#E2E8F0", pad: 14 },
+  "mos-burger": { file: "MOS-Burger-Logo.svg", bg: "#FFFFFF", border: "#E2E8F0", pad: 14 },
+  "jr-east": { file: "JR East logo.svg", bg: "#FFFFFF", border: "#E2E8F0", pad: 14 },
+  "docomo": { file: "NTT docomo (NTT blue).svg", bg: "#FFFFFF", border: "#E2E8F0", pad: 14 },
+  "softbank": { file: "SoftBank logo.svg", bg: "#FFFFFF", border: "#E2E8F0", pad: 14 },
+  "au": { file: "Au 2012 newlogo.svg", bg: "#FFFFFF", border: "#E2E8F0", pad: 14 },
+  "microsoft": { file: "Microsoft logo (2012).svg", bg: "#FFFFFF", border: "#E2E8F0", pad: 14 },
+  "adobe": { file: "Adobe logo and wordmark (2017).svg", bg: "#FFFFFF", border: "#E2E8F0", pad: 14 },
+  "disney-plus": { file: "Disney+ logo.svg", bg: "#FFFFFF", border: "#E2E8F0", pad: 14 },
+  "xbox": { file: "Xbox logo (2019).svg", bg: "#FFFFFF", border: "#E2E8F0", pad: 14 },
+  "nintendo": { file: "Nintendo.svg", bg: "#FFFFFF", border: "#E2E8F0", pad: 14 },
+  "temu": { file: "Temu logo.svg", bg: "#FFFFFF", border: "#E2E8F0", pad: 14 },
+  "shein": { file: "Shein Logo 2017.svg", bg: "#FFFFFF", border: "#E2E8F0", pad: 14 },
+  "subway": { file: "Subway 2016 logo.svg", bg: "#FFFFFF", border: "#E2E8F0", pad: 14 },
+  "dominos": { file: "Domino's pizza logo.svg", bg: "#FFFFFF", border: "#E2E8F0", pad: 14 },
 };
 
 // Bold iconic single-color Simple Icons glyphs framed on authentic brand color tiles
@@ -301,7 +376,80 @@ const SIMPLE_ICON_MERCHANTS = {
   lufthansa: { slug: "lufthansa", bg: "#05164D", fg: "#FFAD00", scale: 0.58 },
   sncf: { slug: "sncf", bg: "#82005E", fg: "#FFFFFF", scale: 0.64 },
   rewe: { slug: "rewe", bg: "#CC071E", fg: "#FFFFFF", scale: 0.66 },
+  "cash-app": { slug: "cashapp", bg: "#00C244", fg: "#FFFFFF", scale: 0.58 },
+  "venmo": { slug: "venmo", bg: "#008CFF", fg: "#FFFFFF", scale: 0.58 },
+  "zelle": { slug: "zelle", bg: "#6D1ED4", fg: "#FFFFFF", scale: 0.58 },
+  "lyft": { slug: "lyft", bg: "#FF00BF", fg: "#FFFFFF", scale: 0.58 },
+  "grubhub": { slug: "grubhub", bg: "#F63440", fg: "#FFFFFF", scale: 0.58 },
+  "instacart": { slug: "instacart", bg: "#43B02A", fg: "#FFFFFF", scale: 0.58 },
+  "verizon": { slug: "verizon", bg: "#CD040B", fg: "#FFFFFF", scale: 0.58 },
+  "att": { slug: "atandt", bg: "#009FDB", fg: "#FFFFFF", scale: 0.58 },
+  "united": { slug: "unitedairlines", bg: "#002244", fg: "#FFFFFF", scale: 0.58 },
+  "american-airlines": { slug: "americanairlines", bg: "#0078D2", fg: "#FFFFFF", scale: 0.58 },
+  "marriott": { slug: "marriott", bg: "#A70023", fg: "#FFFFFF", scale: 0.58 },
+  "hilton": { slug: "hilton", bg: "#231F20", fg: "#FFFFFF", scale: 0.58 },
+  "ticketmaster": { slug: "ticketmaster", bg: "#026CDF", fg: "#FFFFFF", scale: 0.58 },
+  "zillow": { slug: "zillow", bg: "#006AFF", fg: "#FFFFFF", scale: 0.58 },
+  "asda": { slug: "asda", bg: "#68A51C", fg: "#FFFFFF", scale: 0.58 },
+  "morrisons": { slug: "morrisons", bg: "#007531", fg: "#FFFFFF", scale: 0.58 },
+  "argos": { slug: "argos", bg: "#DA291C", fg: "#FFFFFF", scale: 0.58 },
+  "just-eat": { slug: "justeat", bg: "#F36D00", fg: "#FFFFFF", scale: 0.58 },
+  "bt": { slug: "bt", bg: "#6400AA", fg: "#FFFFFF", scale: 0.58 },
+  "british-airways": { slug: "britishairways", bg: "#2E5C99", fg: "#FFFFFF", scale: 0.58 },
+  "easyjet": { slug: "easyjet", bg: "#FF6600", fg: "#FFFFFF", scale: 0.58 },
+  "auchan": { slug: "auchan", bg: "#D6180B", fg: "#FFFFFF", scale: 0.58 },
+  "monoprix": { slug: "monoprix", bg: "#FB1911", fg: "#FFFFFF", scale: 0.58 },
+  "leroy-merlin": { slug: "leroymerlin", bg: "#78BE20", fg: "#FFFFFF", scale: 0.58 },
+  "edeka": { slug: "edeka", bg: "#1B66B3", fg: "#FFFFFF", scale: 0.58 },
+  "kaufland": { slug: "kaufland", bg: "#E10915", fg: "#FFFFFF", scale: 0.58 },
+  "penny": { slug: "penny", bg: "#CD1414", fg: "#FFFFFF", scale: 0.58 },
+  "netto": { slug: "netto", bg: "#FFE500", fg: "#000000", scale: 0.58 },
+  "dm": { slug: "dm", bg: "#002878", fg: "#FFFFFF", scale: 0.58 },
+  "rossmann": { slug: "rossmann", bg: "#C3002D", fg: "#FFFFFF", scale: 0.58 },
+  "mediamarkt": { slug: "mediamarkt", bg: "#DF0000", fg: "#FFFFFF", scale: 0.58 },
+  "otto": { slug: "otto", bg: "#D4021D", fg: "#FFFFFF", scale: 0.58 },
+  "telekom": { slug: "deutschetelekom", bg: "#E20074", fg: "#FFFFFF", scale: 0.58 },
+  "vodafone": { slug: "vodafone", bg: "#E60000", fg: "#FFFFFF", scale: 0.58 },
+  "jal": { slug: "japanairlines", bg: "#C00000", fg: "#FFFFFF", scale: 0.58 },
+  "google": { slug: "google", bg: "#4285F4", fg: "#FFFFFF", scale: 0.58 },
+  "dropbox": { slug: "dropbox", bg: "#0061FF", fg: "#FFFFFF", scale: 0.58 },
+  "slack": { slug: "slack", bg: "#4A154B", fg: "#FFFFFF", scale: 0.58 },
+  "zoom": { slug: "zoom", bg: "#0B5CFF", fg: "#FFFFFF", scale: 0.58 },
+  "google-cloud": { slug: "googlecloud", bg: "#4285F4", fg: "#FFFFFF", scale: 0.58 },
+  "digitalocean": { slug: "digitalocean", bg: "#0080FF", fg: "#FFFFFF", scale: 0.58 },
+  "youtube": { slug: "youtube", bg: "#FF0000", fg: "#FFFFFF", scale: 0.58 },
+  "apple-music": { slug: "applemusic", bg: "#FA243C", fg: "#FFFFFF", scale: 0.58 },
+  "twitch": { slug: "twitch", bg: "#9146FF", fg: "#FFFFFF", scale: 0.58 },
+  "steam": { slug: "steam", bg: "#000000", fg: "#FFFFFF", scale: 0.58 },
+  "playstation": { slug: "playstation", bg: "#0070D1", fg: "#FFFFFF", scale: 0.58 },
+  "ebay": { slug: "ebay", bg: "#E53238", fg: "#FFFFFF", scale: 0.58 },
+  "etsy": { slug: "etsy", bg: "#F16521", fg: "#FFFFFF", scale: 0.58 },
+  "shopify": { slug: "shopify", bg: "#7AB55C", fg: "#FFFFFF", scale: 0.58 },
+  "aliexpress": { slug: "aliexpress", bg: "#FF4747", fg: "#FFFFFF", scale: 0.58 },
+  "hm": { slug: "handm", bg: "#E50010", fg: "#FFFFFF", scale: 0.58 },
+  "zara": { slug: "zara", bg: "#000000", fg: "#FFFFFF", scale: 0.58 },
+  "nike": { slug: "nike", bg: "#111111", fg: "#FFFFFF", scale: 0.58 },
+  "burger-king": { slug: "burgerking", bg: "#D62300", fg: "#FFFFFF", scale: 0.58 },
+  "kfc": { slug: "kfc", bg: "#F40027", fg: "#FFFFFF", scale: 0.58 },
+  "expedia": { slug: "expedia", bg: "#191E3B", fg: "#FFFFFF", scale: 0.58 },
+  "tripadvisor": { slug: "tripadvisor", bg: "#34E0A1", fg: "#000000", scale: 0.58 },
+  "ryanair": { slug: "ryanair", bg: "#073590", fg: "#FFFFFF", scale: 0.58 },
+  "emirates": { slug: "emirates", bg: "#D71921", fg: "#FFFFFF", scale: 0.58 },
+  "duolingo": { slug: "duolingo", bg: "#58CC02", fg: "#000000", scale: 0.58 },
+  "coursera": { slug: "coursera", bg: "#0056D2", fg: "#FFFFFF", scale: 0.58 },
+  "udemy": { slug: "udemy", bg: "#A435F0", fg: "#FFFFFF", scale: 0.58 },
+  "patreon": { slug: "patreon", bg: "#000000", fg: "#FFFFFF", scale: 0.58 },
+  "western-union": { slug: "westernunion", bg: "#FFDD00", fg: "#000000", scale: 0.58 },
+  "peloton": { slug: "peloton", bg: "#181A1D", fg: "#FFFFFF", scale: 0.58 },
 };
+
+// ONLY=id1,id2 syncs just those ids (any kind) and leaves every other logo file untouched.
+const only = process.env.ONLY ? new Set(process.env.ONLY.split(",").map((s) => s.trim())) : null;
+const pick = (m) => (only ? Object.fromEntries(Object.entries(m).filter(([id]) => only.has(id))) : m);
+for (const m of [WIKI_NETWORKS, VLZ_NETWORKS, WIKI_BANKS, VLZ_BANKS, SIMPLE_ICON_BANKS, COLOR_MERCHANTS, WIKI_MERCHANTS, SIMPLE_ICON_MERCHANTS]) {
+  const keep = pick(m);
+  for (const id of Object.keys(m)) if (!(id in keep)) delete m[id];
+}
 
 const sourcesPath = join(root, "extra/sources.json");
 const sources = existsSync(sourcesPath) ? JSON.parse(readFileSync(sourcesPath, "utf8")) : {};
@@ -389,7 +537,7 @@ for (const [id, slug] of Object.entries(SIMPLE_ICON_BANKS)) {
 for (const [id, cfg] of Object.entries(COLOR_MERCHANTS)) {
   try {
     const raw = await fetchText(cfg.url);
-    const out = frameColorSvgTile(raw, { background: cfg.bg, border: cfg.border, padding: cfg.pad, prefix: `m-${id}` });
+    const out = frameColorSvgTile(raw, { background: cfg.bg, border: cfg.border, padding: cfg.pad, prefix: `m-${id}`, recolor: cfg.recolor });
     const rel = `logos/merchants/${id}.svg`;
     writeFileSync(join(root, rel), out);
     sources[rel] = { kind: "merchant", id, status: "official", provider: cfg.provider, sourceUrl: cfg.url };
@@ -402,7 +550,7 @@ for (const [id, cfg] of Object.entries(WIKI_MERCHANTS)) {
   if (!url) { failures.push(`merchant:${id} (wiki missing: ${cfg.file})`); continue; }
   try {
     const raw = await fetchText(url);
-    const out = frameColorSvgTile(raw, { background: cfg.bg, border: cfg.border, padding: cfg.pad, prefix: `m-${id}` });
+    const out = frameColorSvgTile(raw, { background: cfg.bg, border: cfg.border, padding: cfg.pad, prefix: `m-${id}`, foreground: cfg.fg });
     const rel = `logos/merchants/${id}.svg`;
     writeFileSync(join(root, rel), out);
     sources[rel] = { kind: "merchant", id, status: "official", provider: "wikimedia", sourceUrl: url };

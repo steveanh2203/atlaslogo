@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "british-airways",
+  "type": "registry:component",
+  "title": "British Airways",
+  "description": "British Airways (merchant, gb) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/british-airways.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzJFNUM5OSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI2Ljg4IDI2Ljg4KSBzY2FsZSgzLjA5MzMpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0yMy40ODkgMTMuMjUyYy0uMjUuMjEyLS42MDUuNDQ0LTEuMjQxLjc2Ny0xLjM0Ny43Mi0yLjE5OC45ODMtMi4xOTguOTgzcy0xLjYxNy0uMjM0LTQuMjA3LTEuMDA3YzAgMCAxLjMwNi0uMzc4IDEuOTMtLjU4MWE0MC4xMSA0MC4xMSAwIDAgMCAxLjk1OC0uNjgxYzEuMDU1LS4zOTYgMS43My0uNzYxIDIuMTgtMS4wODguMDMtLjAyMi4wNTgtLjA0Ni4wODUtLjA2OCAwIDAgLjMyLjAzNi41OTMuMTEzLjI5NC4wODMuNjA0LjI0NS43ODYuMzg2LjE5MS4xNDcuMjguMzA4LjMwOC4zNThhLjY4MS42ODEgMCAwIDEgLjA3MS4yMjZzLjAxNC4wODUtLjAwMy4xNzdhLjU3OS41NzkgMCAwIDEtLjE0Ny4zMTN6TTI0IDEyLjE5NmEuNjYyLjY2MiAwIDAgMC0uMDgtLjE1NyAxLjM0OCAxLjM0OCAwIDAgMC0uMTk3LS4yMyAxLjY4NSAxLjY4NSAwIDAgMC0uMjI3LS4xNzhjLS4zNTQtLjIzMi0uODEtLjM2Mi0xLjIxNS0uNDE2LS42MjctLjA4My0xLjM0Mi0uMDctMS40MTEtLjA3LS4yMy0uMDA1LTEuNzIyLjAwNy0yLjEwNS4wMTUtMS43MDIuMDM0LTMuNzg3LjAzOS00LjMzMy4wMzgtNS42MzYuMDI3LTguMDg5LS4wOTQtMTAuODItLjY0MkMxLjI4OSAxMC4wOTQgMCA5LjY1OCAwIDkuNjU4YzIuMDUtLjA3MyAxNC4wMDQtLjU2OCAxNi4xODYtLjYyNyAxLjQyNy0uMDQgMi40NC0uMDQ4IDMuMjUzIDAgLjQxMy4wMjMuODAyLjA1OCAxLjI4Ny4xNGE2LjIgNi4yIDAgMCAxIDEuMDY0LjI4NmMuNDg2LjE4Ljg5My40NDIgMS4wOTYuNzA3IDAgMCAuMDYuMDYuMTQuMTcuMDkzLjEyNi4xOTcuMjgyLjIzNC4zNC4yOTQuNDQ3LjQzNC43My40ODQuODI4LjA1Mi4xMDIuMS4yMDkuMTQ1LjMxNS4wNDQuMTA0LjA2My4xNjYuMDc2LjIxLjAyLjA2NC4wMy4xMjUuMDM1LjE3WiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface BritishAirwaysLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function BritishAirwaysLogo({ size = 40, radius = 10, alt = \"British Airways\", style, ...props }: BritishAirwaysLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

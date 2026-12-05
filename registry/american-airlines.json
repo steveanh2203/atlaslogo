@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "american-airlines",
+  "type": "registry:component",
+  "title": "American Airlines",
+  "description": "American Airlines (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/american-airlines.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwNzhEMiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI2Ljg4IDI2Ljg4KSBzY2FsZSgzLjA5MzMpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0wIC4yNDRoMy4yNjRjMS4zNzcgMCAxLjk0Mi41NjMgMi40OTkgMS4xMTYuNjM3LjU4IDIuNTcgMy4xOTYgNi42NTcgOC4zMDNINy45OTdjLTEuODA5IDAtMi4zOC0uMzA4LTMuMDgtMS4zNzV6bTEwLjQyNCAxNy4wNzJsLTIuNDI3LTQuMDEzYy0uMjkyLS40NTUtLjM3Mi0uODU0LS4zNzItMS4zMTggMC0uNTEuMjE3LS43OSAxLjA1My0xLjIzMy45NzMtLjQ2NiAyLjkzMy0uNjcgNC45NTQtLjY3IDMuMjgzIDAgNC4wNyAxLjA1NSA0LjQwNSAyLjE5MiAwIDAtLjQ2NC0uMTg1LTEuNTU0LS4xODUtMy40NTkgMC02LjIyMyAxLjY4LTYuMjIzIDQuMjIxIDAgLjUzNC4xNjQgMS4wMDYuMTY0IDEuMDA2em00LjkzNi0zLjQxN2MtMi41NDcuMDg5LTUuMDMyIDEuODY5LTQuOTM2IDMuNDE2bDIuNyA0LjQ4NmMuODM2IDEuMzQ0IDIuMjE1IDEuOTU1IDMuOTMyIDEuOTU1SDI0bC04LjEzLTkuODUyYTUuNTUgNS41NSAwIDAgMC0uNTEtLjAwNVoiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface AmericanAirlinesLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function AmericanAirlinesLogo({ size = 40, radius = 10, alt = \"American Airlines\", style, ...props }: AmericanAirlinesLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "marriott",
+  "type": "registry:component",
+  "title": "Marriott",
+  "description": "Marriott (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/marriott.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0E3MDAyMyIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI2Ljg4IDI2Ljg4KSBzY2FsZSgzLjA5MzMpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik04LjgwMiAxMS4wODNsLTEuMTc4IDIuNDFjLS44IDEuNDI1LTEuOTMxIDMuMTY3LTMuNjQ2IDMuNjAzLS42NjguMjMyLTEuMjU1LjAyMy0xLjktLjAyM0wwIDIwLjQ3NmExLjYyNiAxLjYyNiAwIDAgMCAuNTkuMzg2YzMuNjQ3IDEuMzkgNS4xMjItLjEgOC43MjItOC4yMzhsMy40MDMgNy4yNDloNC41M2wtMi4xNC00Ljg5MyAxLjIxMy0yLjUzIDMuMzQ1IDcuMzExIDQuMzM3LjAyNy03LjU5LTE2LjY3Ny0zLjQ3NSAxLjczOCAyLjczOCA2LjIyMi0xLjIwMSAyLjQ0NUw5LjQ1IDIuNjc4bC0zLjcgMS44NzdaIi8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface MarriottLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function MarriottLogo({ size = 40, radius = 10, alt = \"Marriott\", style, ...props }: MarriottLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

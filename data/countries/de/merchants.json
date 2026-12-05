@@ -4,5 +4,16 @@
   { "id": "rewe", "name": "REWE", "mark": "REWE", "background": "#CC071E", "foreground": "#FFFFFF", "domain": "rewe.de", "category": "groceries", "mccs": ["5411"], "aliases": ["rewe markt", "rewe sagt danke", "rewe city"] },
   { "id": "deutsche-bahn", "name": "Deutsche Bahn", "mark": "DB", "background": "#EC0016", "foreground": "#FFFFFF", "domain": "bahn.de", "category": "transport", "mccs": ["4112"], "aliases": ["db vertrieb", "db fernverkehr", "bahn.de", "db navigator"] },
   { "id": "zalando", "name": "Zalando", "mark": "ZAL", "background": "#FF6900", "foreground": "#FFFFFF", "domain": "zalando.de", "category": "shopping", "mccs": ["5651", "5691"], "aliases": ["zalando se", "zalando payments"] },
-  { "id": "lufthansa", "name": "Lufthansa", "mark": "LH", "background": "#05164D", "foreground": "#FFAD00", "domain": "lufthansa.com", "category": "travel", "mccs": ["3007", "4511"], "aliases": ["deutsche lufthansa", "lufthansa.com"] }
+  { "id": "lufthansa", "name": "Lufthansa", "mark": "LH", "background": "#05164D", "foreground": "#FFAD00", "domain": "lufthansa.com", "category": "travel", "mccs": ["3007", "4511"], "aliases": ["deutsche lufthansa", "lufthansa.com"] },
+  { "id": "edeka", "name": "Edeka", "mark": "EDEK", "background": "#1B66B3", "foreground": "#FFFFFF", "domain": "edeka.de", "category": "groceries", "mccs": ["5411"], "aliases": ["edeka.de"] },
+  { "id": "kaufland", "name": "Kaufland", "mark": "KAUF", "background": "#E10915", "foreground": "#FFFFFF", "domain": "kaufland.de", "category": "groceries", "mccs": ["5411"], "aliases": ["kaufland.de"] },
+  { "id": "penny", "name": "Penny", "mark": "PENN", "background": "#CD1414", "foreground": "#FFFFFF", "domain": "penny.de", "category": "groceries", "mccs": ["5411"], "aliases": ["penny.de"] },
+  { "id": "netto", "name": "Netto", "mark": "NETT", "background": "#FFE500", "foreground": "#000000", "domain": "netto-online.de", "category": "groceries", "mccs": ["5411"], "aliases": ["netto-online.de"] },
+  { "id": "dm", "name": "dm", "mark": "DM", "background": "#002878", "foreground": "#FFFFFF", "domain": "dm.de", "category": "health", "mccs": ["5912"], "aliases": ["dm drogerie", "dm-drogerie markt", "dm.de"] },
+  { "id": "rossmann", "name": "Rossmann", "mark": "ROSS", "background": "#C3002D", "foreground": "#FFFFFF", "domain": "rossmann.de", "category": "health", "mccs": ["5912"], "aliases": ["rossmann.de"] },
+  { "id": "mediamarkt", "name": "MediaMarkt", "mark": "MM", "background": "#DF0000", "foreground": "#FFFFFF", "domain": "mediamarkt.de", "category": "shopping", "mccs": ["5732"], "aliases": ["mediamarkt.de"] },
+  { "id": "otto", "name": "Otto", "mark": "OTTO", "background": "#D4021D", "foreground": "#FFFFFF", "domain": "otto.de", "category": "shopping", "mccs": ["5200"], "aliases": ["otto.de"] },
+  { "id": "lieferando", "name": "Lieferando", "mark": "LIEF", "background": "#FF8000", "foreground": "#FFFFFF", "domain": "lieferando.de", "category": "dining", "mccs": ["5812"], "aliases": ["lieferando.de"] },
+  { "id": "telekom", "name": "Deutsche Telekom", "mark": "DT", "background": "#E20074", "foreground": "#FFFFFF", "domain": "telekom.de", "category": "utilities", "mccs": ["4814"], "aliases": ["deutsche telekom", "telekom.de"] },
+  { "id": "vodafone", "name": "Vodafone", "mark": "VODA", "background": "#E60000", "foreground": "#FFFFFF", "domain": "vodafone.de", "category": "utilities", "mccs": ["4814"], "aliases": ["vodafone.de"] }
 ]

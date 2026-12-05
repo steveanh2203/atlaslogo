@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "peloton",
+  "type": "registry:component",
+  "title": "Peloton",
+  "description": "Peloton (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/peloton.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzE4MUExRCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI2Ljg4IDI2Ljg4KSBzY2FsZSgzLjA5MzMpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xNy43MjgzIDUuNzY0MmwxLjczMDctMy4wMDY2Yy41MDQ1LS44ODAzLjIwNzctMi4wMDc3LS42NzI1LTIuNTEyMS0uODgwMi0uNTA0NC0yLjAwNzctLjIwNzctMi41MTIxLjY3MjVsLTEuNzQwNyAzLjAwNjZjLTMuNjk5LTEuMTY3LTcuODQzLjM0NjItOS44NjA2IDMuODQ3My0xLjI4NTcgMi4yMjUzLTEuNDQ0IDQuNzg2OS0uNjYyNiA3LjAzMmwzLjIwNDQtNS41NTgzYy43MzItMS4yNzU5IDEuOTI4Ni0yLjE4NTggMy4zNTI4LTIuNTcxNSAxLjQyNDItLjM4NTcgMi45MDc4LS4xODggNC4xODM2LjU1MzkgMi42MzA4IDEuNTIzIDMuNTQwNyA0LjkwNTUgMi4wMTc2IDcuNTM2My0xLjUyMyAyLjYzMDgtNC44OTU3IDMuNTQwNy03LjUzNjQgMi4wMTc2bDEuODM5Ni0zLjE4NDZjLjg4MDMuNTA0NCAyLjAwNzcuMjA3NyAyLjUxMjItLjY3MjYuNTA0NC0uODgwMi4yMDc2LTIuMDA3Ny0uNjcyNi0yLjUxMi0uODgwMi0uNTA0NS0yLjAwNzctLjIwNzgtMi41MTIxLjY3MjVsLTUuODU1IDEwLjE1NzJjLS41MDQ0Ljg4MDMtLjIwNzcgMi4wMDc3LjY3MjUgMi41MTIxLjg4MDIuNTA0NCAyLjAwNzcuMjA3NyAyLjUxMjEtLjY3MjVMOS40NyAyMC4wNzU0YzMuNjk5IDEuMTY3IDcuODQzLS4zNDYyIDkuODYwNi0zLjg0NzMgMi4wMTc2LTMuNDkxMyAxLjI1Ni03LjgzMy0xLjYwMjItMTAuNDYzOXoiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface PelotonLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function PelotonLogo({ size = 40, radius = 10, alt = \"Peloton\", style, ...props }: PelotonLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

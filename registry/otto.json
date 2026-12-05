@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "otto",
+  "type": "registry:component",
+  "title": "Otto",
+  "description": "Otto (merchant, de) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/otto.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0Q0MDIxRCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI2Ljg4IDI2Ljg4KSBzY2FsZSgzLjA5MzMpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0yMC44OTMgNy45NWMtMS4xOTUgMC0yLjE2OC4zNy0yLjg1NSAxLjEzMi4wOTctLjI2NS4xNDktLjU4OC4xNTYtLjk2OGgtNC4xOTFjLS45MTQgMC0xLjQzNy40MDItMS43OTYgMS40MzdsLjE4NS0xLjQzN0g4LjE1N2MtLjc3NSAwLTEuMzA3LjM3LTEuNSAxLjA5Ni0uNTI0LS44NC0xLjQ1Ny0xLjI2LTIuNjM2LTEuMjZDMS43NzkgNy45NS4zMiA5LjI0Ni4wNTkgMTIuMDFsLS4wMzMuMzVjLS4yMjggMi40NyAxLjA2NyAzLjY5IDMuMDggMy42OSAyLjI0MyAwIDMuNzAyLTEuMzA3IDMuOTYzLTQuMDcybC4wMzMtLjM0OGMuMDU5LS42MzQuMDE1LTEuMTg1LS4xMTQtMS42NTVoMS44OTlsLS41NDUgNC42NmMtLjEwOC45MjUuMzkyIDEuMzUgMS4yMyAxLjM1LjUxMiAwIC42ODYtLjAzNC44ODItLjA2NmwuNjc1LTUuOTQ0aDIuMjFsLS41NDQgNC42NmMtLjExLjkyNS4zOTIgMS4zNSAxLjIzIDEuMzUuNTExIDAgLjY4NS0uMDM0Ljg4MS0uMDY2bC42NzUtNS45NDRoMS4wODljLjM3NiAwIC42OC0uMDg3LjkxNS0uMjYtLjM0Mi42MDQtLjU2NiAxLjM2Ni0uNjU0IDIuMjk2bC0uMDMyLjM0OGMtLjIyOSAyLjQ3MSAxLjA2NiAzLjY5IDMuMDggMy42OSAyLjI0MyAwIDMuNzAxLTEuMzA2IDMuOTYyLTQuMDdsLjAzMy0uMzQ5Yy4yMjktMi40Ni0xLjA2Ny0zLjY4LTMuMDgtMy42OHpNNC44NiAxMS40NzdsLS4wMjIuMjYyYy0uMTUyIDEuODcyLS43NjIgMi40NDktMS41MTMgMi40NDktLjY3NSAwLTEuMTUzLS40NTctMS4wNTUtMS42NzZsLjAyMS0uMjcyYy4xNTMtMS44NjIuNzYyLTIuNDUgMS41MTMtMi40NS42NjQgMCAxLjE1NC40NjggMS4wNTYgMS42ODd6bTE2Ljg3MyAwLS4wMjIuMjYyYy0uMTUzIDEuODcyLS43NjIgMi40NDktMS41MTMgMi40NDktLjY3NSAwLTEuMTU0LS40NTctMS4wNTYtMS42NzZsLjAyMi0uMjcyYy4xNTItMS44NjIuNzYyLTIuNDUgMS41MTMtMi40NS42NjQgMCAxLjE1NC40NjggMS4wNTYgMS42ODd6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface OttoLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function OttoLogo({ size = 40, radius = 10, alt = \"Otto\", style, ...props }: OttoLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

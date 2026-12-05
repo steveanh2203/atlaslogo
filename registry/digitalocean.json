@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "digitalocean",
+  "type": "registry:component",
+  "title": "DigitalOcean",
+  "description": "DigitalOcean (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/digitalocean.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwODBGRiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI2Ljg4IDI2Ljg4KSBzY2FsZSgzLjA5MzMpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMi4wNCAwQzUuNDA4LS4wMi4wMDUgNS4zNy4wMDUgMTEuOTkyaDQuNjM4YzAtNC45MjMgNC44ODItOC43MzEgMTAuMDY0LTYuODU1YTYuOTUgNi45NSAwIDAxNC4xNDcgNC4xNDhjMS44ODkgNS4xNzctMS45MjQgMTAuMDU1LTYuODQgMTAuMDY0di00LjYxSDcuMzkxdjQuNjIzaDQuNjFWMjRjNy44NiAwIDEzLjk2Ny03LjU4OCAxMS4zOTctMTUuODMtMS4xMTUtMy41OS0zLjk4NS02LjQ0Ni03LjU3NS03LjU3NUExMi44IDEyLjggMCAwMDEyLjAzOSAwek03LjM5IDE5LjM2MkgzLjgyOHYzLjU2NEg3LjM5em0tMy41NjMgMHYtMi45NzhILjg1djIuOTc4eiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface DigitaloceanLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function DigitaloceanLogo({ size = 40, radius = 10, alt = \"DigitalOcean\", style, ...props }: DigitaloceanLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

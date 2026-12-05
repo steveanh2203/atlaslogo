@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "google",
+  "type": "registry:component",
+  "title": "Google",
+  "description": "Google (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/google.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzQyODVGNCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI2Ljg4IDI2Ljg4KSBzY2FsZSgzLjA5MzMpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMi40OCAxMC45MnYzLjI4aDcuODRjLS4yNCAxLjg0LS44NTMgMy4xODctMS43ODcgNC4xMzMtMS4xNDcgMS4xNDctMi45MzMgMi40LTYuMDUzIDIuNC00LjgyNyAwLTguNi0zLjg5My04LjYtOC43MnMzLjc3My04LjcyIDguNi04LjcyYzIuNiAwIDQuNTA3IDEuMDI3IDUuOTA3IDIuMzQ3bDIuMzA3LTIuMzA3QzE4Ljc0NyAxLjQ0IDE2LjEzMyAwIDEyLjQ4IDAgNS44NjcgMCAuMzA3IDUuMzg3LjMwNyAxMnM1LjU2IDEyIDEyLjE3MyAxMmMzLjU3MyAwIDYuMjY3LTEuMTczIDguMzczLTMuMzYgMi4xNi0yLjE2IDIuODQtNS4yMTMgMi44NC03LjY2NyAwLS43Ni0uMDUzLTEuNDY3LS4xNzMtMi4wNTNIMTIuNDh6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface GoogleLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function GoogleLogo({ size = 40, radius = 10, alt = \"Google\", style, ...props }: GoogleLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

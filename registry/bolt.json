@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "bolt",
+  "type": "registry:component",
+  "title": "Bolt",
+  "description": "Bolt (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/bolt.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzM0RDE4NiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIwLjAwIDM4LjQwKSBzY2FsZSgxLjI4MDApIiBmaWxsPSJub25lIj4KICAgIDxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgY2xpcC1ydWxlPSJldmVub2RkIiBkPSJNNTUuMjYyIDB2MzAuMDc0aC03LjEzNlYxLjUwNEw1NS4yNjIgMHpNMzQuOTQ1IDMyLjkyNGMxLjk3IDAgMy41NjggMS41ODQgMy41NjggMy41MzggMCAxLjk1NC0xLjU5OCAzLjUzOC0zLjU2OCAzLjUzOHMtMy41NjgtMS41ODQtMy41NjgtMy41MzhjMC0xLjk1NCAxLjU5Ny0zLjUzOCAzLjU2OC0zLjUzOHptMC0yNC4zODNjNi4wNzUgMCAxMS4wMSA0Ljg4NCAxMS4wMSAxMC45MTggMCA2LjAzNS00LjkzNSAxMC45Mi0xMS4wMSAxMC45Mi02LjA4NSAwLTExLjAxLTQuODg1LTExLjAxLTEwLjkyIDAtNi4wMzQgNC45MzUtMTAuOTE4IDExLjAxLTEwLjkxOHptMCAxNC40NTZjMS45NzIgMCAzLjU2OC0xLjU4MiAzLjU2OC0zLjUzOCAwLTEuOTU1LTEuNTk2LTMuNTM4LTMuNTY4LTMuNTM4cy0zLjU2OCAxLjU4My0zLjU2OCAzLjUzOGMwIDEuOTU2IDEuNTk2IDMuNTM4IDMuNTY4IDMuNTM4em0tMjIuNDQ4IDBjMS4yMyAwIDIuMjMtLjk5MiAyLjIzLTIuMjFhMi4yMjQgMi4yMjQgMCAwIDAtMi4yMy0yLjIxMkg3LjE0NnY0LjQyMmg1LjM1MXpNNy4xNDYgNy4wNzd2NC40MjJoMy45NjRjMS4yMjkgMCAyLjIzLS45OTMgMi4yMy0yLjIxMmEyLjIyNCAyLjIyNCAwIDAgMC0yLjIzLTIuMjFINy4xNDZ6bTExLjkyMiA3LjA5NWMxLjcyNCAxLjY5IDIuNzk1IDQuMDMgMi43ODUgNi42MTQgMCA1LjEzLTQuMTkyIDkuMjg4LTkuMzY2IDkuMjg4SDBWMGgxMS4xYzUuMTczIDAgOS4zNjUgNC4xNTcgOS4zNjUgOS4yODcgMCAxLjc5LS41MDUgMy40Ny0xLjM5NyA0Ljg4NXpNNjguNzQgMTYuMDJoLTMuNTU4djUuNTUzYzAgMS42OC41NDUgMi45MTggMS45NzIgMi45MTguOTIyIDAgMS41OTYtLjIwNiAxLjU5Ni0uMjA2djUuMjA5cy0xLjQ3Ny44ODQtMy40NzkuODg0aC0uMDg5Yy0uMDkgMC0uMTY4LS4wMS0uMjU4LS4wMWgtLjA2OWMtLjA0IDAtLjA5LS4wMS0uMTI5LS4wMS0zLjk4NC0uMjA2LTYuNjktMi42OTItNi42OS03LjAwN1Y1LjA0MWw3LjEzNi0xLjUwM3Y1LjQwNWgzLjU2OHY3LjA3N3oiIGZpbGw9IiNGRkZGRkYiLz4KICA8L2c+CiAgCjwvc3ZnPgo=\";\n\nexport interface BoltLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function BoltLogo({ size = 40, radius = 10, alt = \"Bolt\", style, ...props }: BoltLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

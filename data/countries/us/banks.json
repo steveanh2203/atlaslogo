@@ -6,5 +6,10 @@
   { "id": "capital-one", "name": "Capital One", "mark": "CAP1", "color": "#004977", "accent": "#D03027", "website": "https://www.capitalone.com/" },
   { "id": "mercury", "name": "Mercury", "mark": "MERC", "color": "#1E1E24", "accent": "#5B6CFF", "website": "https://mercury.com/" },
   { "id": "brex", "name": "Brex", "mark": "BREX", "color": "#111111", "accent": "#F46B38", "website": "https://www.brex.com/" },
-  { "id": "chime", "name": "Chime", "mark": "CHME", "color": "#1EC677", "accent": "#0B2E22", "website": "https://www.chime.com/" }
+  { "id": "chime", "name": "Chime", "mark": "CHME", "color": "#1EC677", "accent": "#0B2E22", "website": "https://www.chime.com/" },
+  { "id": "us-bank", "name": "U.S. Bank", "mark": "USB", "color": "#001E79", "accent": "#CF2A36", "website": "https://www.usbank.com/" },
+  { "id": "pnc", "name": "PNC", "mark": "PNC", "color": "#47A9B6", "accent": "#47A9B6", "website": "https://www.pnc.com/" },
+  { "id": "ally", "name": "Ally", "mark": "ALLY", "color": "#481149", "accent": "#481149", "website": "https://www.ally.com/" },
+  { "id": "sofi", "name": "SoFi", "mark": "SF", "color": "#00A2C7", "accent": "#0080C5", "website": "https://www.sofi.com/" },
+  { "id": "schwab", "name": "Charles Schwab", "mark": "CS", "color": "#00A0DF", "accent": "#00A0DF", "website": "https://www.schwab.com/" }
 ]

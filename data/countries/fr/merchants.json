@@ -4,5 +4,18 @@
   { "id": "fnac", "name": "Fnac", "mark": "FNAC", "background": "#E1A925", "foreground": "#111111", "domain": "fnac.com", "category": "shopping", "mccs": ["5732", "5942"], "aliases": ["fnac.com", "fnac darty", "fnac paris"] },
   { "id": "sncf", "name": "SNCF Connect", "mark": "SNCF", "background": "#82005E", "foreground": "#FFFFFF", "domain": "sncf-connect.com", "category": "transport", "mccs": ["4112"], "aliases": ["sncf connect", "sncf voyageurs", "oui.sncf", "tgv inoui"] },
   { "id": "orange-fr", "name": "Orange", "mark": "ORG", "background": "#FF7900", "foreground": "#FFFFFF", "domain": "orange.fr", "category": "utilities", "mccs": ["4814"], "aliases": ["orange sa", "orange france", "sosh"] },
-  { "id": "air-france", "name": "Air France", "mark": "AF", "background": "#002157", "foreground": "#FF0000", "domain": "airfrance.fr", "category": "travel", "mccs": ["3004", "4511"], "aliases": ["airfrance", "air france klm"] }
+  { "id": "air-france", "name": "Air France", "mark": "AF", "background": "#002157", "foreground": "#FF0000", "domain": "airfrance.fr", "category": "travel", "mccs": ["3004", "4511"], "aliases": ["airfrance", "air france klm"] },
+  { "id": "leclerc", "name": "E.Leclerc", "mark": "EL", "background": "#0B70B5", "foreground": "#FFFFFF", "domain": "e.leclerc", "category": "groceries", "mccs": ["5411"], "aliases": ["e.leclerc"] },
+  { "id": "auchan", "name": "Auchan", "mark": "AUCH", "background": "#D6180B", "foreground": "#FFFFFF", "domain": "auchan.fr", "category": "groceries", "mccs": ["5411"], "aliases": ["auchan.fr"] },
+  { "id": "monoprix", "name": "Monoprix", "mark": "MONO", "background": "#FB1911", "foreground": "#FFFFFF", "domain": "monoprix.fr", "category": "groceries", "mccs": ["5411"], "aliases": ["monoprix.fr"] },
+  { "id": "free", "name": "Free", "mark": "FREE", "background": "#CD1E25", "foreground": "#FFFFFF", "domain": "free.fr", "category": "utilities", "mccs": ["4814"], "aliases": ["free.fr"] },
+  { "id": "sfr", "name": "SFR", "mark": "SFR", "background": "#EE0004", "foreground": "#FFFFFF", "domain": "sfr.fr", "category": "utilities", "mccs": ["4814"], "aliases": ["sfr.fr"] },
+  { "id": "bouygues-telecom", "name": "Bouygues Telecom", "mark": "BT", "background": "#009DCC", "foreground": "#FFFFFF", "domain": "bouyguestelecom.fr", "category": "utilities", "mccs": ["4814"], "aliases": ["bouygues telecom", "bouyguestelecom.fr"] },
+  { "id": "edf", "name": "EDF", "mark": "EDF", "background": "#1475C5", "foreground": "#FFFFFF", "domain": "edf.fr", "category": "utilities", "mccs": ["4900"], "aliases": ["edf.fr"] },
+  { "id": "ratp", "name": "RATP", "mark": "RATP", "background": "#00AA92", "foreground": "#FFFFFF", "domain": "ratp.fr", "category": "transport", "mccs": ["4111"], "aliases": ["ratp.fr"] },
+  { "id": "blablacar", "name": "BlaBlaCar", "mark": "BBC", "background": "#054752", "foreground": "#FFFFFF", "domain": "blablacar.fr", "category": "transport", "mccs": ["4121"], "aliases": ["blablacar.fr"] },
+  { "id": "sephora", "name": "Sephora", "mark": "SEPH", "background": "#111111", "foreground": "#FFFFFF", "domain": "sephora.fr", "category": "shopping", "mccs": ["5977"], "aliases": ["sephora.fr"] },
+  { "id": "leroy-merlin", "name": "Leroy Merlin", "mark": "LM", "background": "#78BE20", "foreground": "#FFFFFF", "domain": "leroymerlin.fr", "category": "shopping", "mccs": ["5200"], "aliases": ["leroy merlin", "leroymerlin.fr"] },
+  { "id": "deezer", "name": "Deezer", "mark": "DEEZ", "background": "#A238FF", "foreground": "#FFFFFF", "domain": "deezer.com", "category": "streaming", "mccs": ["4899"], "aliases": ["deezer.com"] },
+  { "id": "canal-plus", "name": "Canal+", "mark": "CANA", "background": "#000000", "foreground": "#FFFFFF", "domain": "canalplus.com", "category": "streaming", "mccs": ["4899"], "aliases": ["canal+", "canalplus.com"] }
 ]

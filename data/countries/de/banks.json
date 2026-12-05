@@ -4,5 +4,10 @@
   { "id": "commerzbank", "name": "Commerzbank", "mark": "CBK", "color": "#FFCC00", "accent": "#002E3C", "website": "https://www.commerzbank.de/" },
   { "id": "sparkasse", "name": "Sparkasse", "mark": "SPK", "color": "#FF0000", "accent": "#FFFFFF", "website": "https://www.sparkasse.de/" },
   { "id": "ing", "name": "ING", "mark": "ING", "color": "#FF6200", "accent": "#000066", "website": "https://www.ing.de/" },
-  { "id": "klarna", "name": "Klarna", "mark": "KLR", "color": "#FFB3C7", "accent": "#0B051D", "website": "https://www.klarna.com/" }
+  { "id": "klarna", "name": "Klarna", "mark": "KLR", "color": "#FFB3C7", "accent": "#0B051D", "website": "https://www.klarna.com/" },
+  { "id": "postbank", "name": "Postbank", "mark": "POST", "color": "#FFCC01", "accent": "#010166", "website": "https://www.postbank.de/" },
+  { "id": "dkb", "name": "DKB", "mark": "DKB", "color": "#148DEA", "accent": "#148DEA", "website": "https://www.dkb.de/" },
+  { "id": "comdirect", "name": "comdirect", "mark": "COMD", "color": "#FFF010", "accent": "#2B2D2D", "website": "https://www.comdirect.de/" },
+  { "id": "trade-republic", "name": "Trade Republic", "mark": "TR", "color": "#111111", "accent": "#111111", "website": "https://www.traderepublic.com/" },
+  { "id": "volksbank", "name": "Volksbank", "mark": "VOLK", "color": "#0066B3", "accent": "#0066B3", "website": "https://www.vr.de/" }
 ]

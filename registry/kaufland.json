@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "kaufland",
+  "type": "registry:component",
+  "title": "Kaufland",
+  "description": "Kaufland (merchant, de) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/kaufland.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0UxMDkxNSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI2Ljg4IDI2Ljg4KSBzY2FsZSgzLjA5MzMpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0wIDI0aDI0VjBIMHptMjMuMDA4LS45ODlILjk4OVYuOTg5aDIyLjAyMnpNMy43NzMgMy43NzZoNy42NTF2Ny42NUgzLjc3M3ptOC44MDEgMHY3LjY1Mmw3LjY1My03LjY1MnptLTguODAxIDguOGg3LjY1MXY3LjY1MUgzLjc3M3ptOC44MDEtLjAwNHY3LjY1Mmg3LjY1M3oiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface KauflandLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function KauflandLogo({ size = 40, radius = 10, alt = \"Kaufland\", style, ...props }: KauflandLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

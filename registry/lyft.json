@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "lyft",
+  "type": "registry:component",
+  "title": "Lyft",
+  "description": "Lyft (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/lyft.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZGMDBCRiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI2Ljg4IDI2Ljg4KSBzY2FsZSgzLjA5MzMpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik00LjM4IDE1Ljg4M2MuMDM2LjA0Mi4xMjUuMTM1LjEyNS4xMzVzLS4wOTQuMDU5LS4xNTIuMDg2YTMuMDQ2IDMuMDQ2IDAgMCAxLTEuMjguMjg2QzEuNTkzIDE2LjM5IDAgMTUuMjkgMCAxMi44Nzh2LTguNzhoMy41MTJ2OS4zNjVjMCAuOTUuMzA2IDEuNzgxLjg2NyAyLjQyek0yNCAxMS4xMjJWNy42MWgtMS4yNTNjLS41MjQtMi43Ni0zLjQyNS00LjU3NC02LjM0MS0zLjQ4NC0xLjYyNC42MDctMi45NDMgMi41NDgtMi45NDMgNC4yODJ2Ny45NzlhMTYwOC44IDE2MDguOCAwIDAgMCAuMTUzIDAgMy40OTUgMy40OTUgMCAwIDAgMi4zOC0xLjA3N2MuNjMyLS42NTguOTgtMS41MjIuOTgtMi40MzJoMS40NjNWOS4zNjZoLTEuNDYzVjguNGMwLS4zNzUuMTk4LS43MjYuNTI2LS45MDkuOS0uNSAxLjgxNS4xNDMgMS44MTUuOTk2djMuMjJjMCAxLjI3My40OCAyLjQ1NiAxLjM1NCAzLjMyOWE0LjY2NiA0LjY2NiAwIDAgMCAzLjE3OCAxLjM1MUgyNHYtMy41MWExLjE3IDEuMTcgMCAwIDEtMS4xNy0xLjE3di0uNTg2SDI0em0tMTQuOTI3IDEuMTdhLjU4NS41ODUgMCAwIDEtMS4xNyAwVjcuNjFINC4zOXY1Ljg1M2EyLjkyOCAyLjkyOCAwIDAgMCA0LjgzIDIuMjI0Yy0uMDU1LjQzMy0uMjk0Ljc5Mi0uNjkgMS4wNC0uMzczLjIzNC0uODU3LjM1Ny0xLjQwMi4zNTdhMy44MyAzLjgzIDAgMCAxLTEuNjUtLjM4MnMtLjA5My0uMDQ0LS4yMS0uMTF2My4xMTlhNi42NSA2LjY1IDAgMCAwIDIuNDY4LjQ4NGMxLjMxMiAwIDIuNTEtLjQxIDMuMzcxLTEuMTU1Ljk2Ny0uODM2IDEuNDc4LTIuMDU2IDEuNDc4LTMuNTI4VjcuNjFIOS4wNzN2NC42ODN6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface LyftLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function LyftLogo({ size = 40, radius = 10, alt = \"Lyft\", style, ...props }: LyftLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

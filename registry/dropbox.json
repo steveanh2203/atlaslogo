@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "dropbox",
+  "type": "registry:component",
+  "title": "Dropbox",
+  "description": "Dropbox (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/dropbox.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwNjFGRiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI2Ljg4IDI2Ljg4KSBzY2FsZSgzLjA5MzMpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik02IDEuODA3TDAgNS42MjlsNiAzLjgyMiA2LjAwMS0zLjgyMkw2IDEuODA3ek0xOCAxLjgwN2wtNiAzLjgyMiA2IDMuODIyIDYtMy44MjItNi0zLjgyMnpNMCAxMy4yNzRsNiAzLjgyMiA2LjAwMS0zLjgyMkw2IDkuNDUybC02IDMuODIyek0xOCA5LjQ1MmwtNiAzLjgyMiA2IDMuODIyIDYtMy44MjItNi0zLjgyMnpNNiAxOC4zNzFsNi4wMDEgMy44MjIgNi0zLjgyMi02LTMuODIyTDYgMTguMzcxeiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface DropboxLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function DropboxLogo({ size = 40, radius = 10, alt = \"Dropbox\", style, ...props }: DropboxLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

@@ -4,5 +4,18 @@
   { "id": "pret", "name": "Pret A Manger", "mark": "PRET", "background": "#87143A", "foreground": "#FFFFFF", "domain": "pret.co.uk", "category": "coffee", "mccs": ["5814"], "aliases": ["pret a manger", "pret uk"] },
   { "id": "tfl", "name": "Transport for London", "mark": "TFL", "background": "#0019A8", "foreground": "#DC241F", "domain": "tfl.gov.uk", "category": "transport", "mccs": ["4111"], "aliases": ["tfl travel ch", "tfl.gov.uk/cp", "tfl contactless"] },
   { "id": "deliveroo", "name": "Deliveroo", "mark": "ROO", "background": "#00CCBC", "foreground": "#FFFFFF", "domain": "deliveroo.co.uk", "category": "dining", "mccs": ["5812", "5814"], "aliases": ["deliveroo.co.uk", "deliveroo plus"] },
-  { "id": "boots", "name": "Boots", "mark": "BOOT", "background": "#003B7E", "foreground": "#FFFFFF", "domain": "boots.com", "category": "health", "mccs": ["5912"], "aliases": ["boots uk", "boots.com"] }
+  { "id": "boots", "name": "Boots", "mark": "BOOT", "background": "#003B7E", "foreground": "#FFFFFF", "domain": "boots.com", "category": "health", "mccs": ["5912"], "aliases": ["boots uk", "boots.com"] },
+  { "id": "asda", "name": "Asda", "mark": "ASDA", "background": "#68A51C", "foreground": "#FFFFFF", "domain": "asda.com", "category": "groceries", "mccs": ["5411"], "aliases": ["asda.com"] },
+  { "id": "waitrose", "name": "Waitrose", "mark": "WAIT", "background": "#5C8018", "foreground": "#FFFFFF", "domain": "waitrose.com", "category": "groceries", "mccs": ["5411"], "aliases": ["waitrose.com"] },
+  { "id": "morrisons", "name": "Morrisons", "mark": "MORR", "background": "#007531", "foreground": "#FFFFFF", "domain": "morrisons.com", "category": "groceries", "mccs": ["5411"], "aliases": ["morrisons.com"] },
+  { "id": "marks-and-spencer", "name": "Marks & Spencer", "mark": "MS", "background": "#111111", "foreground": "#FFFFFF", "domain": "marksandspencer.com", "category": "shopping", "mccs": ["5200"], "aliases": ["marks & spencer", "marksandspencer.com"] },
+  { "id": "argos", "name": "Argos", "mark": "ARGO", "background": "#DA291C", "foreground": "#FFFFFF", "domain": "argos.co.uk", "category": "shopping", "mccs": ["5200"], "aliases": ["argos.co.uk"] },
+  { "id": "costa", "name": "Costa Coffee", "mark": "CC", "background": "#6D1F37", "foreground": "#FFFFFF", "domain": "costa.co.uk", "category": "coffee", "mccs": ["5814"], "aliases": ["costa coffee", "costa.co.uk"] },
+  { "id": "greggs", "name": "Greggs", "mark": "GREG", "background": "#00539F", "foreground": "#FFFFFF", "domain": "greggs.co.uk", "category": "dining", "mccs": ["5812"], "aliases": ["greggs.co.uk"] },
+  { "id": "just-eat", "name": "Just Eat", "mark": "JE", "background": "#F36D00", "foreground": "#FFFFFF", "domain": "just-eat.co.uk", "category": "dining", "mccs": ["5812"], "aliases": ["just eat", "just-eat.co.uk"] },
+  { "id": "bt", "name": "BT", "mark": "BT", "background": "#6400AA", "foreground": "#FFFFFF", "domain": "bt.com", "category": "utilities", "mccs": ["4814"], "aliases": ["british telecom", "bt group", "bt.com"] },
+  { "id": "octopus-energy", "name": "Octopus Energy", "mark": "OE", "background": "#111111", "foreground": "#FFFFFF", "domain": "octopus.energy", "category": "utilities", "mccs": ["4900"], "aliases": ["octopus energy", "octopus.energy"] },
+  { "id": "british-airways", "name": "British Airways", "mark": "BA", "background": "#2E5C99", "foreground": "#FFFFFF", "domain": "britishairways.com", "category": "travel", "mccs": ["4511"], "aliases": ["british airways", "britishairways.com"] },
+  { "id": "easyjet", "name": "easyJet", "mark": "EJ", "background": "#FF6600", "foreground": "#FFFFFF", "domain": "easyjet.com", "category": "travel", "mccs": ["4511"], "aliases": ["easyjet.com"] },
+  { "id": "trainline", "name": "Trainline", "mark": "TRAI", "background": "#01C3A7", "foreground": "#FFFFFF", "domain": "thetrainline.com", "category": "transport", "mccs": ["4112"], "aliases": ["thetrainline.com"] }
 ]

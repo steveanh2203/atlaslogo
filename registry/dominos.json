@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "dominos",
+  "type": "registry:component",
+  "title": "Domino's",
+  "description": "Domino's (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/dominos.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZGRkZGRiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIuOTQgMi44OCkgc2NhbGUoMC42MTA5KSI+CiAgICA8cGF0aCBpZD0ibS1kb21pbm9zLXBhdGgzMDIyIiBmaWxsPSIjRkZGRkZGIiBkPSJNNzEsNzAuOWw0OS42LTQ5LjZjMy43LTMuNyw3LjktNC40LDEyLjQsMGw0Ni4xLDQ2LjFjMy4zLDMuMywzLDguMywwLDExLjNMNzguOCwxNzguOQ0KCWMtMy42LDMuNi04LjMsNC4yLTEyLjUsMGwtNDUuMS00NS4xYy0zLjYtMy42LTMuMy05LjMsMC0xMi42TDcxLDcwLjl6Ii8+DQo8cGF0aCBpZD0ibS1kb21pbm9zLXBhdGgzMDAwIiBmaWxsPSIjMDA2NDkxIiBkPSJNNzEuOCw3Nmw1MS45LDUxLjlsLTQ3LjIsNDcuMmMtMi45LDIuOS01LjksMy04LjksMGwtNDMuMi00My4yYy0yLjctMi43LTIuNS01LjcsMC04LjINCglMNzEuOCw3NnoiLz4NCjxwYXRoIGlkPSJtLWRvbWlub3MtcGF0aDMwMDIiIGZpbGw9IiNFMzE4MzciIGQ9Ik0xMjcsMTI0LjhMNzUuMSw3Mi45bDQ3LjItNDcuMmMyLjktMi45LDUuOS0zLDguOSwwbDQzLjIsNDMuMmMyLjcsMi43LDIuNSw1LjcsMCw4LjINCglMMTI3LDEyNC44eiIvPg0KPGNpcmNsZSBmaWxsPSIjRkZGRkZGIiBjeD0iMTI2LjciIGN5PSI3MyIgcj0iMTIuOCIvPg0KPGNpcmNsZSBmaWxsPSIjRkZGRkZGIiBjeD0iOTAuOCIgY3k9IjEyNy45IiByPSIxMi44Ii8+DQo8Y2lyY2xlIGZpbGw9IiNGRkZGRkYiIGN4PSI1My40IiBjeT0iMTI3LjkiIHI9IjEyLjgiLz4KICA8L2c+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjEyNiIgaGVpZ2h0PSIxMjYiIHJ4PSIyNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRTJFOEYwIiBzdHJva2Utd2lkdGg9IjIiLz4KPC9zdmc+Cg==\";\n\nexport interface DominosLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function DominosLogo({ size = 40, radius = 10, alt = \"Domino's\", style, ...props }: DominosLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

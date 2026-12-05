@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "penny",
+  "type": "registry:component",
+  "title": "Penny",
+  "description": "Penny (merchant, de) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/penny.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0NEMTQxNCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI2Ljg4IDI2Ljg4KSBzY2FsZSgzLjA5MzMpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0yLjA1MyAxMS45MTRoLjM2OGMuNDE5IDAgLjY3NS0uMjQ1LjcxOC0uNTU2LjA0My0uMjctLjE1NC0uNTU2LS41NDctLjU1NkgyLjI0em0xOC42MTEtLjYzOC44MzktMS41MDRoMS45MjRsLTIuOTA4IDQuMzk5SDE4LjU2bC45MzMtMS4yNi0xLjA3LTMuMDQ5LS43MjcgNC4zMDloLTEuNTRsLS45NDktMi4wMzYtLjM0MiAyLjAzNmgtMS41NGwuNzQ1LTQuNGgxLjU4MmwuOTE1IDEuOTcxLjMzNC0xLjk3aDMuMzdsLjM5MyAxLjUwNHptLTcuMjEtMS41MDQtLjc0NCA0LjM5OWgtMS41NGwtLjk0OS0yLjAzNi0uMzQyIDIuMDM2aC0xLjU0bC43NDUtNC40aDEuNTgybC45MTUgMS45NzEuMzM0LTEuOTdoMS41Mzl6TTMuMDM2IDkuNzA3YzEuMDcgMCAxLjc4OC41NDcgMS43OTcgMS40MzhsLjIzLTEuMzczaDMuNDlsLS4xODggMS4xMTJINi41MTdsLS4wOTQuNTIzaDEuNjY4bC0uMTg4IDEuMTA0SDYuMjM1bC0uMDk0LjU0OGgxLjg3M2wtLjE4OCAxLjExMkg0LjMybC40MDItMi4zOGMtLjI3My43Ny0xLjAwOSAxLjIyNy0xLjk2NyAxLjIyN2gtLjg4bC0uMTk4IDEuMTUzSDBsLjc1My00LjQ2NHpNMjQgMTMuMzQ1YzAgLjUyMy0uNDQ1Ljk0OC0uOTkyLjk0OC0uNTQ3IDAtLjk5Mi0uNDI1LS45OTItLjk0OCAwLS41MjMuNDQ1LS45NDguOTkyLS45NDguNTU2LjAwOC45OTIuNDI1Ljk5Mi45NDh6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface PennyLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function PennyLogo({ size = 40, radius = 10, alt = \"Penny\", style, ...props }: PennyLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}
