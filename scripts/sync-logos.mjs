@@ -9,28 +9,40 @@ import { fileURLToPath } from "node:url";
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const UA = "AtlasLogoLogoSync/0.1 (https://atlaslogo.com; open-source fintech logos)";
 
+// Remove every match of `re`, repeating until none is left, so nested leftovers like `<scr<script>ipt>` can't reassemble.
+function removeAll(text, re) {
+  let previous;
+  do {
+    previous = text;
+    text = text.replace(re, "");
+  } while (text !== previous);
+  return text;
+}
+
+const SVG_JUNK = [
+  /<\?xml[\s\S]*?\?>/gi,
+  /<!DOCTYPE[\s\S]*?>/gi,
+  /<!--[\s\S]*?-->/g,
+  /<metadata[\s\S]*?<\/metadata[^>]*>/gi,
+  /<title[\s\S]*?<\/title[^>]*>/gi,
+  /<desc[\s\S]*?<\/desc[^>]*>/gi,
+  /<script[\s\S]*?<\/script[^>]*>/gi,
+  /<foreignObject[\s\S]*?<\/foreignObject[^>]*>/gi,
+  /\son[a-z]+\s*=\s*("[^"]*"|'[^']*')/gi,
+  /<(v|inkscape|sodipodi|i|rdf|cc|dc|serif):[a-z0-9_-]+\b[^>]*\/>/gi,
+  /<(v|inkscape|sodipodi|i|rdf|cc|dc|serif):[a-z0-9_-]+\b[\s\S]*?<\/\1:[a-z0-9_-]+>/gi,
+  /\s(v|inkscape|sodipodi|i|rdf|cc|dc|serif):[a-z0-9_-]+\s*=\s*("[^"]*"|'[^']*')/gi,
+];
+
 // Sanitize raw SVG markup for safe embedding and standalone use.
-// Repeats until nothing changes, so nested leftovers like `<scr<script>ipt>` can't survive one pass.
 function sanitizeSvg(raw) {
   let svg = raw;
   let previous;
   do {
     previous = svg;
-    svg = svg.replace(/<\?xml[\s\S]*?\?>/gi, "");
-    svg = svg.replace(/<!DOCTYPE[\s\S]*?>/gi, "");
-    svg = svg.replace(/<!--[\s\S]*?-->/g, "");
-    svg = svg.replace(/<metadata[\s\S]*?<\/metadata[^>]*>/gi, "");
-    svg = svg.replace(/<title[\s\S]*?<\/title[^>]*>/gi, "");
-    svg = svg.replace(/<desc[\s\S]*?<\/desc[^>]*>/gi, "");
-    svg = svg.replace(/<script[\s\S]*?<\/script[^>]*>/gi, "");
-    svg = svg.replace(/<foreignObject[\s\S]*?<\/foreignObject[^>]*>/gi, "");
-    svg = svg.replace(/\son[a-z]+\s*=\s*("[^"]*"|'[^']*')/gi, "");
-    svg = svg.replace(/<(v|inkscape|sodipodi|i|rdf|cc|dc|serif):[a-z0-9_-]+\b[^>]*\/>/gi, "");
-    svg = svg.replace(/<(v|inkscape|sodipodi|i|rdf|cc|dc|serif):[a-z0-9_-]+\b[\s\S]*?<\/\1:[a-z0-9_-]+>/gi, "");
-    svg = svg.replace(/\s(v|inkscape|sodipodi|i|rdf|cc|dc|serif):[a-z0-9_-]+\s*=\s*("[^"]*"|'[^']*')/gi, "");
-    svg = svg.replace(/\bxlink:href=/g, "href=");
-  } while (svg !== previous);
-  return svg.trim();
+    for (const re of SVG_JUNK) svg = removeAll(svg, re);
+  } while (svg !== previous); // removing one kind can expose another, e.g. a comment hiding half a tag
+  return svg.replace(/\bxlink:href=/g, "href=").trim();
 }
 
 // Namespace internal SVG id="..." and url(#...) / href="#..." so multiple SVGs can sit inline on one page
@@ -196,12 +208,7 @@ function findSvgInPage(html, find) {
 function inlineClassFills(svg) {
   const fills = Object.fromEntries([...svg.matchAll(/\.([\w-]+)\s*\{\s*fill:\s*([^;}]+);?\s*\}/g)].map((m) => [m[1], m[2].trim()]));
   if (Object.keys(fills).length === 0) return svg;
-  let previous;
-  do {
-    previous = svg;
-    svg = svg.replace(/<style[\s\S]*?<\/style[^>]*>/gi, "");
-  } while (svg !== previous);
-  return svg.replace(/\bclass="([\w-]+)"/g, (m, c) => (fills[c] ? `fill="${fills[c]}"` : m));
+  return removeAll(svg, /<style[\s\S]*?<\/style[^>]*>/gi).replace(/\bclass="([\w-]+)"/g, (m, c) => (fills[c] ? `fill="${fills[c]}"` : m));
 }
 
 async function fetchText(url) {
