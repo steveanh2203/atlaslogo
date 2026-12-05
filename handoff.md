@@ -20,7 +20,7 @@
 4. **Đa nền tảng từ 1 nguồn chân lý duy nhất (`data/` + `logos/`)**:
    - JS/TS ESM + CJS (`atlaslogo`), React (`atlaslogo/react`), Vue (`atlaslogo/vue`), Svelte (`atlaslogo/svelte`)
    - CLI `npx atlaslogo` hỗ trợ `--json` cho AI Coding Agents
-   - **shadcn/ui Registry** (115 items tự động sinh tại `registry.json` & `registry/*.json`)
+   - **shadcn/ui Registry** (tự động sinh tại `registry.json` & `registry/*.json`)
    - **Python SDK** (`pip install atlaslogo`)
    - **AI Agent Skill** (`AGENTS.md`, `CLAUDE.md`, `skills/atlaslogo/SKILL.md`, `.claude-plugin/plugin.json`)
    - **Web Storefront + Cloudflare Worker Edge API** (`/api/health`, `/api/match`, `/api/webhooks/polar`)
@@ -33,7 +33,7 @@
 ├── data/
 │   ├── global/               # aggregators.json, networks.json, categories.json, merchants.json, atlas.json
 │   ├── countries/            # us/, gb/, fr/, de/, jp/ (country.json, banks.json, merchants.json)
-│   ├── fixtures/             # statements.json (30 mẫu sao kê test parity JS + Python)
+│   ├── fixtures/             # statements.json (169 mẫu sao kê, mỗi thương hiệu ≥1 dòng, test parity JS + Python)
 │   └── removed.json          # danh sách blocklist takedown bản quyền (CI fail nếu bị thêm lại)
 ├── logos/
 │   ├── brand/                # atlaslogo-mark.svg (logo chính thức của dự án)
@@ -44,7 +44,8 @@
 │   └── atlas/                # 15 artwork 5 thành phố (line, duotone, seal) MIT gốc
 ├── extra/
 │   ├── sources.json          # sổ cái nguồn press-kit / Wikimedia / Simple Icons đã xác minh
-│   └── sponsor/tiers.json    # cấu hình 3 gói tài trợ Polar.sh + 4 quốc gia vote tiếp theo
+│   ├── sponsor/tiers.json    # 3 cách tài trợ (ô tài trợ, gói Pro, tùy ý) + 4 quốc gia đề xuất tiếp theo
+│   └── pricing.json          # gói Pro icon & Match API trả phí (trang /pricing)
 ├── src/                      # core.js (0 deps), react.js, vue.js, svelte/index.js
 ├── bin/                      # atlaslogo.js (CLI) & component.js (sinh React/Vue/Svelte)
 ├── python/                   # Python SDK (python/src/atlaslogo/) & unittest parity
@@ -68,10 +69,12 @@
   - **Light Pure White**: `--color-paper: #ffffff`, `--color-sheet: #f8f9fa`, `--color-well: #f1f3f5` (**tuyệt đối không dùng màu kem/beige**).
   - **Accent**: Signal Orange `#ff4f00`.
 - **Các trang & route chính**:
-  - `/` — Landing page: Hero 3D Fibonacci Sphere → Logo Wall, Stats, Country Index, City Artwork viewer, Statement Matcher 5 bước, Use Cases, Creative Sponsor Patron Pass (`#sponsor`).
+  - `/` — Landing page: Hero 3D Fibonacci Sphere → Logo Wall, Stats, Country Index, City Artwork viewer, Statement Matcher 5 bước, Use Cases, Sponsor teaser (`#sponsor`).
   - `/logos` — Thư viện đầy đủ: thẻ logo **hình vuông bo góc (`aspect-square rounded-2xl`)**, sidebar lọc theo quốc gia (cờ SVG `CountryFlag.tsx`) + phân loại ngành nghề (`lucide-react` icons), nhóm `By country | By industry`, mở **popup modal giữa màn hình (`LogoDialog`)** tải SVG/PNG.
   - `/docs` — Tài liệu kỹ thuật đầy đủ 13 mục, thanh TOC dính bên trái, component `CodeBlock.tsx` có syntax highlight màu tương phản cao (zero dependency).
-  - `/sponsor` & `/#sponsor` — UI kêu gọi tài trợ tương tác **AtlasLogo Patron Pass** (chọn quốc gia đóng dấu vote + chọn gói + live preview tên công ty trên vé hộ chiếu & Founding Backers Wall + dải ủng hộ 0 đồng).
+  - `/sponsor` & `/#sponsor` — Ủng hộ *Any amount* qua Polar + cách giúp không tốn tiền. Chỉ hiện các lựa chọn có `status: "live"` trong `extra/sponsor/tiers.json` (ô tài trợ & gói Pro đang ẩn).
+  - `/pricing` — Gói Pro icon & Match API. Đã dựng nhưng không có trên menu/footer cho tới khi `extra/pricing.json` có `status: "live"`.
+  - Đường dẫn lạ → trang 404 "Card declined".
 
 ### Luật kỹ thuật & pháp lý
 1. **Không tự vẽ / AI-generate logo có bản quyền của ngân hàng/thương hiệu.** Chỉ dùng SVG từ nguồn press-kit/chính thức ghi trong `extra/sources.json`, hoặc giữ trạng thái `placeholder` cho đến khi có nguồn xác minh.
@@ -117,14 +120,10 @@ docker compose up --build app
    - Từ đó mỗi lần push lên `main`, workflow `.github/workflows/deploy.yml` sẽ tự động build và deploy lên `atlaslogo.com`.
 
 ### Bước 2 — Kích hoạt tài trợ Polar.sh
-1. Tạo organization **`atlaslogo`** trên [polar.sh](https://polar.sh) và tạo 3 sản phẩm khớp `extra/sponsor/tiers.json`:
-   - *Fuel a Country Pack* (`$15` one-time)
-   - *Community Sponsor* (`$19/month`)
-   - *Fintech Company Backer* (`$149/month`)
+1. Tạo organization **`atlaslogo`** trên [polar.sh](https://polar.sh) và một sản phẩm *Any amount* (người mua tự chọn số tiền, một lần hoặc hằng tháng). Trang `/sponsor` có 3 lựa chọn trong `extra/sponsor/tiers.json`: ô tài trợ và gói Pro hiện là "coming soon", chỉ *Any amount* mở thanh toán. Gói Pro và Match API (giá đặt lúc ra mắt) nằm ở `extra/pricing.json`, trang `/pricing`.
 2. Thêm GitHub Actions **Variables** (tab Variables trong Actions Settings):
-   - `VITE_POLAR_DONATE_URL`
-   - `VITE_POLAR_SPONSOR_URL`
-   - `VITE_POLAR_COMPANY_URL`
+   - `VITE_POLAR_DONATE_URL` (link thanh toán *Any amount*)
+   - `VITE_WAITLIST_URL` (nút "Notify me"; mặc định trỏ về trang Releases trên GitHub)
    - `VITE_GITHUB_URL=https://github.com/steveanh2203/atlaslogo`
 3. Thiết lập webhook Polar trỏ về `https://atlaslogo.com/api/webhooks/polar` và lưu secret vào Cloudflare Worker:
    ```bash
@@ -144,9 +143,8 @@ docker compose up --build app
 
 ## 6. Các điểm tồn đọng nhỏ cần xử lý sớm
 
-- **3 logo vẫn đang ở trạng thái placeholder monogram** (chưa tìm được SVG chính thức clean trong nguồn tự động):
-  - `mercury` (`logos/banks/mercury.svg`)
-  - `qonto` (`logos/banks/qonto.svg`)
-  - `blue-bottle` (`logos/merchants/blue-bottle.svg`)
-  → Tải SVG trực tiếp từ trang Press Kit chính chủ, chạy `npm run verify`, và cập nhật URL nguồn vào `extra/sources.json`.
-- **Ảnh Open Graph (`web/public/og.png` 1200×630)**: Chưa tạo ảnh preview khi share link `https://atlaslogo.com` lên X/Twitter, Discord, Facebook, LinkedIn.
+- **3 logo màu vẫn là placeholder monogram**: `blue-bottle`, `lieferando`, `greggs` (không có trên Commons/Simple Icons/svgl/vectorlogo.zone, website chặn tải tự động).
+  → Tải SVG từ press kit chính chủ, thêm vào `OFFICIAL_SITE` trong `scripts/sync-logos.mjs` (hoặc lưu file + ghi URL nguồn vào `extra/sources.json`), chạy `npm run verify`.
+- **16 bản mono ngân hàng vẫn là placeholder** (logo gốc là khối màu hoặc chữ sáng, tô một màu sẽ thành mảng đặc): `bnp-paribas`, `qonto`, `chime`, `societe-generale`, `credit-agricole`, `smbc`, `paypay`, `postbank`, `comdirect`, `volksbank`, `lcl`, `natwest`, `us-bank`, `pnc`, `sofi`, `schwab`.
+- **10 logo lấy từ website chính chủ** (`provider: "official-site"`): `qonto`, `mercury`, `boursobank`, `nationwide`, `halifax`, `volksbank`, `costa`, `chipotle`, `trainline`, `doutor`. Nếu website đổi markup, `ONLY=<id> node scripts/sync-logos.mjs` sẽ báo lỗi và giữ nguyên file cũ.
+- **Ảnh Open Graph**: `web/public/og.png` (1200×630) dựng bằng Chrome headless từ logo thật; muốn đổi thì dựng lại ảnh mới, meta nằm trong `web/index.html`.

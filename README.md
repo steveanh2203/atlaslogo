@@ -77,7 +77,7 @@ data/
   fixtures/     statements.json (30 shared JS + Python accuracy fixtures)
   removed.json  trademark takedown blocklist enforced by CI
 logos/          brand/, categories/ (MIT), atlas/ (MIT), banks/, merchants/, networks/
-extra/          sources.json (provenance ledger) & sponsor/tiers.json (Polar.sh sponsor tiers)
+extra/          sources.json (provenance ledger) & sponsor/tiers.json (sponsor options) & pricing.json (Pro packs, hosted Match API)
 src/            core.js (zero-dep matcher/lookups) + react.js, vue.js, svelte/
 bin/            atlaslogo CLI & standalone component generator
 python/         zero-dependency Python SDK & unittest parity suite
