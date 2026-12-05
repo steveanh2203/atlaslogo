@@ -36,8 +36,8 @@ This executes:
 
 ## Rules for agents editing this repo
 
-1. **Never fabricate or AI-generate trademarked logos.** Use official press-kit URLs logged in `extra/sources.json`, or leave `"status": "placeholder"` monogram tiles until an official source is verified.
+1. **Never fabricate or AI-generate trademarked logos.** Use an approved source (see `TRADEMARKS.md` › Sourcing & provenance) with its URL logged in `extra/sources.json`, or leave `"status": "placeholder"` monogram tiles until an official source is verified.
 2. **Keep JS and Python `matchMerchant` / `match_merchant` 100% identical.** Both engines are tested against `data/fixtures/statements.json`.
 3. **Never add runtime dependencies** to root `package.json` or `pyproject.toml`.
-4. **100% Free & MIT Open Source.** Never paywall logos, matcher rules, category icons, or City Atlas artwork — monetization is strictly via voluntary community donations & sponsorships (`extra/sponsor/tiers.json`).
+4. **Open core: the core is free & MIT forever.** Never paywall logos, matcher rules, SDKs/CLI, self-hosted `/api/match`, category icons, or City Atlas artwork, and never relicense anything already released under MIT. Paid offerings are limited to (a) a hosted Match API (API keys, quotas, uptime) and (b) Pro icon packs of original artwork drawn in AtlasLogo's own style. Never put third-party marks, or restyled/redrawn versions of them, into any paid product. Sponsorship tiers live in `extra/sponsor/tiers.json`.
 5. **CLI JSON contract**: Every CLI query command (`list`, `info`, `match`) must support `--json` with stable, machine-parseable output for downstream coding agents.

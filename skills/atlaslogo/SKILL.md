@@ -54,4 +54,4 @@ Pick the best integration path for the user's stack:
 
 - Code, data, statement matcher, and `categories` line icons are **MIT**.
 - Bank, network, and merchant logos are trademarks of their owners — use only for nominative identification in UI (next to transactions, cards, or bank accounts). Never alter marks or imply endorsement.
-- AtlasLogo Pro packs (illustrated fintech icons & card UI kits) are commercial products sold via Polar.sh and are not bundled in the OSS repository.
+- AtlasLogo is open core: everything in this package stays free and MIT. Planned paid products sit on top of it: a hosted Match API (API keys, quotas) and Pro packs of original icons drawn in AtlasLogo's own style, sold via Polar.sh and never bundled in the OSS repository. Self-hosting `/api/match` stays free.

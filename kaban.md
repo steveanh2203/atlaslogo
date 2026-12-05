@@ -61,6 +61,8 @@
 | `B-05` | Mở rộng bộ test `statements.json` lên **100+ mẫu sao kê thực tế** & thêm fuzzy confidence tuning | `P1` | `M` (0.5 ngày) | Tăng độ chính xác thực chiến khi gặp chuỗi viết tắt lạ từ thẻ Visa/Mastercard |
 | `B-06` | Nút **Copy JSX / Copy Vue / Copy SVG** trực tiếp 1-click trong popup `LogoDialog` | `P1` | `S` (2–3h) | Tiện ích cực mạnh cho cả Designer (copy SVG vào Figma) lẫn Dev (copy JSX) |
 | `B-07` | Tích hợp dữ liệu sponsor thật từ **Polar API / Webhook** vào Founding Backers Wall | `P2` | `M` (0.5 ngày) | Tự động hiển thị logo/tên sponsor ngay khi họ thanh toán xong |
+| `B-08` | **Hosted Match API trả phí**: API key, hạn mức theo gói, đếm lượt gọi trong `worker/`, bán qua Polar.sh | `P1` | `L` (chưa ước lượng) | Nguồn thu chính từ công ty fintech; bản tự host vẫn miễn phí |
+| `B-09` | **Gói Pro icon đầu tiên**: bộ icon thanh toán vẽ theo phong cách riêng của AtlasLogo (SVG + Figma + React), giấy phép thương mại | `P2` | `XL` (chưa ước lượng) | Nguồn thu từ designer; không chứa logo thương hiệu hay bản vẽ lại của chúng |
 
 ---
 

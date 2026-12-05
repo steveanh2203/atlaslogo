@@ -3,8 +3,8 @@
 > **Thương hiệu chính thức:** **AtlasLogo**  
 > **Tên miền:** `https://atlaslogo.com`  
 > **GitHub Repository:** `https://github.com/steveanh2203/atlaslogo`  
-> **Mô hình:** 100% Free & MIT Open Source — tài trợ tự nguyện qua Polar.sh & GitHub Sponsors  
-> **Ngày cập nhật:** 2026-12-04
+> **Mô hình:** Open core — phần lõi (logo, matcher, SDK/CLI, `/api/match` tự host, icon ngành & City Atlas) miễn phí MIT vĩnh viễn; tài trợ qua Polar.sh & GitHub Sponsors. Dự kiến thu phí: Match API host sẵn (API key, hạn mức, cam kết uptime) và gói Pro icon vẽ theo phong cách riêng. Không bao giờ bán logo thương hiệu của bên thứ ba.  
+> **Ngày cập nhật:** 2026-12-05
 
 ---
 

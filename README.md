@@ -21,7 +21,7 @@ Zero runtime dependencies. One source of truth compiled for **Node/TS (ESM & CJS
 
 ## Highlights
 
-- **100% Free & Open Source Forever**: No paywalls on logos, statement matching, category icons, or hand-drawn City Atlas artwork. Sustained transparently via community donations and fintech sponsors ([Polar.sh](https://polar.sh/atlaslogo)).
+- **Free MIT Core, Forever (Open Core)**: Logos, statement matching, SDKs, the CLI, category icons, and hand-drawn City Atlas artwork are never paywalled. Funded today by community and fintech sponsors ([Polar.sh](https://polar.sh/atlaslogo)); a hosted Match API and Pro packs of original icons are planned on top of the free core. See [How AtlasLogo is funded](#how-atlaslogo-is-funded).
 - **Offline Card Statement Enrichment**: Turns raw bank descriptors like `SQ *BLUE BOTTLE COFFEE SAN FRANCISCO CA`, `PAYPAL *SPOTIFY 4029357733`, or `CRV*PRET A MANGER` into clean merchant identities, payment aggregators (`square`, `toast`, `paypal`, `curve`, `doordash`, ...), ISO 18245 MCC codes, spend categories, and brand hex colors — **0ms latency, 0 API keys**.
 - **Modular Country Packs**: Ship only what you need (`us`, `gb`, `fr`, `de`, `jp`, plus `global` networks/merchants/icons).
 - **Hand-Drawn Original MIT City Atlas**: 5 flagship cities (`new-york`, `london`, `paris`, `berlin`, `tokyo`) in 3 styles (`line`, `duotone`, and `200×200` `seal`) — MIT licensed for commercial projects.
@@ -77,7 +77,7 @@ data/
   fixtures/     statements.json (30 shared JS + Python accuracy fixtures)
   removed.json  trademark takedown blocklist enforced by CI
 logos/          brand/, categories/ (MIT), atlas/ (MIT), banks/, merchants/, networks/
-extra/          sources.json (provenance ledger) & sponsor/tiers.json (Polar.sh donation tiers)
+extra/          sources.json (provenance ledger) & sponsor/tiers.json (Polar.sh sponsor tiers)
 src/            core.js (zero-dep matcher/lookups) + react.js, vue.js, svelte/
 bin/            atlaslogo CLI & standalone component generator
 python/         zero-dependency Python SDK & unittest parity suite
@@ -110,6 +110,19 @@ docker compose up --build app
 ```
 
 ---
+
+## How AtlasLogo is funded
+
+AtlasLogo is **open core**: the core is MIT and stays free forever. Paid products only add hosting or new original artwork on top of it.
+
+| | Free forever (MIT) | Paid (planned) |
+| --- | --- | --- |
+| Brand logos | Every bank, network, and merchant mark in this repo | Never sold: third-party marks are not ours to sell |
+| Statement matcher | npm, Python, CLI, and self-hosted `/api/match` (Cloudflare Worker or Docker) | Hosted Match API with API keys, usage quotas, and an uptime commitment |
+| Icons & artwork | 16 category icons and 15 City Atlas artworks | Pro icon packs drawn in AtlasLogo's own style, under a commercial license |
+| Support | Issues, pull requests, and sponsor tiers on Polar.sh / GitHub Sponsors | — |
+
+Two rules hold this together: anything released under MIT stays MIT, and Pro packs contain only original artwork made for AtlasLogo, never third-party marks or redrawn versions of them.
 
 ## License & Trademarks
 
