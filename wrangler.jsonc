@@ -11,6 +11,13 @@
     // …but the API is always the Worker's, even when opened directly in a browser tab.
     "run_worker_first": ["/api/*"]
   },
+  // Keep the *.workers.dev address alive alongside the custom domains (a fallback while DNS moves).
+  "workers_dev": true,
+  // Cloudflare creates the DNS records and certificates for these; the zone lives in the same account.
+  "routes": [
+    { "pattern": "atlaslogo.com", "custom_domain": true },
+    { "pattern": "www.atlaslogo.com", "custom_domain": true }
+  ],
   "vars": {
     "ENVIRONMENT": "production"
   }
