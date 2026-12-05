@@ -18,7 +18,6 @@ import { useInView } from "../lib/motion";
 import { CountryFlag } from "./CountryFlag";
 import { BrandLogo } from "./BrandLogo";
 import { Link } from "../lib/route";
-import { Flap } from "./Marquee";
 
 interface CountryMeta {
   city: string;
@@ -93,7 +92,7 @@ export function SponsorSection({ githubUrl, standalone = false }: { githubUrl: s
             <Heart className="h-4 w-4" />
           </span>
           <div>
-            <p className="text-sm font-bold text-ink">Zero paywalls. Every logo, matcher rule &amp; city seal stays MIT forever.</p>
+            <p className="text-sm font-bold text-ink">No paywall on the core. Every logo, matcher rule &amp; city seal stays MIT forever.</p>
             <p className="text-xs text-ink-2">
               Sponsorship directly funds verified official SVG maintenance, statement alias rules, and new Country Packs.
             </p>
@@ -508,23 +507,22 @@ export function SponsorSection({ githubUrl, standalone = false }: { githubUrl: s
   );
 }
 
-// Boarding-pass dressing per tier: destination code, seat and the colour of the top band.
-const PASS: Record<string, [string, string, string]> = {
-  "coffee-fuel": ["PACK", "01A", "#c9690c"],
-  "community-sponsor": ["WEEK", "02C", "#1d2d50"],
-  "fintech-backer": ["PROD", "03F", "#ff4f00"],
+// Bank-card dressing per tier: the card's two gradient stops.
+const CARD: Record<string, [string, string]> = {
+  "coffee-fuel": ["#c9690c", "#6e3405"],
+  "community-sponsor": ["#24376b", "#0b1226"],
+  "fintech-backer": ["#ff4f00", "#9c2a00"],
 };
-const PLANE_PATH = "M21 12c0-.8-.7-1.2-1.4-1.2H15L10 3H8l2.6 7.8H5.5L4 8.7H2.5l1 3.3-1 3.3H4l1.5-2.1h5.1L8 21h2l5-7.8h4.6c.7 0 1.4-.4 1.4-1.2z";
-const LABEL = "block font-mono text-[9px] tracking-[0.14em] opacity-60";
+const LABEL = "block font-mono text-[9px] tracking-[0.14em] opacity-70";
 
-/** Landing-page version: each tier is a boarding pass whose stub tears off on hover; the vote is a departures board. */
+/** Landing-page version: each tier is a payment card; the next-pack vote sits underneath. */
 export function SponsorTeaser() {
   const [ref, inView] = useInView<HTMLDivElement>(0.2);
   return (
     <div ref={ref} className={inView ? "in" : ""}>
       <ul className="grid grid-cols-1 gap-6 md:grid-cols-3">
         {sponsorData.tiers.map((t, i) => {
-          const [to, seat, band] = PASS[t.id] ?? ["OSS", "00A", "#1d2d50"];
+          const [from, to] = CARD[t.id] ?? ["#24376b", "#0b1226"];
           return (
             <li key={t.id} className="ma-reveal" style={{ ["--d" as string]: `${i * 100}ms` }}>
               <a
@@ -532,58 +530,30 @@ export function SponsorTeaser() {
                 target="_blank"
                 rel="noreferrer"
                 aria-label={`${t.name}: $${t.amountUsd} ${t.cadence}`}
-                className="ma-pass group block rounded-xl outline-none"
-                style={{ ["--i" as string]: i }}
+                className="group block rounded-2xl outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-4 focus-visible:ring-offset-paper"
               >
-                <span className="ma-pass-body relative flex text-[#1d2d50] drop-shadow-[0_24px_30px_rgb(0_0_0/0.45)]">
-                  <span className="relative min-w-0 flex-1 overflow-hidden rounded-l-xl bg-[#f4f1ea]">
-                    <span className="flex h-9 items-center justify-between px-4 font-mono text-[10px] tracking-[0.14em] text-white" style={{ background: band }}>
-                      <span>ATLASLOGO AIR</span>
-                      <span>{t.badge.toUpperCase()}</span>
+                <span
+                  className="relative flex aspect-[1.586] flex-col justify-between overflow-hidden rounded-2xl p-5 text-white shadow-[0_24px_40px_-20px_rgb(0_0_0/0.8)] transition-transform duration-500 group-hover:-translate-y-2 group-hover:-rotate-1"
+                  style={{ background: `linear-gradient(135deg, ${from}, ${to})` }}
+                >
+                  {/* A light sweep crosses the card on hover. */}
+                  <span aria-hidden className="pointer-events-none absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-white/20 to-transparent transition-transform duration-700 group-hover:translate-x-full" />
+                  <span className="flex items-start justify-between">
+                    <span className="font-display text-lg font-bold tracking-tight">AtlasLogo</span>
+                    <span className="font-mono text-[10px] tracking-[0.14em]">{t.badge.toUpperCase()}</span>
+                  </span>
+                  <span aria-hidden className="h-8 w-11 rounded-md bg-gradient-to-br from-[#f3d38a] to-[#b8893a] shadow-[inset_0_0_0_1px_rgb(0_0_0/0.15)]" />
+                  <span aria-hidden className="font-mono text-base tracking-[0.2em] sm:text-lg">•••• •••• •••• 000{i + 1}</span>
+                  <span className="flex items-end justify-between gap-3">
+                    <span className="min-w-0">
+                      <span className={LABEL}>CARD HOLDER</span>
+                      <span className="block truncate text-sm font-bold">{t.name}</span>
                     </span>
-                    <span className="flex items-end justify-between px-4 pt-3">
-                      <span>
-                        <span className={LABEL}>FROM</span>
-                        <span className="font-display text-3xl font-bold">OSS</span>
-                      </span>
-                      <svg viewBox="0 0 24 24" className="mb-2 h-5 w-8 fill-current" aria-hidden>
-                        <path d={PLANE_PATH} />
-                      </svg>
-                      <span className="text-right">
-                        <span className={LABEL}>TO</span>
-                        <span className="font-display text-3xl font-bold">{to}</span>
-                      </span>
-                    </span>
-                    <span className="block px-4 pt-3">
-                      <span className={LABEL}>PASSENGER · CLASS</span>
-                      <span className="font-display text-base font-bold">{t.name}</span>
-                    </span>
-                    <span className="flex gap-5 px-4 pb-4 pt-3">
-                      <span>
-                        <span className={LABEL}>FARE</span>
-                        <span className="font-display text-xl font-bold">
-                          ${t.amountUsd}
-                          <span className="ml-1 font-mono text-[10px] font-normal">{t.cadence}</span>
-                        </span>
-                      </span>
-                      <span>
-                        <span className={LABEL}>GATE</span>
-                        <span className="font-display text-xl font-bold">SPN</span>
-                      </span>
-                    </span>
-                    <span className="ma-boarded pointer-events-none absolute right-6 top-1/2 rounded-md border-[3px] border-accent px-3 py-1 font-mono text-base font-bold tracking-[0.12em] text-accent mix-blend-multiply">
-                      BOARDED
+                    <span className="shrink-0 text-right">
+                      <span className={LABEL}>{t.cadence.toUpperCase()}</span>
+                      <span className="block font-display text-2xl font-bold">${t.amountUsd}</span>
                     </span>
                   </span>
-                  <span className="ma-stub relative flex w-20 shrink-0 flex-col rounded-r-xl border-l-2 border-dashed border-[#1d2d50]/30 bg-[#f4f1ea] p-3 sm:w-24">
-                    <span className={LABEL}>SEAT</span>
-                    <span className="font-display text-2xl font-bold">{seat}</span>
-                    <span className={`${LABEL} mt-2`}>TO</span>
-                    <span className="font-display text-lg font-bold">{to}</span>
-                    <span className="mt-auto h-10 bg-[repeating-linear-gradient(90deg,#1d2d50_0_2px,transparent_2px_4px,#1d2d50_4px_5px,transparent_5px_8px,#1d2d50_8px_11px,transparent_11px_13px)]" />
-                  </span>
-                  <span aria-hidden className="absolute -top-2 right-20 h-4 w-4 translate-x-1/2 rounded-full bg-sheet sm:right-24" />
-                  <span aria-hidden className="absolute -bottom-2 right-20 h-4 w-4 translate-x-1/2 rounded-full bg-sheet sm:right-24" />
                 </span>
                 <span className="mt-4 flex items-start justify-between gap-3 text-sm leading-relaxed text-ink-2">
                   {t.tagline}
@@ -596,21 +566,22 @@ export function SponsorTeaser() {
       </ul>
       <Link
         href="/sponsor"
-        className="group mt-8 block rounded-xl border border-white/10 bg-[#0a0a0c] p-4 [--chh:26px] [--cw:16px] sm:p-6 sm:[--chh:30px] sm:[--cw:20px]"
+        className="group mt-8 flex flex-wrap items-center justify-between gap-4 rounded-xl border border-line bg-sheet p-4 sm:p-5"
       >
-        <span className="flex flex-wrap items-center justify-between gap-2 font-mono text-[10px] tracking-[0.14em] text-[#8b8c92]">
-          <span>NEXT DESTINATION · VOTE FOR THE NEXT COUNTRY PACK</span>
-          <span className="inline-flex items-center gap-1 text-[#f4f4f1] group-hover:text-accent">
-            Open the sponsor page <ArrowUpRight className="h-3.5 w-3.5" />
+        <span>
+          <span className="block font-mono text-[10px] tracking-[0.14em] text-mute">VOTE FOR THE NEXT COUNTRY PACK</span>
+          <span className="mt-2 flex flex-wrap gap-2">
+            {sponsorData.nextCountriesVote.map((c) => (
+              <span key={c.code} className="inline-flex min-h-9 items-center gap-2 rounded-md border border-line px-3 text-sm font-bold">
+                <CountryFlag code={c.code} className="h-3.5 w-5" />
+                {c.name}
+              </span>
+            ))}
           </span>
         </span>
-        {sponsorData.nextCountriesVote.map((c, i) => (
-          <span key={c.code} className="mt-2 flex items-center gap-3 sm:gap-6">
-            <Flap text={c.code} width={2} delay={i * 120} tone="text-accent" />
-            <Flap text={c.name} width={12} delay={i * 120 + 100} />
-            <span className="hidden animate-pulse font-mono text-xs tracking-[0.14em] text-accent sm:inline">VOTING</span>
-          </span>
-        ))}
+        <span className="inline-flex items-center gap-1 text-sm font-bold group-hover:text-accent">
+          Open the sponsor page <ArrowUpRight className="h-4 w-4" />
+        </span>
       </Link>
     </div>
   );

@@ -7,7 +7,7 @@ import { useInView } from "./lib/motion";
 import { Hero } from "./components/Hero";
 import { Stats } from "./components/Marquee";
 import { CountryIndex } from "./components/CountryIndex";
-import { PacksMap } from "./components/PacksMap";
+import { PackWall } from "./components/PackWall";
 import { Passport } from "./components/Passport";
 import { DocsPage } from "./components/DocsPage";
 import { LogosPage } from "./components/LogosPage";
@@ -18,7 +18,6 @@ import { LogoDialog } from "./components/LogoDialog";
 import { Matcher } from "./components/Matcher";
 import { UseCases } from "./components/UseCases";
 import { CategoryGrid, Faq, FinalCta, LibraryShowcase, OpenSource, Wordmark } from "./components/Features";
-import { FlightPath } from "./components/FlightPath";
 import { GitHubMark, GitHubStar } from "./components/GitHubStar";
 
 const GITHUB_URL =
@@ -215,9 +214,9 @@ export default function App() {
           id="packs"
           eyebrow="02 · Country packs"
           title="Organised the way people actually bank."
-          intro="Each country pack brings its banks, local merchants and how they print on card statements. Point at a pin to fan out its marks, or pick a country to open the library already filtered."
+          intro="Each country pack brings its banks, local merchants and how they print on card statements. Flip through a pack to see the marks it ships, or pick a country to open the library already filtered."
         >
-          <PacksMap />
+          <PackWall />
           <CountryIndex />
         </Section>
 
@@ -234,9 +233,9 @@ export default function App() {
           id="icons"
           eyebrow="04 · Category icons"
           title={`${count("category")} spend categories, drawn for you.`}
-          intro="Every card payment carries a 4-digit merchant category code (ISO 18245). Type one and its MIT icon lights up, so a merchant with no logo still gets a clean mark. Click any key to download it."
+          intro="Every card payment carries a 4-digit merchant category code (ISO 18245). Type one and its MIT icon lights up, so a merchant with no logo still gets a clean mark. Click any key to see every brand in that industry."
         >
-          <CategoryGrid onOpen={setSelected} />
+          <CategoryGrid />
         </Section>
 
         <Section
@@ -265,7 +264,6 @@ export default function App() {
         </Section>
 
         <FinalCta />
-        <FlightPath />
       </main>
 
       <footer className="overflow-hidden border-t border-line">

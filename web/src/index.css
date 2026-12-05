@@ -297,142 +297,7 @@
   }
 }
 
-/* Split-flap cells: a strip of noise glyphs rolls up to the real one. */
-.ma-flap-cell {
-  position: relative;
-  display: block;
-  width: var(--cw, 22px);
-  height: var(--chh, 36px);
-  overflow: hidden;
-  border-radius: 3px;
-  background: #1b1c20;
-}
-.ma-flap-cell::before {
-  content: "";
-  position: absolute;
-  inset: 0 0 50% 0;
-  background: rgb(255 255 255 / 0.03);
-  z-index: 1;
-}
-.ma-flap-cell::after {
-  content: "";
-  position: absolute;
-  left: 0;
-  right: 0;
-  top: calc(50% - 0.5px);
-  height: 1px;
-  background: rgb(0 0 0 / 0.75);
-  z-index: 2;
-}
-.ma-flap-strip {
-  display: flex;
-  flex-direction: column;
-}
-.ma-flap-strip > span {
-  height: var(--chh, 36px);
-  line-height: var(--chh, 36px);
-  text-align: center;
-  font-family: var(--font-mono);
-  font-weight: 700;
-  font-size: calc(var(--chh, 36px) * 0.55);
-}
-.in .ma-flap-strip {
-  animation: ma-flap 0.7s steps(6, end) both;
-  animation-delay: var(--d, 0ms);
-}
-@keyframes ma-flap {
-  to {
-    transform: translateY(calc(var(--chh, 36px) * -6));
-  }
-}
-
-/* Sponsor boarding passes: hover lifts the pass, tears the stub and stamps it. */
-.ma-pass-body {
-  transition: transform 0.4s var(--ease-out);
-}
-.ma-stub {
-  transform-origin: 0 100%;
-  transition: transform 0.5s var(--ease-out);
-}
-.ma-boarded {
-  opacity: 0;
-  transform: translateY(-50%) scale(1.7);
-  transition:
-    opacity 0.2s 0.15s,
-    transform 0.35s cubic-bezier(0.2, 0.9, 0.3, 1.25) 0.15s;
-}
-.ma-pass:hover .ma-pass-body,
-.ma-pass:focus-visible .ma-pass-body {
-  transform: translateY(-10px);
-}
-.ma-pass:hover .ma-stub,
-.ma-pass:focus-visible .ma-stub {
-  transform: translate(18px, 6px) rotate(10deg);
-}
-.ma-pass:hover .ma-boarded,
-.ma-pass:focus-visible .ma-boarded {
-  opacity: 0.92;
-  transform: translateY(-50%) rotate(-12deg);
-}
-.ma-pass:focus-visible .ma-pass-body {
-  outline: 2px solid var(--color-accent);
-  outline-offset: 4px;
-  border-radius: 12px;
-}
-/* Once in view, each pass demos the tear in turn; `backwards` hands control back to hover afterwards. */
-.in .ma-pass .ma-stub {
-  animation: ma-tear 2.4s var(--ease-out) backwards;
-  animation-delay: calc(var(--i) * 0.8s + 0.4s);
-}
-.in .ma-pass .ma-boarded {
-  animation: ma-board 2.4s backwards;
-  animation-delay: calc(var(--i) * 0.8s + 0.4s);
-}
-@keyframes ma-tear {
-  25%,
-  70% {
-    transform: translate(18px, 6px) rotate(10deg);
-  }
-}
-@keyframes ma-board {
-  0%,
-  18% {
-    opacity: 0;
-    transform: translateY(-50%) scale(1.7);
-  }
-  28% {
-    opacity: 1;
-    transform: translateY(-50%) scale(0.94) rotate(-12deg);
-  }
-  34%,
-  70% {
-    opacity: 0.92;
-    transform: translateY(-50%) rotate(-12deg);
-  }
-  100% {
-    opacity: 0;
-    transform: translateY(-50%) rotate(-12deg);
-  }
-}
-
-/* Final CTA: runway lights chase toward the button after touchdown; the wordmark lights up like airport signage. */
-.ma-lamp {
-  background: color-mix(in srgb, var(--color-accent) 18%, var(--color-well));
-}
-.in .ma-lamp {
-  animation: ma-lamp 1.4s infinite;
-  animation-delay: var(--d, 0s);
-}
-@keyframes ma-lamp {
-  12% {
-    background: #ffb36b;
-    box-shadow: 0 0 14px 4px rgb(255 140 60 / 0.7);
-  }
-  30% {
-    background: color-mix(in srgb, var(--color-accent) 18%, var(--color-well));
-    box-shadow: none;
-  }
-}
+/* Final CTA: the main button glows once; the wordmark lights up letter by letter. */
 .in .ma-cta-glow {
   animation: ma-cta-glow 1.8s 0.4s var(--ease-out) backwards;
 }
@@ -461,17 +326,6 @@
 .in .ma-sign-sq {
   background: var(--color-accent);
   box-shadow: 0 0 30px 6px rgb(255 79 0 / 0.5);
-}
-
-/* Packs map: live pins send out a ring. */
-.ma-ping {
-  animation: ma-ping 2.4s ease-out infinite;
-}
-@keyframes ma-ping {
-  to {
-    transform: scale(3.4);
-    opacity: 0;
-  }
 }
 
 /* MCC keypad: the matched key dips like a pressed button. */
@@ -634,4 +488,18 @@
     transition-duration: 1ms !important;
     transition-delay: 0ms !important;
   }
+}
+
+/* Stats receipt: prints out of the terminal slot in jerky steps, then tears off in a zigzag. */
+.ma-print {
+  transform: translateY(-101%);
+  transition: transform 2.4s steps(18);
+}
+.in .ma-print {
+  transform: none;
+}
+.ma-receipt {
+  mask:
+    linear-gradient(#000 0 0) top / 100% calc(100% - 8px) no-repeat,
+    conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) bottom / 16px 8px repeat-x;
 }

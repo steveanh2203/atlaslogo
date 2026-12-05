@@ -55,9 +55,11 @@ const server = createServer((req, res) => {
   }
 
   const ext = extname(filePath);
-  const cacheControl =
-    safePath.startsWith("/logos/") || safePath.startsWith("/assets/")
-      ? "public, max-age=31536000, immutable"
+  // Only Vite's hashed /assets/ files never change at the same URL; /logos/ keeps stable names, so a fixed logo must reach browsers.
+  const cacheControl = safePath.startsWith("/assets/")
+    ? "public, max-age=31536000, immutable"
+    : safePath.startsWith("/logos/")
+      ? "public, max-age=3600"
       : "public, max-age=60";
 
   res.writeHead(200, {
