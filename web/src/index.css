@@ -1,0 +1,637 @@
+/* AtlasLogo · dual atlas theme: graphite dark + warm Swiss paper light, logo plates, signal orange */
+@import "tailwindcss";
+
+@theme {
+  --font-sans: Inter, "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-display: "Space Grotesk", Inter, "Helvetica Neue", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+
+  --color-paper: #111215;
+  --color-sheet: #17181c;
+  --color-well: #0d0e11;
+  --color-ink: #f4f4f2;
+  --color-ink-2: #aeafb5;
+  --color-mute: #7c7e86;
+  --color-line: rgb(255 255 255 / 0.1);
+  --color-line-strong: rgb(255 255 255 / 0.22);
+  /* light plate behind every brand mark, so dark logos stay legible */
+  --color-plate: #f4f4f1;
+  --color-accent: #ff4f00;
+}
+
+:root {
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+  --color-paper: #ffffff;
+  --color-sheet: #f8f9fa;
+  --color-well: #f1f3f5;
+  --color-ink: #111111;
+  --color-ink-2: #4b5563;
+  --color-mute: #6b7280;
+  --color-line: rgb(17 17 17 / 0.1);
+  --color-line-strong: rgb(17 17 17 / 0.22);
+  --color-plate: #ffffff;
+  --color-accent: #ff4f00;
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+    scroll-behavior: smooth;
+    scroll-padding-top: 64px;
+  }
+
+  html,
+  body {
+    overflow-x: clip;
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    letter-spacing: -0.035em;
+    line-height: 1;
+    text-wrap: balance;
+  }
+
+  ::selection {
+    background: var(--color-accent);
+    color: #fff;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+  }
+
+  button {
+    cursor: pointer;
+  }
+}
+
+/* Registration mark. In a layer so utilities like `absolute` can override its position. */
+@layer components {
+  .ma-reg {
+    position: relative;
+    width: 14px;
+    height: 14px;
+    flex: none;
+  }
+  .ma-reg::before,
+  .ma-reg::after {
+    content: "";
+    position: absolute;
+    background: currentColor;
+  }
+  .ma-reg::before {
+    left: 50%;
+    top: 0;
+    bottom: 0;
+    width: 1px;
+  }
+  .ma-reg::after {
+    top: 50%;
+    left: 0;
+    right: 0;
+    height: 1px;
+  }
+}
+
+/* Transparent-background preview. */
+.ma-checker {
+  background: repeating-conic-gradient(#e6e6e3 0 25%, #ffffff 0 50%) 0 0 / 16px 16px;
+}
+
+.ma-mono img {
+  filter: grayscale(1);
+}
+
+/* Signature CodeBlock surfaces & syntax tokens (crisp & readable in both Dark and Light themes) */
+.ma-code-card {
+  background: linear-gradient(180deg, #1b1e27 0%, #15171f 100%);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.06), 0 10px 28px -18px rgb(0 0 0 / 0.65);
+}
+.ma-code-head {
+  background: rgb(255 255 255 / 0.025);
+}
+.ma-code-row:hover {
+  background: rgb(255 255 255 / 0.045);
+}
+.ma-tok-kw { color: #ff7b54; }
+.ma-tok-str { color: #4ade80; }
+.ma-tok-fn { color: #fbbf24; }
+.ma-tok-tag { color: #38bdf8; }
+.ma-tok-flag { color: #c084fc; }
+.ma-tok-num { color: #f472b6; }
+.ma-tok-comment { color: #7e8599; }
+
+[data-theme="light"] .ma-code-card {
+  background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+  box-shadow: 0 8px 24px -16px rgb(15 23 42 / 0.16);
+}
+[data-theme="light"] .ma-code-head {
+  background: #f1f5f9;
+}
+[data-theme="light"] .ma-code-row:hover {
+  background: rgb(15 23 42 / 0.04);
+}
+[data-theme="light"] .ma-tok-kw { color: #d9480f; }
+[data-theme="light"] .ma-tok-str { color: #059669; }
+[data-theme="light"] .ma-tok-fn { color: #b45309; }
+[data-theme="light"] .ma-tok-tag { color: #0284c7; }
+[data-theme="light"] .ma-tok-flag { color: #7c3aed; }
+[data-theme="light"] .ma-tok-num { color: #db2777; }
+[data-theme="light"] .ma-tok-comment { color: #64748b; }
+
+/* Creative Patron Passport card surface (Dual Obsidian Dark + Pure White Light) */
+.ma-passport {
+  background:
+    radial-gradient(circle at 90% 10%, rgb(255 79 0 / 0.14), transparent 46%),
+    linear-gradient(165deg, #1b1d24 0%, #13151b 100%);
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.08),
+    0 24px 54px -26px rgb(0 0 0 / 0.8);
+}
+.ma-passport-grid {
+  background-image:
+    linear-gradient(to right, rgb(255 255 255 / 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(255 255 255 / 0.035) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+.ma-passport-notch {
+  background-color: var(--color-sheet);
+}
+
+[data-theme="light"] .ma-passport {
+  background:
+    radial-gradient(circle at 90% 10%, rgb(255 79 0 / 0.1), transparent 46%),
+    linear-gradient(165deg, #ffffff 0%, #f8fafc 100%);
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.9),
+    0 22px 48px -24px rgb(15 23 42 / 0.16);
+}
+[data-theme="light"] .ma-passport-grid {
+  background-image:
+    linear-gradient(to right, rgb(17 17 17 / 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(17 17 17 / 0.045) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.ma-stamp-pop {
+  animation: ma-stamp-pop 0.48s cubic-bezier(0.2, 0.9, 0.3, 1.25) both;
+}
+@keyframes ma-stamp-pop {
+  from {
+    opacity: 0;
+    transform: scale(1.32) rotate(-14deg);
+  }
+  to {
+    opacity: 1;
+    transform: rotate(-4deg);
+  }
+}
+
+/* Category icons are stroke="currentColor"; tint them through a mask. */
+.ma-mask {
+  display: inline-block;
+  background-color: currentColor;
+  -webkit-mask-size: contain;
+  mask-size: contain;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
+}
+
+/* ---------- Motion ---------- */
+:root {
+  --ease-out: cubic-bezier(0.2, 0.7, 0, 1);
+}
+
+/* Headline lines rise out of a mask. */
+.ma-line {
+  display: block;
+  overflow: hidden;
+  /* room for descenders inside the mask without changing the line spacing */
+  padding-bottom: 0.14em;
+  margin-bottom: -0.14em;
+}
+.ma-line > span {
+  display: inline-block;
+  animation: ma-rise 0.9s var(--ease-out) both;
+}
+@keyframes ma-rise {
+  from {
+    transform: translateY(105%);
+  }
+}
+
+/* Rotating word: each new key slides up into the slot. */
+.ma-slot {
+  display: inline-block;
+  animation: ma-slot 0.55s var(--ease-out) both;
+}
+@keyframes ma-slot {
+  from {
+    transform: translateY(70%);
+    opacity: 0;
+    filter: blur(4px);
+  }
+}
+
+/* Generic reveal driven by an `.in` class from useInView. */
+.ma-reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.8s var(--ease-out), transform 0.8s var(--ease-out);
+  transition-delay: var(--d, 0ms);
+}
+.in .ma-reveal,
+.ma-reveal.in {
+  opacity: 1;
+  transform: none;
+}
+.ma-rule {
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 1.2s var(--ease-out);
+}
+.in .ma-rule {
+  transform: scaleX(1);
+}
+
+/* Library cards pop in after a filter change. */
+.ma-pop {
+  animation: ma-pop 0.5s var(--ease-out) both;
+}
+@keyframes ma-pop {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.98);
+  }
+}
+
+/* City seals get stamped when they scroll into view. */
+.ma-stamp {
+  opacity: 0;
+}
+.in .ma-stamp {
+  animation: ma-stamp 0.7s cubic-bezier(0.2, 0.9, 0.3, 1.25) both;
+  animation-delay: var(--d, 0ms);
+}
+@keyframes ma-stamp {
+  from {
+    opacity: 0;
+    transform: scale(1.4) rotate(-12deg);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Split-flap cells: a strip of noise glyphs rolls up to the real one. */
+.ma-flap-cell {
+  position: relative;
+  display: block;
+  width: var(--cw, 22px);
+  height: var(--chh, 36px);
+  overflow: hidden;
+  border-radius: 3px;
+  background: #1b1c20;
+}
+.ma-flap-cell::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 50% 0;
+  background: rgb(255 255 255 / 0.03);
+  z-index: 1;
+}
+.ma-flap-cell::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: calc(50% - 0.5px);
+  height: 1px;
+  background: rgb(0 0 0 / 0.75);
+  z-index: 2;
+}
+.ma-flap-strip {
+  display: flex;
+  flex-direction: column;
+}
+.ma-flap-strip > span {
+  height: var(--chh, 36px);
+  line-height: var(--chh, 36px);
+  text-align: center;
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: calc(var(--chh, 36px) * 0.55);
+}
+.in .ma-flap-strip {
+  animation: ma-flap 0.7s steps(6, end) both;
+  animation-delay: var(--d, 0ms);
+}
+@keyframes ma-flap {
+  to {
+    transform: translateY(calc(var(--chh, 36px) * -6));
+  }
+}
+
+/* Sponsor boarding passes: hover lifts the pass, tears the stub and stamps it. */
+.ma-pass-body {
+  transition: transform 0.4s var(--ease-out);
+}
+.ma-stub {
+  transform-origin: 0 100%;
+  transition: transform 0.5s var(--ease-out);
+}
+.ma-boarded {
+  opacity: 0;
+  transform: translateY(-50%) scale(1.7);
+  transition:
+    opacity 0.2s 0.15s,
+    transform 0.35s cubic-bezier(0.2, 0.9, 0.3, 1.25) 0.15s;
+}
+.ma-pass:hover .ma-pass-body,
+.ma-pass:focus-visible .ma-pass-body {
+  transform: translateY(-10px);
+}
+.ma-pass:hover .ma-stub,
+.ma-pass:focus-visible .ma-stub {
+  transform: translate(18px, 6px) rotate(10deg);
+}
+.ma-pass:hover .ma-boarded,
+.ma-pass:focus-visible .ma-boarded {
+  opacity: 0.92;
+  transform: translateY(-50%) rotate(-12deg);
+}
+.ma-pass:focus-visible .ma-pass-body {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 4px;
+  border-radius: 12px;
+}
+/* Once in view, each pass demos the tear in turn; `backwards` hands control back to hover afterwards. */
+.in .ma-pass .ma-stub {
+  animation: ma-tear 2.4s var(--ease-out) backwards;
+  animation-delay: calc(var(--i) * 0.8s + 0.4s);
+}
+.in .ma-pass .ma-boarded {
+  animation: ma-board 2.4s backwards;
+  animation-delay: calc(var(--i) * 0.8s + 0.4s);
+}
+@keyframes ma-tear {
+  25%,
+  70% {
+    transform: translate(18px, 6px) rotate(10deg);
+  }
+}
+@keyframes ma-board {
+  0%,
+  18% {
+    opacity: 0;
+    transform: translateY(-50%) scale(1.7);
+  }
+  28% {
+    opacity: 1;
+    transform: translateY(-50%) scale(0.94) rotate(-12deg);
+  }
+  34%,
+  70% {
+    opacity: 0.92;
+    transform: translateY(-50%) rotate(-12deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-50%) rotate(-12deg);
+  }
+}
+
+/* Final CTA: runway lights chase toward the button after touchdown; the wordmark lights up like airport signage. */
+.ma-lamp {
+  background: color-mix(in srgb, var(--color-accent) 18%, var(--color-well));
+}
+.in .ma-lamp {
+  animation: ma-lamp 1.4s infinite;
+  animation-delay: var(--d, 0s);
+}
+@keyframes ma-lamp {
+  12% {
+    background: #ffb36b;
+    box-shadow: 0 0 14px 4px rgb(255 140 60 / 0.7);
+  }
+  30% {
+    background: color-mix(in srgb, var(--color-accent) 18%, var(--color-well));
+    box-shadow: none;
+  }
+}
+.in .ma-cta-glow {
+  animation: ma-cta-glow 1.8s 0.4s var(--ease-out) backwards;
+}
+@keyframes ma-cta-glow {
+  30% {
+    box-shadow:
+      0 0 0 10px rgb(255 79 0 / 0.25),
+      0 20px 60px -10px rgb(255 79 0 / 0.8);
+  }
+}
+.ma-sign {
+  color: var(--color-line-strong);
+  transition: color 0.6s var(--ease-out);
+  transition-delay: var(--d, 0ms);
+}
+.in .ma-sign {
+  color: var(--color-ink);
+}
+.ma-sign-sq {
+  background: var(--color-line-strong);
+  transition:
+    background 0.4s,
+    box-shadow 0.4s;
+  transition-delay: var(--d, 0ms);
+}
+.in .ma-sign-sq {
+  background: var(--color-accent);
+  box-shadow: 0 0 30px 6px rgb(255 79 0 / 0.5);
+}
+
+/* Packs map: live pins send out a ring. */
+.ma-ping {
+  animation: ma-ping 2.4s ease-out infinite;
+}
+@keyframes ma-ping {
+  to {
+    transform: scale(3.4);
+    opacity: 0;
+  }
+}
+
+/* MCC keypad: the matched key dips like a pressed button. */
+.ma-press {
+  animation: ma-press 0.45s cubic-bezier(0.2, 0.9, 0.3, 1.25) both;
+}
+@keyframes ma-press {
+  from {
+    transform: scale(0.86);
+  }
+}
+
+/* Passport: a seal is inked onto the page at its own angle (--r). */
+.ma-ink {
+  animation: ma-ink 0.6s cubic-bezier(0.2, 0.9, 0.3, 1.25) both;
+  transform: rotate(var(--r));
+}
+@keyframes ma-ink {
+  0% {
+    opacity: 0;
+    transform: scale(1.6) rotate(0deg);
+  }
+  60% {
+    opacity: 1;
+    transform: scale(0.93) rotate(var(--r));
+  }
+}
+.ma-paper {
+  background-color: #f3efe4;
+  background-image:
+    repeating-radial-gradient(circle at 50% 120%, rgb(29 45 80 / 0.07) 0 1px, transparent 1px 9px),
+    repeating-linear-gradient(115deg, rgb(201 59 43 / 0.035) 0 1px, transparent 1px 14px);
+  color: #1d2d50;
+}
+
+/* Matcher: a scan beam sweeps the raw line each time it changes. */
+.ma-beam {
+  left: 0;
+  opacity: 0;
+  box-shadow: 0 0 18px 4px rgb(255 79 0 / 0.55);
+  animation: ma-beam 0.9s cubic-bezier(0.6, 0, 0.4, 1) both;
+}
+@keyframes ma-beam {
+  0% {
+    left: 0;
+    opacity: 0;
+  }
+  10%,
+  85% {
+    opacity: 1;
+  }
+  100% {
+    left: 100%;
+    opacity: 0;
+  }
+}
+
+/* Hero wall: columns of logo plates drift on a tilted plane. */
+.ma-stage {
+  perspective: 1100px;
+  -webkit-mask-image: linear-gradient(transparent, #000 28%, #000 78%, transparent);
+  mask-image: linear-gradient(transparent, #000 28%, #000 78%, transparent);
+}
+.ma-plane {
+  transform: translateX(-50%) rotateX(52deg) rotateZ(-14deg) scale(1.3);
+  transform-origin: 50% 30%;
+}
+.ma-col {
+  animation: ma-col-up linear infinite;
+}
+.ma-col.down {
+  animation-name: ma-col-down;
+}
+@keyframes ma-col-up {
+  to {
+    transform: translateY(-50%);
+  }
+}
+@keyframes ma-col-down {
+  from {
+    transform: translateY(-50%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+.ma-glow {
+  background: radial-gradient(closest-side, rgb(255 79 0 / 0.22), transparent);
+  animation: ma-glow 4s ease-in-out infinite;
+}
+@keyframes ma-glow {
+  50% {
+    opacity: 0.35;
+  }
+}
+
+/* Endless horizontal rows; content is rendered twice so -50% loops seamlessly. */
+.ma-row {
+  animation: ma-row 44s linear infinite;
+}
+.ma-row.rev {
+  animation-direction: reverse;
+  animation-duration: 56s;
+}
+@keyframes ma-row {
+  to {
+    transform: translateX(-50%);
+  }
+}
+.ma-fade-x {
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);
+}
+
+/* Library preview cycles through the dialog's backgrounds. */
+.ma-bgcycle {
+  animation: ma-bgcycle 8s steps(1) infinite;
+}
+@keyframes ma-bgcycle {
+  0% {
+    background: #ffffff;
+  }
+  25% {
+    background: #f3f3f1;
+  }
+  50% {
+    background: #0b0b0b;
+  }
+  75% {
+    background: repeating-conic-gradient(#e6e6e3 0 25%, #ffffff 0 50%) 0 0 / 16px 16px;
+  }
+}
+
+/* The hero wall lies flat as the page scrolls into the library. */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: scroll()) {
+    .ma-plane {
+      animation: ma-flatten linear both;
+      animation-timeline: scroll(root);
+      animation-range: 0 90vh;
+    }
+    @keyframes ma-flatten {
+      to {
+        transform: translateX(-50%) rotateX(8deg) rotateZ(0deg) scale(0.9);
+      }
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 1ms !important;
+    animation-iteration-count: 1 !important;
+    animation-delay: 0ms !important;
+    transition-duration: 1ms !important;
+    transition-delay: 0ms !important;
+  }
+}

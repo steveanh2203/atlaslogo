@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
+  <!-- AtlasLogo Signature · London (MIT Line Edition) -->
+  <!-- Elizabeth Tower (Big Ben) left -->
+  <path d="M14 53 V23 L22 10 L30 23 V53" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M22 10 V6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="22" cy="5" r="1.3" fill="currentColor"/>
+  <path d="M12.5 23 H31.5 M12.5 34.5 H31.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+  <circle cx="22" cy="28.7" r="4.2" stroke="currentColor" stroke-width="1.6"/>
+  <path d="M22 26.2 V28.8 L24 29.8" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M18 39 V49 M22 39 V49 M26 39 V49" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+
+  <!-- London Eye right -->
+  <circle cx="45" cy="36" r="11.5" stroke="currentColor" stroke-width="2.1"/>
+  <circle cx="45" cy="36" r="3" stroke="currentColor" stroke-width="1.5"/>
+  <path d="M45 24.5 V33 M45 39 V47.5 M33.5 36 H42 M48 36 H56.5 M36.8 27.8 L42.8 33.8 M47.2 38.2 L53.2 44.2 M53.2 27.8 L47.2 33.8 M42.8 38.2 L36.8 44.2" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M39.5 53 L45 39 L50.5 53" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Cartographic Horizon with Ink-Break Dot -->
+  <path d="M7 53 H44" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>
+  <circle cx="47.2" cy="53" r="1.3" fill="currentColor"/>
+  <path d="M50.5 53 H57" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>
+  <path d="M13 57.5 H28 M34 57.5 H48" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" opacity="0.65"/>
+</svg>

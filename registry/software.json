@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "software",
+  "type": "registry:component",
+  "title": "SaaS & AI Tools",
+  "description": "SaaS & AI Tools (category) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/software-icon.tsx",
+      "type": "registry:component",
+      "content": "import type { SVGProps } from \"react\";\n\nexport interface IconProps extends SVGProps<SVGSVGElement> {\n  size?: number;\n  strokeWidth?: number;\n}\n\nexport function SoftwareIcon({ size = 24, strokeWidth = 1.75, ...props }: IconProps) {\n  return (\n    <svg\n      xmlns=\"http://www.w3.org/2000/svg\"\n      width={size}\n      height={size}\n      viewBox=\"0 0 24 24\"\n      fill=\"none\"\n      stroke=\"currentColor\"\n      strokeWidth={strokeWidth}\n      strokeLinecap=\"round\"\n      strokeLinejoin=\"round\"\n      aria-label=\"SaaS & AI Tools\"\n      {...props}\n    >\n      <path d=\"m8 8-4 4 4 4\"/><path d=\"m16 8 4 4-4 4\"/><path d=\"m13.5 5.5-3 13\"/>\n    </svg>\n  );\n}\n"
+    }
+  ]
+}

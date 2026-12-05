@@ -1,0 +1,9 @@
+[
+  { "id": "seven-eleven", "name": "7-Eleven", "mark": "7-11", "background": "#00704A", "foreground": "#F58220", "domain": "sej.co.jp", "category": "groceries", "mccs": ["5499"], "aliases": ["7-eleven", "7 eleven", "seven eleven", "sej"] },
+  { "id": "lawson", "name": "Lawson", "mark": "LWSN", "background": "#006CB7", "foreground": "#FFFFFF", "domain": "lawson.co.jp", "category": "groceries", "mccs": ["5499"], "aliases": ["lawson store", "natural lawson", "lawson shibuya"] },
+  { "id": "familymart", "name": "FamilyMart", "mark": "FM", "background": "#009944", "foreground": "#0080C6", "domain": "family.co.jp", "category": "groceries", "mccs": ["5499"], "aliases": ["family mart", "famima"] },
+  { "id": "uniqlo", "name": "UNIQLO", "mark": "UNQ", "background": "#FF0000", "foreground": "#FFFFFF", "domain": "uniqlo.com", "category": "shopping", "mccs": ["5651"], "aliases": ["uniqlo ginza", "uniqlo online", "fast retailing"] },
+  { "id": "muji", "name": "MUJI", "mark": "MUJI", "background": "#7F0019", "foreground": "#FFFFFF", "domain": "muji.com", "category": "shopping", "mccs": ["5311", "5712"], "aliases": ["mujirushi", "ryohin keikaku", "muji store"] },
+  { "id": "rakuten", "name": "Rakuten", "mark": "RKT", "background": "#BF0000", "foreground": "#FFFFFF", "domain": "rakuten.co.jp", "category": "shopping", "mccs": ["5999", "5399"], "aliases": ["rakuten ichiba", "rakuten pay", "rakuten travel"] },
+  { "id": "ana", "name": "ANA", "mark": "ANA", "background": "#13448F", "foreground": "#00A0E9", "domain": "ana.co.jp", "category": "travel", "mccs": ["3050", "4511"], "aliases": ["all nippon airways", "ana.co.jp"] }
+]

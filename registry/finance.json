@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "finance",
+  "type": "registry:component",
+  "title": "Banking & Fees",
+  "description": "Banking & Fees (category) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/finance-icon.tsx",
+      "type": "registry:component",
+      "content": "import type { SVGProps } from \"react\";\n\nexport interface IconProps extends SVGProps<SVGSVGElement> {\n  size?: number;\n  strokeWidth?: number;\n}\n\nexport function FinanceIcon({ size = 24, strokeWidth = 1.75, ...props }: IconProps) {\n  return (\n    <svg\n      xmlns=\"http://www.w3.org/2000/svg\"\n      width={size}\n      height={size}\n      viewBox=\"0 0 24 24\"\n      fill=\"none\"\n      stroke=\"currentColor\"\n      strokeWidth={strokeWidth}\n      strokeLinecap=\"round\"\n      strokeLinejoin=\"round\"\n      aria-label=\"Banking & Fees\"\n      {...props}\n    >\n      <path d=\"M3.5 9 12 4.5 20.5 9Z\"/><path d=\"M6.5 12v5\"/><path d=\"M10.5 12v5\"/><path d=\"M13.5 12v5\"/><path d=\"M17.5 12v5\"/><path d=\"M3.5 20h17\"/>\n    </svg>\n  );\n}\n"
+    }
+  ]
+}

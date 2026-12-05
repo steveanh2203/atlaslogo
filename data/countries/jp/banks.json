@@ -1,0 +1,7 @@
+[
+  { "id": "mufg", "name": "MUFG Bank", "mark": "MUFG", "color": "#E60012", "accent": "#5A5A5A", "website": "https://www.bk.mufg.jp/" },
+  { "id": "smbc", "name": "SMBC", "mark": "SMBC", "color": "#004831", "accent": "#94C83D", "website": "https://www.smbc.co.jp/" },
+  { "id": "mizuho", "name": "Mizuho Bank", "mark": "MZH", "color": "#002B7F", "accent": "#E60012", "website": "https://www.mizuhobank.co.jp/" },
+  { "id": "rakuten-bank", "name": "Rakuten Bank", "mark": "RKTN", "color": "#BF0000", "accent": "#111111", "website": "https://www.rakuten-bank.co.jp/" },
+  { "id": "paypay", "name": "PayPay", "mark": "PPY", "color": "#FF0033", "accent": "#FFFFFF", "website": "https://paypay.ne.jp/" }
+]

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "stripe",
+  "type": "registry:component",
+  "title": "Stripe",
+  "description": "Stripe (network) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/stripe.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst COLOR_SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MCIgaGVpZ2h0PSI0MCIgdmlld0JveD0iMCAwIDEyMCA2MCIgZmlsbD0iIzY3NzJlNSI+CjxwYXRoIGQ9Ik0xMDEuNTQ3IDMwLjk0YzAtNS44ODUtMi44NS0xMC41My04LjMtMTAuNTMtNS40NyAwLTguNzgyIDQuNjQ0LTguNzgyIDEwLjQ4MyAwIDYuOTIgMy45MDggMTAuNDE0IDkuNTE3IDEwLjQxNCAyLjczNiAwIDQuODA1LS42MiA2LjM2OC0xLjQ5NHYtNC41OThjLTEuNTYzLjc4Mi0zLjM1NiAxLjI2NC01LjYzMiAxLjI2NC0yLjIzIDAtNC4yMDctLjc4Mi00LjQ2LTMuNDk0aDExLjI0YzAtLjMuMDQ2LTEuNDk0LjA0Ni0yLjA0NnpNOTAuMiAyOC43NTdjMC0yLjU5OCAxLjU4Ni0zLjY3OCAzLjAzNS0zLjY3OCAxLjQwMiAwIDIuODk3IDEuMDggMi44OTcgMy42Nzh6bS0xNC41OTctOC4zNDVjLTIuMjUzIDAtMy43IDEuMDU3LTQuNTA2IDEuNzkzbC0uMy0xLjQyNUg2NS43M3YyNi44MDVsNS43NDctMS4yMTguMDIzLTYuNTA2Yy44MjguNTk4IDIuMDQ2IDEuNDQ4IDQuMDcgMS40NDggNC4xMTUgMCA3Ljg2Mi0zLjMgNy44NjItMTAuNTk4LS4wMjMtNi42NjctMy44MTYtMTAuMy03Ljg0LTEwLjN6bS0xLjM4IDE1Ljg0Yy0xLjM1NiAwLTIuMTYtLjQ4My0yLjcxMy0xLjA4bC0uMDIzLTguNTNjLjU5OC0uNjY3IDEuNDI1LTEuMTI2IDIuNzM2LTEuMTI2IDIuMDkyIDAgMy41NCAyLjM0NSAzLjU0IDUuMzU2IDAgMy4wOC0xLjQyNSA1LjM4LTMuNTQgNS4zOHptLTE2LjQtMTcuMTk2bDUuNzctMS4yNFYxMy4xNWwtNS43NyAxLjIxOHptMCAxLjc0N2g1Ljc3djIwLjExNWgtNS43N3ptLTYuMTg1IDEuN2wtLjM2OC0xLjdoLTQuOTY2VjQwLjkyaDUuNzQ3VjI3LjI4NmMxLjM1Ni0xLjc3IDMuNjU1LTEuNDQ4IDQuMzY4LTEuMTk1di01LjI4N2MtLjczNi0uMjc2LTMuNDI1LS43ODItNC43ODIgMS43em0tMTEuNDk0LTYuN0wzNC41MzUgMTdsLS4wMjMgMTguNDE0YzAgMy40MDIgMi41NTIgNS45MDggNS45NTQgNS45MDggMS44ODUgMCAzLjI2NC0uMzQ1IDQuMDIzLS43NnYtNC42NjdjLS43MzYuMy00LjM2OCAxLjM1Ni00LjM2OC0yLjA0NlYyNS43aDQuMzY4di00Ljg5N2gtNC4zN3ptLTE1LjU0IDEwLjgyOGMwLS44OTcuNzM2LTEuMjQgMS45NTQtMS4yNGExMi44NSAxMi44NSAwIDAgMSA1LjcgMS40N1YyMS40N2MtMS45MDgtLjc2LTMuNzkzLTEuMDU3LTUuNy0xLjA1Ny00LjY2NyAwLTcuNzcgMi40MzctNy43NyA2LjUwNiAwIDYuMzQ1IDguNzM2IDUuMzMzIDguNzM2IDguMDcgMCAxLjA1Ny0uOTIgMS40MDItMi4yMDcgMS40MDItMS45MDggMC00LjM0NS0uNzgyLTYuMjc2LTEuODR2NS40N2MyLjEzOC45MiA0LjMgMS4zIDYuMjc2IDEuMyA0Ljc4MiAwIDguMDctMi4zNjggOC4wNy02LjQ4My0uMDIzLTYuODUtOC43ODItNS42MzItOC43ODItOC4yMDd6Ii8+Cjwvc3ZnPgo=\";\n\nexport interface StripeLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  height?: number;\n  variant?: \"color\" | \"mono\";\n}\n\nexport function StripeLogo({ height = 28, variant = \"color\", alt = \"Stripe\", style, ...props }: StripeLogoProps) {\n  const src = COLOR_SRC;\n  return (\n    <img\n      src={src}\n      alt={alt}\n      height={height}\n      style={{ height, width: \"auto\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+# AtlasLogo — Project Handoff Guide
+
+> **Thương hiệu chính thức:** **AtlasLogo**  
+> **Tên miền:** `https://atlaslogo.com`  
+> **GitHub Repository:** `https://github.com/steveanh2203/atlaslogo`  
+> **Mô hình:** 100% Free & MIT Open Source — tài trợ tự nguyện qua Polar.sh & GitHub Sponsors  
+> **Ngày cập nhật:** 2026-12-04
+
+---
+
+## 1. Tổng quan sản phẩm
+
+**AtlasLogo** là thư viện mã nguồn mở, **offline-first**, **0 runtime dependencies** cung cấp:
+1. **Logo chính thức (SVG/PNG)** của ngân hàng, mạng thẻ thanh toán & thương hiệu tiêu dùng, tổ chức theo **Country Packs** (`us`, `gb`, `fr`, `de`, `jp` + `global`).
+2. **Engine làm giàu sao kê thẻ offline (`matchMerchant` / `match_merchant`)** đồng nhất 100% giữa JavaScript và Python — tự động bóc tiền tố aggregator (`SQ *`, `PAYPAL *`, `CRV*`, `TST*`, ...), khớp alias thương hiệu, gắn mã **ISO 18245 MCC**, danh mục chi tiêu và mã màu thương hiệu (0ms latency, không cần API key).
+3. **Tài sản đồ hoạ MIT gốc vẽ riêng cho AtlasLogo**:
+   - **16 Fintech Category Icons** (`logos/categories/`)
+   - **5 bộ City Atlas Artwork** (`new-york`, `london`, `paris`, `berlin`, `tokyo`) × 3 phong cách (`line`, `duotone`, `seal` 200×200)
+   - **Logo thương hiệu AtlasLogo** (`logos/brand/atlaslogo-mark.svg`, `web/public/favicon.svg`)
+4. **Đa nền tảng từ 1 nguồn chân lý duy nhất (`data/` + `logos/`)**:
+   - JS/TS ESM + CJS (`atlaslogo`), React (`atlaslogo/react`), Vue (`atlaslogo/vue`), Svelte (`atlaslogo/svelte`)
+   - CLI `npx atlaslogo` hỗ trợ `--json` cho AI Coding Agents
+   - **shadcn/ui Registry** (115 items tự động sinh tại `registry.json` & `registry/*.json`)
+   - **Python SDK** (`pip install atlaslogo`)
+   - **AI Agent Skill** (`AGENTS.md`, `CLAUDE.md`, `skills/atlaslogo/SKILL.md`, `.claude-plugin/plugin.json`)
+   - **Web Storefront + Cloudflare Worker Edge API** (`/api/health`, `/api/match`, `/api/webhooks/polar`)
+
+---
+
+## 2. Cấu trúc thư mục & kiến trúc
+
+```text
+├── data/
+│   ├── global/               # aggregators.json, networks.json, categories.json, merchants.json, atlas.json
+│   ├── countries/            # us/, gb/, fr/, de/, jp/ (country.json, banks.json, merchants.json)
+│   ├── fixtures/             # statements.json (30 mẫu sao kê test parity JS + Python)
+│   └── removed.json          # danh sách blocklist takedown bản quyền (CI fail nếu bị thêm lại)
+├── logos/
+│   ├── brand/                # atlaslogo-mark.svg (logo chính thức của dự án)
+│   ├── banks/                # SVG ngân hàng theo quốc gia
+│   ├── merchants/            # SVG thương hiệu tiêu dùng
+│   ├── networks/             # SVG mạng thẻ & ví thanh toán
+│   ├── categories/           # 16 icon danh mục MIT gốc
+│   └── atlas/                # 15 artwork 5 thành phố (line, duotone, seal) MIT gốc
+├── extra/
+│   ├── sources.json          # sổ cái nguồn press-kit / Wikimedia / Simple Icons đã xác minh
+│   └── sponsor/tiers.json    # cấu hình 3 gói tài trợ Polar.sh + 4 quốc gia vote tiếp theo
+├── src/                      # core.js (0 deps), react.js, vue.js, svelte/index.js
+├── bin/                      # atlaslogo.js (CLI) & component.js (sinh React/Vue/Svelte)
+├── python/                   # Python SDK (python/src/atlaslogo/) & unittest parity
+├── scripts/                  # build, test, registry, web-assets, sync-logos, py-bundle, server
+├── web/                      # Vite + React 19 + Tailwind v4 storefront (atlaslogo.com)
+├── worker/                   # Cloudflare Worker phục vụ SPA + /api/*
+├── registry/ & registry.json # shadcn registry (tự sinh, không sửa tay)
+├── Dockerfile & docker-compose.yml & .devcontainer/
+├── .github/workflows/        # ci.yml, deploy.yml, release.yml
+├── handoff.md                # Tài liệu bàn giao này
+└── kaban.md                  # Bảng Kanban tiến độ & kế hoạch dự toán
+```
+
+---
+
+## 3. Quy ước thiết kế & kỹ thuật bắt buộc (Invariants)
+
+### Giao diện Web (`web/`)
+- **Dual Theme (Dark mặc định + Light switch không nhấp nháy)**:
+  - **Dark Obsidian**: `--color-paper: #111215`, `--color-sheet: #17181c`, `--color-well: #0d0e11` (không dùng đen tuyệt đối `#0a0a0a` và không dùng xám nhạt bị đục).
+  - **Light Pure White**: `--color-paper: #ffffff`, `--color-sheet: #f8f9fa`, `--color-well: #f1f3f5` (**tuyệt đối không dùng màu kem/beige**).
+  - **Accent**: Signal Orange `#ff4f00`.
+- **Các trang & route chính**:
+  - `/` — Landing page: Hero 3D Fibonacci Sphere → Logo Wall, Stats, Country Index, City Artwork viewer, Statement Matcher 5 bước, Use Cases, Creative Sponsor Patron Pass (`#sponsor`).
+  - `/logos` — Thư viện đầy đủ: thẻ logo **hình vuông bo góc (`aspect-square rounded-2xl`)**, sidebar lọc theo quốc gia (cờ SVG `CountryFlag.tsx`) + phân loại ngành nghề (`lucide-react` icons), nhóm `By country | By industry`, mở **popup modal giữa màn hình (`LogoDialog`)** tải SVG/PNG.
+  - `/docs` — Tài liệu kỹ thuật đầy đủ 13 mục, thanh TOC dính bên trái, component `CodeBlock.tsx` có syntax highlight màu tương phản cao (zero dependency).
+  - `/sponsor` & `/#sponsor` — UI kêu gọi tài trợ tương tác **AtlasLogo Patron Pass** (chọn quốc gia đóng dấu vote + chọn gói + live preview tên công ty trên vé hộ chiếu & Founding Backers Wall + dải ủng hộ 0 đồng).
+
+### Luật kỹ thuật & pháp lý
+1. **Không tự vẽ / AI-generate logo có bản quyền của ngân hàng/thương hiệu.** Chỉ dùng SVG từ nguồn press-kit/chính thức ghi trong `extra/sources.json`, hoặc giữ trạng thái `placeholder` cho đến khi có nguồn xác minh.
+2. **Không thêm runtime dependency** vào root `package.json` hay `pyproject.toml`.
+3. **JS & Python Matcher phải trùng khớp 100%** trên `data/fixtures/statements.json`.
+4. **Không bịa số liệu giả** (không fake số tiền tài trợ, không fake logo sponsor).
+5. **Mọi thay đổi phải pass `npm run verify`** trước khi commit/push.
+
+---
+
+## 4. Lệnh vận hành thường ngày
+
+```bash
+# Cài đặt dependencies (lần đầu)
+npm install
+pnpm --dir web install
+
+# Chạy toàn bộ pipeline kiểm thử (JS + CLI + shadcn registry + Python + Web TS/Vite build)
+npm run verify
+
+# Chạy dev server frontend (hot reload)
+npm run web:dev
+
+# Chạy server production preview cục bộ (phục vụ web/dist + /api/health + /api/match)
+PORT=8080 node scripts/server.mjs
+
+# Chạy trong Docker Sandbox
+docker compose run --rm sandbox
+docker compose up --build app
+```
+
+---
+
+## 5. Checklist Go-Live Production (`atlaslogo.com`)
+
+### Bước 1 — Trỏ tên miền & deploy Cloudflare Workers
+1. Mua tên miền **`atlaslogo.com`** (khuyến nghị **Cloudflare Registrar** hoặc **Porkbun**).
+2. Vào **Cloudflare Dashboard → Workers & Pages** (hoặc chạy `npx wrangler deploy` lần đầu):
+   - Gắn Custom Domain `atlaslogo.com` và `www.atlaslogo.com` vào Worker `atlaslogo` (đã cấu hình sẵn trong `wrangler.jsonc`).
+3. Thêm GitHub Actions Secrets tại **GitHub Repo → Settings → Secrets and variables → Actions**:
+   - `CLOUDFLARE_API_TOKEN` (quyền Workers Scripts Edit)
+   - `CLOUDFLARE_ACCOUNT_ID`
+   - Từ đó mỗi lần push lên `main`, workflow `.github/workflows/deploy.yml` sẽ tự động build và deploy lên `atlaslogo.com`.
+
+### Bước 2 — Kích hoạt tài trợ Polar.sh
+1. Tạo organization **`atlaslogo`** trên [polar.sh](https://polar.sh) và tạo 3 sản phẩm khớp `extra/sponsor/tiers.json`:
+   - *Fuel a Country Pack* (`$15` one-time)
+   - *Community Sponsor* (`$19/month`)
+   - *Fintech Company Backer* (`$149/month`)
+2. Thêm GitHub Actions **Variables** (tab Variables trong Actions Settings):
+   - `VITE_POLAR_DONATE_URL`
+   - `VITE_POLAR_SPONSOR_URL`
+   - `VITE_POLAR_COMPANY_URL`
+   - `VITE_GITHUB_URL=https://github.com/steveanh2203/atlaslogo`
+3. Thiết lập webhook Polar trỏ về `https://atlaslogo.com/api/webhooks/polar` và lưu secret vào Cloudflare Worker:
+   ```bash
+   npx wrangler secret put POLAR_WEBHOOK_SECRET
+   ```
+
+### Bước 3 — Publish lên npm & PyPI (`v0.1.0`)
+1. Tạo token trên npm (`NPM_TOKEN`) và PyPI (`PYPI_API_TOKEN`), lưu vào GitHub Secrets.
+2. Tạo tag release đầu tiên:
+   ```bash
+   git tag v0.1.0
+   git push origin v0.1.0
+   ```
+   Workflow `.github/workflows/release.yml` sẽ tự động verify, build Python wheel (qua `scripts/py-bundle.mjs`), và publish đồng thời lên **npm (`atlaslogo`)** và **PyPI (`atlaslogo`)**.
+
+---
+
+## 6. Các điểm tồn đọng nhỏ cần xử lý sớm
+
+- **3 logo vẫn đang ở trạng thái placeholder monogram** (chưa tìm được SVG chính thức clean trong nguồn tự động):
+  - `mercury` (`logos/banks/mercury.svg`)
+  - `qonto` (`logos/banks/qonto.svg`)
+  - `blue-bottle` (`logos/merchants/blue-bottle.svg`)
+  → Tải SVG trực tiếp từ trang Press Kit chính chủ, chạy `npm run verify`, và cập nhật URL nguồn vào `extra/sources.json`.
+- **Ảnh Open Graph (`web/public/og.png` 1200×630)**: Chưa tạo ảnh preview khi share link `https://atlaslogo.com` lên X/Twitter, Discord, Facebook, LinkedIn.

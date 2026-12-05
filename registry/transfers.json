@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "transfers",
+  "type": "registry:component",
+  "title": "Transfers & P2P",
+  "description": "Transfers & P2P (category) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/transfers-icon.tsx",
+      "type": "registry:component",
+      "content": "import type { SVGProps } from \"react\";\n\nexport interface IconProps extends SVGProps<SVGSVGElement> {\n  size?: number;\n  strokeWidth?: number;\n}\n\nexport function TransfersIcon({ size = 24, strokeWidth = 1.75, ...props }: IconProps) {\n  return (\n    <svg\n      xmlns=\"http://www.w3.org/2000/svg\"\n      width={size}\n      height={size}\n      viewBox=\"0 0 24 24\"\n      fill=\"none\"\n      stroke=\"currentColor\"\n      strokeWidth={strokeWidth}\n      strokeLinecap=\"round\"\n      strokeLinejoin=\"round\"\n      aria-label=\"Transfers & P2P\"\n      {...props}\n    >\n      <path d=\"M4 8h15\"/><path d=\"m15.5 4.5 3.5 3.5-3.5 3.5\"/><path d=\"M20 16H5\"/><path d=\"m8.5 12.5-3.5 3.5 3.5 3.5\"/>\n    </svg>\n  );\n}\n"
+    }
+  ]
+}

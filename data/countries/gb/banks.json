@@ -1,0 +1,8 @@
+[
+  { "id": "monzo", "name": "Monzo", "mark": "MNZ", "color": "#FF4F40", "accent": "#14233C", "website": "https://monzo.com/" },
+  { "id": "starling", "name": "Starling Bank", "mark": "STR", "color": "#6935D3", "accent": "#00D6A3", "website": "https://www.starlingbank.com/" },
+  { "id": "barclays", "name": "Barclays", "mark": "BARC", "color": "#00AEEF", "accent": "#00395D", "website": "https://www.barclays.co.uk/" },
+  { "id": "lloyds", "name": "Lloyds Bank", "mark": "LLOY", "color": "#006A4D", "accent": "#111827", "website": "https://www.lloydsbank.com/" },
+  { "id": "revolut", "name": "Revolut", "mark": "REV", "color": "#191C1F", "accent": "#FFFFFF", "website": "https://www.revolut.com/" },
+  { "id": "wise", "name": "Wise", "mark": "WISE", "color": "#9FE870", "accent": "#163300", "website": "https://wise.com/" }
+]

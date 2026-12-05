@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "mcdonalds",
+  "type": "registry:component",
+  "title": "McDonald's",
+  "description": "McDonald's (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/mcdonalds.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0RBMjkxQyIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZDNzJDIj4KICAgIDxwYXRoIGQ9Ik0xNy4yNDMgMy4wMDZjMi4wNjYgMCAzLjc0MiA4LjcxNCAzLjc0MiAxOS40NzhIMjRjMC0xMS41ODgtMy4wNDItMjAuOTY4LTYuNzY2LTIwLjk2OC0yLjEyNyAwLTQuMDA3IDIuODEtNS4yNDggNy4yMjctMS4yNDEtNC40MTYtMy4xMjEtNy4yMjctNS4yMzEtNy4yMjdDMy4wMzEgMS41MTYgMCAxMC44ODggMCAyMi40NzZoMy4wMTRjMC0xMC43NjMgMS42NTgtMTkuNDcgMy43MjQtMTkuNDcgMi4wNjYgMCAzLjc0MSA4LjA1IDMuNzQxIDE3Ljk4aDIuOTk3YzAtOS45MyAxLjY4NC0xNy45OCAzLjc1LTE3Ljk4WiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface McdonaldsLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function McdonaldsLogo({ size = 40, radius = 10, alt = \"McDonald's\", style, ...props }: McdonaldsLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

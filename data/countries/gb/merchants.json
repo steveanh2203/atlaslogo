@@ -1,0 +1,8 @@
+[
+  { "id": "tesco", "name": "Tesco", "mark": "TSCO", "background": "#00539F", "foreground": "#EE1C2E", "domain": "tesco.com", "category": "groceries", "mccs": ["5411", "5541"], "aliases": ["tesco stores", "tesco express", "tesco extra", "tesco metro"] },
+  { "id": "sainsburys", "name": "Sainsbury's", "mark": "SBRY", "background": "#F06C00", "foreground": "#FFFFFF", "domain": "sainsburys.co.uk", "category": "groceries", "mccs": ["5411"], "aliases": ["sainsburys", "sainsbury s", "sainsburys local"] },
+  { "id": "pret", "name": "Pret A Manger", "mark": "PRET", "background": "#87143A", "foreground": "#FFFFFF", "domain": "pret.co.uk", "category": "coffee", "mccs": ["5814"], "aliases": ["pret a manger", "pret uk"] },
+  { "id": "tfl", "name": "Transport for London", "mark": "TFL", "background": "#0019A8", "foreground": "#DC241F", "domain": "tfl.gov.uk", "category": "transport", "mccs": ["4111"], "aliases": ["tfl travel ch", "tfl.gov.uk/cp", "tfl contactless"] },
+  { "id": "deliveroo", "name": "Deliveroo", "mark": "ROO", "background": "#00CCBC", "foreground": "#FFFFFF", "domain": "deliveroo.co.uk", "category": "dining", "mccs": ["5812", "5814"], "aliases": ["deliveroo.co.uk", "deliveroo plus"] },
+  { "id": "boots", "name": "Boots", "mark": "BOOT", "background": "#003B7E", "foreground": "#FFFFFF", "domain": "boots.com", "category": "health", "mccs": ["5912"], "aliases": ["boots uk", "boots.com"] }
+]

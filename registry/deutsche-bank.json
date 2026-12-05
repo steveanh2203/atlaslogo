@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "deutsche-bank",
+  "type": "registry:component",
+  "title": "Deutsche Bank",
+  "description": "Deutsche Bank (bank, de) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/deutsche-bank.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst COLOR_SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0NCIgaGVpZ2h0PSI0NCIgdmlld0JveD0iMCAwIDE1MCAxNTAiPgo8cGF0aCBkPSJtIDEsMSBoIDE0OCB2IDE0OCBoIC0xNDggeiBtIDIxLDIxIHYgMTA3IGggMTA3IHYgLTEwNyB6IG0gNjgsMTUgaCAyNyBsIC01Niw3NyBoIC0yNyB6ICIgc3R5bGU9ImZpbGw6IzAwMThBODsgZmlsbC1ydWxlOmV2ZW5vZGQ7Ii8+Cjwvc3ZnPgo=\";\nconst MONO_SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxODEiIGhlaWdodD0iNDgiIHZpZXdCb3g9IjAgMCAxODEgNDgiIGZpbGw9Im5vbmUiPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQuMDAgMTAuMDApIHNjYWxlKDEuMTY2NykiIGZpbGw9ImN1cnJlbnRDb2xvciI+CiAgICA8cGF0aCBkPSJNMy4zNzUgMy4zNzV2MTcuMjVoMTcuMjVWMy4zNzVIMy4zNzV6TTAgMGgyNHYyNEgwVjB6bTUuMjUgMTguMjI1IDkuMTUtMTIuNDVoNC4zNUw5LjYgMTguMjI1SDUuMjV6Ii8+CiAgPC9nPgogIDx0ZXh0IHg9IjQyIiB5PSIzMCIgZmlsbD0iY3VycmVudENvbG9yIiBmb250LWZhbWlseT0idWktc2Fucy1zZXJpZiwgc3lzdGVtLXVpLCAtYXBwbGUtc3lzdGVtLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNzAwIiBsZXR0ZXItc3BhY2luZz0iLTAuMDJlbSI+RGV1dHNjaGUgQmFuazwvdGV4dD4KPC9zdmc+Cg==\";\n\nexport interface DeutscheBankLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  height?: number;\n  variant?: \"color\" | \"mono\";\n}\n\nexport function DeutscheBankLogo({ height = 28, variant = \"color\", alt = \"Deutsche Bank\", style, ...props }: DeutscheBankLogoProps) {\n  const src = variant === \"mono\" ? MONO_SRC : COLOR_SRC;\n  return (\n    <img\n      src={src}\n      alt={alt}\n      height={height}\n      style={{ height, width: \"auto\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

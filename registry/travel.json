@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "travel",
+  "type": "registry:component",
+  "title": "Travel & Stays",
+  "description": "Travel & Stays (category) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/travel-icon.tsx",
+      "type": "registry:component",
+      "content": "import type { SVGProps } from \"react\";\n\nexport interface IconProps extends SVGProps<SVGSVGElement> {\n  size?: number;\n  strokeWidth?: number;\n}\n\nexport function TravelIcon({ size = 24, strokeWidth = 1.75, ...props }: IconProps) {\n  return (\n    <svg\n      xmlns=\"http://www.w3.org/2000/svg\"\n      width={size}\n      height={size}\n      viewBox=\"0 0 24 24\"\n      fill=\"none\"\n      stroke=\"currentColor\"\n      strokeWidth={strokeWidth}\n      strokeLinecap=\"round\"\n      strokeLinejoin=\"round\"\n      aria-label=\"Travel & Stays\"\n      {...props}\n    >\n      <rect x=\"3.5\" y=\"7\" width=\"17\" height=\"13\" rx=\"2.5\"/><path d=\"M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7\"/><path d=\"M8 7v13\"/><path d=\"M16 7v13\"/>\n    </svg>\n  );\n}\n"
+    }
+  ]
+}

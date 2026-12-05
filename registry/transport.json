@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "transport",
+  "type": "registry:component",
+  "title": "Transport",
+  "description": "Transport (category) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/transport-icon.tsx",
+      "type": "registry:component",
+      "content": "import type { SVGProps } from \"react\";\n\nexport interface IconProps extends SVGProps<SVGSVGElement> {\n  size?: number;\n  strokeWidth?: number;\n}\n\nexport function TransportIcon({ size = 24, strokeWidth = 1.75, ...props }: IconProps) {\n  return (\n    <svg\n      xmlns=\"http://www.w3.org/2000/svg\"\n      width={size}\n      height={size}\n      viewBox=\"0 0 24 24\"\n      fill=\"none\"\n      stroke=\"currentColor\"\n      strokeWidth={strokeWidth}\n      strokeLinecap=\"round\"\n      strokeLinejoin=\"round\"\n      aria-label=\"Transport\"\n      {...props}\n    >\n      <rect x=\"5\" y=\"3.5\" width=\"14\" height=\"14\" rx=\"2.5\"/><path d=\"M5 11h14\"/><path d=\"M8 17.5v3\"/><path d=\"M16 17.5v3\"/><path d=\"M8.5 14.2h.01\" strokeWidth=\"2.2\"/><path d=\"M15.5 14.2h.01\" strokeWidth=\"2.2\"/>\n    </svg>\n  );\n}\n"
+    }
+  ]
+}

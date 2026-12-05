@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "netflix",
+  "type": "registry:component",
+  "title": "Netflix",
+  "description": "Netflix (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/netflix.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzE0MTQxNCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDMwLjcyIDMwLjcyKSBzY2FsZSgyLjc3MzMpIiBmaWxsPSIjRTUwOTE0Ij4KICAgIDxwYXRoIGQ9Ik01LjM5OCAwdi4wMDZjMy4wMjggOC41NTYgNS4zNyAxNS4xNzUgOC4zNDggMjMuNTk2IDIuMzQ0LjA1OCA0Ljg1LjM5OCA0Ljg1NC4zOTgtMi44LTcuOTI0LTUuOTIzLTE2Ljc0Ny04LjQ4Ny0yNHptOC40ODkgMHY5LjYzTDE4LjYgMjIuOTUxYy0uMDQzLTcuODYtLjAwNC0xNS45MTMuMDAyLTIyLjk1ek01LjM5OCAxLjA1VjI0YzEuODczLS4yMjUgMi44MS0uMzEyIDQuNzE1LS4zOTh2LTkuMjJ6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface NetflixLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function NetflixLogo({ size = 40, radius = 10, alt = \"Netflix\", style, ...props }: NetflixLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

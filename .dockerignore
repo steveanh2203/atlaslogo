@@ -1,0 +1,14 @@
+node_modules
+web/node_modules
+web/dist
+dist
+.git
+.wrangler
+python/build
+python/dist
+python/src/atlaslogo/_data
+**/__pycache__
+.DS_Store
+*.log
+.env
+.env.local

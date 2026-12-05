@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "delta",
+  "type": "registry:component",
+  "title": "Delta Air Lines",
+  "description": "Delta Air Lines (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/delta.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwM0E3MCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI2Ljg4IDI2Ljg4KSBzY2FsZSgzLjA5MzMpIiBmaWxsPSIjRTMxODM3Ij4KICAgIDxwYXRoIGQ9Ik0yNCAxMy40NTVoLS42ODlsLS4yODgtLjczOWgtMS4ybC0uMjg5LjczOWgtLjY0NGwxLjIzMy0yLjk2aC42NjZ6bS0xLjE2LTEuMjMzbC0uNDExLTEuMDQ0LS40MTEgMS4wNDR6bS00LjMxNSAxLjIzM2guNjZ2LTIuNDM4aC45OTV2LS41MWgtMi42NDR2LjUxaC45ODl6bS0zLjgyNiAwaDEuOTI3di0uNTExSDE1LjM2di0yLjQzOGgtLjY2MXptLTMuMjgyLTIuNDM4aDEuNDE2di0uNTFoLTIuMDc3djIuOTQ4aDIuMTIxdi0uNTExaC0xLjQ2di0uNzY2aDEuMjV2LS41MTFoLTEuMjV6bS00Ljk4MSAyLjQzOGgxLjAzOGMxLjA3MiAwIDEuNzEtLjU1NSAxLjcxLTEuNDcyIDAtLjkxNi0uNjM4LTEuNDcxLTEuNzEtMS40NzFINi40MzZ6bS42NTUtMi40MzhoLjM4M2MuNjk0IDAgMS4wNDQuMzQ0IDEuMDQ0Ljk2IDAgLjYxNy0uMzQ0Ljk2MS0xLjA0NC45NjFoLS4zODN6bS0yLjI3NyAyLjE1NWEuMTUuMTUgMCAwIDEgLjE1LjE1LjE1LjE1IDAgMCAxLS4xNS4xNS4xNS4xNSAwIDAgMS0uMTUtLjE1LjE1LjE1IDAgMCAxIC4xNS0uMTVtMCAuMjc3YS4xMy4xMyAwIDAgMCAuMTM0LS4xMjdjMC0uMDczLS4wNTYtLjEyOC0uMTM0LS4xMjhhLjEyNi4xMjYgMCAwIDAtLjEyNy4xMjhjMCAuMDcyLjA1NS4xMjcuMTI3LjEyN20tLjAzMy0uMDM5SDQuNzZ2LS4xNzdoLjA2N2MuMDM4IDAgLjA1NS4wMTYuMDU1LjA1IDAgLjAzMy0uMDIyLjA0NC0uMDQ0LjA1bC4wNTUuMDc3aC0uMDI4bC0uMDUtLjA3N2gtLjAzM3ptMC0uMWguMDI4Yy4wMjIgMCAuMDUgMCAuMDUtLjAyNyAwLS4wMjItLjAyMi0uMDI4LS4wMzktLjAyOGgtLjAzOXpNMCAxMy44NWg0LjYyNmwtMi4zMS0uOTc4em0uMTcyLS4zOTVsMi4xNDQtMS4wMzMgMi4xNDMgMS4wMzMtMi4xNDMtMy4zMDRaIi8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface DeltaLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function DeltaLogo({ size = 40, radius = 10, alt = \"Delta Air Lines\", style, ...props }: DeltaLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "spotify",
+  "type": "registry:component",
+  "title": "Spotify",
+  "description": "Spotify (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/spotify.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzEyMTIxMiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjMURCOTU0Ij4KICAgIDxwYXRoIGQ9Ik0xMiAwQzUuNCAwIDAgNS40IDAgMTJzNS40IDEyIDEyIDEyIDEyLTUuNCAxMi0xMlMxOC42NiAwIDEyIDB6bTUuNTIxIDE3LjM0Yy0uMjQuMzU5LS42Ni40OC0xLjAyMS4yNC0yLjgyLTEuNzQtNi4zNi0yLjEwMS0xMC41NjEtMS4xNDEtLjQxOC4xMjItLjc3OS0uMTc5LS44OTktLjUzOS0uMTItLjQyMS4xOC0uNzguNTQtLjkgNC41Ni0xLjAyMSA4LjUyLS42IDExLjY0IDEuMzIuNDIuMTguNDc5LjY1OS4zMDEgMS4wMnptMS40NC0zLjNjLS4zMDEuNDItLjg0MS42LTEuMjYyLjMtMy4yMzktMS45OC04LjE1OS0yLjU4LTExLjkzOS0xLjM4LS40NzkuMTItMS4wMi0uMTItMS4xNC0uNi0uMTItLjQ4LjEyLTEuMDIxLjYtMS4xNDFDOS42IDkuOSAxNSAxMC41NjEgMTguNzIgMTIuODRjLjM2MS4xODEuNTQuNzguMjQxIDEuMnptLjEyLTMuMzZDMTUuMjQgOC40IDguODIgOC4xNiA1LjE2IDkuMzAxYy0uNi4xNzktMS4yLS4xODEtMS4zOC0uNzIxLS4xOC0uNjAxLjE4LTEuMi43Mi0xLjM4MSA0LjI2LTEuMjYgMTEuMjgtMS4wMiAxNS43MjEgMS42MjEuNTM5LjMuNzE5IDEuMDIuNDE5IDEuNTYtLjI5OS40MjEtMS4wMi41OTktMS41NTkuM3oiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface SpotifyLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function SpotifyLogo({ size = 40, radius = 10, alt = \"Spotify\", style, ...props }: SpotifyLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

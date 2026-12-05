@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "atlaslogo"
+version = "0.1.0"
+description = "Offline international bank, payment network & merchant logos, card statement enrichment matcher, and MIT fintech category icons."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = []
+keywords = ["fintech", "logos", "mcc", "statement-enrichment", "banks", "merchants", "icons"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Office/Business :: Financial",
+]
+
+[project.urls]
+Homepage = "https://atlaslogo.com"
+Repository = "https://github.com/steveanh2203/atlaslogo"
+
+[tool.setuptools.packages.find]
+where = ["python/src"]
+
+[tool.setuptools.package-data]
+atlaslogo = ["_data/*.json", "_data/logos/**/*"]

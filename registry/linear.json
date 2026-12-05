@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "linear",
+  "type": "registry:component",
+  "title": "Linear",
+  "description": "Linear (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/linear.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzExMTMyMiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI0LjAwIDI0LjAwKSBzY2FsZSgwLjgwMDApIiBmaWxsPSJub25lIj4KICAgIDxwYXRoIGZpbGw9IiM1RTZBRDIiIGQ9Ik0xLjIyNSA2MS41MjNjLS4yMjItLjk0OS45MDgtMS41NDYgMS41OTctLjg1N2wzNi41MTIgMzYuNTEyYy42OS42OS4wOTIgMS44Mi0uODU3IDEuNTk3LTE4LjQyNS00LjMyMy0zMi45My0xOC44MjctMzcuMjUyLTM3LjI1MlpNLjAwMiA0Ni44ODlhLjk5Ljk5IDAgMCAwIC4yOS43Nkw1Mi4zNSA5OS43MWMuMjAxLjIuNDc4LjMwNy43Ni4yOSAyLjM3LS4xNDkgNC42OTUtLjQ2IDYuOTYzLS45MjcuNzY1LS4xNTcgMS4wMy0xLjA5Ni40NzgtMS42NDhMMi41NzYgMzkuNDQ4Yy0uNTUyLS41NTEtMS40OTEtLjI4Ni0xLjY0OC40NzlhNTAuMDY3IDUwLjA2NyAwIDAgMC0uOTI2IDYuOTYyWk00LjIxIDI5LjcwNWEuOTg4Ljk4OCAwIDAgMCAuMjA4IDEuMWw2NC43NzYgNjQuNzc2Yy4yODkuMjkuNzI2LjM3NSAxLjEuMjA4YTQ5LjkwOCA0OS45MDggMCAwIDAgNS4xODUtMi42ODQuOTgxLjk4MSAwIDAgMCAuMTgzLTEuNTRMOC40MzYgMjQuMzM2YS45ODEuOTgxIDAgMCAwLTEuNTQxLjE4MyA0OS44OTYgNDkuODk2IDAgMCAwLTIuNjg0IDUuMTg1Wm04LjQ0OC0xMS42MzFhLjk4Ni45ODYgMCAwIDEtLjA0NS0xLjM1NEMyMS43OCA2LjQ2IDM1LjExMSAwIDQ5Ljk1MiAwIDc3LjU5MiAwIDEwMCAyMi40MDcgMTAwIDUwLjA0OGMwIDE0Ljg0LTYuNDYgMjguMTcyLTE2LjcyIDM3LjMzOGEuOTg2Ljk4NiAwIDAgMS0xLjM1NC0uMDQ1TDEyLjY1OSAxOC4wNzRaIi8+CiAgPC9nPgogIAo8L3N2Zz4K\";\n\nexport interface LinearLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function LinearLogo({ size = 40, radius = 10, alt = \"Linear\", style, ...props }: LinearLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "visa",
+  "type": "registry:component",
+  "title": "Visa",
+  "description": "Visa (network) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/visa.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst COLOR_SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjMiIGhlaWdodD0iNDAiIHZpZXdCb3g9IjAgMCAxMDAwIDMyNC42OCI+CjxwYXRoIGZpbGw9IiMxNDM0Y2IiIGQ9Im02NTEuMTkuNWMtNzAuOTMsMC0xMzQuMzIsMzYuNzctMTM0LjMyLDEwNC42OSwwLDc3LjksMTEyLjQyLDgzLjI4LDExMi40MiwxMjIuNDIsMCwxNi40OC0xOC44OCwzMS4yMy01MS4xNCwzMS4yMy00NS43NywwLTc5Ljk4LTIwLjYxLTc5Ljk4LTIwLjYxbC0xNC42NCw2OC41NXMzOS40MSwxNy40MSw5MS43MywxNy40MWM3Ny41NSwwLDEzOC41OC0zOC41NywxMzguNTgtMTA3LjY2LDAtODIuMzItMTEyLjg5LTg3LjU0LTExMi44OS0xMjMuODYsMC0xMi45MSwxNS41LTI3LjA1LDQ3LjY2LTI3LjA1LDM2LjI5LDAsNjUuODksMTQuOTksNjUuODksMTQuOTlsMTQuMzMtNjYuMlM2OTYuNjEuNSw2NTEuMTguNWgwWk0yLjIyLDUuNUwuNSwxNS40OXMyOS44NCw1LjQ2LDU2LjcyLDE2LjM2YzM0LjYxLDEyLjQ5LDM3LjA3LDE5Ljc3LDQyLjksNDIuMzVsNjMuNTEsMjQ0LjgzaDg1LjE0TDM3OS45Myw1LjVoLTg0Ljk0bC04NC4yOCwyMTMuMTctMzQuMzktMTgwLjdjLTMuMTUtMjAuNjgtMTkuMTMtMzIuNDgtMzguNjgtMzIuNDgsMCwwLTEzNS40MSwwLTEzNS40MSwwWm00MTEuODcsMGwtNjYuNjMsMzEzLjUzaDgxTDQ5NC44NSw1LjVoLTgwLjc2Wm00NTEuNzYsMGMtMTkuNTMsMC0yOS44OCwxMC40Ni0zNy40NywyOC43M2wtMTE4LjY3LDI4NC44aDg0Ljk0bDE2LjQzLTQ3LjQ3aDEwMy40OGw5Ljk5LDQ3LjQ3aDc0Ljk1TDkzNC4xMiw1LjVoLTY4LjI3Wm0xMS4wNSw4NC43MWwyNS4xOCwxMTcuNjVoLTY3LjQ1bDQyLjI4LTExNy42NWgwWiIvPgo8L3N2Zz4K\";\n\nexport interface VisaLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  height?: number;\n  variant?: \"color\" | \"mono\";\n}\n\nexport function VisaLogo({ height = 28, variant = \"color\", alt = \"Visa\", style, ...props }: VisaLogoProps) {\n  const src = COLOR_SRC;\n  return (\n    <img\n      src={src}\n      alt={alt}\n      height={height}\n      style={{ height, width: \"auto\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "walmart",
+  "type": "registry:component",
+  "title": "Walmart",
+  "description": "Walmart (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/walmart.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwNzFDRSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDMyNS44NCAtNzkwLjcwKSBzY2FsZSgxLjMxMjUpIiBmaWxsPSIjZmRiYjMwIj4KICAgIDxwYXRoIGQ9Ik0tMTk5LjQ3IDY0MC43MzJjMS40ODggMCAyLjc3OC0uNzk0IDIuODc4LTEuNzg2bDEuNDg4LTE2Ljc3YzAtMS42ODctMS45ODUtMi45NzctNC4zNjYtMi45NzctMi40OCAwLTQuMzY2IDEuNC00LjM2NiAyLjk3N2wxLjQ4OCAxNi43N2MuMS45OTIgMS40IDEuNzg2IDIuODc4IDEuNzg2TS0yMDguNiA2NDZjLjc5NC0xLjMuNjk1LTIuNzc4LS4xLTMuMzc0TC0yMjIuNDkyIDYzM2MtMS40LS43OTQtMy41NzIuMTk4LTQuNzYzIDIuMjgycy0uOTkyIDQuNDY1LjM5NyA1LjI2bDE1LjI4IDcuMTQ0Yy45OTIuMjk4IDIuMjgyLS4zOTcgMi45NzctMS42ODdtMTguMTYgMGMuNzk0IDEuMyAyLjA4NCAxLjk4NCAyLjk3NyAxLjU4OGwxNS4yOC03LjE0NGMxLjQtLjc5NCAxLjY4Ny0zLjE3NS4zOTctNS4yNi0xLjItMi4wODQtMy4zNzQtMy4wNzYtNC43NjMtMi4yODJsLTEzLjc5MiA5LjYyNWMtLjc5NC42OTUtLjg5MyAyLjE4My0uMSAzLjQ3M20tOS4wMjcgMTUuNjc4YzEuNDg4IDAgMi43NzguNzk0IDIuODc4IDEuNzg2bDEuNDg4IDE2Ljc3YzAgMS42ODctMS45ODUgMi45NzctNC4zNjYgMi45NzctMi40OCAwLTQuMzY2LTEuNC00LjM2Ni0yLjk3N2wxLjQ4OC0xNi43N2MuMS0uOTkyIDEuNC0xLjc4NiAyLjg3OC0xLjc4Nm05LjAyNy01LjI3N2MuNzk0LTEuMyAyLjA4NC0xLjk4NSAyLjk3Ny0xLjU4OGwxNS4yOCA3LjA0NWMxLjQuNzk0IDEuNjg3IDMuMTc1LjM5NyA1LjI2LTEuMiAyLjA4NC0zLjM3NCAzLjA3Ni00Ljc2MyAyLjI4MmwtMTMuNzkyLTkuNjI1Yy0uNzk0LS41OTUtLjg5My0yLjA4NC0uMS0zLjM3NG0tMTguMTU3IDBjLjc5NCAxLjMuNjk1IDIuNzc4LS4xIDMuMzc0bC0xMy43OTIgOS42MjVjLTEuNC43OTQtMy41NzItLjE5OC00Ljc2My0yLjI4MnMtLjk5Mi00LjQ2NS4zOTctNS4yNmwxNS4yOC03LjA0NWMuOTkyLS4zOTcgMi4yODIuMjk4IDIuOTc3IDEuNTg4Ii8+CiAgPC9nPgogIAo8L3N2Zz4K\";\n\nexport interface WalmartLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function WalmartLogo({ size = 40, radius = 10, alt = \"Walmart\", style, ...props }: WalmartLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

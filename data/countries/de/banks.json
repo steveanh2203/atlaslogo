@@ -1,0 +1,8 @@
+[
+  { "id": "deutsche-bank", "name": "Deutsche Bank", "mark": "DB", "color": "#0018A8", "accent": "#FFFFFF", "website": "https://www.db.com/" },
+  { "id": "n26", "name": "N26", "mark": "N26", "color": "#36A18B", "accent": "#111111", "website": "https://n26.com/" },
+  { "id": "commerzbank", "name": "Commerzbank", "mark": "CBK", "color": "#FFCC00", "accent": "#002E3C", "website": "https://www.commerzbank.de/" },
+  { "id": "sparkasse", "name": "Sparkasse", "mark": "SPK", "color": "#FF0000", "accent": "#FFFFFF", "website": "https://www.sparkasse.de/" },
+  { "id": "ing", "name": "ING", "mark": "ING", "color": "#FF6200", "accent": "#000066", "website": "https://www.ing.de/" },
+  { "id": "klarna", "name": "Klarna", "mark": "KLR", "color": "#FFB3C7", "accent": "#0B051D", "website": "https://www.klarna.com/" }
+]

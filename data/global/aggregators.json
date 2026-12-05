@@ -1,0 +1,14 @@
+[
+  { "id": "square", "name": "Square", "prefixes": ["SQ *", "SQ*", "SQU*", "SQUARE *"] },
+  { "id": "toast", "name": "Toast", "prefixes": ["TST*", "TST *", "TOAST*"] },
+  { "id": "paypal", "name": "PayPal", "prefixes": ["PAYPAL *", "PAYPAL*", "PP*", "PP *"] },
+  { "id": "stripe", "name": "Stripe", "prefixes": ["STRIPE*", "STRIPE *", "STRP*"] },
+  { "id": "shopify", "name": "Shopify", "prefixes": ["SP ", "SP*", "SHOPIFY*"] },
+  { "id": "doordash", "name": "DoorDash", "prefixes": ["DD *", "DD*", "DOORDASH*"] },
+  { "id": "sumup", "name": "SumUp", "prefixes": ["SUMUP *", "SUMUP*"] },
+  { "id": "zettle", "name": "Zettle", "prefixes": ["ZETTLE_*", "IZ *", "IZ*"] },
+  { "id": "klarna", "name": "Klarna", "prefixes": ["KLARNA*", "KLARNA *"] },
+  { "id": "curve", "name": "Curve", "prefixes": ["CRV*", "CRV *"] },
+  { "id": "google-pay", "name": "Google Pay", "prefixes": ["GOOGLE *", "GOOGLE*"] },
+  { "id": "apple-pay", "name": "Apple Pay", "prefixes": ["APL*", "APPLE PAY "] }
+]

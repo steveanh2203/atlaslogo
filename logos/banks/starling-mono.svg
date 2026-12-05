@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="181" height="48" viewBox="0 0 181 48" fill="none">
+  <g transform="translate(4.00 10.00) scale(1.1667)" fill="currentColor">
+    <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm2.738 3.822h.666v2.724h-.666a4.794 4.794 0 0 0-4.789 4.788V12H7.226v-.666c0-4.142 3.37-7.512 7.512-7.512zM14.05 12h2.723v.666c0 4.142-3.37 7.512-7.512 7.512h-.666v-2.724h.666a4.794 4.794 0 0 0 4.789-4.788z"/>
+  </g>
+  <text x="42" y="30" fill="currentColor" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.02em">Starling Bank</text>
+</svg>

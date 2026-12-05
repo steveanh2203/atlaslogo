@@ -1,0 +1,32 @@
+name: Trademark Removal or Update Request
+description: Fast-track removal or update request from a trademark owner or representative
+title: "[Removal]: "
+labels: ["trademark", "priority"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        AtlasLogo honors all trademark owner requests within **7 days**. Removed IDs are added permanently to `data/removed.json` and blocked by CI.
+  - type: input
+    id: entity_id
+    attributes:
+      label: AtlasLogo ID or Brand Name
+      placeholder: "e.g., chase"
+    validations:
+      required: true
+  - type: dropdown
+    id: action
+    attributes:
+      label: Requested Action
+      options:
+        - Remove logo permanently
+        - Replace with updated official press-kit asset
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Official Contact / Verification Link
+      placeholder: "Link to official brand guidelines or contact email on the brand's domain"
+    validations:
+      required: true

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "dining",
+  "type": "registry:component",
+  "title": "Dining",
+  "description": "Dining (category) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/dining-icon.tsx",
+      "type": "registry:component",
+      "content": "import type { SVGProps } from \"react\";\n\nexport interface IconProps extends SVGProps<SVGSVGElement> {\n  size?: number;\n  strokeWidth?: number;\n}\n\nexport function DiningIcon({ size = 24, strokeWidth = 1.75, ...props }: IconProps) {\n  return (\n    <svg\n      xmlns=\"http://www.w3.org/2000/svg\"\n      width={size}\n      height={size}\n      viewBox=\"0 0 24 24\"\n      fill=\"none\"\n      stroke=\"currentColor\"\n      strokeWidth={strokeWidth}\n      strokeLinecap=\"round\"\n      strokeLinejoin=\"round\"\n      aria-label=\"Dining\"\n      {...props}\n    >\n      <path d=\"M7 3v5.5a2 2 0 0 0 4 0V3\"/><path d=\"M9 3v18\"/><path d=\"M17 21V3c-1.9 1.1-3 3.4-3 6v3.5h3\"/>\n    </svg>\n  );\n}\n"
+    }
+  ]
+}

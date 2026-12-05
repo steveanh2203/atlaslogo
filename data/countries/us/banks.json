@@ -1,0 +1,10 @@
+[
+  { "id": "chase", "name": "Chase", "mark": "CHS", "color": "#117ACA", "accent": "#0B4F8A", "website": "https://www.chase.com/" },
+  { "id": "bofa", "name": "Bank of America", "mark": "BOFA", "color": "#012169", "accent": "#E31837", "website": "https://www.bankofamerica.com/" },
+  { "id": "wells-fargo", "name": "Wells Fargo", "mark": "WF", "color": "#D71E28", "accent": "#FFCD41", "website": "https://www.wellsfargo.com/" },
+  { "id": "citi", "name": "Citibank", "mark": "CITI", "color": "#003B70", "accent": "#EE1818", "website": "https://www.citi.com/" },
+  { "id": "capital-one", "name": "Capital One", "mark": "CAP1", "color": "#004977", "accent": "#D03027", "website": "https://www.capitalone.com/" },
+  { "id": "mercury", "name": "Mercury", "mark": "MERC", "color": "#1E1E24", "accent": "#5B6CFF", "website": "https://mercury.com/" },
+  { "id": "brex", "name": "Brex", "mark": "BREX", "color": "#111111", "accent": "#F46B38", "website": "https://www.brex.com/" },
+  { "id": "chime", "name": "Chime", "mark": "CHME", "color": "#1EC677", "accent": "#0B2E22", "website": "https://www.chime.com/" }
+]

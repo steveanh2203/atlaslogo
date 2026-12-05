@@ -1,0 +1,8 @@
+[
+  { "id": "carrefour", "name": "Carrefour", "mark": "CRF", "background": "#004E9E", "foreground": "#ED1C24", "domain": "carrefour.fr", "category": "groceries", "mccs": ["5411"], "aliases": ["carrefour market", "carrefour city", "carrefour express"] },
+  { "id": "decathlon", "name": "Decathlon", "mark": "DEC", "background": "#0082C3", "foreground": "#FFFFFF", "domain": "decathlon.fr", "category": "shopping", "mccs": ["5941"], "aliases": ["decathlon france", "decathlon.fr"] },
+  { "id": "fnac", "name": "Fnac", "mark": "FNAC", "background": "#E1A925", "foreground": "#111111", "domain": "fnac.com", "category": "shopping", "mccs": ["5732", "5942"], "aliases": ["fnac.com", "fnac darty", "fnac paris"] },
+  { "id": "sncf", "name": "SNCF Connect", "mark": "SNCF", "background": "#82005E", "foreground": "#FFFFFF", "domain": "sncf-connect.com", "category": "transport", "mccs": ["4112"], "aliases": ["sncf connect", "sncf voyageurs", "oui.sncf", "tgv inoui"] },
+  { "id": "orange-fr", "name": "Orange", "mark": "ORG", "background": "#FF7900", "foreground": "#FFFFFF", "domain": "orange.fr", "category": "utilities", "mccs": ["4814"], "aliases": ["orange sa", "orange france", "sosh"] },
+  { "id": "air-france", "name": "Air France", "mark": "AF", "background": "#002157", "foreground": "#FF0000", "domain": "airfrance.fr", "category": "travel", "mccs": ["3004", "4511"], "aliases": ["airfrance", "air france klm"] }
+]

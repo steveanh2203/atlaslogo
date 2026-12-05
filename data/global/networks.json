@@ -1,0 +1,12 @@
+[
+  { "id": "visa", "name": "Visa", "mark": "VISA", "color": "#1A1F71", "accent": "#F7B600", "website": "https://www.visa.com/" },
+  { "id": "mastercard", "name": "Mastercard", "mark": "MC", "color": "#EB001B", "accent": "#F79E1B", "website": "https://www.mastercard.com/" },
+  { "id": "amex", "name": "American Express", "mark": "AMEX", "color": "#006FCF", "accent": "#FFFFFF", "website": "https://www.americanexpress.com/" },
+  { "id": "discover", "name": "Discover", "mark": "DISC", "color": "#FF6000", "accent": "#111827", "website": "https://www.discover.com/" },
+  { "id": "jcb", "name": "JCB", "mark": "JCB", "color": "#0E4C96", "accent": "#007B40", "website": "https://www.global.jcb/" },
+  { "id": "apple-pay", "name": "Apple Pay", "mark": "APAY", "color": "#111111", "accent": "#FFFFFF", "website": "https://www.apple.com/apple-pay/" },
+  { "id": "google-pay", "name": "Google Pay", "mark": "GPAY", "color": "#4285F4", "accent": "#34A853", "website": "https://pay.google.com/" },
+  { "id": "paypal", "name": "PayPal", "mark": "PP", "color": "#003087", "accent": "#009CDE", "website": "https://www.paypal.com/" },
+  { "id": "stripe", "name": "Stripe", "mark": "STRP", "color": "#635BFF", "accent": "#0A2540", "website": "https://stripe.com/" },
+  { "id": "sepa", "name": "SEPA", "mark": "SEPA", "color": "#003399", "accent": "#FFCC00", "website": "https://www.europeanpaymentscouncil.eu/" }
+]

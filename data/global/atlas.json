@@ -1,0 +1,42 @@
+[
+  {
+    "id": "new-york",
+    "name": "New York",
+    "country": "us",
+    "coordinates": "40.71°N · 74.00°W",
+    "accent": "#2563EB",
+    "description": "Statue of Liberty torch, Art Deco skyline & Hudson horizon"
+  },
+  {
+    "id": "london",
+    "name": "London",
+    "country": "gb",
+    "coordinates": "51.51°N · 0.13°W",
+    "accent": "#C93B2B",
+    "description": "Elizabeth Tower (Big Ben), Thames arch & London Eye"
+  },
+  {
+    "id": "paris",
+    "name": "Paris",
+    "country": "fr",
+    "coordinates": "48.86°N · 2.35°E",
+    "accent": "#1D4ED8",
+    "description": "Eiffel Tower lattice, Seine bridge & Parisian sun"
+  },
+  {
+    "id": "berlin",
+    "name": "Berlin",
+    "country": "de",
+    "coordinates": "52.52°N · 13.40°E",
+    "accent": "#D97706",
+    "description": "Brandenburg Gate colonnade & Fernsehturm TV Tower"
+  },
+  {
+    "id": "tokyo",
+    "name": "Tokyo",
+    "country": "jp",
+    "coordinates": "35.68°N · 139.65°E",
+    "accent": "#C93B2B",
+    "description": "Tokyo Tower lattice, Mount Fuji snowcap & Rising Sun"
+  }
+]

@@ -1,0 +1,40 @@
+name: Request or Contribute a Logo / Region Pack
+description: Suggest a missing bank, merchant, payment network, or new regional pack
+title: "[Logo]: "
+labels: ["logo-request"]
+body:
+  - type: input
+    id: entity
+    attributes:
+      label: Bank / Merchant / Network Name
+      placeholder: "e.g., Mercury Bank, Sweetgreen, Wise"
+    validations:
+      required: true
+  - type: dropdown
+    id: region
+    attributes:
+      label: Region Pack
+      options:
+        - global
+        - us
+        - uk
+        - eu
+        - jp
+        - sg
+        - ca
+        - au
+        - other
+    validations:
+      required: true
+  - type: input
+    id: statement
+    attributes:
+      label: Example Card Statement String (anonymized)
+      placeholder: "e.g., TST* SWEETGREEN NYC 0412"
+  - type: input
+    id: source
+    attributes:
+      label: Official Brand / Press Kit URL
+      placeholder: "https://..."
+    validations:
+      required: true

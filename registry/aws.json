@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "aws",
+  "type": "registry:component",
+  "title": "Amazon Web Services",
+  "description": "Amazon Web Services (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/aws.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZGRkZGRiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE4LjAwIDE4LjAwKSBzY2FsZSgyLjg3NTApIj4KICAgIDxwYXRoIGQ9Ik0xNS42MyAzMS4zODhsLTcuMTM1LTIuNTZWMTguMzczbDcuMTM1IDIuNDN6bTEuMyAwbDcuMTM1LTIuNTZWMTguMzczbC03LjEzNSAyLjQzMnptLTcuNy0xMy44bDcuMi0yLjAzMyA2LjY5NiAyLjE2LTYuNjk2IDIuMjczem0tMi4wOTItLjhMMCAxNC4yMlYzLjc1bDcuMTM1IDIuNDN6bTEuMzA3IDBsNy4xMzUtMi41NlYzLjc1TDguNDQzIDYuMTkyem0tNy43LTEzLjhsNy4yLTIuMDQzIDYuNjk2IDIuMTYtNi42OTYgMi4yNzN6bTIzLjA1MiAxMy44bC03LjEzNS0yLjU2VjMuNzVsNy4xMzUgMi40M3ptMS4zIDBsNy4xMzUtMi41NlYzLjc1bC03LjEzNSAyLjQzem0tNy43LTEzLjhsNy4yLTIuMDMzIDYuNjk2IDIuMTYtNi42OTYgMi4yNzN6IiBmaWxsPSIjZjkwIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiLz4KICA8L2c+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjEyNiIgaGVpZ2h0PSIxMjYiIHJ4PSIyNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRTJFOEYwIiBzdHJva2Utd2lkdGg9IjIiLz4KPC9zdmc+Cg==\";\n\nexport interface AwsLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function AwsLogo({ size = 40, radius = 10, alt = \"Amazon Web Services\", style, ...props }: AwsLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

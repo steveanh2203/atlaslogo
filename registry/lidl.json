@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "lidl",
+  "type": "registry:component",
+  "title": "Lidl",
+  "description": "Lidl (merchant, de) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/lidl.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwNTBBQSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI0LjMyIDI0LjMyKSBzY2FsZSgzLjMwNjcpIiBmaWxsPSIjRkZGMDAwIj4KICAgIDxwYXRoIGQ9Ik0wIDB2MjRoMjRWMHptLjIwOS4yMDloMjMuNTgydjIzLjU4MkguMjA5em0xMS43ODkuNjI1QzUuODMuODM0LjgzIDUuODM0LjgzIDEyLjAwMmMwIDYuMTY4IDUgMTEuMTY4IDExLjE2OCAxMS4xNjggNi4xNjcgMCAxMS4xNjctNSAxMS4xNjgtMTEuMTY2QzIzLjE2NSA1LjgzNyAxOC4xNjYuODM3IDEyIC44MzR6bS4wMDIuNzA5YzUuNzc3IDAgMTAuNDYgNC42ODIgMTAuNDYgMTAuNDU5di4wMDRjLS4wMDQgNS43NzMtNC42ODYgMTAuNDUyLTEwLjQ2IDEwLjQ1My01Ljc3NyAwLTEwLjQ2LTQuNjgtMTAuNDYtMTAuNDU3QzEuNTQgNi4yMjUgNi4yMjIgMS41NDMgMTIgMS41NDN6TTkuMjI5IDcuODVjLS42NDUgMC0xLjE2Ni41MjEtMS4xNjYgMS4xNjZ2LjAwNGMwIDEuMDQ0IDEuMjYxIDEuNTY3IDEuOTk5LjgyOS43MzgtLjczOC4yMTUtMi0uODI5LTEuOTk5ek0yLjczIDEwLjA1OXYuNzFoLjU1MXYyLjQ2NWgtLjU1di43MTNoNC42NDR2LS42NWwuNTM3LS41NCAxLjQ4NiAxLjQ5MS0uNTUuNTQ3LjM1Ny4zNiAyLjk3My0yLjk3N3YtLjcxM2wtLjgyNi44My0xLjg0OC0xLjg0OC0yLjEyOSAyLjEzM3YtLjU3NmwtMS45MDQgMS4wNlYxMC43N2guNTQ5di0uNzExem04LjkwNSAwdi43MWguNTQ5djIuNDY1aC0uNTU1di43MTNoMy4xMjljMi4zMjUgMCAyLjM1NS0zLjg4OC4wMDgtMy44ODh6bTQuOTYzIDB2LjcxaC41NXYyLjQ2NWgtLjU1di43MTNoNC42NDh2LTEuOTQzbC0xLjkwNiAxLjA2VjEwLjc3aC41NXYtLjcxMXptLTIuNDMgMS4yMWguMTMzYy42ODcgMCAuNjg1IDEuNDYxLjAyMyAxLjQ2MWgtLjE1NnYtMS40NnoiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface LidlLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function LidlLogo({ size = 40, radius = 10, alt = \"Lidl\", style, ...props }: LidlLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

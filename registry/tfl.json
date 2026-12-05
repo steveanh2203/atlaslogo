@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "tfl",
+  "type": "registry:component",
+  "title": "Transport for London",
+  "description": "Transport for London (merchant, gb) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/tfl.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwMTlBOCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI1LjYwIDI1LjYwKSBzY2FsZSgzLjIwMDApIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMiAyLjI1YTkuNzMgOS43MyAwIDAgMC05LjQ5IDcuNUgwdjQuNWgyLjUxYTkuNzMgOS43MyAwIDAgMCA5LjQ5IDcuNWM0LjYyIDAgOC40OC0zLjIgOS40OS03LjVIMjR2LTQuNWgtMi41MUE5LjczIDkuNzMgMCAwIDAgMTIgMi4yNXpNMTIgNmMyLjUgMCA0LjY2IDEuNTYgNS41NiAzLjc1SDYuNDRBNi4wMiA2LjAyIDAgMCAxIDEyIDZ6bS01LjU2IDguMjVoMTEuMTJBNi4wMiA2LjAyIDAgMCAxIDEyIDE4YTYuMDIgNi4wMiAwIDAgMS01LjU2LTMuNzVaIi8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface TflLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function TflLogo({ size = 40, radius = 10, alt = \"Transport for London\", style, ...props }: TflLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

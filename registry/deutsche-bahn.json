@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "deutsche-bahn",
+  "type": "registry:component",
+  "title": "Deutsche Bahn",
+  "description": "Deutsche Bahn (merchant, de) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/deutsche-bahn.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZGRkZGRiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE2LjAwIDMwLjQwKSBzY2FsZSgwLjk2MDApIj4KICAgIDxzdHlsZT4uc3Qwe2ZpbGw6I2YwMTQxNH0uc3Qxe2ZpbGw6I2ZmZn08L3N0eWxlPjxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik05MCAwSDEwQzQuNSAwIDAgNC41IDAgMTB2NTBjMCA1LjUgNC41IDEwIDEwIDEwaDgwYzUuNSAwIDEwLTQuNSAxMC0xMC4xVjEwYzAtNS41LTQuNS0xMC0xMC0xMHoiLz48cGF0aCBjbGFzcz0ic3QxIiBkPSJNOTIuNyA1OS45Yy4xIDEuNS0xLjEgMi44LTIuNyAyLjlIMTBjLTEuNSAwLTIuNy0xLjMtMi43LTIuOFYxMGMtLjEtMS41IDEuMS0yLjggMi42LTIuOUg5MGMxLjUgMCAyLjcgMS4zIDIuNyAyLjh2NTB6Ii8+PHBhdGggY2xhc3M9InN0MCIgZD0iTTMwLjYgNTcuOUgxMy44VjEyLjFoMTYuOGMxMS45IDAgMTguNCA3LjQgMTguNCAyMi43IDAgMTMuMi00LjUgMjMtMTguNCAyMy4xem03LjMtMjIuMmMwLTkuMi0xLTE2LjQtMTAuOS0xNi40aC0yLjJ2MzEuMmgzLjljNS44IDAgOS4yLTQuNyA5LjItMTQuOHpNNzggMzMuOWM0LjctMS40IDcuOS01LjcgOC0xMC43IDAtMS0uMi0xMS4yLTEzLjEtMTEuMkg1My44djQ1LjhINzBjNC4zIDAgMTcuNyAwIDE3LjctMTIuOSAwLTMuMS0xLjQtOS4yLTkuNy0xMXpNNjQuNyAxOS4yaDMuNWM0LjkgMCA2LjkgMS43IDYuOSA1LjUgMCAzLTIuMiA1LjUtNiA1LjVoLTQuM3YtMTF6bTQuNSAzMS4zaC00LjVWMzguN2g0LjhjNS43IDAgNy4xIDMuMyA3LjEgNS45IDAgNS45LTUuNiA1LjktNy40IDUuOXoiLz4KICA8L2c+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjEyNiIgaGVpZ2h0PSIxMjYiIHJ4PSIyNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRkVFMkUyIiBzdHJva2Utd2lkdGg9IjIiLz4KPC9zdmc+Cg==\";\n\nexport interface DeutscheBahnLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function DeutscheBahnLogo({ size = 40, radius = 10, alt = \"Deutsche Bahn\", style, ...props }: DeutscheBahnLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "code": "jp",
+  "name": "Japan",
+  "nativeName": "日本",
+  "flag": "🇯🇵",
+  "currency": "JPY",
+  "accent": "#E11D48",
+  "capital": "Tokyo",
+  "flagshipCity": "tokyo"
+}

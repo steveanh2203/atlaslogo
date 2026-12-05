@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "target",
+  "type": "registry:component",
+  "title": "Target",
+  "description": "Target (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/target.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZGRkZGRiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIwLjAwIDIwLjAwKSBzY2FsZSgxLjM3NTApIj4KICAgIDxwYXRoIGQ9Ik0zMiA0Mi44OWM2IDAgMTEuMTEtNC44OSAxMS4xMS0xMS4xMSAwLTYtNC44OS0xMS4xMS0xMS4xMS0xMS4xMS02IDAtMTEuMTEgNC44OS0xMS4xMSAxMS4xMSAwIDYgNS4xMSAxMS4xMSAxMS4xMSAxMS4xMXptMCAxMC4yMjJjMTEuNzc4IDAgMjEuMTEtOS41NTcgMjEuMTEtMjEuMTFTNDMuNTU0IDEwLjg5IDMyIDEwLjg5IDEwLjg5IDIwLjQ0MyAxMC44OSAzMiAyMC40NDMgNTMuMTEgMzIgNTMuMTF6TTAgMzJDMCAxNC4yMjIgMTQuNDQzIDAgMzIgMHMzMiAxNC40NDMgMzIgMzItMTQuNDQzIDMyLTMyIDMyUzAgNDkuNzc4IDAgMzJ6IiBmaWxsPSIjZGEyMDMyIi8+CiAgPC9nPgogIDxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSIxMjYiIGhlaWdodD0iMTI2IiByeD0iMjciIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0ZFRTJFMiIgc3Ryb2tlLXdpZHRoPSIyIi8+Cjwvc3ZnPgo=\";\n\nexport interface TargetLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function TargetLogo({ size = 40, radius = 10, alt = \"Target\", style, ...props }: TargetLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

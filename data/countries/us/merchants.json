@@ -1,0 +1,12 @@
+[
+  { "id": "target", "name": "Target", "mark": "TGT", "background": "#CC0000", "foreground": "#FFFFFF", "domain": "target.com", "category": "shopping", "mccs": ["5310", "5411"], "aliases": ["target.com", "target t-", "target corp"] },
+  { "id": "walmart", "name": "Walmart", "mark": "WMT", "background": "#0071CE", "foreground": "#FFC220", "domain": "walmart.com", "category": "groceries", "mccs": ["5411", "5310"], "aliases": ["wm supercenter", "wal-mart", "walmart.com", "wmt plus"] },
+  { "id": "costco", "name": "Costco", "mark": "COST", "background": "#E31837", "foreground": "#FFFFFF", "domain": "costco.com", "category": "groceries", "mccs": ["5300", "5542"], "aliases": ["costco whse", "costco gas", "costco.com"] },
+  { "id": "trader-joes", "name": "Trader Joe's", "mark": "TJS", "background": "#BA2026", "foreground": "#FFFFFF", "domain": "traderjoes.com", "category": "groceries", "mccs": ["5411"], "aliases": ["trader joe s", "trader joes"] },
+  { "id": "whole-foods", "name": "Whole Foods Market", "mark": "WFM", "background": "#00674B", "foreground": "#FFFFFF", "domain": "wholefoodsmarket.com", "category": "groceries", "mccs": ["5411"], "aliases": ["wholefds", "whole foods", "wfm"] },
+  { "id": "sweetgreen", "name": "Sweetgreen", "mark": "SG", "background": "#0B3B2B", "foreground": "#D7F574", "domain": "sweetgreen.com", "category": "dining", "mccs": ["5812", "5814"], "aliases": ["sweetgreen app", "sweetgreen nyc"] },
+  { "id": "blue-bottle", "name": "Blue Bottle Coffee", "mark": "BBC", "background": "#01A1DD", "foreground": "#FFFFFF", "domain": "bluebottlecoffee.com", "category": "coffee", "mccs": ["5814"], "aliases": ["blue bottle coffee", "blue bottle", "bluebottle"] },
+  { "id": "doordash", "name": "DoorDash", "mark": "DD", "background": "#FF3008", "foreground": "#FFFFFF", "domain": "doordash.com", "category": "dining", "mccs": ["5812", "5814"], "aliases": ["dd *doordash", "doordash dashpass", "doordash inc"] },
+  { "id": "cvs", "name": "CVS Pharmacy", "mark": "CVS", "background": "#CC0000", "foreground": "#FFFFFF", "domain": "cvs.com", "category": "health", "mccs": ["5912"], "aliases": ["cvs/pharmacy", "cvs pharmacy", "cvs health"] },
+  { "id": "delta", "name": "Delta Air Lines", "mark": "DAL", "background": "#003A70", "foreground": "#FFFFFF", "domain": "delta.com", "category": "travel", "mccs": ["3058", "4511"], "aliases": ["delta air", "delta air lines", "delta.com"] }
+]

@@ -1,0 +1,24 @@
+{
+  "name": "AtlasLogo Agentic Cloud Sandbox",
+  "build": {
+    "dockerfile": "../Dockerfile",
+    "target": "sandbox"
+  },
+  "workspaceFolder": "/workspace",
+  "postCreateCommand": "npm run test && npm run registry && npm run py:test && npm run web:assets && pnpm --dir web install",
+  "forwardPorts": [3000, 8080],
+  "portsAttributes": {
+    "3000": { "label": "AtlasLogo Web Dev" },
+    "8080": { "label": "AtlasLogo Production Container" }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "dbaeumer.vscode-eslint",
+        "esbenp.prettier-vscode",
+        "bradlc.vscode-tailwindcss",
+        "ms-python.python"
+      ]
+    }
+  }
+}

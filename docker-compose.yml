@@ -1,0 +1,29 @@
+services:
+  # Isolated AI Agentic Dev & Verification Sandbox
+  sandbox:
+    build:
+      context: .
+      target: sandbox
+    volumes:
+      - .:/workspace
+      - web_node_modules:/workspace/web/node_modules
+    working_dir: /workspace
+    ports:
+      - "3000:3000"
+    tty: true
+    stdin_open: true
+    command: bash
+
+  # Production Storefront + /api/match Container Preview
+  app:
+    build:
+      context: .
+      target: production
+    ports:
+      - "8080:8080"
+    environment:
+      - PORT=8080
+    restart: unless-stopped
+
+volumes:
+  web_node_modules:

@@ -1,0 +1,17 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "atlaslogo",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-04-01",
+  "assets": {
+    "directory": "./web/dist",
+    "binding": "ASSETS",
+    // Client-side routes such as /logos fall back to index.html instead of 404.
+    "not_found_handling": "single-page-application",
+    // …but the API is always the Worker's, even when opened directly in a browser tab.
+    "run_worker_first": ["/api/*"]
+  },
+  "vars": {
+    "ENVIRONMENT": "production"
+  }
+}

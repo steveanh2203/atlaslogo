@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "deliveroo",
+  "type": "registry:component",
+  "title": "Deliveroo",
+  "description": "Deliveroo (merchant, gb) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/deliveroo.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwQ0NCQyIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI2Ljg4IDI2Ljg4KSBzY2FsZSgzLjA5MzMpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xNi44NjEgMGwtMS4xMjcgMTAuNTg0TDEzLjgxIDEuNjYgNy43NzcgMi45MjZsMS45MjQgOC45MjItOC42OTUgMS44MjIgMS41MzUgNy4xMjdMMTcuODMyIDI0bDMuNDk4LTcuNzQ0TDIyLjk5NC42MzYgMTYuODYxIDB6TTExLjM5IDEzLjYxYS43NTUuNzU1IDAgMDEuMzIyLjA2NmMuMjA4LjA5My41Ni4yOS42My41OTIuMTAzLjQzNC4wMDQuNzk5LS4zMTIgMS4wODR2LjAwMmMtLjMxNS4yODQtLjczMi4yNTgtMS4xNzQuMTEzLS40NDEtLjE0NS0uNjM3LS42NzItLjQ3LTEuMzA5LjEyNC0uNDczLjcxLS41NDQgMS4wMDQtLjU0OXptNC4xNDIuNTQ4Yy40NDctLjAxMi44MzIuMTg2IDEuMDUuNTQzLjIxNy4zNTcuMTA3Ljc1LS4xMjIgMS4xNDNoLS4wMDJjLS4yMjkuMzkyLS44My40NDUtMS40MjIuMTYtLjM5OS0uMTkzLS4zOTctLjY4NC0uMzUzLS45ODNhLjkyMi45MjIgMCAwMS4xOTMtLjQ0N2MuMTQyLS4xNzcuMzgxLS40MDguNjU2LS40MTZaIi8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface DeliverooLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function DeliverooLogo({ size = 40, radius = 10, alt = \"Deliveroo\", style, ...props }: DeliverooLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

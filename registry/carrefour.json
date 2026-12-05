@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "carrefour",
+  "type": "registry:component",
+  "title": "Carrefour",
+  "description": "Carrefour (merchant, fr) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/carrefour.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwNEU5RSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI1LjYwIDI1LjYwKSBzY2FsZSgzLjIwMDApIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMi4xNCA0LjA0NWMtMi41NjkgMC0zLjU3MiAzLjY0LTMuNTcyIDcuOTc5IDAgNC4zNCAxLjAwMyA3LjkzMSAzLjU3MiA3LjkzMSAxLjU0MSAwIDIuODU1LS45MDMgMi44Ni0xLjY0NWEuNjI1LjYyNSAwIDAgMC0uMTk5LS40NTNjLS43My0uNzA2LTEuMDE2LTEuNDEyLTEuMDE4LTIuMDM0LS4wMDUtMS4xODkgMS4wMjYtMi4wNzQgMS45NzctMi4wNzQgMS4zMDYgMCAyLjA3NyAxLjAyNyAyLjA3NyAyLjM1NyAwIDEuMjYtLjUzNyAyLjMxLTEuMTIxIDMuMTVhLjE5My4xOTMgMCAwIDAtLjAzNC4xMDdjMCAuMDY1LjA0LjEyLjA5OC4xMi4wMzUgMCAuMDc2LS4wMi4xMjItLjA2NWw2LjU2MS02LjM0NGMuMzI4LS4yOC41MzctLjYwOC41MzctMS4wNzMgMC0uNDY4LS4yMS0uNzk0LS41MzctMS4wNzNsLTYuNTYxLTYuMzQ2Yy0uMDQ1LS4wNDUtLjA4Ny0uMDY0LS4xMjItLjA2NC0uMDU5IDAtLjA5Ny4wNTUtLjA5OC4xMiAwIC4wMzUuMDEuMDczLjAzNC4xMDcuNTg0Ljg0IDEuMTIgMS44OSAxLjEyIDMuMTUgMCAxLjMyOS0uNzcgMi4zNTYtMi4wNzYgMi4zNTYtLjk1IDAtMS45ODItLjg4NC0xLjk3Ny0yLjA3My4wMDItLjYyMi4yODgtMS4zMjggMS4wMTgtMi4wMzNBLjYyNC42MjQgMCAwIDAgMTUgNS42OWMtLjAwNC0uNzQzLTEuMzE5LTEuNjQ2LTIuODYtMS42NDZtLTUuMDQzLjUzN0wuNTM3IDEwLjkzQy4yMDkgMTEuMjA3IDAgMTEuNTM0IDAgMTJjMCAuNDY1LjIxLjc5My41MzcgMS4wNzNsNi41NiA2LjM0NWMuMDQyLjA0My4wODMuMDYuMTE3LjA2LjA2MiAwIC4xMDUtLjA1Ny4xMDMtLjEyM2EuMTg4LjE4OCAwIDAgMC0uMDU3LS4xMjNDNS43MiAxNy4zMiA0LjYgMTUuMTI2IDQuNiAxMi4wMjRjMC0zLjEwNCAxLjEyLTUuMzQxIDIuNjYtNy4yNTVhLjE4NS4xODUgMCAwIDAgLjA1Ny0uMTIzYy4wMDItLjA2OC0uMDQtLjEyMy0uMTAzLS4xMjMtLjAzNCAwLS4wNzUuMDE3LS4xMTcuMDYiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface CarrefourLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function CarrefourLogo({ size = 40, radius = 10, alt = \"Carrefour\", style, ...props }: CarrefourLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

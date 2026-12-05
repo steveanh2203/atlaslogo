@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "anthropic",
+  "type": "registry:component",
+  "title": "Anthropic",
+  "description": "Anthropic (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/anthropic.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzE5MTkxOCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRDk3NzU3Ij4KICAgIDxwYXRoIGQ9Ik0xNy4zMDQxIDMuNTQxaC0zLjY3MThsNi42OTYgMTYuOTE4SDI0Wm0tMTAuNjA4MiAwTDAgMjAuNDU5aDMuNzQ0MmwxLjM2OTMtMy41NTI3aDcuMDA1MmwxLjM2OTMgMy41NTI4aDMuNzQ0MkwxMC41MzYzIDMuNTQwOVptLS4zNzEyIDEwLjIyMzIgMi4yOTE0LTUuOTQ1NiAyLjI5MTQgNS45NDU2WiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface AnthropicLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function AnthropicLogo({ size = 40, radius = 10, alt = \"Anthropic\", style, ...props }: AnthropicLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

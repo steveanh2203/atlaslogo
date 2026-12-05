@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "cloud",
+  "type": "registry:component",
+  "title": "Cloud & Hosting",
+  "description": "Cloud & Hosting (category) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/cloud-icon.tsx",
+      "type": "registry:component",
+      "content": "import type { SVGProps } from \"react\";\n\nexport interface IconProps extends SVGProps<SVGSVGElement> {\n  size?: number;\n  strokeWidth?: number;\n}\n\nexport function CloudIcon({ size = 24, strokeWidth = 1.75, ...props }: IconProps) {\n  return (\n    <svg\n      xmlns=\"http://www.w3.org/2000/svg\"\n      width={size}\n      height={size}\n      viewBox=\"0 0 24 24\"\n      fill=\"none\"\n      stroke=\"currentColor\"\n      strokeWidth={strokeWidth}\n      strokeLinecap=\"round\"\n      strokeLinejoin=\"round\"\n      aria-label=\"Cloud & Hosting\"\n      {...props}\n    >\n      <path d=\"M7 19h10a4.5 4.5 0 0 0 .5-8.97A6 6 0 0 0 6.1 11.1 4 4 0 0 0 7 19Z\"/>\n    </svg>\n  );\n}\n"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "entertainment",
+  "type": "registry:component",
+  "title": "Entertainment",
+  "description": "Entertainment (category) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/entertainment-icon.tsx",
+      "type": "registry:component",
+      "content": "import type { SVGProps } from \"react\";\n\nexport interface IconProps extends SVGProps<SVGSVGElement> {\n  size?: number;\n  strokeWidth?: number;\n}\n\nexport function EntertainmentIcon({ size = 24, strokeWidth = 1.75, ...props }: IconProps) {\n  return (\n    <svg\n      xmlns=\"http://www.w3.org/2000/svg\"\n      width={size}\n      height={size}\n      viewBox=\"0 0 24 24\"\n      fill=\"none\"\n      stroke=\"currentColor\"\n      strokeWidth={strokeWidth}\n      strokeLinecap=\"round\"\n      strokeLinejoin=\"round\"\n      aria-label=\"Entertainment\"\n      {...props}\n    >\n      <path d=\"M3.5 8.5a2 2 0 0 1 2-2h13a2 2 0 0 1 2 2V10a2 2 0 0 0 0 4v1.5a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2V14a2 2 0 0 0 0-4Z\"/><path d=\"M14 6.5V8\"/><path d=\"M14 11v2\"/><path d=\"M14 16v1.5\"/>\n    </svg>\n  );\n}\n"
+    }
+  ]
+}

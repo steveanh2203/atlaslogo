@@ -1,0 +1,8 @@
+[
+  { "id": "aldi", "name": "ALDI", "mark": "ALDI", "background": "#00205B", "foreground": "#00B0F0", "domain": "aldi.de", "category": "groceries", "mccs": ["5411"], "aliases": ["aldi sud", "aldi nord", "aldi markt"] },
+  { "id": "lidl", "name": "Lidl", "mark": "LIDL", "background": "#0050AA", "foreground": "#FFF000", "domain": "lidl.de", "category": "groceries", "mccs": ["5411"], "aliases": ["lidl sagt danke", "lidl filialen", "lidl plus"] },
+  { "id": "rewe", "name": "REWE", "mark": "REWE", "background": "#CC071E", "foreground": "#FFFFFF", "domain": "rewe.de", "category": "groceries", "mccs": ["5411"], "aliases": ["rewe markt", "rewe sagt danke", "rewe city"] },
+  { "id": "deutsche-bahn", "name": "Deutsche Bahn", "mark": "DB", "background": "#EC0016", "foreground": "#FFFFFF", "domain": "bahn.de", "category": "transport", "mccs": ["4112"], "aliases": ["db vertrieb", "db fernverkehr", "bahn.de", "db navigator"] },
+  { "id": "zalando", "name": "Zalando", "mark": "ZAL", "background": "#FF6900", "foreground": "#FFFFFF", "domain": "zalando.de", "category": "shopping", "mccs": ["5651", "5691"], "aliases": ["zalando se", "zalando payments"] },
+  { "id": "lufthansa", "name": "Lufthansa", "mark": "LH", "background": "#05164D", "foreground": "#FFAD00", "domain": "lufthansa.com", "category": "travel", "mccs": ["3007", "4511"], "aliases": ["deutsche lufthansa", "lufthansa.com"] }
+]

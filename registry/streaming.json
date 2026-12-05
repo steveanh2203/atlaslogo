@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "streaming",
+  "type": "registry:component",
+  "title": "Media & Streaming",
+  "description": "Media & Streaming (category) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/streaming-icon.tsx",
+      "type": "registry:component",
+      "content": "import type { SVGProps } from \"react\";\n\nexport interface IconProps extends SVGProps<SVGSVGElement> {\n  size?: number;\n  strokeWidth?: number;\n}\n\nexport function StreamingIcon({ size = 24, strokeWidth = 1.75, ...props }: IconProps) {\n  return (\n    <svg\n      xmlns=\"http://www.w3.org/2000/svg\"\n      width={size}\n      height={size}\n      viewBox=\"0 0 24 24\"\n      fill=\"none\"\n      stroke=\"currentColor\"\n      strokeWidth={strokeWidth}\n      strokeLinecap=\"round\"\n      strokeLinejoin=\"round\"\n      aria-label=\"Media & Streaming\"\n      {...props}\n    >\n      <rect x=\"3\" y=\"4.5\" width=\"18\" height=\"13\" rx=\"2.5\"/><path d=\"M8.5 20.5h7\"/><path d=\"M10.5 8.5v5l4-2.5Z\"/>\n    </svg>\n  );\n}\n"
+    }
+  ]
+}

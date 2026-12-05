@@ -1,0 +1,60 @@
+{
+  "model": "100% Open Source & Community-Funded",
+  "philosophy": "Every bank/merchant catalog, statement matcher, MIT category icon, and hand-drawn City Atlas artwork (Line, Duotone & Passport Seal) is free and open-source forever. No paywalls — sustained by donations and fintech sponsors.",
+  "nextCountriesVote": [
+    { "code": "kr", "name": "South Korea", "flag": "🇰🇷", "highlights": "KakaoBank, Toss, KB, Coupang, Seoul Seal" },
+    { "code": "sg", "name": "Singapore", "flag": "🇸🇬", "highlights": "DBS, OCBC, UOB, Grab, FairPrice, Marina Bay Seal" },
+    { "code": "ca", "name": "Canada", "flag": "🇨🇦", "highlights": "RBC, TD, Wealthsimple, Tim Hortons, Toronto Seal" },
+    { "code": "au", "name": "Australia", "flag": "🇦🇺", "highlights": "CommBank, Up, Woolworths, Coles, Sydney Seal" }
+  ],
+  "tiers": [
+    {
+      "id": "coffee-fuel",
+      "name": "Fuel a Country Pack",
+      "badge": "One-time Donation",
+      "amountUsd": 15,
+      "cadence": "one-time",
+      "tagline": "Buy the maintainers a round of coffee and cast your vote for the next Country Pack & City Seal.",
+      "perks": [
+        "100% funds open-source data & hand-drawn City Atlas seals",
+        "Vote on the next Country Pack (KR, SG, CA, AU...)",
+        "Optional name credit in CHANGELOG & Supporters list",
+        "Zero recurring obligation — cancel never needed"
+      ],
+      "envKey": "VITE_POLAR_DONATE_URL",
+      "fallbackUrl": "https://polar.sh/atlaslogo"
+    },
+    {
+      "id": "community-sponsor",
+      "name": "Community Sponsor",
+      "badge": "Monthly Backer",
+      "amountUsd": 19,
+      "cadence": "/month",
+      "tagline": "Help keep bank statement aliases, MCC accuracy, and new country packs updated every single week.",
+      "perks": [
+        "Your avatar & link on the AtlasLogo README & homepage",
+        "Priority review on your bank/merchant PR requests",
+        "Early preview of upcoming hand-drawn City Atlas packs",
+        "Managed cleanly via Polar.sh or GitHub Sponsors"
+      ],
+      "envKey": "VITE_POLAR_SPONSOR_URL",
+      "fallbackUrl": "https://polar.sh/atlaslogo"
+    },
+    {
+      "id": "fintech-backer",
+      "name": "Fintech Company Backer",
+      "badge": "Company Sponsor",
+      "amountUsd": 149,
+      "cadence": "/month",
+      "tagline": "For startups and teams shipping AtlasLogo in production who want visibility and fast country coverage.",
+      "perks": [
+        "Featured company logo & link on homepage & GitHub README",
+        "Fast-track custom Country Pack or merchant alias additions",
+        "Direct guidance for self-hosting Cloudflare Edge /api/match",
+        "Clean invoice via Polar.sh (Merchant of Record)"
+      ],
+      "envKey": "VITE_POLAR_COMPANY_URL",
+      "fallbackUrl": "https://polar.sh/atlaslogo"
+    }
+  ]
+}

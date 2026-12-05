@@ -1,0 +1,6 @@
+[
+  { "id": "bnp-paribas", "name": "BNP Paribas", "mark": "BNP", "color": "#00915A", "accent": "#FFFFFF", "website": "https://group.bnpparibas/" },
+  { "id": "societe-generale", "name": "Société Générale", "mark": "SG", "color": "#E60028", "accent": "#111111", "website": "https://www.societegenerale.com/" },
+  { "id": "credit-agricole", "name": "Crédit Agricole", "mark": "CA", "color": "#007D8F", "accent": "#ED1C24", "website": "https://www.credit-agricole.fr/" },
+  { "id": "qonto", "name": "Qonto", "mark": "QNT", "color": "#1D1D1F", "accent": "#B39DFF", "website": "https://qonto.com/" }
+]

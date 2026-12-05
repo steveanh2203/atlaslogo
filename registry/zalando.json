@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "zalando",
+  "type": "registry:component",
+  "title": "Zalando",
+  "description": "Zalando (merchant, de) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/zalando.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZGNjkwMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik01LjI3IDI0Yy0uODggMC0xLjM2LS4yLTEuNjItLjM2LS4zNi0uMjEtMS4wMi0uNzUtMS42Mi0yLjMzQTI3LjA2IDI3LjA2IDAgMDEuNDkgMTJjLjAyLTMuNjYuNTktNi43NiAxLjU0LTkuM0MyLjYzIDEuMSAzLjI5LjU2IDMuNjUuMzUgMy45MS4yMSA0LjM5IDAgNS4yNyAwYy4zMyAwIC43Mi4wMyAxLjE4LjFhMjYuMSAyNi4xIDAgMDE4LjcgMy4zaC4wMWEyNi40IDI2LjQgMCAwMTcuMTYgNi4wMWMxLjA2IDEuMzIgMS4xOSAyLjE3IDEuMTkgMi41OSAwIC40Mi0uMTMgMS4yNy0xLjE5IDIuNTlhMjYuNCAyNi40IDAgMDEtNy4xNiA2aC0uMDFhMjYuMDMgMjYuMDMgMCAwMS04LjcgMy4zYy0uNDYuMDgtLjg1LjExLTEuMTguMTF6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface ZalandoLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function ZalandoLogo({ size = 40, radius = 10, alt = \"Zalando\", style, ...props }: ZalandoLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

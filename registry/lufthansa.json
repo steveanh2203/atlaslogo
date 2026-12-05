@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "lufthansa",
+  "type": "registry:component",
+  "title": "Lufthansa",
+  "description": "Lufthansa (merchant, de) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/lufthansa.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzA1MTY0RCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI2Ljg4IDI2Ljg4KSBzY2FsZSgzLjA5MzMpIiBmaWxsPSIjRkZBRDAwIj4KICAgIDxwYXRoIGQ9Ik0yNCwxMmMwLTYuNjQ4LTUuMzUyLTEyLTEyLTEyQzUuMzc2LDAsMCw1LjM1MiwwLDEyYzAsNi42MjQsNS4zNzYsMTIsMTIsMTJDMTguNjQ4LDI0LDI0LDE4LjYyNCwyNCwxMnogTTIzLjEzNiwxMmMwLDYuMTItNC45OTIsMTEuMTM2LTExLjEzNiwxMS4xMzZDNS44OCwyMy4xMzYsMC44NjQsMTguMTIxLDAuODY0LDEyQzAuODY0LDUuODU2LDUuODgsMC44NjQsMTIsMC44NjQgQzE4LjE0NCwwLjg2NCwyMy4xMzYsNS44NTYsMjMuMTM2LDEyeiBNMTYuMjQ4LDExLjI4Yy0wLjI2NCwwLTAuNiwwLTEuMDMyLDAuMDI0bDAuMzEyLTAuNTI4aDAuNTA0YzEuOCwwLDMuMTQ0LDAuMDk2LDQuMzY4LDAuMzEyIGwwLjU1Mi0wLjUyOGMtMS4zNjgtMC4yNC0zLjAyNC0wLjM4NC00LjcwNC0wLjM4NEgxNS44NGwwLjI2NC0wLjUwNGgwLjQ1NmMxLjc1MiwwLDMuMzM2LDAuMTQ0LDQuODcyLDAuNDMybDAuNTc2LTAuNTUyIGMtMS43MjgtMC4zMzYtMy41NzYtMC41MDMtNS41NjgtMC41MDNjLTAuODQ5LDAuMDAzLTEuNjk4LDAuMDQzLTIuNTQ0LDAuMTJjLTAuOTYsMi4wNjMtMi40OTYsMy4yNjQtNC4yMjQsMy4yNCBDOSwxMi4zODQsOC4xNTksMTIuMDk3LDcuMDgsMTEuNTJsLTEuMDA4LTAuNTc2bDAuMzEyLTAuMjg4bDIuMzI4LDEuMDA4bDAuNTA0LTAuMzg0TDQuNTEyLDkuMTQ0bC0wLjcyLDAuNTUyTDIuMTEyLDlsMC4wMjQsMC42OTYgYzIuMjU2LDEuMDMyLDMuMTkyLDEuNjA4LDUuNTY4LDMuMzEyYzMuMDk2LDIuMjA4LDUuODU2LDMuNDA4LDkuNjk2LDQuMTc2bDEuMDA4LTAuOTZoLTAuMjRjLTIuNTQ0LDAtNC44MjQtMC44NC02LjE0NC0yLjI1NiBjMS4xMDQtMC42NzIsMi40NzEtMC45ODMsNC4zNjgtMC45ODNjMC41MDQsMCwxLjIyNCwwLjA0NywxLjg5NiwwLjExOWwwLjU3Ni0wLjU1MmMtMC45LTAuMTEtMS44MDUtMC4xNjYtMi43MTItMC4xNjggYy0wLjYwOS0wLjAwMS0xLjIxNywwLjAyMy0xLjgyNCwwLjA3MmwwLjQzMi0wLjUyOGMwLjUxMS0wLjAzLDEuMDI0LTAuMDQ2LDEuNTM2LTAuMDQ4YzEuMjcyLDAsMi4xMTIsMC4wNDgsMy4wNzIsMC4xOTIgbDAuNTUyLTAuNTI4QzE4LjkxMiwxMS4zNzcsMTcuNTIsMTEuMjgsMTYuMjQ4LDExLjI4eiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface LufthansaLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function LufthansaLogo({ size = 40, radius = 10, alt = \"Lufthansa\", style, ...props }: LufthansaLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

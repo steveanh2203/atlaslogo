@@ -1,0 +1,982 @@
+{
+  "logos/categories/groceries.svg": {
+    "kind": "category",
+    "id": "groceries",
+    "status": "original",
+    "license": "MIT",
+    "author": "AtlasLogo"
+  },
+  "logos/categories/dining.svg": {
+    "kind": "category",
+    "id": "dining",
+    "status": "original",
+    "license": "MIT",
+    "author": "AtlasLogo"
+  },
+  "logos/categories/coffee.svg": {
+    "kind": "category",
+    "id": "coffee",
+    "status": "original",
+    "license": "MIT",
+    "author": "AtlasLogo"
+  },
+  "logos/categories/transport.svg": {
+    "kind": "category",
+    "id": "transport",
+    "status": "original",
+    "license": "MIT",
+    "author": "AtlasLogo"
+  },
+  "logos/categories/travel.svg": {
+    "kind": "category",
+    "id": "travel",
+    "status": "original",
+    "license": "MIT",
+    "author": "AtlasLogo"
+  },
+  "logos/categories/shopping.svg": {
+    "kind": "category",
+    "id": "shopping",
+    "status": "original",
+    "license": "MIT",
+    "author": "AtlasLogo"
+  },
+  "logos/categories/streaming.svg": {
+    "kind": "category",
+    "id": "streaming",
+    "status": "original",
+    "license": "MIT",
+    "author": "AtlasLogo"
+  },
+  "logos/categories/software.svg": {
+    "kind": "category",
+    "id": "software",
+    "status": "original",
+    "license": "MIT",
+    "author": "AtlasLogo"
+  },
+  "logos/categories/cloud.svg": {
+    "kind": "category",
+    "id": "cloud",
+    "status": "original",
+    "license": "MIT",
+    "author": "AtlasLogo"
+  },
+  "logos/categories/utilities.svg": {
+    "kind": "category",
+    "id": "utilities",
+    "status": "original",
+    "license": "MIT",
+    "author": "AtlasLogo"
+  },
+  "logos/categories/health.svg": {
+    "kind": "category",
+    "id": "health",
+    "status": "original",
+    "license": "MIT",
+    "author": "AtlasLogo"
+  },
+  "logos/categories/finance.svg": {
+    "kind": "category",
+    "id": "finance",
+    "status": "original",
+    "license": "MIT",
+    "author": "AtlasLogo"
+  },
+  "logos/categories/entertainment.svg": {
+    "kind": "category",
+    "id": "entertainment",
+    "status": "original",
+    "license": "MIT",
+    "author": "AtlasLogo"
+  },
+  "logos/categories/education.svg": {
+    "kind": "category",
+    "id": "education",
+    "status": "original",
+    "license": "MIT",
+    "author": "AtlasLogo"
+  },
+  "logos/categories/housing.svg": {
+    "kind": "category",
+    "id": "housing",
+    "status": "original",
+    "license": "MIT",
+    "author": "AtlasLogo"
+  },
+  "logos/categories/transfers.svg": {
+    "kind": "category",
+    "id": "transfers",
+    "status": "original",
+    "license": "MIT",
+    "author": "AtlasLogo"
+  },
+  "logos/networks/visa.svg": {
+    "kind": "network",
+    "id": "visa",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Visa_Inc._logo_%282021%E2%80%93present%29.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/networks/mastercard.svg": {
+    "kind": "network",
+    "id": "mastercard",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Mastercard-logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/networks/amex.svg": {
+    "kind": "network",
+    "id": "amex",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fa/American_Express_logo_%282018%29.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/networks/discover.svg": {
+    "kind": "network",
+    "id": "discover",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/5/57/Discover_Card_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/networks/jcb.svg": {
+    "kind": "network",
+    "id": "jcb",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/4/40/JCB_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/networks/apple-pay.svg": {
+    "kind": "network",
+    "id": "apple-pay",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Apple_Pay_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/networks/google-pay.svg": {
+    "kind": "network",
+    "id": "google-pay",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Google_Pay_Logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/networks/paypal.svg": {
+    "kind": "network",
+    "id": "paypal",
+    "status": "official",
+    "provider": "vectorlogo.zone",
+    "sourceUrl": "https://www.vectorlogo.zone/logos/paypal/paypal-ar21.svg"
+  },
+  "logos/networks/stripe.svg": {
+    "kind": "network",
+    "id": "stripe",
+    "status": "official",
+    "provider": "vectorlogo.zone",
+    "sourceUrl": "https://www.vectorlogo.zone/logos/stripe/stripe-ar21.svg"
+  },
+  "logos/networks/sepa.svg": {
+    "kind": "network",
+    "id": "sepa",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Single_Euro_Payments_Area_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/merchants/amazon.svg": {
+    "kind": "merchant",
+    "id": "amazon",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/amazon.svg"
+  },
+  "logos/merchants/aws.svg": {
+    "kind": "merchant",
+    "id": "aws",
+    "status": "official",
+    "provider": "vectorlogo.zone",
+    "sourceUrl": "https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg"
+  },
+  "logos/merchants/apple.svg": {
+    "kind": "merchant",
+    "id": "apple",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/apple.svg"
+  },
+  "logos/merchants/netflix.svg": {
+    "kind": "merchant",
+    "id": "netflix",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/netflix.svg"
+  },
+  "logos/merchants/spotify.svg": {
+    "kind": "merchant",
+    "id": "spotify",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/spotify.svg"
+  },
+  "logos/merchants/uber.svg": {
+    "kind": "merchant",
+    "id": "uber",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/uber.svg"
+  },
+  "logos/merchants/uber-eats.svg": {
+    "kind": "merchant",
+    "id": "uber-eats",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/ubereats.svg"
+  },
+  "logos/merchants/starbucks.svg": {
+    "kind": "merchant",
+    "id": "starbucks",
+    "status": "official",
+    "provider": "vectorlogo.zone",
+    "sourceUrl": "https://www.vectorlogo.zone/logos/starbucks/starbucks-icon.svg"
+  },
+  "logos/merchants/openai.svg": {
+    "kind": "merchant",
+    "id": "openai",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/openai.svg"
+  },
+  "logos/merchants/anthropic.svg": {
+    "kind": "merchant",
+    "id": "anthropic",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/anthropic.svg"
+  },
+  "logos/merchants/github.svg": {
+    "kind": "merchant",
+    "id": "github",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/github.svg"
+  },
+  "logos/merchants/vercel.svg": {
+    "kind": "merchant",
+    "id": "vercel",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/vercel.svg"
+  },
+  "logos/merchants/cloudflare.svg": {
+    "kind": "merchant",
+    "id": "cloudflare",
+    "status": "official",
+    "provider": "svgl",
+    "sourceUrl": "https://svgl.app/library/cloudflare.svg"
+  },
+  "logos/merchants/figma.svg": {
+    "kind": "merchant",
+    "id": "figma",
+    "status": "official",
+    "provider": "svgl",
+    "sourceUrl": "https://svgl.app/library/figma.svg"
+  },
+  "logos/merchants/notion.svg": {
+    "kind": "merchant",
+    "id": "notion",
+    "status": "official",
+    "provider": "svgl",
+    "sourceUrl": "https://svgl.app/library/notion.svg"
+  },
+  "logos/merchants/linear.svg": {
+    "kind": "merchant",
+    "id": "linear",
+    "status": "official",
+    "provider": "svgl",
+    "sourceUrl": "https://svgl.app/library/linear.svg"
+  },
+  "logos/merchants/airbnb.svg": {
+    "kind": "merchant",
+    "id": "airbnb",
+    "status": "official",
+    "provider": "vectorlogo.zone",
+    "sourceUrl": "https://www.vectorlogo.zone/logos/airbnb/airbnb-icon.svg"
+  },
+  "logos/merchants/booking.svg": {
+    "kind": "merchant",
+    "id": "booking",
+    "status": "official",
+    "provider": "vectorlogo.zone",
+    "sourceUrl": "https://www.vectorlogo.zone/logos/booking/booking-icon.svg"
+  },
+  "logos/merchants/ikea.svg": {
+    "kind": "merchant",
+    "id": "ikea",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/ikea.svg"
+  },
+  "logos/merchants/mcdonalds.svg": {
+    "kind": "merchant",
+    "id": "mcdonalds",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/mcdonalds.svg"
+  },
+  "logos/banks/n26.svg": {
+    "kind": "bank",
+    "id": "n26",
+    "status": "official",
+    "provider": "vectorlogo.zone",
+    "sourceUrl": "https://www.vectorlogo.zone/logos/n26/n26-ar21.svg"
+  },
+  "logos/banks/n26-mono.svg": {
+    "kind": "bank-mono",
+    "id": "n26",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/n26.svg"
+  },
+  "logos/banks/ing.svg": {
+    "kind": "bank",
+    "id": "ing",
+    "status": "official",
+    "provider": "vectorlogo.zone",
+    "sourceUrl": "https://www.vectorlogo.zone/logos/ing/ing-ar21.svg"
+  },
+  "logos/banks/ing-mono.svg": {
+    "kind": "bank-mono",
+    "id": "ing",
+    "region": "eu",
+    "status": "placeholder",
+    "website": "https://www.ing.com/"
+  },
+  "logos/banks/bnp-paribas.svg": {
+    "kind": "bank",
+    "id": "bnp-paribas",
+    "status": "official",
+    "provider": "vectorlogo.zone",
+    "sourceUrl": "https://www.vectorlogo.zone/logos/bnpparibas/bnpparibas-ar21.svg"
+  },
+  "logos/banks/bnp-paribas-mono.svg": {
+    "kind": "bank-mono",
+    "id": "bnp-paribas",
+    "region": "eu",
+    "status": "placeholder",
+    "website": "https://group.bnpparibas/"
+  },
+  "logos/banks/deutsche-bank.svg": {
+    "kind": "bank",
+    "id": "deutsche-bank",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Deutsche_Bank_logo_without_wordmark.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/banks/deutsche-bank-mono.svg": {
+    "kind": "bank-mono",
+    "id": "deutsche-bank",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/deutschebank.svg"
+  },
+  "logos/banks/qonto.svg": {
+    "kind": "bank",
+    "id": "qonto",
+    "region": "eu",
+    "status": "placeholder",
+    "website": "https://qonto.com/"
+  },
+  "logos/banks/qonto-mono.svg": {
+    "kind": "bank-mono",
+    "id": "qonto",
+    "region": "eu",
+    "status": "placeholder",
+    "website": "https://qonto.com/"
+  },
+  "logos/banks/klarna.svg": {
+    "kind": "bank",
+    "id": "klarna",
+    "status": "official",
+    "provider": "vectorlogo.zone",
+    "sourceUrl": "https://www.vectorlogo.zone/logos/klarna/klarna-ar21.svg"
+  },
+  "logos/banks/klarna-mono.svg": {
+    "kind": "bank-mono",
+    "id": "klarna",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/klarna.svg"
+  },
+  "logos/merchants/aldi.svg": {
+    "kind": "merchant",
+    "id": "aldi",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/aldisud.svg"
+  },
+  "logos/merchants/lidl.svg": {
+    "kind": "merchant",
+    "id": "lidl",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/lidl.svg"
+  },
+  "logos/merchants/carrefour.svg": {
+    "kind": "merchant",
+    "id": "carrefour",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/carrefour.svg"
+  },
+  "logos/merchants/zalando.svg": {
+    "kind": "merchant",
+    "id": "zalando",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/zalando.svg"
+  },
+  "logos/merchants/bolt.svg": {
+    "kind": "merchant",
+    "id": "bolt",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Bolt_Technology_Logo_2019.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/merchants/lufthansa.svg": {
+    "kind": "merchant",
+    "id": "lufthansa",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/lufthansa.svg"
+  },
+  "logos/banks/monzo.svg": {
+    "kind": "bank",
+    "id": "monzo",
+    "status": "official",
+    "provider": "vectorlogo.zone",
+    "sourceUrl": "https://www.vectorlogo.zone/logos/monzo/monzo-ar21.svg"
+  },
+  "logos/banks/monzo-mono.svg": {
+    "kind": "bank-mono",
+    "id": "monzo",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/monzo.svg"
+  },
+  "logos/banks/starling.svg": {
+    "kind": "bank",
+    "id": "starling",
+    "status": "official",
+    "provider": "vectorlogo.zone",
+    "sourceUrl": "https://www.vectorlogo.zone/logos/starlingbank/starlingbank-ar21.svg"
+  },
+  "logos/banks/starling-mono.svg": {
+    "kind": "bank-mono",
+    "id": "starling",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/starlingbank.svg"
+  },
+  "logos/banks/barclays.svg": {
+    "kind": "bank",
+    "id": "barclays",
+    "status": "official",
+    "provider": "vectorlogo.zone",
+    "sourceUrl": "https://www.vectorlogo.zone/logos/barclays/barclays-ar21.svg"
+  },
+  "logos/banks/barclays-mono.svg": {
+    "kind": "bank-mono",
+    "id": "barclays",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/barclays.svg"
+  },
+  "logos/banks/lloyds.svg": {
+    "kind": "bank",
+    "id": "lloyds",
+    "status": "official",
+    "provider": "vectorlogo.zone",
+    "sourceUrl": "https://www.vectorlogo.zone/logos/lloydsbank/lloydsbank-ar21.svg"
+  },
+  "logos/banks/lloyds-mono.svg": {
+    "kind": "bank-mono",
+    "id": "lloyds",
+    "region": "uk",
+    "status": "placeholder",
+    "website": "https://www.lloydsbank.com/"
+  },
+  "logos/banks/revolut.svg": {
+    "kind": "bank",
+    "id": "revolut",
+    "status": "official",
+    "provider": "vectorlogo.zone",
+    "sourceUrl": "https://www.vectorlogo.zone/logos/revolut/revolut-ar21.svg"
+  },
+  "logos/banks/revolut-mono.svg": {
+    "kind": "bank-mono",
+    "id": "revolut",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/revolut.svg"
+  },
+  "logos/banks/wise.svg": {
+    "kind": "bank",
+    "id": "wise",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Wise_Logo_512x124.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/banks/wise-mono.svg": {
+    "kind": "bank-mono",
+    "id": "wise",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/wise.svg"
+  },
+  "logos/merchants/tesco.svg": {
+    "kind": "merchant",
+    "id": "tesco",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/tesco.svg"
+  },
+  "logos/merchants/sainsburys.svg": {
+    "kind": "merchant",
+    "id": "sainsburys",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Sainsbury%27s_Logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/merchants/pret.svg": {
+    "kind": "merchant",
+    "id": "pret",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cd/PretAManger_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/merchants/tfl.svg": {
+    "kind": "merchant",
+    "id": "tfl",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/transportforlondon.svg"
+  },
+  "logos/merchants/deliveroo.svg": {
+    "kind": "merchant",
+    "id": "deliveroo",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/deliveroo.svg"
+  },
+  "logos/merchants/boots.svg": {
+    "kind": "merchant",
+    "id": "boots",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/boots.svg"
+  },
+  "logos/banks/chase.svg": {
+    "kind": "bank",
+    "id": "chase",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Chase_logo_2007.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/banks/chase-mono.svg": {
+    "kind": "bank-mono",
+    "id": "chase",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/chase.svg"
+  },
+  "logos/banks/bofa.svg": {
+    "kind": "bank",
+    "id": "bofa",
+    "status": "official",
+    "provider": "vectorlogo.zone",
+    "sourceUrl": "https://www.vectorlogo.zone/logos/bankofamerica/bankofamerica-ar21.svg"
+  },
+  "logos/banks/bofa-mono.svg": {
+    "kind": "bank-mono",
+    "id": "bofa",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/bankofamerica.svg"
+  },
+  "logos/banks/wells-fargo.svg": {
+    "kind": "bank",
+    "id": "wells-fargo",
+    "status": "official",
+    "provider": "vectorlogo.zone",
+    "sourceUrl": "https://www.vectorlogo.zone/logos/wellsfargo/wellsfargo-ar21.svg"
+  },
+  "logos/banks/wells-fargo-mono.svg": {
+    "kind": "bank-mono",
+    "id": "wells-fargo",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/wellsfargo.svg"
+  },
+  "logos/banks/citi.svg": {
+    "kind": "bank",
+    "id": "citi",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Citi.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/banks/citi-mono.svg": {
+    "kind": "bank-mono",
+    "id": "citi",
+    "region": "us",
+    "status": "placeholder",
+    "website": "https://www.citi.com/"
+  },
+  "logos/banks/capital-one.svg": {
+    "kind": "bank",
+    "id": "capital-one",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/98/Capital_One_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/banks/capital-one-mono.svg": {
+    "kind": "bank-mono",
+    "id": "capital-one",
+    "region": "us",
+    "status": "placeholder",
+    "website": "https://www.capitalone.com/"
+  },
+  "logos/banks/mercury.svg": {
+    "kind": "bank",
+    "id": "mercury",
+    "region": "us",
+    "status": "placeholder",
+    "website": "https://mercury.com/"
+  },
+  "logos/banks/mercury-mono.svg": {
+    "kind": "bank-mono",
+    "id": "mercury",
+    "region": "us",
+    "status": "placeholder",
+    "website": "https://mercury.com/"
+  },
+  "logos/banks/brex.svg": {
+    "kind": "bank",
+    "id": "brex",
+    "status": "official",
+    "provider": "vectorlogo.zone",
+    "sourceUrl": "https://www.vectorlogo.zone/logos/brex/brex-ar21.svg"
+  },
+  "logos/banks/brex-mono.svg": {
+    "kind": "bank-mono",
+    "id": "brex",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/brex.svg"
+  },
+  "logos/banks/chime.svg": {
+    "kind": "bank",
+    "id": "chime",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Chime_company_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/banks/chime-mono.svg": {
+    "kind": "bank-mono",
+    "id": "chime",
+    "region": "us",
+    "status": "placeholder",
+    "website": "https://www.chime.com/"
+  },
+  "logos/merchants/target.svg": {
+    "kind": "merchant",
+    "id": "target",
+    "status": "official",
+    "provider": "vectorlogo.zone",
+    "sourceUrl": "https://www.vectorlogo.zone/logos/target/target-icon.svg"
+  },
+  "logos/merchants/walmart.svg": {
+    "kind": "merchant",
+    "id": "walmart",
+    "status": "official",
+    "provider": "vectorlogo.zone",
+    "sourceUrl": "https://www.vectorlogo.zone/logos/walmart/walmart-icon.svg"
+  },
+  "logos/merchants/costco.svg": {
+    "kind": "merchant",
+    "id": "costco",
+    "status": "official",
+    "provider": "vectorlogo.zone",
+    "sourceUrl": "https://www.vectorlogo.zone/logos/costco/costco-icon.svg"
+  },
+  "logos/merchants/trader-joes.svg": {
+    "kind": "merchant",
+    "id": "trader-joes",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Trader_Joes_Logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/merchants/whole-foods.svg": {
+    "kind": "merchant",
+    "id": "whole-foods",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Whole_Foods_Market_201x_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/merchants/sweetgreen.svg": {
+    "kind": "merchant",
+    "id": "sweetgreen",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Sweetgreen_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/merchants/blue-bottle.svg": {
+    "kind": "merchant",
+    "id": "blue-bottle",
+    "region": "us",
+    "status": "placeholder",
+    "domain": "bluebottlecoffee.com"
+  },
+  "logos/merchants/doordash.svg": {
+    "kind": "merchant",
+    "id": "doordash",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/doordash.svg"
+  },
+  "logos/merchants/cvs.svg": {
+    "kind": "merchant",
+    "id": "cvs",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8e/CVS_Health_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/merchants/delta.svg": {
+    "kind": "merchant",
+    "id": "delta",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/delta.svg"
+  },
+  "logos/banks/commerzbank.svg": {
+    "kind": "bank",
+    "id": "commerzbank",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/4/49/Commerzbank_%282009%29.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/banks/commerzbank-mono.svg": {
+    "kind": "bank-mono",
+    "id": "commerzbank",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/commerzbank.svg"
+  },
+  "logos/banks/sparkasse.svg": {
+    "kind": "bank",
+    "id": "sparkasse",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/8/83/Sparkasse.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/banks/sparkasse-mono.svg": {
+    "kind": "bank-mono",
+    "id": "sparkasse",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/sparkasse.svg"
+  },
+  "logos/merchants/rewe.svg": {
+    "kind": "merchant",
+    "id": "rewe",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/rewe.svg"
+  },
+  "logos/merchants/deutsche-bahn.svg": {
+    "kind": "merchant",
+    "id": "deutsche-bahn",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Deutsche_Bahn_AG-Logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/banks/societe-generale.svg": {
+    "kind": "bank",
+    "id": "societe-generale",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Soci%C3%A9t%C3%A9_G%C3%A9n%C3%A9rale.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/banks/societe-generale-mono.svg": {
+    "kind": "bank-mono",
+    "id": "societe-generale",
+    "country": "fr",
+    "status": "placeholder",
+    "website": "https://www.societegenerale.com/"
+  },
+  "logos/banks/credit-agricole.svg": {
+    "kind": "bank",
+    "id": "credit-agricole",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Cr%C3%A9dit_Agricole_logo_2017.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/banks/credit-agricole-mono.svg": {
+    "kind": "bank-mono",
+    "id": "credit-agricole",
+    "country": "fr",
+    "status": "placeholder",
+    "website": "https://www.credit-agricole.fr/"
+  },
+  "logos/merchants/decathlon.svg": {
+    "kind": "merchant",
+    "id": "decathlon",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/Decathlon_-_logo_%281990-2024%29.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/merchants/fnac.svg": {
+    "kind": "merchant",
+    "id": "fnac",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Fnac_Logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/merchants/sncf.svg": {
+    "kind": "merchant",
+    "id": "sncf",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/sncf.svg"
+  },
+  "logos/merchants/orange-fr.svg": {
+    "kind": "merchant",
+    "id": "orange-fr",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Orange_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/merchants/air-france.svg": {
+    "kind": "merchant",
+    "id": "air-france",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/4/44/Air_France_Logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/banks/mufg.svg": {
+    "kind": "bank",
+    "id": "mufg",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ef/MUFG_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/banks/mufg-mono.svg": {
+    "kind": "bank-mono",
+    "id": "mufg",
+    "country": "jp",
+    "status": "placeholder",
+    "website": "https://www.bk.mufg.jp/"
+  },
+  "logos/banks/smbc.svg": {
+    "kind": "bank",
+    "id": "smbc",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Sumitomo_Mitsui_Banking_Logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/banks/smbc-mono.svg": {
+    "kind": "bank-mono",
+    "id": "smbc",
+    "country": "jp",
+    "status": "placeholder",
+    "website": "https://www.smbc.co.jp/"
+  },
+  "logos/banks/mizuho.svg": {
+    "kind": "bank",
+    "id": "mizuho",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Mizuho_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/banks/mizuho-mono.svg": {
+    "kind": "bank-mono",
+    "id": "mizuho",
+    "country": "jp",
+    "status": "placeholder",
+    "website": "https://www.mizuhobank.co.jp/"
+  },
+  "logos/banks/rakuten-bank.svg": {
+    "kind": "bank",
+    "id": "rakuten-bank",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Rakuten_Global_Brand_Logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/banks/rakuten-bank-mono.svg": {
+    "kind": "bank-mono",
+    "id": "rakuten-bank",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/rakuten.svg"
+  },
+  "logos/banks/paypay.svg": {
+    "kind": "bank",
+    "id": "paypay",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1c/PayPay_Bank_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/banks/paypay-mono.svg": {
+    "kind": "bank-mono",
+    "id": "paypay",
+    "country": "jp",
+    "status": "placeholder",
+    "website": "https://paypay.ne.jp/"
+  },
+  "logos/merchants/seven-eleven.svg": {
+    "kind": "merchant",
+    "id": "seven-eleven",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/4/40/7-eleven_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/merchants/lawson.svg": {
+    "kind": "merchant",
+    "id": "lawson",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/24/Lawson_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/merchants/familymart.svg": {
+    "kind": "merchant",
+    "id": "familymart",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a6/FamilyMart_text_logo_2007.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/merchants/uniqlo.svg": {
+    "kind": "merchant",
+    "id": "uniqlo",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/92/UNIQLO_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/merchants/muji.svg": {
+    "kind": "merchant",
+    "id": "muji",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/6/60/MUJI_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/merchants/rakuten.svg": {
+    "kind": "merchant",
+    "id": "rakuten",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Rakuten_Global_Brand_Logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/merchants/ana.svg": {
+    "kind": "merchant",
+    "id": "ana",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8d/All_Nippon_Airways_Logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  }
+}

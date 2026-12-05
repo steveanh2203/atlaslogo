@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "doordash",
+  "type": "registry:component",
+  "title": "DoorDash",
+  "description": "DoorDash (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/doordash.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZGMzAwOCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI0LjMyIDI0LjMyKSBzY2FsZSgzLjMwNjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0yMy4wNzEgOC40MDlhNi4wOSA2LjA5IDAgMDAtNS4zOTYtMy4yMjhILjU4NEEuNTg5LjU4OSAwIDAwLjE3IDYuMTg0TDMuODk0IDkuOTNhMS43NTIgMS43NTIgMCAwMDEuMjQyLjUxNmgxMi4wNDlhMS41NTQgMS41NTQgMCAxMS4wMzEgMy4xMDhIOC45MWEuNTg5LjU4OSAwIDAwLS40MTUgMS4wMDNsMy43MjUgMy43NDdhMS43NSAxLjc1IDAgMDAxLjI0Mi41MTZoMy43NTdjNC44ODcgMCA4LjU4NC01LjIyNSA1Ljg1Mi0xMC40MTMiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface DoordashLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function DoordashLogo({ size = 40, radius = 10, alt = \"DoorDash\", style, ...props }: DoordashLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

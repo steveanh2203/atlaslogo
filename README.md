@@ -1,0 +1,117 @@
+<p align="center">
+  <img src="./logos/brand/atlaslogo-mark.svg" width="64" height="64" alt="AtlasLogo mark" />
+</p>
+
+<h1 align="center">AtlasLogo</h1>
+
+<p align="center">
+  <strong>Open-source global bank, payment network &amp; merchant logos, offline card statement enrichment (<code>matchMerchant</code>), 16 MIT fintech category icons, and hand-drawn City Atlas seals — organized in Country Packs (<code>us</code>, <code>gb</code>, <code>fr</code>, <code>de</code>, <code>jp</code> + <code>global</code>).</strong>
+</p>
+
+<p align="center">
+  <a href="https://atlaslogo.com">atlaslogo.com</a> ·
+  <a href="https://atlaslogo.com/logos">Browse Logos</a> ·
+  <a href="https://atlaslogo.com/docs">Docs</a> ·
+  <a href="https://atlaslogo.com/sponsor">Sponsor</a>
+</p>
+
+---
+
+Zero runtime dependencies. One source of truth compiled for **Node/TS (ESM & CJS)**, **React / Vue / Svelte**, **shadcn/ui registry**, **Python**, **AI Coding Agents (`SKILL.md`)**, **Cloudflare Workers**, and **Docker**.
+
+## Highlights
+
+- **100% Free & Open Source Forever**: No paywalls on logos, statement matching, category icons, or hand-drawn City Atlas artwork. Sustained transparently via community donations and fintech sponsors ([Polar.sh](https://polar.sh/atlaslogo)).
+- **Offline Card Statement Enrichment**: Turns raw bank descriptors like `SQ *BLUE BOTTLE COFFEE SAN FRANCISCO CA`, `PAYPAL *SPOTIFY 4029357733`, or `CRV*PRET A MANGER` into clean merchant identities, payment aggregators (`square`, `toast`, `paypal`, `curve`, `doordash`, ...), ISO 18245 MCC codes, spend categories, and brand hex colors — **0ms latency, 0 API keys**.
+- **Modular Country Packs**: Ship only what you need (`us`, `gb`, `fr`, `de`, `jp`, plus `global` networks/merchants/icons).
+- **Hand-Drawn Original MIT City Atlas**: 5 flagship cities (`new-york`, `london`, `paris`, `berlin`, `tokyo`) in 3 styles (`line`, `duotone`, and `200×200` `seal`) — MIT licensed for commercial projects.
+- **Zero-Install Copy-Paste CLI & shadcn Registry**: `npx atlaslogo add chase amazon visa groceries` or `npx shadcn@latest add https://atlaslogo.com/r/chase.json`.
+- **AI Agent-Native**: Ships with `AGENTS.md`, `CLAUDE.md`, `skills/atlaslogo/SKILL.md`, `.claude-plugin/`, and deterministic `--json` CLI output so coding agents never hallucinate IDs or SVGs.
+- **Docker Cloud Sandbox + Full CI/CD**: Multi-stage `Dockerfile`, `.devcontainer/`, `docker-compose.yml`, and GitHub Actions workflows for automated verification, Cloudflare Workers deployment, and npm/PyPI releases.
+
+---
+
+## Quick Start
+
+### 1. Copy-paste standalone components (React / Vue / Svelte)
+```bash
+npx atlaslogo add chase amazon visa groceries
+```
+
+### 2. Install the zero-dependency package (JS / TS)
+```bash
+npm install atlaslogo
+```
+```ts
+import { matchMerchant, getBank, getCountryPack } from "atlaslogo";
+import { BankLogo, MerchantTile, CategoryIcon } from "atlaslogo/react";
+
+const hit = matchMerchant("SQ *BLUE BOTTLE COFFEE SAN FRANCISCO CA", { country: "us" });
+// => { merchant: { id: "blue-bottle", ... }, aggregator: "square", category: { id: "coffee", ... }, confidence: 0.99 }
+```
+
+### 3. Install Python SDK (100% offline parity)
+```bash
+pip install atlaslogo
+```
+```python
+from atlaslogo import match_merchant, get_bank
+
+hit = match_merchant("PAYPAL *SPOTIFY 4029357733", country="us")
+print(hit["merchant"]["id"], hit["aggregator"])  # spotify paypal
+```
+
+### 4. Install AI Agent Skill
+```bash
+npx atlaslogo skill
+```
+
+---
+
+## Repository Structure
+
+```text
+data/
+  global/       aggregators.json, networks.json, categories.json, merchants.json, atlas.json
+  countries/    us/, gb/, fr/, de/, jp/ (each with country.json, banks.json, merchants.json)
+  fixtures/     statements.json (30 shared JS + Python accuracy fixtures)
+  removed.json  trademark takedown blocklist enforced by CI
+logos/          brand/, categories/ (MIT), atlas/ (MIT), banks/, merchants/, networks/
+extra/          sources.json (provenance ledger) & sponsor/tiers.json (Polar.sh donation tiers)
+src/            core.js (zero-dep matcher/lookups) + react.js, vue.js, svelte/
+bin/            atlaslogo CLI & standalone component generator
+python/         zero-dependency Python SDK & unittest parity suite
+registry/       auto-generated shadcn/ui registry items + registry.json
+web/            Vite + React 19 + Tailwind v4 storefront (atlaslogo.com)
+worker/         Cloudflare Worker (static storefront + /api/health + /api/match + /api/webhooks/polar)
+scripts/        build, test, registry, web-assets, py-bundle, sync-logos, seed-assets, server
+.devcontainer/  Docker Cloud Sandbox / GitHub Codespaces definition
+.github/        CI/CD workflows (ci.yml, deploy.yml, release.yml) & issue templates
+handoff.md      Engineering, deployment & launch handoff guide
+kaban.md        Project Kanban board (Done, Ready to Launch, Backlog, Roadmap)
+```
+
+---
+
+## Local & Docker Workflow
+
+```bash
+# Run full verification (JS core, CLI, shadcn registry, Python parity, Web build)
+npm run verify
+
+# Start local storefront dev server
+npm run web:dev
+
+# Run inside Docker Cloud Sandbox
+docker compose run --rm sandbox
+
+# Run production storefront + /api/match container locally on :8080
+docker compose up --build app
+```
+
+---
+
+## License & Trademarks
+
+- Code, data, statement matcher, 16 category icons (`logos/categories/`), and 15 City Atlas artworks (`logos/atlas/`): **MIT License** ([LICENSE](LICENSE)).
+- Bank, payment network, and merchant marks belong to their respective owners and are included purely for identification ([TRADEMARKS.md](TRADEMARKS.md)). Brand owners can request edits or removal anytime via GitHub Issues.

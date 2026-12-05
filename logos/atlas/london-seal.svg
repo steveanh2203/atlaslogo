@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200" fill="none">
+  <defs>
+    <path id="lon-seal-top" d="M 27,100 A 73,73 0 1,1 173,100"/>
+    <path id="lon-seal-bot" d="M 176,100 A 76,76 0 1,1 24,100"/>
+  </defs>
+  <circle cx="100" cy="100" r="94" fill="#FFFDF7"/>
+  <circle cx="100" cy="100" r="92" stroke="#1D2D50" stroke-width="2" stroke-dasharray="4 4"/>
+  <circle cx="100" cy="100" r="85" stroke="#1D2D50" stroke-width="2.6"/>
+  <circle cx="100" cy="100" r="60" fill="#FEF2F2" stroke="#C93B2B" stroke-width="1.8"/>
+  <text fill="#1D2D50" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="800" letter-spacing="3">
+    <textPath href="#lon-seal-top" startOffset="50%" text-anchor="middle">ATLASLOGO · LONDON</textPath>
+  </text>
+  <text fill="#C93B2B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700" letter-spacing="2">
+    <textPath href="#lon-seal-bot" startOffset="50%" text-anchor="middle">51.51°N · 0.13°W · GB</textPath>
+  </text>
+  <path d="M23 95 L24.5 98.5 L28 100 L24.5 101.5 L23 105 L21.5 101.5 L18 100 L21.5 98.5 Z" fill="#C93B2B"/>
+  <path d="M177 95 L178.5 98.5 L182 100 L178.5 101.5 L177 105 L175.5 101.5 L172 100 L175.5 98.5 Z" fill="#C93B2B"/>
+  <g transform="translate(50 49) scale(1.56)">
+    <g transform="translate(1.6 1.6)">
+      <path d="M14 53 V23 L22 10 L30 23 V53 Z" fill="#FFB800" fill-opacity="0.34"/>
+      <circle cx="45" cy="36" r="11.5" fill="#C93B2B" fill-opacity="0.22"/>
+    </g>
+    <path d="M14 53 V23 L22 10 L30 23 V53" stroke="#1D2D50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M22 10 V6" stroke="#1D2D50" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="22" cy="5" r="1.4" fill="#C93B2B"/>
+    <path d="M12.5 23 H31.5 M12.5 34.5 H31.5" stroke="#1D2D50" stroke-width="1.8" stroke-linecap="round"/>
+    <circle cx="22" cy="28.7" r="4.2" fill="#FFFFFF" stroke="#1D2D50" stroke-width="1.6"/>
+    <path d="M22 26.2 V28.8 L24 29.8" stroke="#C93B2B" stroke-width="1.5" stroke-linecap="round"/>
+    <circle cx="45" cy="36" r="11.5" stroke="#1D2D50" stroke-width="2"/>
+    <circle cx="45" cy="36" r="2.8" fill="#C93B2B"/>
+    <path d="M45 24.5 V33 M45 39 V47.5 M33.5 36 H42 M48 36 H56.5" stroke="#1D2D50" stroke-width="1.2" stroke-linecap="round"/>
+    <path d="M39.5 53 L45 39 L50.5 53" stroke="#1D2D50" stroke-width="1.9" stroke-linecap="round"/>
+    <path d="M7 53 H44" stroke="#1D2D50" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="47.2" cy="53" r="1.4" fill="#C93B2B"/>
+    <path d="M50.5 53 H57" stroke="#1D2D50" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</svg>

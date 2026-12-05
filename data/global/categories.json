@@ -1,0 +1,18 @@
+[
+  { "id": "groceries", "name": "Groceries", "color": "#5C9932", "mccs": ["5411", "5422", "5441", "5451", "5499"], "description": "Supermarkets, grocery stores, and convenience retail" },
+  { "id": "dining", "name": "Dining", "color": "#C9690C", "mccs": ["5812", "5813", "5814"], "description": "Restaurants, fast-casual dining, and food delivery" },
+  { "id": "coffee", "name": "Coffee & Bakery", "color": "#A67E4A", "mccs": ["5462", "5814"], "description": "Coffee shops, cafés, tea bars, and bakeries" },
+  { "id": "transport", "name": "Transport", "color": "#4E82E5", "mccs": ["4111", "4121", "4131", "4784", "5541", "5542"], "description": "Ride-hailing, public transit, tolls, and fuel" },
+  { "id": "travel", "name": "Travel & Stays", "color": "#2396A9", "mccs": ["3000", "4511", "4722", "7011"], "description": "Airlines, hotels, vacation rentals, and travel booking" },
+  { "id": "shopping", "name": "Shopping", "color": "#A167CF", "mccs": ["5200", "5300", "5311", "5651", "5712", "5942", "5999"], "description": "General retail, e-commerce, apparel, and home goods" },
+  { "id": "streaming", "name": "Media & Streaming", "color": "#D35182", "mccs": ["4899", "5815", "5816", "7841"], "description": "Music, video subscriptions, and digital entertainment" },
+  { "id": "software", "name": "SaaS & AI Tools", "color": "#7E74E1", "mccs": ["5734", "5817", "5818", "7372"], "description": "Productivity software, developer tools, and AI subscriptions" },
+  { "id": "cloud", "name": "Cloud & Hosting", "color": "#2D8FC6", "mccs": ["7372", "7379", "4816"], "description": "Cloud infrastructure, domains, and hosting providers" },
+  { "id": "utilities", "name": "Bills & Utilities", "color": "#A08318", "mccs": ["4814", "4816", "4900"], "description": "Electricity, water, internet, and mobile carriers" },
+  { "id": "health", "name": "Health & Pharmacy", "color": "#D9525A", "mccs": ["5912", "8011", "8021", "8062"], "description": "Pharmacies, clinics, dental, and wellness" },
+  { "id": "finance", "name": "Banking & Fees", "color": "#229991", "mccs": ["6010", "6011", "6012", "6211", "6300"], "description": "Banks, brokerages, insurance, and financial services" },
+  { "id": "entertainment", "name": "Entertainment", "color": "#BE5BAC", "mccs": ["7832", "7922", "7991", "7996"], "description": "Cinemas, concerts, events, and gaming" },
+  { "id": "education", "name": "Education", "color": "#2D9C70", "mccs": ["8211", "8220", "8299"], "description": "Tuition, online courses, books, and training" },
+  { "id": "housing", "name": "Housing & Rent", "color": "#90847A", "mccs": ["6513", "5211", "1520"], "description": "Rent, mortgage payments, and home maintenance" },
+  { "id": "transfers", "name": "Transfers & P2P", "color": "#7A8798", "mccs": ["4829", "6536", "6538"], "description": "Wire transfers, P2P wallets, and FX remittances" }
+]

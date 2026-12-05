@@ -1,0 +1,74 @@
+// Comprehensive verification suite: ESM/CJS parity, 5 Country Packs, Open City Atlas, 30 fixtures, CLI E2E.
+import assert from "node:assert/strict";
+import { execFileSync } from "node:child_process";
+import { existsSync, mkdtempSync, readFileSync, rmSync } from "node:fs";
+import { createRequire } from "node:module";
+import { tmpdir } from "node:os";
+import { dirname, join, resolve } from "node:path";
+import { fileURLToPath } from "node:url";
+
+const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
+const esm = await import(join(root, "dist/index.js"));
+const require = createRequire(import.meta.url);
+const cjs = require(join(root, "dist/index.cjs"));
+
+// 1. ESM & CJS parity
+assert.equal(esm.version, cjs.version);
+assert.equal(esm.countries.length, 5);
+assert.equal(esm.banks.length, cjs.banks.length);
+assert.equal(esm.merchants.length, cjs.merchants.length);
+assert.equal(esm.atlas.length, 5);
+assert.equal(esm.getCountry("jp")?.currency, "JPY");
+assert.equal(esm.getBank("mufg")?.name, "MUFG Bank");
+assert.equal(esm.getAtlas("tokyo")?.coordinates, "35.68°N · 139.65°E");
+assert.equal(cjs.getMerchant("lawson")?.country, "jp");
+assert.equal(esm.logoUrl(esm.getAtlas("tokyo"), "/logos", "seal"), "/logos/atlas/tokyo-seal.svg");
+
+// 2. Country pack filtering
+const jpPack = esm.getCountryPack("jp");
+assert.ok(jpPack.banks.some((b) => b.id === "mufg"));
+assert.ok(!jpPack.banks.some((b) => b.id === "chase"));
+assert.ok(jpPack.merchants.some((m) => m.id === "amazon")); // global included
+assert.ok(jpPack.merchants.some((m) => m.id === "lawson")); // JP included
+assert.ok(!jpPack.merchants.some((m) => m.id === "carrefour")); // FR excluded
+assert.ok(jpPack.atlas.some((a) => a.id === "tokyo"));
+
+// 3. Statement matching accuracy across US, GB, FR, DE, JP fixtures
+const fixtures = JSON.parse(readFileSync(join(root, "data/fixtures/statements.json"), "utf8"));
+for (const tc of fixtures) {
+  const hit = esm.matchMerchant(tc.statement, { country: tc.country });
+  const cjsHit = cjs.matchMerchant(tc.statement, { country: tc.country });
+  assert.equal(hit?.merchant?.id ?? null, tc.expectedId, `Statement "${tc.statement}" expected ${tc.expectedId}, got ${hit?.merchant?.id ?? null}`);
+  assert.equal(cjsHit?.merchant?.id ?? null, tc.expectedId, `CJS mismatch on "${tc.statement}"`);
+  if (tc.expectedId) {
+    assert.equal(hit.aggregator, tc.expectedAggregator, `Aggregator mismatch on "${tc.statement}"`);
+  }
+}
+
+// 4. CLI end-to-end tests
+const bin = join(root, "bin/atlaslogo.js");
+const listOut = JSON.parse(execFileSync("node", [bin, "list", "--country", "jp", "--banks", "--json"], { encoding: "utf8" }));
+assert.ok(listOut.some((x) => x.id === "mufg"));
+
+const matchOut = JSON.parse(
+  execFileSync("node", [bin, "match", "LAWSON SHIBUYA TOKYO JP", "--country", "jp", "--json"], { encoding: "utf8" })
+);
+assert.equal(matchOut.match.merchant.id, "lawson");
+
+// 5. CLI component writer (React, Vue, Svelte — including Atlas artwork)
+const scratch = mkdtempSync(join(tmpdir(), "atlaslogo-cli-test-"));
+try {
+  execFileSync("node", [bin, "add", "chase", "lawson", "tokyo", "groceries", "--react", "--ts", "--dir", join(scratch, "react")]);
+  assert.ok(existsSync(join(scratch, "react/chase.tsx")));
+  assert.ok(existsSync(join(scratch, "react/lawson.tsx")));
+  assert.ok(existsSync(join(scratch, "react/tokyo.tsx")));
+  assert.ok(existsSync(join(scratch, "react/groceries-icon.tsx")));
+
+  execFileSync("node", [bin, "add", "bnp-paribas", "paris", "--vue", "--ts", "--dir", join(scratch, "vue")]);
+  assert.ok(existsSync(join(scratch, "vue/BnpParibasLogo.vue")));
+  assert.ok(existsSync(join(scratch, "vue/ParisAtlas.vue")));
+} finally {
+  rmSync(scratch, { recursive: true, force: true });
+}
+
+console.log(`All JS core, 5 Country Packs, 5 City Atlas sets, ${fixtures.length} statement fixtures, and CLI tests passed.`);
