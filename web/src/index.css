@@ -150,54 +150,6 @@
 [data-theme="light"] .ma-tok-num { color: #db2777; }
 [data-theme="light"] .ma-tok-comment { color: #64748b; }
 
-/* Creative Patron Passport card surface (Dual Obsidian Dark + Pure White Light) */
-.ma-passport {
-  background:
-    radial-gradient(circle at 90% 10%, rgb(255 79 0 / 0.14), transparent 46%),
-    linear-gradient(165deg, #1b1d24 0%, #13151b 100%);
-  box-shadow:
-    inset 0 1px 0 rgb(255 255 255 / 0.08),
-    0 24px 54px -26px rgb(0 0 0 / 0.8);
-}
-.ma-passport-grid {
-  background-image:
-    linear-gradient(to right, rgb(255 255 255 / 0.035) 1px, transparent 1px),
-    linear-gradient(to bottom, rgb(255 255 255 / 0.035) 1px, transparent 1px);
-  background-size: 24px 24px;
-}
-.ma-passport-notch {
-  background-color: var(--color-sheet);
-}
-
-[data-theme="light"] .ma-passport {
-  background:
-    radial-gradient(circle at 90% 10%, rgb(255 79 0 / 0.1), transparent 46%),
-    linear-gradient(165deg, #ffffff 0%, #f8fafc 100%);
-  box-shadow:
-    inset 0 1px 0 rgb(255 255 255 / 0.9),
-    0 22px 48px -24px rgb(15 23 42 / 0.16);
-}
-[data-theme="light"] .ma-passport-grid {
-  background-image:
-    linear-gradient(to right, rgb(17 17 17 / 0.045) 1px, transparent 1px),
-    linear-gradient(to bottom, rgb(17 17 17 / 0.045) 1px, transparent 1px);
-  background-size: 24px 24px;
-}
-
-.ma-stamp-pop {
-  animation: ma-stamp-pop 0.48s cubic-bezier(0.2, 0.9, 0.3, 1.25) both;
-}
-@keyframes ma-stamp-pop {
-  from {
-    opacity: 0;
-    transform: scale(1.32) rotate(-14deg);
-  }
-  to {
-    opacity: 1;
-    transform: rotate(-4deg);
-  }
-}
-
 /* Category icons are stroke="currentColor"; tint them through a mask. */
 .ma-mask {
   display: inline-block;

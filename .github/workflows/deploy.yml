@@ -55,8 +55,7 @@ jobs:
       - run: pnpm --dir web build
         env:
           VITE_POLAR_DONATE_URL: ${{ vars.VITE_POLAR_DONATE_URL }}
-          VITE_POLAR_SPONSOR_URL: ${{ vars.VITE_POLAR_SPONSOR_URL }}
-          VITE_POLAR_COMPANY_URL: ${{ vars.VITE_POLAR_COMPANY_URL }}
+          VITE_WAITLIST_URL: ${{ vars.VITE_WAITLIST_URL }}
           VITE_GITHUB_URL: https://github.com/${{ github.repository }}
       - name: Deploy with Wrangler (skipped if CLOUDFLARE_API_TOKEN secret is not set)
         if: ${{ secrets.CLOUDFLARE_API_TOKEN != '' }}

@@ -68,7 +68,7 @@ export function PackWall() {
           <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
         </Link>
         <span className="flex flex-wrap items-center gap-2 font-mono text-[11px] text-mute">
-          Next pack, by vote:
+          Next packs, by request:
           {sponsorData.nextCountriesVote.map((n) => (
             <Link key={n.code} href="/sponsor" className="inline-flex min-h-9 items-center gap-1.5 rounded-md border border-dashed border-line-strong px-2.5 text-ink-2 hover:border-accent hover:text-ink">
               <CountryFlag code={n.code} className="h-3 w-[18px]" />

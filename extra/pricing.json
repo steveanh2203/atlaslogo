@@ -1,0 +1,90 @@
+{
+  "status": "soon",
+  "notify": { "envKey": "VITE_WAITLIST_URL", "fallbackUrl": "https://github.com/steveanh2203/atlaslogo/releases" },
+  "free": [
+    "Every bank, network and merchant logo in the library",
+    "The statement matcher in npm, Python and the CLI",
+    "Self-hosted /api/match on Cloudflare Workers or Docker, no key needed",
+    "16 category icons and 15 City Atlas artworks",
+    "The shadcn registry and React, Vue and Svelte components"
+  ],
+  "products": [
+    {
+      "id": "pro-icons",
+      "eyebrow": "For designers and product teams",
+      "name": "Pro icon packs",
+      "intro": "Original icons drawn in AtlasLogo's own style: cards, wallets, receipts, checkouts and spend categories. SVG, Figma components and React, unlocked by one license key.",
+      "plans": [
+        {
+          "id": "personal",
+          "name": "Personal",
+          "price": null,
+          "cadence": "one-time",
+          "for": "One person. Blogs, portfolios, school work and projects that sell nothing.",
+          "includes": ["One pack of your choice", "SVG and PNG files", "One license key for one person", "A year of updates to that pack"]
+        },
+        {
+          "id": "commercial",
+          "name": "Commercial",
+          "price": null,
+          "cadence": "one-time",
+          "featured": true,
+          "for": "A team shipping apps, websites, products and ads.",
+          "includes": ["Every pack, and the ones still to come", "SVG, PNG, Figma components and React", "One license key for the whole team", "A year of updates and new packs"]
+        },
+        {
+          "id": "extended",
+          "name": "Extended",
+          "price": null,
+          "cadence": "one-time",
+          "for": "Everything in Commercial, plus printing on goods you sell.",
+          "includes": ["Everything in Commercial", "Print on merchandise and packaging", "Use in templates you resell", "Priority on icon requests"]
+        }
+      ]
+    },
+    {
+      "id": "match-api",
+      "eyebrow": "For fintech and finance teams",
+      "name": "Hosted Match API",
+      "intro": "The same matcher, run for you: send a card statement line, get the brand, logo, category and MCC back. Self-hosting stays free; a key buys you hosting, quota and uptime.",
+      "plans": [
+        {
+          "id": "free-key",
+          "name": "Free key",
+          "price": 0,
+          "cadence": "/month",
+          "for": "Trying the API and side projects.",
+          "includes": ["A small monthly call quota", "Same results as the open-source matcher", "Community support on GitHub"]
+        },
+        {
+          "id": "startup",
+          "name": "Startup",
+          "price": null,
+          "cadence": "/month",
+          "featured": true,
+          "for": "A product in production with real card data.",
+          "includes": ["A much larger monthly call quota", "Weekly alias and MCC updates, no redeploy", "A monthly usage report", "Email support"]
+        },
+        {
+          "id": "scale",
+          "name": "Scale",
+          "price": null,
+          "cadence": "/month",
+          "for": "High volume, multiple countries.",
+          "includes": ["Highest call quota", "Uptime commitment", "Custom country packs and aliases", "Direct support"]
+        }
+      ]
+    }
+  ],
+  "keySteps": [
+    { "title": "Buy on Polar", "body": "Pay by card. Polar is the merchant of record, so you get a proper invoice with tax handled." },
+    { "title": "Get your license key", "body": "One key arrives by email the moment payment clears. It works for every product your plan covers." },
+    { "title": "Use it", "body": "Download packs on the website, or send the key with each Match API request." }
+  ],
+  "faq": [
+    { "q": "Will the logos ever be paid?", "a": "No. Every logo, the matcher and everything released under MIT stays free. Paid products only add hosting or new original artwork on top." },
+    { "q": "Can I buy brand logos in a Pro pack?", "a": "No. Bank and merchant logos belong to their owners, so they are never sold. Pro packs contain only artwork drawn for AtlasLogo." },
+    { "q": "Do I need a key to use /api/match?", "a": "Only on the hosted version. Run it yourself on Cloudflare Workers or Docker and it needs no key at all." },
+    { "q": "When can I buy?", "a": "Prices are set at launch. Use “Notify me” to hear the day it opens." }
+  ]
+}

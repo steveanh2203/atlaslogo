@@ -1,4 +1,4 @@
-// Copies built catalog, logos, Sponsor/Donation tiers, and shadcn registry into web/ for static build.
+// Copies built catalog, logos, sponsor options, pricing, and shadcn registry into web/ for static build.
 import { cpSync, existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -21,10 +21,12 @@ if (existsSync(join(root, "registry.json"))) {
 
 const meta = JSON.parse(readFileSync(join(root, "dist/meta.json"), "utf8"));
 const sponsor = JSON.parse(readFileSync(join(root, "extra/sponsor/tiers.json"), "utf8"));
+const pricing = JSON.parse(readFileSync(join(root, "extra/pricing.json"), "utf8"));
 const fixtures = JSON.parse(readFileSync(join(root, "data/fixtures/statements.json"), "utf8"));
 
 writeFileSync(join(webGen, "catalog.json"), JSON.stringify(meta, null, 2) + "\n");
 writeFileSync(join(webGen, "sponsor.json"), JSON.stringify(sponsor, null, 2) + "\n");
+writeFileSync(join(webGen, "pricing.json"), JSON.stringify(pricing, null, 2) + "\n");
 writeFileSync(join(webGen, "fixtures.json"), JSON.stringify(fixtures, null, 2) + "\n");
 
 console.log("Synced AtlasLogo Country Packs, City Atlas, Sponsor tiers, and shadcn registry into web/.");

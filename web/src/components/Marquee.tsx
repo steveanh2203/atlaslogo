@@ -50,7 +50,7 @@ export function Stats({ stats }: { stats: Array<[number, string]> }) {
           </div>
         </div>
         <Link href="/sponsor" className="mt-1 flex min-h-9 items-center justify-center gap-2 font-mono text-[11px] text-mute hover:text-ink">
-          <span className="text-accent">●</span> Next pack, by vote: {sponsorData.nextCountriesVote.map((c) => c.code.toUpperCase()).join(" · ")}
+          <span className="text-accent">●</span> Next packs, by request: {sponsorData.nextCountriesVote.map((c) => c.code.toUpperCase()).join(" · ")}
         </Link>
       </div>
     </div>

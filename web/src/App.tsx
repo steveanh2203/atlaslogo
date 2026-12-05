@@ -11,7 +11,8 @@ import { PackWall } from "./components/PackWall";
 import { Passport } from "./components/Passport";
 import { DocsPage } from "./components/DocsPage";
 import { LogosPage } from "./components/LogosPage";
-import { SponsorSection, SponsorTeaser } from "./components/SponsorSection";
+import { SponsorSection, SponsorTeaser, pricingLive } from "./components/SponsorSection";
+import { PricingPage } from "./components/PricingPage";
 import { BrandLogo } from "./components/BrandLogo";
 import { Link, useLocation } from "./lib/route";
 import { LogoDialog } from "./components/LogoDialog";
@@ -33,14 +34,18 @@ const STATS: Array<[number, string]> = [
   [data.countries.length, "Country packs"],
 ];
 
-const NAV = [
-  ["/logos", "01", "Logos"],
-  ["/docs", "02", "Docs"],
-  ["/#matcher", "03", "Matcher"],
-  ["/#icons", "04", "Icons"],
-  ["/#artwork", "05", "Artwork"],
-  ["/#sponsor", "06", "Sponsor"],
-] as const;
+// Pricing joins the menu once something is on sale (extra/pricing.json status "live").
+const NAV = (
+  [
+    ["/logos", "Logos"],
+    ["/docs", "Docs"],
+    ["/#matcher", "Matcher"],
+    ["/#icons", "Icons"],
+    ["/#artwork", "Artwork"],
+    ...(pricingLive ? ([["/pricing", "Pricing"]] as const) : []),
+    ["/#sponsor", "Sponsor"],
+  ] as const
+).map(([href, label], i) => [href, String(i + 1).padStart(2, "0"), label] as const);
 
 /** Section header: a rule that draws in, then the title and intro rise. */
 function Section({ id, eyebrow, title, intro, children, dark = false }: { id: string; eyebrow: string; title: string; intro: ReactNode; children: ReactNode; dark?: boolean }) {
@@ -76,13 +81,45 @@ function SponsorPage() {
     <main className="border-b border-line bg-sheet">
       <div className="mx-auto max-w-[1240px] px-4 py-14 sm:px-6 sm:py-20">
         <div className="mb-10 max-w-2xl">
-          <p className="font-mono text-xs uppercase tracking-[0.16em] text-accent">Community Patronage</p>
+          <p className="font-mono text-xs uppercase tracking-[0.16em] text-accent">Sponsor · Support</p>
           <h1 className="mt-3 text-[clamp(36px,5vw,64px)] font-bold leading-[0.98] tracking-[-0.04em]">
-            Free forever. Funded by the people who use it.
+            Keep the payment logo library free.
           </h1>
-          <p className="mt-4 text-base leading-relaxed text-ink-2">{sponsorData.philosophy}</p>
+          <p className="mt-4 text-base leading-relaxed text-ink-2">
+            AtlasLogo is free, has no ads and sets no cookies. Gifts of any size keep it that way, and pay for the next country pack.
+          </p>
         </div>
-        <SponsorSection githubUrl={GITHUB_URL} standalone />
+        <SponsorSection githubUrl={GITHUB_URL} />
+      </div>
+    </main>
+  );
+}
+
+const PAGES = ["/", "/logos", "/docs", "/sponsor", "/pricing"];
+
+/** Any path the app doesn't know: a declined card, with the way back to the logos. */
+function NotFound() {
+  useEffect(() => {
+    const prev = document.title;
+    document.title = "Page not found · AtlasLogo";
+    return () => {
+      document.title = prev;
+    };
+  }, []);
+  return (
+    <main className="border-b border-line">
+      <div className="mx-auto max-w-[1240px] px-4 py-24 sm:px-6 sm:py-32">
+        <p className="font-mono text-xs uppercase tracking-[0.16em] text-accent">404 · Card declined</p>
+        <h1 className="mt-3 max-w-[14em] text-[clamp(36px,5vw,64px)] font-bold leading-[0.98] tracking-[-0.04em]">This page didn't go through.</h1>
+        <p className="mt-4 max-w-xl text-base leading-relaxed text-ink-2">The link may be old or mistyped. Every logo is still in the library.</p>
+        <div className="mt-8 flex flex-wrap gap-3">
+          <Link href="/logos" className="inline-flex min-h-11 items-center bg-ink px-4 text-sm font-bold text-paper transition-colors hover:bg-accent hover:text-white">
+            Browse the logos
+          </Link>
+          <Link href="/" className="inline-flex min-h-11 items-center border border-line-strong px-4 text-sm font-bold text-ink hover:border-ink">
+            Back to home
+          </Link>
+        </div>
       </div>
     </main>
   );
@@ -110,6 +147,8 @@ export default function App() {
   const onLogos = loc.path === "/logos";
   const onDocs = loc.path === "/docs";
   const onSponsor = loc.path === "/sponsor";
+  const onPricing = loc.path === "/pricing";
+  const notFound = !PAGES.includes(loc.path.replace(/\/+$/, "") || "/");
   const [menuOpen, setMenuOpen] = useState(false);
 
   // Page changes start at the top, or at the section a /#hash link names.
@@ -195,6 +234,10 @@ export default function App() {
         <DocsPage />
       ) : onSponsor ? (
         <SponsorPage />
+      ) : onPricing ? (
+        <PricingPage />
+      ) : notFound ? (
+        <NotFound />
       ) : (
       <>
       <main id="top">
@@ -276,6 +319,7 @@ export default function App() {
           </div>
           <nav className="flex flex-wrap gap-x-6 gap-y-2 md:col-span-5 md:justify-end">
             <Link href="/docs" className="hover:text-ink">Docs</Link>
+            {pricingLive && <Link href="/pricing" className="hover:text-ink">Pricing</Link>}
             <Link href="/sponsor" className="hover:text-ink">Sponsor</Link>
             <a href="/r/registry.json" className="hover:text-ink">shadcn registry</a>
             <a href="/api/health" className="hover:text-ink">Edge API</a>
