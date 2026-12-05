@@ -26,7 +26,7 @@ You must **not**:
 
 Every third-party mark must come from one of these sources, in order of preference, with its provider and source URL recorded in `extra/sources.json`:
 
-1. The owner's own press kit, brand guidelines, or official app store icon.
+1. The owner's own press kit, brand guidelines, official app store icon, or the logo file served on the brand's own website.
 2. Wikimedia Commons.
 3. Public vector libraries that track official marks: Simple Icons, svgl, and vectorlogo.zone.
 

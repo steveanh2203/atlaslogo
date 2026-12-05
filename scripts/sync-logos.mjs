@@ -68,13 +68,15 @@ function parseSvg(raw) {
 }
 
 // Re-emit a clean standalone wordmark/network SVG preserving natural aspect ratio with safe padding
-function normalizeWordmarkSvg(raw, prefix, targetHeight = 48) {
+function normalizeWordmarkSvg(raw, prefix, targetHeight = 48, recolor) {
   const { vb, inner, rootFill } = parseSvg(raw);
   const [x, y, w, h] = vb;
   if (w <= 0 || h <= 0) throw new Error(`Invalid viewBox ${vb}`);
   const aspect = w / h;
   const outW = Math.round(targetHeight * aspect);
-  const namespaced = namespaceSvgIds(inner, prefix);
+  let namespaced = namespaceSvgIds(inner, prefix);
+  // `recolor` swaps single colours, e.g. a white wordmark made for dark headers that would vanish on a light plate.
+  for (const [from, to] of Object.entries(recolor ?? {})) namespaced = namespaced.replace(new RegExp(from, "gi"), to);
   const fillAttr = rootFill ? ` fill="${rootFill}"` : "";
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${outW}" height="${targetHeight}" viewBox="${x} ${y} ${w} ${h}"${fillAttr}>\n${namespaced}\n</svg>\n`;
 }
@@ -171,6 +173,25 @@ async function resolveWikimediaUrls(fileMap) {
     if (byTitle.has(key)) out[id] = byTitle.get(key);
   }
   return out;
+}
+
+// Pull one logo <svg> out of a brand's own web page: inline markup or an <img src="data:image/svg+xml,...">,
+// the first whose markup contains `find`.
+function findSvgInPage(html, find) {
+  const page = html
+    .replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)))
+    .replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(Number(d)));
+  const dataUris = [...page.matchAll(/data:image\/svg\+xml,([^"]+)/g)].map((m) => decodeURIComponent(m[1]));
+  const svg = [...(page.match(/<svg\b[\s\S]*?<\/svg>/gi) ?? []), ...dataUris].find((s) => s.includes(find));
+  if (!svg) throw new Error(`no <svg> containing ${JSON.stringify(find)}`);
+  return svg.includes("xmlns=") ? svg : svg.replace("<svg", '<svg xmlns="http://www.w3.org/2000/svg"');
+}
+
+// Turn `.cls-1{fill:#0066b3}` style rules into fill attributes, so the classes can't clash once several logos share a page.
+function inlineClassFills(svg) {
+  const fills = Object.fromEntries([...svg.matchAll(/\.([\w-]+)\s*\{\s*fill:\s*([^;}]+);?\s*\}/g)].map((m) => [m[1], m[2].trim()]));
+  if (Object.keys(fills).length === 0) return svg;
+  return svg.replace(/<style[\s\S]*?<\/style>/gi, "").replace(/\bclass="([\w-]+)"/g, (m, c) => (fills[c] ? `fill="${fills[c]}"` : m));
 }
 
 async function fetchText(url) {
@@ -443,10 +464,25 @@ const SIMPLE_ICON_MERCHANTS = {
   "peloton": { slug: "peloton", bg: "#181A1D", fg: "#FFFFFF", scale: 0.58 },
 };
 
+// The brand's own website, for logos no free source carries in their current form.
+// `file`: the logo file the site serves. `page` + `find`: the first <svg> on that page whose markup contains `find`.
+const OFFICIAL_SITE = {
+  qonto: { kind: "bank", page: "https://qonto.com/en", find: 'class="logo logo"' },
+  mercury: { kind: "bank", page: "https://mercury.com", find: "<title>Mercury logo" },
+  boursobank: { kind: "bank", page: "https://www.boursobank.com", find: 'viewBox="0 0 849.966 129.7"' },
+  nationwide: { kind: "bank", page: "https://www.nationwide.co.uk", find: 'data-ref="full.', recolor: { 'fill="#fff"': 'fill="#1A1E5B"' } },
+  halifax: { kind: "bank", page: "https://www.halifax.co.uk/", find: "HALIFAX LOGO", recolor: { "#fffffe": "#005EB8" } },
+  volksbank: { kind: "bank", file: "https://www.vr.de/content/dam/vr/favicons/favicon.svg" },
+  costa: { kind: "merchant", page: "https://www.costa.co.uk", find: 'aria-label="Costa Coffee"', bg: "#FFFFFF", border: "#F3E3E8", pad: 18 },
+  chipotle: { kind: "merchant", file: "https://www.chipotle.com/content/experience-fragments/chipotle/us/en/xf-header/master/_jcr_content/root/container_712714414/image_411084835.coreimg.svg/1689182077517/cmg-medallion-logo.svg", bg: "#FFFFFF", border: "#FEE2E2", pad: 12 },
+  trainline: { kind: "merchant", file: "https://static.trainlinecontent.com/content/vul/logos/trainline-mint.svg", bg: "#FFFFFF", border: "#CCF3EC", pad: 14 },
+  doutor: { kind: "merchant", file: "https://www.doutor.co.jp/assets/img/home/logo_brand01.svg", bg: "#FFFFFF", border: "#EDE4DE", pad: 16 },
+};
+
 // ONLY=id1,id2 syncs just those ids (any kind) and leaves every other logo file untouched.
 const only = process.env.ONLY ? new Set(process.env.ONLY.split(",").map((s) => s.trim())) : null;
 const pick = (m) => (only ? Object.fromEntries(Object.entries(m).filter(([id]) => only.has(id))) : m);
-for (const m of [WIKI_NETWORKS, VLZ_NETWORKS, WIKI_BANKS, VLZ_BANKS, SIMPLE_ICON_BANKS, COLOR_MERCHANTS, WIKI_MERCHANTS, SIMPLE_ICON_MERCHANTS]) {
+for (const m of [WIKI_NETWORKS, VLZ_NETWORKS, WIKI_BANKS, VLZ_BANKS, SIMPLE_ICON_BANKS, COLOR_MERCHANTS, WIKI_MERCHANTS, SIMPLE_ICON_MERCHANTS, OFFICIAL_SITE]) {
   const keep = pick(m);
   for (const id of Object.keys(m)) if (!(id in keep)) delete m[id];
 }
@@ -570,8 +606,26 @@ for (const [id, cfg] of Object.entries(SIMPLE_ICON_MERCHANTS)) {
   } catch (e) { failures.push(`merchant:${id}: ${e.message}`); }
 }
 
+for (const [id, cfg] of Object.entries(OFFICIAL_SITE)) {
+  const url = cfg.file ?? cfg.page;
+  const rel = `logos/${cfg.kind === "bank" ? "banks" : "merchants"}/${id}.svg`;
+  try {
+    const raw = inlineClassFills(cfg.file ? await fetchText(cfg.file) : findSvgInPage(await fetchText(cfg.page), cfg.find));
+    const out = cfg.kind === "bank"
+      ? normalizeWordmarkSvg(raw, `bank-${id}`, 44, cfg.recolor)
+      : frameColorSvgTile(raw, { background: cfg.bg, border: cfg.border, padding: cfg.pad, prefix: `m-${id}`, recolor: cfg.recolor });
+    writeFileSync(join(root, rel), out);
+    // Keep the entry's region/country/domain; only the provenance changes.
+    sources[rel] = { ...sources[rel], kind: cfg.kind, id, status: "official", provider: "official-site", sourceUrl: url };
+    synced++;
+  } catch (e) { failures.push(`${cfg.kind}:${id}: ${e.message}`); }
+}
+
 writeFileSync(sourcesPath, JSON.stringify(sources, null, 2) + "\n");
 console.log(`Synced ${synced} official vector logos and updated extra/sources.json.`);
 if (failures.length > 0) {
   console.warn("Warnings / skipped:\n" + failures.map((f) => `  - ${f}`).join("\n"));
 }
+
+// Banks without a Simple Icons glyph get their mono file from the colour wordmark just synced.
+await import("./derive-mono.mjs");

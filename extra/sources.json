@@ -346,8 +346,11 @@
     "kind": "bank-mono",
     "id": "ing",
     "region": "eu",
-    "status": "placeholder",
-    "website": "https://www.ing.com/"
+    "status": "official",
+    "website": "https://www.ing.com/",
+    "provider": "vectorlogo.zone",
+    "derivedFrom": "logos/banks/ing.svg",
+    "sourceUrl": "https://www.vectorlogo.zone/logos/ing/ing-ar21.svg"
   },
   "logos/banks/bnp-paribas.svg": {
     "kind": "bank",
@@ -381,8 +384,10 @@
     "kind": "bank",
     "id": "qonto",
     "region": "eu",
-    "status": "placeholder",
-    "website": "https://qonto.com/"
+    "status": "official",
+    "website": "https://qonto.com/",
+    "provider": "official-site",
+    "sourceUrl": "https://qonto.com/en"
   },
   "logos/banks/qonto-mono.svg": {
     "kind": "bank-mono",
@@ -500,8 +505,11 @@
     "kind": "bank-mono",
     "id": "lloyds",
     "region": "uk",
-    "status": "placeholder",
-    "website": "https://www.lloydsbank.com/"
+    "status": "official",
+    "website": "https://www.lloydsbank.com/",
+    "provider": "vectorlogo.zone",
+    "derivedFrom": "logos/banks/lloyds.svg",
+    "sourceUrl": "https://www.vectorlogo.zone/logos/lloydsbank/lloydsbank-ar21.svg"
   },
   "logos/banks/revolut.svg": {
     "kind": "bank",
@@ -626,8 +634,11 @@
     "kind": "bank-mono",
     "id": "citi",
     "region": "us",
-    "status": "placeholder",
-    "website": "https://www.citi.com/"
+    "status": "official",
+    "website": "https://www.citi.com/",
+    "provider": "wikimedia",
+    "derivedFrom": "logos/banks/citi.svg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Citi.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
   },
   "logos/banks/capital-one.svg": {
     "kind": "bank",
@@ -640,22 +651,30 @@
     "kind": "bank-mono",
     "id": "capital-one",
     "region": "us",
-    "status": "placeholder",
-    "website": "https://www.capitalone.com/"
+    "status": "official",
+    "website": "https://www.capitalone.com/",
+    "provider": "wikimedia",
+    "derivedFrom": "logos/banks/capital-one.svg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/98/Capital_One_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
   },
   "logos/banks/mercury.svg": {
     "kind": "bank",
     "id": "mercury",
     "region": "us",
-    "status": "placeholder",
-    "website": "https://mercury.com/"
+    "status": "official",
+    "website": "https://mercury.com/",
+    "provider": "official-site",
+    "sourceUrl": "https://mercury.com"
   },
   "logos/banks/mercury-mono.svg": {
     "kind": "bank-mono",
     "id": "mercury",
     "region": "us",
-    "status": "placeholder",
-    "website": "https://mercury.com/"
+    "status": "official",
+    "website": "https://mercury.com/",
+    "provider": "official-site",
+    "derivedFrom": "logos/banks/mercury.svg",
+    "sourceUrl": "https://mercury.com"
   },
   "logos/banks/brex.svg": {
     "kind": "bank",
@@ -871,8 +890,11 @@
     "kind": "bank-mono",
     "id": "mufg",
     "country": "jp",
-    "status": "placeholder",
-    "website": "https://www.bk.mufg.jp/"
+    "status": "official",
+    "website": "https://www.bk.mufg.jp/",
+    "provider": "wikimedia",
+    "derivedFrom": "logos/banks/mufg.svg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ef/MUFG_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
   },
   "logos/banks/smbc.svg": {
     "kind": "bank",
@@ -899,8 +921,11 @@
     "kind": "bank-mono",
     "id": "mizuho",
     "country": "jp",
-    "status": "placeholder",
-    "website": "https://www.mizuhobank.co.jp/"
+    "status": "official",
+    "website": "https://www.mizuhobank.co.jp/",
+    "provider": "wikimedia",
+    "derivedFrom": "logos/banks/mizuho.svg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Mizuho_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
   },
   "logos/banks/rakuten-bank.svg": {
     "kind": "bank",
@@ -1053,8 +1078,10 @@
     "kind": "bank",
     "id": "boursobank",
     "country": "fr",
-    "status": "placeholder",
-    "website": "https://www.boursobank.com/"
+    "status": "official",
+    "website": "https://www.boursobank.com/",
+    "provider": "official-site",
+    "sourceUrl": "https://www.boursobank.com"
   },
   "logos/banks/lcl.svg": {
     "kind": "bank",
@@ -1858,8 +1885,11 @@
     "kind": "bank-mono",
     "id": "dkb",
     "country": "de",
-    "status": "placeholder",
-    "website": "https://www.dkb.de/"
+    "status": "official",
+    "website": "https://www.dkb.de/",
+    "provider": "wikimedia",
+    "derivedFrom": "logos/banks/dkb.svg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Deutsche_Kreditbank_AG_Logo_2016.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
   },
   "logos/banks/comdirect-mono.svg": {
     "kind": "bank-mono",
@@ -1872,15 +1902,20 @@
     "kind": "bank-mono",
     "id": "trade-republic",
     "country": "de",
-    "status": "placeholder",
-    "website": "https://www.traderepublic.com/"
+    "status": "official",
+    "website": "https://www.traderepublic.com/",
+    "provider": "wikimedia",
+    "derivedFrom": "logos/banks/trade-republic.svg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/8/88/Trade_Republic_logo_2021.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
   },
   "logos/banks/volksbank.svg": {
     "kind": "bank",
     "id": "volksbank",
     "country": "de",
-    "status": "placeholder",
-    "website": "https://www.vr.de/"
+    "status": "official",
+    "website": "https://www.vr.de/",
+    "provider": "official-site",
+    "sourceUrl": "https://www.vr.de/content/dam/vr/favicons/favicon.svg"
   },
   "logos/banks/volksbank-mono.svg": {
     "kind": "bank-mono",
@@ -1900,22 +1935,31 @@
     "kind": "bank-mono",
     "id": "credit-mutuel",
     "country": "fr",
-    "status": "placeholder",
-    "website": "https://www.creditmutuel.fr/"
+    "status": "official",
+    "website": "https://www.creditmutuel.fr/",
+    "provider": "wikimedia",
+    "derivedFrom": "logos/banks/credit-mutuel.svg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/28/Cr%C3%A9dit_Mutuel_2022_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
   },
   "logos/banks/la-banque-postale-mono.svg": {
     "kind": "bank-mono",
     "id": "la-banque-postale",
     "country": "fr",
-    "status": "placeholder",
-    "website": "https://www.labanquepostale.fr/"
+    "status": "official",
+    "website": "https://www.labanquepostale.fr/",
+    "provider": "wikimedia",
+    "derivedFrom": "logos/banks/la-banque-postale.svg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Logo_La_Banque_postale_2022.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
   },
   "logos/banks/boursobank-mono.svg": {
     "kind": "bank-mono",
     "id": "boursobank",
     "country": "fr",
-    "status": "placeholder",
-    "website": "https://www.boursobank.com/"
+    "status": "official",
+    "website": "https://www.boursobank.com/",
+    "provider": "official-site",
+    "derivedFrom": "logos/banks/boursobank.svg",
+    "sourceUrl": "https://www.boursobank.com"
   },
   "logos/banks/lcl-mono.svg": {
     "kind": "bank-mono",
@@ -1935,43 +1979,58 @@
     "kind": "bank-mono",
     "id": "santander",
     "country": "gb",
-    "status": "placeholder",
-    "website": "https://www.santander.co.uk/"
+    "status": "official",
+    "website": "https://www.santander.co.uk/",
+    "provider": "wikimedia",
+    "derivedFrom": "logos/banks/santander.svg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/6/60/Banco_santander_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
   },
   "logos/banks/nationwide.svg": {
     "kind": "bank",
     "id": "nationwide",
     "country": "gb",
-    "status": "placeholder",
-    "website": "https://www.nationwide.co.uk/"
+    "status": "official",
+    "website": "https://www.nationwide.co.uk/",
+    "provider": "official-site",
+    "sourceUrl": "https://www.nationwide.co.uk"
   },
   "logos/banks/nationwide-mono.svg": {
     "kind": "bank-mono",
     "id": "nationwide",
     "country": "gb",
-    "status": "placeholder",
-    "website": "https://www.nationwide.co.uk/"
+    "status": "official",
+    "website": "https://www.nationwide.co.uk/",
+    "provider": "official-site",
+    "derivedFrom": "logos/banks/nationwide.svg",
+    "sourceUrl": "https://www.nationwide.co.uk"
   },
   "logos/banks/halifax.svg": {
     "kind": "bank",
     "id": "halifax",
     "country": "gb",
-    "status": "placeholder",
-    "website": "https://www.halifax.co.uk/"
+    "status": "official",
+    "website": "https://www.halifax.co.uk/",
+    "provider": "official-site",
+    "sourceUrl": "https://www.halifax.co.uk/"
   },
   "logos/banks/halifax-mono.svg": {
     "kind": "bank-mono",
     "id": "halifax",
     "country": "gb",
-    "status": "placeholder",
-    "website": "https://www.halifax.co.uk/"
+    "status": "official",
+    "website": "https://www.halifax.co.uk/",
+    "provider": "official-site",
+    "derivedFrom": "logos/banks/halifax.svg",
+    "sourceUrl": "https://www.halifax.co.uk/"
   },
   "logos/merchants/costa.svg": {
     "kind": "merchant",
     "id": "costa",
     "country": "gb",
-    "status": "placeholder",
-    "domain": "costa.co.uk"
+    "status": "official",
+    "domain": "costa.co.uk",
+    "provider": "official-site",
+    "sourceUrl": "https://www.costa.co.uk"
   },
   "logos/merchants/greggs.svg": {
     "kind": "merchant",
@@ -1984,29 +2043,39 @@
     "kind": "merchant",
     "id": "trainline",
     "country": "gb",
-    "status": "placeholder",
-    "domain": "thetrainline.com"
+    "status": "official",
+    "domain": "thetrainline.com",
+    "provider": "official-site",
+    "sourceUrl": "https://static.trainlinecontent.com/content/vul/logos/trainline-mint.svg"
   },
   "logos/banks/japan-post-bank-mono.svg": {
     "kind": "bank-mono",
     "id": "japan-post-bank",
     "country": "jp",
-    "status": "placeholder",
-    "website": "https://www.jp-bank.japanpost.jp/"
+    "status": "official",
+    "website": "https://www.jp-bank.japanpost.jp/",
+    "provider": "wikimedia",
+    "derivedFrom": "logos/banks/japan-post-bank.svg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/32/Japan_Post_Bank_Logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
   },
   "logos/banks/resona-mono.svg": {
     "kind": "bank-mono",
     "id": "resona",
     "country": "jp",
-    "status": "placeholder",
-    "website": "https://www.resonabank.co.jp/"
+    "status": "official",
+    "website": "https://www.resonabank.co.jp/",
+    "provider": "wikimedia",
+    "derivedFrom": "logos/banks/resona.svg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Resona_Bank_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
   },
   "logos/merchants/doutor.svg": {
     "kind": "merchant",
     "id": "doutor",
     "country": "jp",
-    "status": "placeholder",
-    "domain": "doutor.co.jp"
+    "status": "official",
+    "domain": "doutor.co.jp",
+    "provider": "official-site",
+    "sourceUrl": "https://www.doutor.co.jp/assets/img/home/logo_brand01.svg"
   },
   "logos/banks/us-bank-mono.svg": {
     "kind": "bank-mono",
@@ -2026,8 +2095,11 @@
     "kind": "bank-mono",
     "id": "ally",
     "country": "us",
-    "status": "placeholder",
-    "website": "https://www.ally.com/"
+    "status": "official",
+    "website": "https://www.ally.com/",
+    "provider": "wikimedia",
+    "derivedFrom": "logos/banks/ally.svg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/00/Ally_Financial.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
   },
   "logos/banks/sofi-mono.svg": {
     "kind": "bank-mono",
@@ -2047,7 +2119,9 @@
     "kind": "merchant",
     "id": "chipotle",
     "country": "us",
-    "status": "placeholder",
-    "domain": "chipotle.com"
+    "status": "official",
+    "domain": "chipotle.com",
+    "provider": "official-site",
+    "sourceUrl": "https://www.chipotle.com/content/experience-fragments/chipotle/us/en/xf-header/master/_jcr_content/root/container_712714414/image_411084835.coreimg.svg/1689182077517/cmg-medallion-logo.svg"
   }
 }

@@ -14,7 +14,7 @@ Thank you for helping expand AtlasLogo across regions and payment ecosystems.
    - `logos/merchants/<id>.svg` (square tile) or `.png` (512×512)
    - `logos/networks/<id>.svg`
    - `logos/categories/<id>.svg` (24×24 `currentColor`, stroke `1.75` — original MIT artwork only)
-4. **Record provenance** in `extra/sources.json` (official press kit, brand guidelines, official app store icon, or Wikimedia Commons).
+4. **Record provenance** in `extra/sources.json` (official press kit, brand guidelines, official app store icon, the brand's own website, or Wikimedia Commons).
 5. **Run full verification**:
    ```bash
    npm run verify

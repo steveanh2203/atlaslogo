@@ -185,7 +185,8 @@ export function matchMerchant(statement, options = {}) {
       const joined = alias.words.join("");
       let start;
       if (joined.length <= 2) {
-        start = sameWords(words, alias.words) ? 0 : undefined;
+        // Short aliases (H&M, BT, DM) only count as the statement's first words, where real descriptors put them.
+        start = sameWords(words.slice(0, alias.words.length), alias.words) ? 0 : undefined;
       } else if (compact === joined) {
         start = 0;
       } else {
