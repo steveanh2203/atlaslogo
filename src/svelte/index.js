@@ -4,7 +4,10 @@ import { getBank, getCategory, getMerchant, getNetwork, logoUrl } from "../index
 let globalBaseUrl = "/logos";
 
 export function setLogoBaseUrl(url) {
-  globalBaseUrl = String(url || "/logos").replace(/\/+$/, "");
+  // A loop, not /\/+$/, which backtracks quadratically on long runs of "/".
+  let s = String(url || "/logos");
+  while (s.endsWith("/")) s = s.slice(0, -1);
+  globalBaseUrl = s;
 }
 
 export function getLogoBaseUrl() {

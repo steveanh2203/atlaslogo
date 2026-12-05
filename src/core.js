@@ -69,7 +69,14 @@ export function logoUrl(entry, baseUrl = "/logos", variant = "color") {
     (entry.logos[variant] || entry.logos.color || entry.logos.duotone || entry.logos.line || entry.logos.icon);
   const file = entry.logo ? entry.logo.file : pick ? pick.file : undefined;
   if (!file) return undefined;
-  return String(baseUrl ?? "/logos").replace(/\/+$/, "") + "/" + file;
+  return trimTrailingSlashes(String(baseUrl ?? "/logos")) + "/" + file;
+}
+
+// A loop, not /\/+$/, which backtracks quadratically on long runs of "/".
+function trimTrailingSlashes(s) {
+  let end = s.length;
+  while (end > 0 && s[end - 1] === "/") end--;
+  return s.slice(0, end);
 }
 
 /** Normalize text to ASCII lowercase alphanumeric word tokens. */

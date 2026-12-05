@@ -9,23 +9,29 @@ import { fileURLToPath } from "node:url";
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const UA = "AtlasLogoLogoSync/0.1 (https://atlaslogo.com; open-source fintech logos)";
 
+// Apply `strip` until nothing changes, so nested leftovers like `<scr<script>ipt>` can't survive one pass.
+function untilStable(s, strip) {
+  for (let prev; prev !== s; ) [prev, s] = [s, strip(s)];
+  return s;
+}
+
 // Sanitize raw SVG markup for safe embedding and standalone use
 function sanitizeSvg(raw) {
-  return raw
+  return untilStable(raw, (s) => s
     .replace(/<\?xml[\s\S]*?\?>/gi, "")
     .replace(/<!DOCTYPE[\s\S]*?>/gi, "")
     .replace(/<!--[\s\S]*?-->/g, "")
     .replace(/<metadata[\s\S]*?<\/metadata>/gi, "")
     .replace(/<title[\s\S]*?<\/title>/gi, "")
     .replace(/<desc[\s\S]*?<\/desc>/gi, "")
-    .replace(/<script[\s\S]*?<\/script>/gi, "")
+    .replace(/<script[\s\S]*?<\/script\s*>/gi, "")
     .replace(/<foreignObject[\s\S]*?<\/foreignObject>/gi, "")
     .replace(/\son[a-z]+\s*=\s*("[^"]*"|'[^']*')/gi, "")
     .replace(/<(v|inkscape|sodipodi|i|rdf|cc|dc|serif):[a-z0-9_-]+\b[^>]*\/>/gi, "")
     .replace(/<(v|inkscape|sodipodi|i|rdf|cc|dc|serif):[a-z0-9_-]+\b[\s\S]*?<\/\1:[a-z0-9_-]+>/gi, "")
     .replace(/\s(v|inkscape|sodipodi|i|rdf|cc|dc|serif):[a-z0-9_-]+\s*=\s*("[^"]*"|'[^']*')/gi, "")
     .replace(/\bxlink:href=/g, "href=")
-    .trim();
+    .trim());
 }
 
 // Namespace internal SVG id="..." and url(#...) / href="#..." so multiple SVGs can sit inline on one page
@@ -191,7 +197,7 @@ function findSvgInPage(html, find) {
 function inlineClassFills(svg) {
   const fills = Object.fromEntries([...svg.matchAll(/\.([\w-]+)\s*\{\s*fill:\s*([^;}]+);?\s*\}/g)].map((m) => [m[1], m[2].trim()]));
   if (Object.keys(fills).length === 0) return svg;
-  return svg.replace(/<style[\s\S]*?<\/style>/gi, "").replace(/\bclass="([\w-]+)"/g, (m, c) => (fills[c] ? `fill="${fills[c]}"` : m));
+  return untilStable(svg, (s) => s.replace(/<style[\s\S]*?<\/style\s*>/gi, "")).replace(/\bclass="([\w-]+)"/g, (m, c) => (fills[c] ? `fill="${fills[c]}"` : m));
 }
 
 async function fetchText(url) {
