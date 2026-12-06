@@ -10,10 +10,10 @@ Use the `atlaslogo` CLI (`npx atlaslogo ...`) to inspect IDs, test statement enr
 ## 1. Search and inspect (machine-readable JSON)
 
 ```bash
-npx atlaslogo list <query> --json                 # search across banks, merchants, networks, categories
-npx atlaslogo list --region us --banks --json     # filter by region (global, us, uk, eu) and kind
-npx atlaslogo info chase amazon --json            # metadata, colors, MCCs, aliases, and files
-npx atlaslogo match "SQ *BLUE BOTTLE COFFEE SF" --region us --json
+npx atlaslogo list <query> --json                 # search across banks, merchants, networks, categories, city atlas
+npx atlaslogo list --country us --banks --json    # filter by country pack (us, gb, fr, de, jp; global items always included) and kind
+npx atlaslogo info chase amazon --json            # metadata, colors, MCCs, aliases, files, and CDN URLs
+npx atlaslogo match "SQ *BLUE BOTTLE COFFEE SF" --country us --json
 ```
 
 ## 2. Add to the user's project
@@ -32,14 +32,19 @@ Pick the best integration path for the user's stack:
 3. **Runtime library & statement matching (Node/TS)**:
    ```bash
    npm install atlaslogo
+   npx atlaslogo copy public/logos   # the components load SVGs from /logos; skip this if you use the CDN baseUrl below
    ```
-   ```ts
+   ```tsx
    import { matchMerchant, getBank, getCategory } from "atlaslogo";
-   import { MerchantTile, BankLogo, CategoryIcon } from "atlaslogo/react";
+   import { AtlasLogoProvider, MerchantTile, BankLogo, CategoryIcon } from "atlaslogo/react";
 
-   const hit = matchMerchant("PAYPAL *SPOTIFY 4029357733", { region: "us" });
-   // { merchant: { id: "spotify", ... }, aggregator: "paypal", confidence: 0.96 }
+   const hit = matchMerchant("PAYPAL *SPOTIFY 4029357733", { country: "us" });
+   // { merchant: { id: "spotify", ... }, aggregator: "paypal", confidence: 0.94 }
+
+   // Without copied files, serve the SVGs from the CDN:
+   <AtlasLogoProvider baseUrl="https://cdn.jsdelivr.net/npm/atlaslogo/logos">…</AtlasLogoProvider>
    ```
+   Always pass the cardholder's `country` when known: a local brand's 1–3 letter code (`au`, `DM`, `BT`) only matches with it.
 4. **Python fintech / AI pipelines (100% offline)**:
    ```bash
    pip install atlaslogo
@@ -47,7 +52,7 @@ Pick the best integration path for the user's stack:
    ```python
    from atlaslogo import match_merchant, get_bank
 
-   hit = match_merchant("AMZN MKTP US*2K9X81", region="us")
+   hit = match_merchant("AMZN MKTP US*2K9X81", country="us")
    ```
 
 ## 3. Rights & guardrails

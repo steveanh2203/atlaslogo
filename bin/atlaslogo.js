@@ -82,12 +82,14 @@ function help() {
   console.log(`atlaslogo v${pkg.version} — Global bank, merchant & payment marks + offline statement matcher
 
 Commands:
-  atlaslogo list [query] [--region <us|uk|eu|global>] [--banks|--merchants|--networks|--categories] [--json]
+  atlaslogo list [query] [--country <us|gb|fr|de|jp>] [--banks|--merchants|--networks|--categories|--atlas] [--json]
   atlaslogo info <id...> [--json]
-  atlaslogo match "<statement>" [--region <r>] [--mcc <code>] [--json]
+  atlaslogo match "<statement>" [--country <us|gb|fr|de|jp>] [--mcc <code>] [--json]
   atlaslogo add <id...> [--react|--vue|--svelte] [--ts|--js] [--dir <path>] [--overwrite]
-  atlaslogo copy <dir> [--banks|--merchants|--networks|--categories] [--overwrite]
+  atlaslogo copy <dir> [--banks|--merchants|--networks|--categories|--atlas] [--overwrite]
   atlaslogo skill [--dir <path>] [--global] [--overwrite]
+
+--region is accepted as an alias of --country, and uk as an alias of gb.
 `);
 }
 
@@ -189,7 +191,7 @@ if (cmd === "info") {
 if (cmd === "match") {
   const statement = positional.join(" ").trim();
   if (!statement) {
-    console.error('Usage: atlaslogo match "SQ *BLUE BOTTLE COFFEE SF" [--region us] [--mcc 5814] [--json]');
+    console.error('Usage: atlaslogo match "SQ *BLUE BOTTLE COFFEE SF" [--country us] [--mcc 5814] [--json]');
     process.exit(1);
   }
   const hit = api.matchMerchant(statement, { country: flags.country || flags.region, mcc: flags.mcc });
@@ -250,7 +252,7 @@ if (cmd === "add") {
 if (cmd === "copy") {
   const destRoot = positional[0];
   if (!destRoot) {
-    console.error("Usage: atlaslogo copy <dir> [--banks|--merchants|--networks|--categories]");
+    console.error("Usage: atlaslogo copy <dir> [--banks|--merchants|--networks|--categories|--atlas]");
     process.exit(1);
   }
   const kinds = flags.banks
@@ -261,7 +263,9 @@ if (cmd === "copy") {
         ? ["network"]
         : flags.categories
           ? ["category"]
-          : ["bank", "merchant", "network", "category"];
+          : flags.atlas
+            ? ["atlas"]
+            : ["bank", "merchant", "network", "category", "atlas"];
   const entries = allEntries().filter((e) => kinds.includes(e.kind));
   let copied = 0;
   for (const e of entries) {

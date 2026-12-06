@@ -213,7 +213,7 @@ export function DocsPage() {
             <CodeBlock
               id="qs-npm"
               lang="bash"
-              code={`npm install atlaslogo\n# or Python:\npip install atlaslogo`}
+              code={`npm install atlaslogo\nnpx atlaslogo copy public/logos   # the SVGs the React, Vue & Svelte components load\n# or Python:\npip install atlaslogo`}
             />
             <CodeBlock
               id="qs-usage"
@@ -306,7 +306,7 @@ const jp = getCountryPack("jp");
                   <code key="copy" className={ic}>
                     atlaslogo copy &lt;dir&gt;
                   </code>,
-                  "Copy raw SVG assets into a public folder such as public/logos (--banks, --merchants, --networks, --categories, --overwrite).",
+                  "Copy raw SVG assets into a public folder such as public/logos (--banks, --merchants, --networks, --categories, --atlas, --overwrite).",
                 ],
                 [
                   <code key="skill" className={ic}>
@@ -330,7 +330,9 @@ npx atlaslogo copy public/logos`}
           <DocSection id="frameworks" n="04" title="React, Vue & Svelte">
             <p>
               When loading assets dynamically at runtime (for example, rendering transaction feeds or bank pickers), copy the static
-              assets once with <code className={ic}>npx atlaslogo copy public/logos</code> and configure your base URL:
+              assets once with <code className={ic}>npx atlaslogo copy public/logos</code> and configure your base URL. To skip
+              the copy, set <code className={ic}>baseUrl</code> to the CDN instead:{" "}
+              <code className={ic}>{`https://cdn.jsdelivr.net/npm/atlaslogo@${data.version}/logos`}</code>.
             </p>
             <CodeBlock
               id="fw-react"
