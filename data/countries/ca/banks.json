@@ -1,0 +1,10 @@
+[
+  { "id": "rbc", "name": "RBC Royal Bank", "mark": "RBC", "color": "#005DAA", "accent": "#FEDF01", "website": "https://www.rbcroyalbank.com/" },
+  { "id": "td", "name": "TD Bank", "mark": "TD", "color": "#54B948", "accent": "#1A5336", "website": "https://www.td.com/ca/" },
+  { "id": "scotiabank", "name": "Scotiabank", "mark": "BNS", "color": "#EB0F19", "accent": "#1E1E1E", "website": "https://www.scotiabank.com/" },
+  { "id": "bmo", "name": "BMO", "mark": "BMO", "color": "#0079C1", "accent": "#ED1C24", "website": "https://www.bmo.com/" },
+  { "id": "cibc", "name": "CIBC", "mark": "CIBC", "color": "#C41F3E", "accent": "#8B1D41", "website": "https://www.cibc.com/" },
+  { "id": "desjardins", "name": "Desjardins", "mark": "DESJ", "color": "#00874E", "accent": "#00874E", "website": "https://www.desjardins.com/" },
+  { "id": "tangerine", "name": "Tangerine", "mark": "TANG", "color": "#F2691D", "accent": "#333333", "website": "https://www.tangerine.ca/" },
+  { "id": "eq-bank", "name": "EQ Bank", "mark": "EQB", "color": "#FFCB31", "accent": "#000000", "website": "https://www.eqbank.ca/" }
+]

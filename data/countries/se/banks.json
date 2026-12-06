@@ -1,0 +1,9 @@
+[
+  { "id": "swedbank", "name": "Swedbank", "mark": "SWED", "color": "#FF6600", "accent": "#512B2B", "website": "https://www.swedbank.se/" },
+  { "id": "seb", "name": "SEB", "mark": "SEB", "color": "#60CD18", "accent": "#111111", "website": "https://seb.se/" },
+  { "id": "handelsbanken", "name": "Handelsbanken", "mark": "SHB", "color": "#005AA0", "accent": "#111111", "website": "https://www.handelsbanken.se/" },
+  { "id": "nordea", "name": "Nordea", "mark": "NDA", "color": "#0000A0", "accent": "#00005E", "website": "https://www.nordea.se/" },
+  { "id": "lansforsakringar", "name": "Länsförsäkringar Bank", "mark": "LF", "color": "#004A8F", "accent": "#E30613", "website": "https://www.lansforsakringar.se/" },
+  { "id": "skandia", "name": "Skandia", "mark": "SKAN", "color": "#006F62", "accent": "#111111", "website": "https://www.skandia.se/" },
+  { "id": "ica-banken", "name": "ICA Banken", "mark": "ICAB", "color": "#E3000B", "accent": "#111111", "website": "https://www.icabanken.se/" }
+]

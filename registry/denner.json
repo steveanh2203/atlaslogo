@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "denner",
+  "type": "registry:component",
+  "title": "Denner",
+  "description": "Denner (merchant, ch) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/denner.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZGRkZGRiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE0LjAwIDUzLjI5KSBzY2FsZSgwLjI1MjApIj4KICAgIDxzdHlsZSB0eXBlPSJ0ZXh0L2NzcyI+Cgkuc3Qwe2ZpbGw6I0UzMDAwQjt9Cgkuc3Qxe2ZpbGw6I0ZGRkZGRjt9Cjwvc3R5bGU+CjxnIGlkPSJtLWRlbm5lci1CYWNrcm91bmQiPgoJPHJlY3QgY2xhc3M9InN0MCIgd2lkdGg9IjM5Ni44NSIgaGVpZ2h0PSI4NS4wNCIvPgo8L2c+CjxnIGlkPSJtLWRlbm5lci1ERU5ORVIiPgoJPHBhdGggY2xhc3M9InN0MSIgZD0iTTM0OS43Niw0MS4wOGM3LjMzLDAsOS42OC0yLjg3LDkuNjgtNi40M2MwLTMuNDgtMy4wMi00Ljk5LTcuMjYtNC45OWgtNi4zNWwtMy4xLDExLjQxSDM0OS43NnogTTMzMS4yNCwxNC4xNwoJCWgyMi4zYzE0LjQ0LDAsMjUuMTcsNC41NCwyNS4xNywxOC4wN2MwLDguNjItNC41NCwxNi40LTE1LjcyLDE5Ljg4bDcuODYsMTguNzVoLTIwLjY0bC01LjktMTYuNDhoLTUuMTRsLTQuNDYsMTYuNDhoLTE4Ljc1CgkJTDMzMS4yNCwxNC4xN3ogTTI3Ni44MSwxNC4xN2g0OC4yM2wtNC4xNiwxNS41aC0yOS40MWwtMS43NCw2LjJoMjcuNTJsLTMuNTUsMTMuM2gtMjcuNDRsLTEuNzQsNi4yaDI5LjkzbC00LjE2LDE1LjVoLTQ4Ljc2CgkJTDI3Ni44MSwxNC4xN3ogTTIxMy42MiwxNC4xN2gxNy44NGwxMi43NywyNy4yMWw3LjMzLTI3LjIxaDE4Ljc1bC0xNS4yNyw1Ni42OWgtMTYuOTNsLTEzLjM4LTI4LjJsLTcuNjMsMjguMmgtMTguNzVMMjEzLjYyLDE0LjE3CgkJeiBNMTUwLjUsMTQuMTdoMTcuODRsMTIuNjIsMjcuOTdsNy40OC0yNy45N2gxOC43NWwtMTUuMjcsNTYuNjloLTE2LjkzbC0xMy4xNS0yOC45NWwtNy44NiwyOC45NWgtMTguNzVMMTUwLjUsMTQuMTd6IE05NiwxNC4xNwoJCWg0OC4yM2wtNC4xNiwxNS41aC0yOS40MWwtMS43NCw2LjJoMjcuNTJsLTMuNTUsMTMuM2gtMjcuNDRsLTEuNzQsNi4yaDI5LjkzbC00LjE2LDE1LjVIODAuNzNMOTYsMTQuMTd6IE00NS4yOCw1NC4zMQoJCWMxMC4yLDAsMTguMzctMy43OCwxOC4zNy0xNC4yOWMwLTYuOTUtNC42MS05LjM3LTExLjQ5LTkuMzdoLTQuMjNsLTYuMzUsMjMuNjZINDUuMjh6IE0zMy40MSwxNC4xN2gxOS41OAoJCWMxOC43NSwwLDMwLjM5LDcuNTYsMzAuMzksMjMuODljMCwyMS43LTE2LjkzLDMyLjgxLTM5LjM4LDMyLjgxSDE4LjE0TDMzLjQxLDE0LjE3eiIvPgo8L2c+CiAgPC9nPgogIDxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSIxMjYiIGhlaWdodD0iMTI2IiByeD0iMjciIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0ZFRTJFMiIgc3Ryb2tlLXdpZHRoPSIyIi8+Cjwvc3ZnPgo=\";\n\nexport interface DennerLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function DennerLogo({ size = 40, radius = 10, alt = \"Denner\", style, ...props }: DennerLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

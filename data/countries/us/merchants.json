@@ -29,5 +29,10 @@
   { "id": "marriott", "name": "Marriott", "mark": "MARR", "background": "#A70023", "foreground": "#FFFFFF", "domain": "marriott.com", "category": "travel", "mccs": ["7011"], "aliases": ["marriott.com"] },
   { "id": "hilton", "name": "Hilton", "mark": "HILT", "background": "#231F20", "foreground": "#FFFFFF", "domain": "hilton.com", "category": "travel", "mccs": ["7011"], "aliases": ["hilton.com"] },
   { "id": "ticketmaster", "name": "Ticketmaster", "mark": "TICK", "background": "#026CDF", "foreground": "#FFFFFF", "domain": "ticketmaster.com", "category": "entertainment", "mccs": ["7922"], "aliases": ["ticketmaster.com"] },
-  { "id": "zillow", "name": "Zillow", "mark": "ZILL", "background": "#006AFF", "foreground": "#FFFFFF", "domain": "zillow.com", "category": "housing", "mccs": ["6513"], "aliases": ["zillow.com"] }
+  { "id": "zillow", "name": "Zillow", "mark": "ZILL", "background": "#006AFF", "foreground": "#FFFFFF", "domain": "zillow.com", "category": "housing", "mccs": ["6513"], "aliases": ["zillow.com"] },
+  { "id": "taco-bell", "name": "Taco Bell", "mark": "TB", "background": "#38096C", "foreground": "#FFFFFF", "domain": "tacobell.com", "category": "dining", "mccs": ["5814", "5812"], "aliases": ["taco bell", "tacobell", "tacobell.com"] },
+  { "id": "wendys", "name": "Wendy's", "mark": "WEN", "background": "#E7001C", "foreground": "#FFFFFF", "domain": "wendys.com", "category": "dining", "mccs": ["5814", "5812"], "aliases": ["wendys", "wendy's", "wendys.com"] },
+  { "id": "hulu", "name": "Hulu", "mark": "HULU", "background": "#000000", "foreground": "#1CE783", "domain": "hulu.com", "category": "streaming", "mccs": ["4899", "5815"], "aliases": ["hulu.com", "hulu.com/bill", "hulu llc", "hulu 877-8244858"] },
+  { "id": "exxon", "name": "Exxon", "mark": "XOM", "background": "#ED1B2D", "foreground": "#FFFFFF", "domain": "exxon.com", "category": "transport", "mccs": ["5541", "5542"], "aliases": ["exxon", "exxonmobil", "exxon mobil"] },
+  { "id": "chevron", "name": "Chevron", "mark": "CVX", "background": "#06569C", "foreground": "#FFFFFF", "domain": "chevron.com", "category": "transport", "mccs": ["5541", "5542"], "aliases": ["chevron"] }
 ]

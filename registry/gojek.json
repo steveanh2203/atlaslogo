@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "gojek",
+  "type": "registry:component",
+  "title": "Gojek",
+  "description": "Gojek (merchant, id) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/gojek.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwQUExMyIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMi4wNzIuNzEzYTE1LjM4IDE1LjM4IDAgMCAwLS42NDMuMDExQzUuMzE3Ljk5OC4zNDQgNS44MzUuMDE3IDExLjgxOGMtLjI2NiA0LjkxMyAyLjU0OCA5LjIxIDYuNzIzIDExLjIwNCAxLjU1Ny43NDQgMy40MDUtLjE5IDMuNzA2LTEuODYxLjIwMy0xLjEyNi0uMzgyLTIuMjQxLTEuNDI5LTIuNzQyLTIuMzczLTEuMTM5LTMuOTY2LTMuNjAyLTMuNzc4LTYuNDA2LjIyLTMuMjggMi45MzEtNS45NDUgNi4yNzktNi4xNzEgMy45NTktLjI2NyA3LjI1NyAyLjc5NyA3LjI1NyA2LjYxOSAwIDIuNjIzLTEuNTUzIDQuODg4LTMuODA5IDUuOTY1YTIuNTExIDIuNTExIDAgMCAwLTEuMzk1IDIuNzA2bC4wMTEuMDU2Yy4yOTUgMS42NDQgMi4xMTEgMi41NzggMy42NDMgMS44NTJDMjEuMjMzIDIxLjEzOSAyNCAxNy4xMTcgMjQgMTIuNDYxIDIzLjk5NiA1Ljk5NSAxOC42NjQuNzQ5IDEyLjA3Mi43MTF2LjAwMlptLS4wNjEgNy42MTRjLTIuMzMxIDAtNC4yMjUgMS44NTYtNC4yMjUgNC4xMzkgMCAyLjI4MiAxLjg5NCA0LjEzNyA0LjIyNSA0LjEzNyAyLjMzIDAgNC4yMjUtMS44NTUgNC4yMjUtNC4xMzcgMC0yLjI4My0xLjg5NS00LjEzOS00LjIyNS00LjEzOVoiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface GojekLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function GojekLogo({ size = 40, radius = 10, alt = \"Gojek\", style, ...props }: GojekLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

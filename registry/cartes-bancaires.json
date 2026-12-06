@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "cartes-bancaires",
+  "type": "registry:component",
+  "title": "Cartes Bancaires (CB)",
+  "description": "Cartes Bancaires (CB) (network) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/cartes-bancaires.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst COLOR_SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4NCIgaGVpZ2h0PSI1MiIgdmlld0JveD0iMCAwIDg0IDUyIiBmaWxsPSJub25lIj4KICA8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iODIiIGhlaWdodD0iNTAiIHJ4PSIxMCIgZmlsbD0iIzBGMzE3RCIgc3Ryb2tlPSIjQUUwNzA3IiBzdHJva2Utb3BhY2l0eT0iMC4zNSIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPHJlY3QgeD0iMTAiIHk9IjM4IiB3aWR0aD0iMjIiIGhlaWdodD0iNCIgcng9IjIiIGZpbGw9IiNBRTA3MDciLz4KICA8dGV4dCB4PSI0MiIgeT0iMzAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNGRkZGRkYiIGZvbnQtZmFtaWx5PSJ1aS1zYW5zLXNlcmlmLCBzeXN0ZW0tdWksIC1hcHBsZS1zeXN0ZW0sIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTciIGZvbnQtd2VpZ2h0PSI4MDAiIGxldHRlci1zcGFjaW5nPSIwLjA0ZW0iPkNCPC90ZXh0Pgo8L3N2Zz4K\";\n\nexport interface CartesBancairesLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  height?: number;\n  variant?: \"color\" | \"mono\";\n}\n\nexport function CartesBancairesLogo({ height = 28, variant = \"color\", alt = \"Cartes Bancaires (CB)\", style, ...props }: CartesBancairesLogoProps) {\n  const src = COLOR_SRC;\n  return (\n    <img\n      src={src}\n      alt={alt}\n      height={height}\n      style={{ height, width: \"auto\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

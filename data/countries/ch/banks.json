@@ -1,0 +1,8 @@
+[
+  { "id": "ubs", "name": "UBS", "mark": "UBS", "color": "#E60000", "accent": "#000000", "website": "https://www.ubs.com/" },
+  { "id": "postfinance", "name": "PostFinance", "mark": "PF", "color": "#FDD205", "accent": "#231F20", "website": "https://www.postfinance.ch/" },
+  { "id": "raiffeisen-schweiz", "name": "Raiffeisen Schweiz", "mark": "RAIF", "color": "#EE2722", "accent": "#000000", "website": "https://www.raiffeisen.ch/" },
+  { "id": "zkb", "name": "Zürcher Kantonalbank", "mark": "ZKB", "color": "#003CB4", "accent": "#FFFFFF", "website": "https://www.zkb.ch/" },
+  { "id": "neon", "name": "neon", "mark": "NEON", "color": "#111111", "accent": "#FFFFFF", "website": "https://www.neon-free.ch/" },
+  { "id": "yuh", "name": "Yuh", "mark": "YUH", "color": "#1A1A1A", "accent": "#FFFFFF", "website": "https://www.yuh.com/" }
+]

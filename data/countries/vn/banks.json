@@ -1,0 +1,10 @@
+[
+  { "id": "vietcombank", "name": "Vietcombank", "mark": "VCB", "color": "#006B3F", "accent": "#7AC143", "website": "https://www.vietcombank.com.vn/" },
+  { "id": "techcombank", "name": "Techcombank", "mark": "TCB", "color": "#E31837", "accent": "#1C1C1C", "website": "https://techcombank.com/" },
+  { "id": "bidv", "name": "BIDV", "mark": "BIDV", "color": "#006B68", "accent": "#FFC62F", "website": "https://www.bidv.com.vn/" },
+  { "id": "vietinbank", "name": "VietinBank", "mark": "CTG", "color": "#005BAA", "accent": "#E31837", "website": "https://www.vietinbank.vn/" },
+  { "id": "vpbank", "name": "VPBank", "mark": "VPB", "color": "#00B74F", "accent": "#E00500", "website": "https://www.vpbank.com.vn/" },
+  { "id": "acb", "name": "ACB", "mark": "ACB", "color": "#1F419B", "accent": "#00AEEF", "website": "https://www.acb.com.vn/" },
+  { "id": "tpbank", "name": "TPBank", "mark": "TPB", "color": "#5E2E86", "accent": "#F7941D", "website": "https://tpb.vn/" },
+  { "id": "sacombank", "name": "Sacombank", "mark": "STB", "color": "#0058A0", "accent": "#F37021", "website": "https://www.sacombank.com.vn/" }
+]

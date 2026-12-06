@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "air-india",
+  "type": "registry:component",
+  "title": "Air India",
+  "description": "Air India (merchant, in) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/air-india.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0RBMEUyOSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI2Ljg4IDI2Ljg4KSBzY2FsZSgzLjA5MzMpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik04LjQ4My4wMDFDNi4yNDcuMDQzIDQuMTAyIDEuMDE4IDIuMDkyIDIuODk4Yy4xNDEtLjA2NS0uNTQ1LjQ0LTEuNjM3IDEuNjc2LjAxMy4wMDYtLjAwOS4wMTctLjAxMy4wMjUgMCAwIC4wMTQuMDM3LjE0LS4wNjQuNzUtLjYxIDMuMTk4LTIuODkzIDkuODYuMTAxYTI3Ni41MiAyNzYuNTIgMCAwIDAgNi40MiAyLjc4czEuMDI3IDMuMjM2IDIuMjA3IDYuNjM3YzIuMzk4IDYuODktLjA4NyA5LjEzNS0uNzYgOS44Mi0uMTAyLjExNC0uMDY0LjEyNy0uMDY0LjEyN2ExNi43NDYgMTYuNzQ2IDAgMCAwIDIuMzg1LTIuMDhjMS42MjQtMS42MzcgMi41ODgtMy40MjggMi44NTUtNS4zNDQuMjU0LTEuODc4LS4yMDMtMy41LS41ODQtNC41NjYtLjI2Ni0uNzUtLjQ4MS0xLjM0Ni0uNjcyLTEuODgtLjg2Mi0yLjQyMy0xLjAyOC0yLjg2Ny0xLjYyNS01LjI5bC0uMjAzLS44Yy0uMDIzLS4wMDMuMDA5LS4wMTYuMDE0LS4wMjVsLS43ODctLjI1NGMtMi4zODYtLjc3NC0yLjgwNC0uOTY0LTUuMTY1LTIuMDE3LS41Mi0uMjI5LTEuMTAzLS40OTYtMS44MjYtLjgxMy0uODUtLjM2OC0yLjE0Ni0uODc1LTMuNzA3LS45MjZhOC4wMjcgOC4wMjcgMCAwIDAtLjQ0Ny0uMDA0WiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface AirIndiaLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function AirIndiaLogo({ size = 40, radius = 10, alt = \"Air India\", style, ...props }: AirIndiaLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

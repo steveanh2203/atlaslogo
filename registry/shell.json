@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "shell",
+  "type": "registry:component",
+  "title": "Shell",
+  "description": "Shell (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/shell.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0REMUQyMSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI0LjMyIDI0LjMyKSBzY2FsZSgzLjMwNjcpIiBmaWxsPSIjRkZENTAwIj4KICAgIDxwYXRoIGQ9Ik0xMiAuODYzQzUuMzQuODYzIDAgNi4yNTEgMCAxMi45OGMwIC45OTYuMDM4IDEuMzc0LjI0NiAyLjMzbDMuNjYyIDIuNzEuNTcgNC41MTVoNi4xMDJsLjMyNi4yMjdjLjM3Ny4yNjIuNzA1LjM3NSAxLjA4Mi4zNzUuMzUyIDAgLjczMi0uMTAxIDEuMDI0LS4zMTNsLjM5LS4yODloNi4wOTRsLjU2My00LjUxNSAzLjY5NS0yLjcxYy4yMDgtLjk1Ni4yNDYtMS4zMzQuMjQ2LTIuMzNDMjQgNi4yNTIgMTguNjYxLjg2MyAxMiAuODYzem0uOTk2IDIuMjU4Yy45IDAgMS43NzguMjI0IDIuNTEyLjY0OWwtMi40NjUgMTIuNTQ4IDMuNDItMTIuMDYyYzEuMDU5LjM2IDEuODYzLjk0MSAyLjUwOCAxLjgxNGwuMDI1LjAzNC00LjkwMiAxMC42MTUgNS41NzItOS43MTMuMDMzLjAzYy43NTguNzA4IDEuMjQ3IDEuNTY3IDEuNDkyIDIuNjQ4bC02LjE5NSA3LjY2NiA2LjQzNi02LjUuMDEuMDIxYy4yNTMuNTYzLjQxNyAxLjM2LjQxNyAxLjk5NiAwIC41MDktLjAyNC43MTItLjE2NCAxLjI1bC0zLjU1NCAyLjYwMi0uNDY3IDMuNzFoLTQuNDc1bC0uNTE3LjM5NWMtLjE5OS4xNTgtLjQ4Mi4yNjYtLjY4Mi4yNjYtLjE5OSAwLS40ODMtLjEwOC0uNjgyLS4yNjZsLS41MTctLjM5NEg2LjMyMmwtLjQ0NS0zLjYxLTMuNjI3LTIuNjY2Yy0uMTEtLjQzNi0uMTYtLjgzLS4xNi0xLjI2MSAwLS43Mi4xNTktMS40OS40MjYtMi4wNTNsLjAxMy0uMDI0IDYuNDUgNi41NTFMMi43NSA5LjYyMWMuMjUtMS4wNjMuODc0LTIuMDkgMS42NC0yLjcxM2w1LjU0MiA5Ljc3Nkw0Ljk3OSA2LjFjLjU1NS0uODE0IDEuNDUtMS40NTUgMi41NDYtMS44MjdsMy40MjQgMTIuMDY5TDguMzU1IDMuODE2bC4wNTUtLjAzYy44MTQtLjQ1IDEuNTk4LS42NTcgMi40NTctLjY1Ny4xOTUgMCAuMjg2LjAwNC41MjguMDNsLjU4NyAxMy4wNS40Ni0xMy4wNTljLjIyNC0uMDI1LjMwOS0uMDI5LjU1NC0uMDI5eiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface ShellLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function ShellLogo({ size = 40, radius = 10, alt = \"Shell\", style, ...props }: ShellLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

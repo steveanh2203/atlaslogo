@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "tinder",
+  "type": "registry:component",
+  "title": "Tinder",
+  "description": "Tinder (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/tinder.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZEMjY3QSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI1LjYwIDI1LjYwKSBzY2FsZSgzLjIwMDApIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik05LjMxNyA5LjQ1MWMuMDQ1LjA3My4xMjMuMTIuMjEyLjEyLjA2IDAgLjExNi0uMDIxLjE1OC0uMDU3bC4wMTUtLjAxMmMuMzktLjMyNS43NDEtLjY2IDEuMDcxLTEuMDE3IDMuMjA5LTMuNDgzIDEuMzM1LTcuNzU5IDEuMzItNy43OTktLjA5LS4yMS0uMDMtLjQ1OS4xNS0uNTk0LjE5NS0uMTM1LjQzNS0uMTIuNjE1LjAzMyAxMC44NzUgMTAuMTE0IDcuOTk1IDE3LjgxOCA3Ljc4NSAxOC4zMzctLjg3IDMuMTQxLTQuMzM1IDUuNDE0LTguNDQ0IDUuNTMtLjEzOC4wMDgtLjI0Mi4wMDgtLjM2My4wMDgtNC44NTIgMC04Ljk3Ny0yLjk4OS04Ljk3Ny02LjgwN3YtLjA2YzAtNS4yOTcgNC43OTUtMTAuNTIyIDUuMDA5LTEwLjc0NC4xMzYtLjE0OS4zNDUtLjE5NS41MjUtLjEwNS4xOC4wNzYuMjk3LjI1NS4yOTEuNDUxLS4wNDMgMS4wMzYuMTY3IDEuOTM1LjYzMSAyLjd2LjAxNWwuMDAyLjAwMXoiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface TinderLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function TinderLogo({ size = 40, radius = 10, alt = \"Tinder\", style, ...props }: TinderLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "mtr",
+  "type": "registry:component",
+  "title": "MTR",
+  "description": "MTR (merchant, hk) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/mtr.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0FDMkU0NSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMS45ODcgMS45MTNjLTEuOSAwLTMuNjkzLjMyMS01LjI5OC44ODNDMi43NTYgNC4yNjggMCA3LjgyNiAwIDEyYzAgNC4xNDcgMi43NTYgNy43MDYgNi42ODkgOS4yMDQgMS42MzIuNTYyIDMuNDI1Ljg4MyA1LjMyNS44ODNhMTYuNzQgMTYuNzQgMCAwIDAgNS4yNy0uODU2QzIxLjIxNyAxOS43NTkgMjQgMTYuMTc0IDI0IDEyLjAyN1YxMmMwLTQuMTc0LTIuNzgzLTcuNzMyLTYuNzE2LTkuMjA0YTE2LjI5NSAxNi4yOTUgMCAwIDAtNS4yOTctLjg4M3pNMTAuODkgNS4yNTdoMi4xNjd2My44MjdjMS41MjUtLjQwMiAyLjcwMi0xLjc2NiAyLjc4Mi0zLjM5OWwyLjE2OC4wMjdjLS4xNiAyLjczLTIuMjIgNC45NS00Ljg5NyA1LjM3OHYxLjc5M2MyLjY3Ni40MjggNC43MzYgMi42NzUgNC45MjQgNS40MDRsLTIuMTY3LjAyOGMtLjA4LTEuNjMzLTEuMjU4LTIuOTk3LTIuNzgzLTMuNDI1djMuODUzaC0yLjE2N1YxNC44OWEzLjc3NSAzLjc3NSAwIDAgMC0yLjgxIDMuNDI1bC0yLjE2Ny0uMDI4YTUuODY4IDUuODY4IDAgMCAxIDQuOTIzLTUuNDA0di0xLjc2NkM4LjE4NyAxMC43MTYgNi4xIDguNDY4IDUuOTQgNS43NGwyLjE2Ny0uMDI3QTMuNzExIDMuNzExIDAgMCAwIDEwLjg5IDkuMTFaIi8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface MtrLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function MtrLogo({ size = 40, radius = 10, alt = \"MTR\", style, ...props }: MtrLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

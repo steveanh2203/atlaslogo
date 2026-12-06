@@ -2,10 +2,10 @@
   "model": "Open Core — Free MIT Core, Community-Funded",
   "philosophy": "Every bank/merchant catalog, statement matcher, MIT category icon, and hand-drawn City Atlas artwork (Line, Duotone & Passport Seal) is free and open-source forever. Sponsors fund new country packs today; a hosted Match API and Pro packs of original icons are planned on top of the free core, never in place of it.",
   "nextCountriesVote": [
-    { "code": "kr", "name": "South Korea", "flag": "🇰🇷", "highlights": "KakaoBank, Toss, KB, Coupang, Seoul Seal" },
-    { "code": "sg", "name": "Singapore", "flag": "🇸🇬", "highlights": "DBS, OCBC, UOB, Grab, FairPrice, Marina Bay Seal" },
-    { "code": "ca", "name": "Canada", "flag": "🇨🇦", "highlights": "RBC, TD, Wealthsimple, Tim Hortons, Toronto Seal" },
-    { "code": "au", "name": "Australia", "flag": "🇦🇺", "highlights": "CommBank, Up, Woolworths, Coles, Sydney Seal" }
+    { "code": "za", "name": "South Africa", "flag": "🇿🇦", "highlights": "Capitec, FNB, Standard Bank, Checkers, Pick n Pay" },
+    { "code": "my", "name": "Malaysia", "flag": "🇲🇾", "highlights": "Maybank, CIMB, Touch 'n Go, Mydin, Petronas" },
+    { "code": "ph", "name": "Philippines", "flag": "🇵🇭", "highlights": "BDO, BPI, GCash, Maya, Jollibee" },
+    { "code": "ar", "name": "Argentina", "flag": "🇦🇷", "highlights": "Banco Galicia, Ualá, Mercado Pago, YPF" }
   ],
   "options": [
     {

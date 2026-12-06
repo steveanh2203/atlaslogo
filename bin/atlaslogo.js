@@ -79,12 +79,13 @@ function detectProject(cwd) {
 }
 
 function help() {
+  const codes = api.countries.map((c) => c.code).join("|");
   console.log(`atlaslogo v${pkg.version} — Global bank, merchant & payment marks + offline statement matcher
 
 Commands:
-  atlaslogo list [query] [--country <us|gb|fr|de|jp>] [--banks|--merchants|--networks|--categories|--atlas] [--json]
+  atlaslogo list [query] [--country <${codes}>] [--banks|--merchants|--networks|--categories|--atlas] [--json]
   atlaslogo info <id...> [--json]
-  atlaslogo match "<statement>" [--country <us|gb|fr|de|jp>] [--mcc <code>] [--json]
+  atlaslogo match "<statement>" [--country <${codes}>] [--mcc <code>] [--json]
   atlaslogo add <id...> [--react|--vue|--svelte] [--ts|--js] [--dir <path>] [--overwrite]
   atlaslogo copy <dir> [--banks|--merchants|--networks|--categories|--atlas] [--overwrite]
   atlaslogo skill [--dir <path>] [--global] [--overwrite]

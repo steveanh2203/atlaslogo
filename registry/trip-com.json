@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "trip-com",
+  "type": "registry:component",
+  "title": "Trip.com",
+  "description": "Trip.com (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/trip-com.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzI4N0RGQSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI2Ljg4IDI2Ljg4KSBzY2FsZSgzLjA5MzMpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xNy44MzQgOS4wMDJjLS42OCAwLTEuMjkuMzEtMS43MDcuNzk5di0uNTE0aC0xLjcwOHY4LjM0OGgxLjg5N3YtMi45MjNjLjQxNi4zNDQuOTQzLjU1MSAxLjUxOC41NTEgMS42NzcgMCAzLjAzNi0xLjQwMSAzLjAzNi0zLjEzcy0xLjM2LTMuMTMtMy4wMzYtMy4xM3ptLS4xOSA0LjUxNmMtLjczMyAwLTEuMzI4LS42Mi0xLjMyOC0xLjM4NXMuNTk1LTEuMzg1IDEuMzI4LTEuMzg1Yy43MzQgMCAxLjMyOC42MiAxLjMyOCAxLjM4NXMtLjU5NCAxLjM4NS0xLjMyOCAxLjM4NXptNi4zNTYuNjA3YTEuMTM4IDEuMTM4IDAgMSAxLTIuMjc3IDAgMS4xMzggMS4xMzggMCAwIDEgMi4yNzcgMHpNMTMuMjA1IDcuNDI4YTEuMDYyIDEuMDYyIDAgMSAxLTIuMTI1IDAgMS4wNjIgMS4wNjIgMCAwIDEgMi4xMjUgMHptLTIuMDExIDEuODU5aDEuODk3djUuNjkyaC0xLjg5N1Y5LjI4N3pNNi44MyA4LjIyNUg0LjM2NHY2Ljc1NEgyLjQ2NlY4LjIyNUgwVjYuNjNoNi44M3YxLjU5NHptMy4wMzUgMS4wMzNjLjEzIDAgLjI1NS4wMTIuMzguMDN2MS43NGExLjU1IDEuNTUgMCAwIDAtLjI5Ny0uMDMxYy0uODggMC0xLjU5NC42MTItMS41OTQgMS41OTN2Mi4zODlINi40NTFWOS4yODdoMS43MDd2LjljLjM2My0uNTU4Ljk5MS0uOTMgMS43MDctLjkzeiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface TripComLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function TripComLogo({ size = 40, radius = 10, alt = \"Trip.com\", style, ...props }: TripComLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

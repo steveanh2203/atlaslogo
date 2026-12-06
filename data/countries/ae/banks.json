@@ -1,0 +1,10 @@
+[
+  { "id": "first-abu-dhabi-bank", "name": "First Abu Dhabi Bank", "mark": "FAB", "color": "#00468C", "accent": "#EF2E24", "website": "https://www.bankfab.com/" },
+  { "id": "emirates-nbd", "name": "Emirates NBD", "mark": "ENBD", "color": "#0033A0", "accent": "#F2A900", "website": "https://www.emiratesnbd.com/" },
+  { "id": "adcb", "name": "Abu Dhabi Commercial Bank", "mark": "ADCB", "color": "#C8102E", "accent": "#233741", "website": "https://www.adcb.com/" },
+  { "id": "dubai-islamic-bank", "name": "Dubai Islamic Bank", "mark": "DIB", "color": "#007A3D", "accent": "#C5A059", "website": "https://www.dib.ae/" },
+  { "id": "mashreq", "name": "Mashreq", "mark": "MSHQ", "color": "#FF5E00", "accent": "#1D1D1B", "website": "https://www.mashreq.com/" },
+  { "id": "adib", "name": "Abu Dhabi Islamic Bank", "mark": "ADIB", "color": "#0072CE", "accent": "#00A3E0", "website": "https://www.adib.ae/" },
+  { "id": "rakbank", "name": "RAKBANK", "mark": "RAK", "color": "#E31837", "accent": "#FDB913", "website": "https://www.rakbank.ae/" },
+  { "id": "wio-bank", "name": "Wio Bank", "mark": "WIO", "color": "#5B2EFF", "accent": "#00E5A3", "website": "https://www.wio.io/" }
+]

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "volg",
+  "type": "registry:component",
+  "title": "Volg",
+  "description": "Volg (merchant, ch) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/volg.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZGRkZGRiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE0LjAwIDM4Ljk4KSBzY2FsZSgwLjQ0MDYpIj4KICAgIDxkZWZzPjxzdHlsZSB0eXBlPSJ0ZXh0L2NzcyI+LmNscy0xe2ZpbGw6IzAwNDk4MjtzdHJva2U6IzAwNDk4MjtzdHJva2Utd2lkdGg6MC4ycHg7fS5jbHMtMntmaWxsOiNmZmVkMDA7c3Ryb2tlOiNmZmVkMDA7c3Ryb2tlLXdpZHRoOjAuMjJweDt9PC9zdHlsZT48L2RlZnM+PGcgaWQ9Im0tdm9sZy1FYmVuZV8yIiBkYXRhLW5hbWU9IkViZW5lIDIiPjxnIGlkPSJtLXZvbGctRWJlbmVfMS0yIiBkYXRhLW5hbWU9IkViZW5lIDEiPjxyZWN0IGNsYXNzPSJjbHMtMSIgeD0iMC4xIiB5PSIwLjEiIHdpZHRoPSIyMjYuNzciIGhlaWdodD0iMTEzLjM5Ii8+PHBhdGggY2xhc3M9ImNscy0yIiBkPSJNOTkuODcsNjguNjdDOTQuMzksNjguNjcsOTAsNjMsOTAsNTUuOTJzNC40NC0xMi43Niw5LjkyLTEyLjc2LDkuOTIsNS43MSw5LjkyLDEyLjc2UzEwNS4zNSw2OC42Nyw5OS44Nyw2OC42N1ptODYuODItLjFjLTUuNDgsMC05LjkyLTUuNzEtOS45Mi0xMi43NnM0LjQ0LTEyLjc1LDkuOTItMTIuNzUsOS45Miw1LjcxLDkuOTIsMTIuNzVTMTkyLjE3LDY4LjU3LDE4Ni42OSw2OC41N1ptLTMyLDE0LjcyYTE5LDE5LDAsMCwwLDcsMTIuMTNjOSw3LjQ4LDE3LjcxLDguMjUsMjQsOC4yNWEzMC43LDMwLjcsMCwwLDAsMjEuNS04LjA2LDI4LjI2LDI4LjI2LDAsMCwwLDkuNjItMjEuMjV2LTQzTDE5Ny44NCwzNGMtNS01LTE0LjY0LTYuODEtMjItNS40LTExLjcsMi4yNC0xOS4yMywxMi4yLTIxLjE0LDIyLjlWMTIuNTlsLTIyLjUyLDNWNTIuMjRDMTI5LjY1LDM4LjQ5LDExNi4xNSwyOCw5OS44NywyOGMtMTIuODQsMC0yNCw2LjUzLTI5LjMxLDE2TDgxLjMyLDEyLjU3bC0yMy42MywzTDQ0LjM3LDYwLjE5LDMxLjE0LDEyLjU5bC0yMiwyLjc4TDMxLjcxLDgzLjI5SDU3LjEzbDEwLjI2LTMwYTI3LjIxLDI3LjIxLDAsMCwwLS4yNiwzLjYzYzAsMTYsMTQuNjYsMjguOTEsMzIuNzQsMjguOTEsMTYuMjgsMCwyOS43OC0xMC41LDMyLjMxLTI0LjI1VjgzLjI5SDE1NC43VjYxLjQ5YzEuMjYsOC41Niw2LjQ1LDE0LjI5LDEzLjI0LDE3LjcyLDcuMDcsMy41NywxOS45MiwzLjgsMjguNjYtMi4zNCwwLDYuOTEtMS42NiwxMy40Mi0xMCwxMy40MmE5LjQ0LDkuNDQsMCwwLDEtOS4zNi03WiIvPjwvZz48L2c+CiAgPC9nPgogIDxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSIxMjYiIGhlaWdodD0iMTI2IiByeD0iMjciIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0RCRUFGRSIgc3Ryb2tlLXdpZHRoPSIyIi8+Cjwvc3ZnPgo=\";\n\nexport interface VolgLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function VolgLogo({ size = 40, radius = 10, alt = \"Volg\", style, ...props }: VolgLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

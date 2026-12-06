@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "techcombank",
+  "type": "registry:component",
+  "title": "Techcombank",
+  "description": "Techcombank (bank, vn) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/techcombank.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst COLOR_SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxODUiIGhlaWdodD0iNDgiIHZpZXdCb3g9IjAgMCAxODUgNDgiIGZpbGw9Im5vbmUiPgogIDxyZWN0IHg9IjIiIHk9IjYiIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgcng9IjEwIiBmaWxsPSIjRTMxODM3IiAvPgogIDxjaXJjbGUgY3g9IjMyIiBjeT0iMTIiIHI9IjQiIGZpbGw9IiMxQzFDMUMiIC8+CiAgPHRleHQgeD0iMjAiIHk9IjI5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjRkZGRkZGIiBmb250LWZhbWlseT0idWktc2Fucy1zZXJpZiwgc3lzdGVtLXVpLCAtYXBwbGUtc3lzdGVtLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iODAwIj5UQ0I8L3RleHQ+CiAgPHRleHQgeD0iNDgiIHk9IjMwIiBmaWxsPSIjMEYxNzJBIiBmb250LWZhbWlseT0idWktc2Fucy1zZXJpZiwgc3lzdGVtLXVpLCAtYXBwbGUtc3lzdGVtLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNzAwIiBsZXR0ZXItc3BhY2luZz0iLTAuMDJlbSI+VGVjaGNvbWJhbms8L3RleHQ+Cjwvc3ZnPgo=\";\nconst MONO_SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxODUiIGhlaWdodD0iNDgiIHZpZXdCb3g9IjAgMCAxODUgNDgiIGZpbGw9Im5vbmUiPgogIDxyZWN0IHg9IjIiIHk9IjYiIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgcng9IjEwIiBmaWxsPSJjdXJyZW50Q29sb3IiIGZpbGwtb3BhY2l0eT0iMC4xNCIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMiIvPgogIDxjaXJjbGUgY3g9IjMyIiBjeT0iMTIiIHI9IjQiIGZpbGw9ImN1cnJlbnRDb2xvciIgZmlsbC1vcGFjaXR5PSIwLjYiLz4KICA8dGV4dCB4PSIyMCIgeT0iMjkiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9ImN1cnJlbnRDb2xvciIgZm9udC1mYW1pbHk9InVpLXNhbnMtc2VyaWYsIHN5c3RlbS11aSwgLWFwcGxlLXN5c3RlbSwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjgwMCI+VENCPC90ZXh0PgogIDx0ZXh0IHg9IjQ4IiB5PSIzMCIgZmlsbD0iY3VycmVudENvbG9yIiBmb250LWZhbWlseT0idWktc2Fucy1zZXJpZiwgc3lzdGVtLXVpLCAtYXBwbGUtc3lzdGVtLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNzAwIiBsZXR0ZXItc3BhY2luZz0iLTAuMDJlbSI+VGVjaGNvbWJhbms8L3RleHQ+Cjwvc3ZnPgo=\";\n\nexport interface TechcombankLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  height?: number;\n  variant?: \"color\" | \"mono\";\n}\n\nexport function TechcombankLogo({ height = 28, variant = \"color\", alt = \"Techcombank\", style, ...props }: TechcombankLogoProps) {\n  const src = variant === \"mono\" ? MONO_SRC : COLOR_SRC;\n  return (\n    <img\n      src={src}\n      alt={alt}\n      height={height}\n      style={{ height, width: \"auto\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

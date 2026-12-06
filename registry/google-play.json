@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "google-play",
+  "type": "registry:component",
+  "title": "Google Play",
+  "description": "Google Play (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/google-play.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzQxNDE0MSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0yMi4wMTggMTMuMjk4bC0zLjkxOSAyLjIxOC0zLjUxNS0zLjQ5MyAzLjU0My0zLjUyMSAzLjg5MSAyLjIwMmExLjQ5IDEuNDkgMCAwIDEgMCAyLjU5NHpNMS4zMzcuOTI0YTEuNDg2IDEuNDg2IDAgMCAwLS4xMTIuNTY4djIxLjAxN2MwIC4yMTcuMDQ1LjQxOS4xMjQuNmwxMS4xNTUtMTEuMDg3TDEuMzM3LjkyNHptMTIuMjA3IDEwLjA2NWwzLjI1OC0zLjIzOEwzLjQ1LjE5NWExLjQ2NiAxLjQ2NiAwIDAgMC0uOTQ2LS4xNzlsMTEuMDQgMTAuOTczem0wIDIuMDY3bC0xMSAxMC45MzNjLjI5OC4wMzYuNjEyLS4wMTYuOTA2LS4xODNsMTMuMzI0LTcuNTQtMy4yMy0zLjIxeiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface GooglePlayLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function GooglePlayLogo({ size = 40, radius = 10, alt = \"Google Play\", style, ...props }: GooglePlayLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

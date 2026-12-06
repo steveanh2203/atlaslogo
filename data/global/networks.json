@@ -8,5 +8,13 @@
   { "id": "google-pay", "name": "Google Pay", "mark": "GPAY", "color": "#4285F4", "accent": "#34A853", "website": "https://pay.google.com/" },
   { "id": "paypal", "name": "PayPal", "mark": "PP", "color": "#003087", "accent": "#009CDE", "website": "https://www.paypal.com/" },
   { "id": "stripe", "name": "Stripe", "mark": "STRP", "color": "#635BFF", "accent": "#0A2540", "website": "https://stripe.com/" },
-  { "id": "sepa", "name": "SEPA", "mark": "SEPA", "color": "#003399", "accent": "#FFCC00", "website": "https://www.europeanpaymentscouncil.eu/" }
+  { "id": "sepa", "name": "SEPA", "mark": "SEPA", "color": "#003399", "accent": "#FFCC00", "website": "https://www.europeanpaymentscouncil.eu/" },
+  { "id": "unionpay", "name": "UnionPay", "mark": "UP", "color": "#E21836", "accent": "#00447C", "website": "https://www.unionpayintl.com/" },
+  { "id": "diners-club", "name": "Diners Club International", "mark": "DC", "color": "#004C97", "accent": "#231F20", "website": "https://www.dinersclub.com/" },
+  { "id": "maestro", "name": "Maestro", "mark": "MAES", "color": "#00A2E5", "accent": "#EB001B", "website": "https://www.mastercard.com/" },
+  { "id": "cartes-bancaires", "name": "Cartes Bancaires (CB)", "mark": "CB", "color": "#0F317D", "accent": "#AE0707", "website": "https://www.cartes-bancaires.com/" },
+  { "id": "girocard", "name": "girocard", "mark": "GIRO", "color": "#1F3A6A", "accent": "#5DC4E9", "website": "https://www.girocard.eu/" },
+  { "id": "alipay", "name": "Alipay", "mark": "ALI", "color": "#1677FF", "accent": "#FFFFFF", "website": "https://www.alipay.com/" },
+  { "id": "wechat-pay", "name": "WeChat Pay", "mark": "WX", "color": "#07C160", "accent": "#FFFFFF", "website": "https://pay.weixin.qq.com/" },
+  { "id": "samsung-pay", "name": "Samsung Pay", "mark": "SPAY", "color": "#1428A0", "accent": "#000000", "website": "https://www.samsung.com/samsung-pay/" }
 ]

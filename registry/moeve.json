@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "moeve",
+  "type": "registry:component",
+  "title": "Moeve",
+  "description": "Moeve (merchant, es) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/moeve.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZGRkZGRiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE0LjAwIDU0LjgzKSBzY2FsZSgwLjkxNzQpIj4KICAgIDxwYXRoIGQ9Ik05OS41NyAxNi4wNWMtMi4wOC0uMDItNC4zMS0xLjAxLTUuMDYtMi43TDEwOSA4LjI3bC0uNDktMS40NkMxMDcuMTUgMi43MSAxMDMuNzcgMCA5OC45NCAwYy01LjgxIDAtMTAuMDIgNC41Ny0xMC4wMiAxMCAwIDUuODggNC42NiA5Ljk5IDEwLjY1IDkuOTkgMy43OSAwIDcuNDQtMS44NSA5LjI3LTUuMTNsLTMuOTUtMS40Yy0xLjE1IDEuNzItMy4yNCAyLjYyLTUuMzIgMi42Wm0tLjM4LTEyLjEyYzIuMzEgMCAzLjc2IDEuMjQgNC4zMiAyLjM3TDkzLjM3IDkuODdjLS4yNS0zLjMxIDIuMjItNS45MyA1LjgyLTUuOTNaTTg1LjA5LjU5bC01LjU0IDEzLjc0TDczLjkzLjU5aC00Ljk3bDcuNjEgMTcuNWMuNTMgMS4yMiAxLjYyIDEuOSAyLjk5IDEuOXMyLjQxLS42OCAyLjk0LTEuOUw5MC4xLjU5em0tNTguMDcgOS40QzI3LjAyIDQuMzcgMzEuNjEgMCAzNy41NCAwczEwLjUyIDQuMzggMTAuNTIgMTAtNC41OSA5Ljk5LTEwLjUyIDkuOTktMTAuNTItNC4zOC0xMC41Mi0xMC4wMVptNC40OS0uMDFjMCAzLjM2IDIuNTggNS44OSA2LjAxIDUuODlzNi4wMS0yLjUzIDYuMDEtNS44OS0yLjU4LTUuODUtNi4wMS01Ljg1LTYuMDEgMi40OS02LjAxIDUuODVtMzcuOS0zLjE3QzY4LjA0IDIuNzEgNjQuNjcgMCA1OS44MyAwYy01LjggMC0xMC4wMiA0LjU3LTEwLjAyIDEwIDAgNS44OCA0LjY2IDkuOTkgMTAuNjUgOS45OSAzLjc5IDAgNy40NC0xLjg1IDkuMjctNS4xM2wtMy45NS0xLjRjLTEuMTUgMS43Mi0zLjIzIDIuNjItNS4zMiAyLjYtMi4wOC0uMDItNC4zMS0xLjAxLTUuMDYtMi43bDE0LjQ5LTUuMDgtLjQ5LTEuNDZaTTU0LjI2IDkuODZjLS4yNS0zLjMxIDIuMjItNS45MyA1LjgyLTUuOTMgMi4zMSAwIDMuNzcgMS4yNCA0LjMyIDIuMzdMNTQuMjYgOS44N1pNNS4wNi41OWg3LjI0YzcuMTggMCAxMyA1LjYxIDEyLjk5IDEyLjUzdjYuMzFoLTUuMDVWNi4xOWMtLjAxLS41Ni0uMzgtLjkxLS45Ni0uOTFINS4wNnptNS4wNyAxOS4zOSA1LjA2LTEuOFY4LjgzbC01LjA2LTEuNzl2MTIuOTVabS01LjA3LTEuOEwwIDE5Ljk4VjcuMDRsNS4wNiAxLjc5eiIgZmlsbD0iIzA0N2RiYSIgZmlsbC1ydWxlPSJldmVub2RkIiBkYXRhLW5hbWU9IkNhcGEgMSIvPgogIDwvZz4KICA8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMTI2IiBoZWlnaHQ9IjEyNiIgcng9IjI3IiBmaWxsPSJub25lIiBzdHJva2U9IiNFMEYyRkUiIHN0cm9rZS13aWR0aD0iMiIvPgo8L3N2Zz4K\";\n\nexport interface MoeveLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function MoeveLogo({ size = 40, radius = 10, alt = \"Moeve\", style, ...props }: MoeveLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

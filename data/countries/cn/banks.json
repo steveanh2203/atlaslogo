@@ -1,0 +1,9 @@
+[
+  { "id": "icbc", "name": "ICBC", "mark": "ICBC", "color": "#C7000B", "accent": "#111111", "website": "https://www.icbc.com.cn/" },
+  { "id": "china-construction-bank", "name": "China Construction Bank", "mark": "CCB", "color": "#0066B3", "accent": "#004B91", "website": "https://www.ccb.com/" },
+  { "id": "bank-of-china", "name": "Bank of China", "mark": "BOC", "color": "#B81C22", "accent": "#8C1D23", "website": "https://www.boc.cn/" },
+  { "id": "agricultural-bank-of-china", "name": "Agricultural Bank of China", "mark": "ABC", "color": "#009882", "accent": "#C69C6D", "website": "https://www.abchina.com/" },
+  { "id": "china-merchants-bank", "name": "China Merchants Bank", "mark": "CMB", "color": "#C8152D", "accent": "#1B1B1B", "website": "https://www.cmbchina.com/" },
+  { "id": "bank-of-communications", "name": "Bank of Communications", "mark": "BOCOM", "color": "#1E4C9A", "accent": "#1E4C9A", "website": "https://www.bankcomm.com/" },
+  { "id": "ping-an-bank", "name": "Ping An Bank", "mark": "PAB", "color": "#F05A23", "accent": "#F05A23", "website": "https://bank.pingan.com/" }
+]

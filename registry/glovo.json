@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "glovo",
+  "type": "registry:component",
+  "title": "Glovo",
+  "description": "Glovo (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/glovo.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwQTA4MiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI2Ljg4IDI2Ljg4KSBzY2FsZSgzLjA5MzMpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMi4wMTIgMEM3Ljg0NyAwIDQuNDU5IDMuMzg4IDQuNDU5IDcuNTUzYzAgMS41NzYuNDk0IDMuMTA2IDEuNDEyIDQuNGwuMjExLjI4MSAzLjkzIDUuNTU1cy40Ny43NzUgMS41MjkuNzc1aC45NDFjMS4wMzYgMCAxLjUzLS43NzUgMS41My0uNzc1bDMuOTMtNS41NTUuMTg3LS4yOGE3LjQzIDcuNDMgMCAwIDAgMS40MTItNC40MDFDMTkuNTY0IDMuMzg4IDE2LjE3NiAwIDEyLjAxMSAwWm0wIDMuNjkzYTMuODM3IDMuODM3IDAgMCAxIDMuODM2IDMuODM2YzAgLjgyNC0uMjYgMS41NzgtLjczIDIuMjM3bC0uMjEyLjI4LTIuODk0IDQuMDk1LTIuODk1LTQuMDctLjIxLS4zMDVhMy44NDggMy44NDggMCAwIDEtLjczMS0yLjIzNyAzLjgzNyAzLjgzNyAwIDAgMSAzLjgzNi0zLjgzNnptLTIuMTE3IDE4LjI2YzAgMS4xMDYuODkzIDIuMDIzIDIuMDcgMi4wNDcgMS4yMjMgMCAyLjExNy0uOTE3IDIuMTE3LTIuMDU5IDAtMS4xNC0uODk0LTIuMDU4LTIuMDk0LTIuMDU4LTEuMiAwLTIuMDkzLjkxNy0yLjA5MyAyLjA3eiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface GlovoLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function GlovoLogo({ size = 40, radius = 10, alt = \"Glovo\", style, ...props }: GlovoLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

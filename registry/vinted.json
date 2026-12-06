@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "vinted",
+  "type": "registry:component",
+  "title": "Vinted",
+  "description": "Vinted (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/vinted.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwNzc4MiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xOS4zMTYgMGMtLjI1OCAwLS41NzEuMjE3LTEuNDE1Ljk1My0uMy4xMDgtLjYyNy4wMjctMS4wMDguNjEzLTIuMTUgMy4wOS0zLjgyNSAxNC42NDgtNS4yNTUgMTcuOTg0LS4yODYtMS40NDQtLjg4NS0xMC44MzctMS4xMTYtMTMuNDEtLjAyOC0uNDc3LjAyNy0xLjA3Ni4wMjctMS40MyAwLTIuMzY4LS41MTYtMy41NjctMi44ODYtMy41NjctMS4xOTggMC0yLjM4Mi40MzYtMy4wMDggMS4yMjYtLjI5OS40MDgtLjQwOS43MDgtLjQwOSAxLjQ0MyAwIDQuOTE1IDEuMTcxIDEyLjk3MyAyLjQ3OCAxOC4yMjhDNy4xMzIgMjMuNjg4IDguNjAzIDI0IDkuOTkgMjRjLjY1NCAwIDEuMzA3LS4wODEgMi4yMzMtLjU0NCAzLjIxMi0xLjU2NyA0LjA3LTUuODQgNC45LTkuOTkzLjE1LS43NDkuODk5LTQuMzcgMS4yNTMtNi4yNzUuNDc2LTIuNiAxLjAyLTUuNTQgMS4zNDctNi42MTdDMTkuODMzLjI0NSAxOS42MyAwIDE5LjMxNyAweiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface VintedLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function VintedLogo({ size = 40, radius = 10, alt = \"Vinted\", style, ...props }: VintedLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

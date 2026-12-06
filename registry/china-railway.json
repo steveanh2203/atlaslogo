@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "china-railway",
+  "type": "registry:component",
+  "title": "China Railway 12306",
+  "description": "China Railway 12306 (merchant, cn) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/china-railway.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZGRkZGRiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDY0LjAwIDYyLjAwKSBzY2FsZSgwLjQwMDApIj4KICAgIDxwYXRoIGQ9Ik0zNC44OTkwMDQgNjguNjM3MTU5YTc3IDc3IDAgMSAwLTY5Ljc5ODAwNyAwbC0xNC4xNTE5NjUgMTguNTA2NDE1QTEwMCAxMDAgMCAwIDEtMTguOTkxNTktOTguMTgwMDM2IDEwIDEwIDAgMCAxLTEwLTEwOS41NDQ1MTFhMTEwIDExMCAwIDAgMSAyMCAwIDEwIDEwIDAgMCAxIDguOTkxNTkgMTEuMzY0NDc1IDEwMCAxMDAgMCAwIDEgMzAuMDU5Mzc4IDE4NS4zMjM2MXptMjYuODg1NDYxIDM4LjcxOTczNEE0IDQgMCAwIDEgNjUgMTExLjI3OTIxNlYxMjBILTY1di04LjcyMDc4NGE0IDQgMCAwIDEgMy4yMTU1MzUtMy45MjIzMjNsNDIuNTMwMDkxLTguNTA2MDE4QTE0IDE0IDAgMCAwLTggODUuMTIyNzQ1VjI4LjI1NzNhMTAgMTAgMCAwIDAtNy4yNTI3ODktOS42MTUyMzlMLTM1IDEzVi01LjE2OTc1N0ExNCAxNCAwIDAgMS0yMi4xMDUyNjMtMTkuMTI2MDZhMjgwIDI4MCAwIDAgMSA0NC4yMTA1MjYgMEExNCAxNCAwIDAgMSAzNS01LjE2OTc1N1YxM2wtMTkuNzQ3MjExIDUuNjQyMDZBMTAgMTAgMCAwIDAgOCAyOC4yNTczdjU2Ljg2NTQ0NWExNCAxNCAwIDAgMCAxMS4yNTQzNzMgMTMuNzI4MTI5eiIgZmlsbD0iI2U2MDAxMiIvPgogIDwvZz4KICA8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMTI2IiBoZWlnaHQ9IjEyNiIgcng9IjI3IiBmaWxsPSJub25lIiBzdHJva2U9IiNGRUUyRTIiIHN0cm9rZS13aWR0aD0iMiIvPgo8L3N2Zz4K\";\n\nexport interface ChinaRailwayLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function ChinaRailwayLogo({ size = 40, radius = 10, alt = \"China Railway 12306\", style, ...props }: ChinaRailwayLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

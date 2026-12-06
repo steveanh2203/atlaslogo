@@ -1,0 +1,10 @@
+[
+  { "id": "pko-bp", "name": "PKO Bank Polski", "mark": "PKO", "color": "#003574", "accent": "#E30613", "website": "https://www.pkobp.pl/" },
+  { "id": "bank-pekao", "name": "Bank Pekao", "mark": "PKAO", "color": "#D6001C", "accent": "#111111", "website": "https://www.pekao.com.pl/" },
+  { "id": "santander-pl", "name": "Santander Bank Polska", "mark": "SANT", "color": "#EC0000", "accent": "#111111", "website": "https://www.santander.pl/" },
+  { "id": "ing-pl", "name": "ING Bank Śląski", "mark": "ING", "color": "#FF6200", "accent": "#000066", "website": "https://www.ing.pl/" },
+  { "id": "mbank", "name": "mBank", "mark": "MBK", "color": "#AE0000", "accent": "#FF6600", "website": "https://www.mbank.pl/" },
+  { "id": "bank-millennium", "name": "Bank Millennium", "mark": "MILL", "color": "#D50057", "accent": "#111111", "website": "https://www.bankmillennium.pl/" },
+  { "id": "alior-bank", "name": "Alior Bank", "mark": "ALR", "color": "#7A0026", "accent": "#D4AF37", "website": "https://www.aliorbank.pl/" },
+  { "id": "bnp-paribas-pl", "name": "BNP Paribas Bank Polska", "mark": "BNPP", "color": "#008053", "accent": "#111111", "website": "https://www.bnpparibas.pl/" }
+]

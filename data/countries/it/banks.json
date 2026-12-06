@@ -1,0 +1,9 @@
+[
+  { "id": "intesa-sanpaolo", "name": "Intesa Sanpaolo", "mark": "ISP", "color": "#0F6735", "accent": "#F17321", "website": "https://www.intesasanpaolo.com/" },
+  { "id": "unicredit", "name": "UniCredit", "mark": "UC", "color": "#E2001A", "accent": "#000000", "website": "https://www.unicredit.it/" },
+  { "id": "poste-italiane", "name": "Poste Italiane (BancoPosta)", "mark": "POSTE", "color": "#0047BB", "accent": "#FFE000", "website": "https://www.poste.it/" },
+  { "id": "fineco", "name": "Fineco", "mark": "FIN", "color": "#00549F", "accent": "#FDC82F", "website": "https://finecobank.com/" },
+  { "id": "banca-mediolanum", "name": "Banca Mediolanum", "mark": "MED", "color": "#192D6E", "accent": "#1E96D7", "website": "https://www.bancamediolanum.it/" },
+  { "id": "bper", "name": "BPER Banca", "mark": "BPER", "color": "#005157", "accent": "#00AC69", "website": "https://www.bper.it/" },
+  { "id": "banco-bpm", "name": "Banco BPM", "mark": "BBPM", "color": "#33705C", "accent": "#FFFFFF", "website": "https://www.bancobpm.it/" }
+]

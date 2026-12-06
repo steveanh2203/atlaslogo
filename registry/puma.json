@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "puma",
+  "type": "registry:component",
+  "title": "PUMA",
+  "description": "PUMA (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/puma.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwMDAwMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI1LjYwIDI1LjYwKSBzY2FsZSgzLjIwMDApIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0yMy44NDUgMy4wMDhjLS40MTctLjUzMy0xLjE0Ni0uMTA2LTEuNDY3LjA4LTIuMjg0IDEuMzQ2LTIuNjIxIDMuNzE2LTMuNDE3IDUuMDc3LS42MjYgMS4wOS0xLjY1MiAxLjg5LTIuNTggMS45NTItLjY4Ni4wNDktMS40My0uMDg0LTIuMTY4LS40MDUtMS44MDctLjc4MS0yLjc4LTEuNzkyLTMuMDE3LTEuOTctLjQ4Ny0uMzctNC4yMy00LjAxNS03LjI4LTQuMTY0IDAgMC0uMzcyLS43NS0uNDY1LS43NjMtLjIyMi0uMDI1LS40NS40NTEtLjYxNi41MDEtLjE1LjA1My0uNDEzLS41MTItLjU2NS0uNDg3LS4xNTMuMDItLjMwMi41ODYtLjYuODc3LS4yMi4yMTMtLjQ4Ni4yLS42MzcuNDYzLS4wNTIuMDk2LS4wMzQuMjY1LS4wOTMuNDItLjEyNy4zMi0uNTUxLjM1NC0uNTU1LjY5NyAwIC4zODEuMzU3LjQ1NC42NjkuNzIuMjQ4LjIxMi4yNjUuMzYyLjU1NC40NjEuMjU4LjA4OC42MzItLjE4Ny45NjQtLjA4OC4yNzcuMDgxLjU0My4xNC42MDIuNDIzLjA1NC4yNTYgMCAuNjU4LS4zNC42MTMtLjExMi0uMDE1LS41OTgtLjE3NC0xLjE5OC0uMTEtLjcyNS4wNzctMS41NTMuMzA5LTEuNjM0IDEuMTEtLjA0MS40NDcuNTE0Ljk3IDEuMDU1Ljg2Ni4zNzEtLjA3MS4xOTYtLjUwNi4zOTktLjcxNi4yNjctLjI3IDEuNzcyLjk0NCAzLjE3Mi45NDQuNTkzIDAgMS4wMzEtLjE1IDEuNDY3LS42MDUuMDQtLjAyOS4wOTMtLjEwMi4xNTUtLjExYS42MzIuNjMyIDAgMDEuMTk1LjA4OGMxLjEzMS44OTcgMS45ODQgMi43IDYuMTMgMi43MjEuNTgyLjAwNyAxLjI1LjI3OSAxLjc5Ni43NzcuNDguNDMzLjc2NCAxLjEyNSAxLjAzNyAxLjgyNS40MTggMS4wNTMgMS4xNjEgMi4wNjkgMi4yOTIgMy4yMDMuMDYuMDY4Ljk5Ljc4IDEuMDYuODMzLjAxMi4wMS4wODQuMTY3LjA1My4yNTUtLjAyLjY5LS4xMjMgMi42NyAxLjM2NSAyLjc1My4zNjYuMDIuMjc1LS4yMzEuMjc1LS40MS0uMDA1LS4zNDEtLjA2NS0uNjg1LjExMy0xLjA0LjI1My0uNDc4LS41MjYtLjcwOS0uNTA5LTEuNzU2LjAxOS0uNzg0LS42NDUtLjY1MS0uOTg0LTEuMjUtLjE5LS4zNDMtLjM2OC0uNTMyLS4zNS0uOTQ2LjA3My0yLjM4LS41MTctMy45NDgtLjgwNS00LjMyNy0uMjI3LS4yOTQtLjQyMy0uNDAzLS4yMDctLjU0IDEuMjQtLjgxNSAxLjUyNS0xLjU3NCAxLjUyNS0xLjU3NC42Ni0xLjU0MSAxLjI1Ni0yLjk0NSAyLjA3NS0zLjU3LjE2Ni0uMTIuNTg5LS40NC44NTItLjU2Ljc2My0uMzYyIDEuMTczLS41NzggMS4zODgtLjc4OC4zNTYtLjMzNy42MzUtMS4wNTMuMjk0LTEuNDh6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface PumaLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function PumaLogo({ size = 40, radius = 10, alt = \"PUMA\", style, ...props }: PumaLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

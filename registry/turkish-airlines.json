@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "turkish-airlines",
+  "type": "registry:component",
+  "title": "Turkish Airlines",
+  "description": "Turkish Airlines (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/turkish-airlines.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0M3MEEwQyIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI1LjYwIDI1LjYwKSBzY2FsZSgzLjIwMDApIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0uMTY4IDEzLjk4OGMuMjcyIDEuNjIzLjg2IDMuMTE1IDEuNjkgNC40MjMgMy4wOTUtLjg2MyA1LjgxNy0yLjQ5NSA2Ljc4NS02LjEzMiAxLjA2NS00LjAwMy0uMTUtOC4xOTktMy4wNTctMTAuNDIyQzEuNjI2IDQuMzY0LS42NTcgOS4wNzcuMTY4IDEzLjk4OG0yMy42NjQtMy45NzVjMS4wOTggNi41MzQtMy4zMDggMTIuNzIyLTkuODQ0IDEzLjgxOS0xLjEuMTg1LTIuMTkuMjE0LTMuMjQ1LjEwM2ExMi4wMjMgMTIuMDIzIDAgMCAxLTguNDYtNC44OTJsMTkuNDI4LTUuNTdjLjI3OS0uMDguMjA3LS4zNDktLjAyNC0uMzMzbC04LjE0NS41NjljMS4xNDgtMS4xMDggMi4wMjEtMi40NjcgMS45MTUtNC4zNDUtLjIxNC0zLjA0My0zLjMxMS02LjAxMy05LjA3MS03Ljk2N2ExMi4wMTYgMTIuMDE2IDAgMCAxIDYuODctMS4zMzNjNS4yMjguNTQ4IDkuNjYzIDQuNTEyIDEwLjU3NiA5Ljk1Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface TurkishAirlinesLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function TurkishAirlinesLogo({ size = 40, radius = 10, alt = \"Turkish Airlines\", style, ...props }: TurkishAirlinesLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

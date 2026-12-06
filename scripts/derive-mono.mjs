@@ -18,14 +18,20 @@ const isLight = (paint) => lightness(paint) > 0.7;
 const lightness = (paint) => {
   if (/^white$/i.test(paint)) return 1;
   if (/^black$/i.test(paint)) return 0;
+  // rgb(255,0,0) and the rgb(100%,0%,0%) that PDF-converted SVGs use.
+  const rgb = paint.match(/^rgba?\(\s*([\d.]+%?)[\s,]+([\d.]+%?)[\s,]+([\d.]+%?)/i);
   const hex = paint.match(/^#([0-9a-f]{3}|[0-9a-f]{6})$/i)?.[1];
-  if (!hex) return 0;
-  const [r, g, b] = (hex.length === 3 ? [...hex].map((c) => c + c) : hex.match(/../g)).map((c) => parseInt(c, 16) / 255);
+  if (!hex && !rgb) return 0;
+  const [r, g, b] = rgb
+    ? rgb.slice(1, 4).map((v) => (v.endsWith("%") ? parseFloat(v) / 100 : parseFloat(v) / 255))
+    : (hex.length === 3 ? [...hex].map((c) => c + c) : hex.match(/../g)).map((c) => parseInt(c, 16) / 255);
   return 0.2126 * r + 0.7152 * g + 0.0722 * b;
 };
 
 // Logos whose light colours are part of the mark (not lettering cut out of a box): print those in ink too.
-const LIGHT_IS_INK = { smbc: ["#b3d056"] };
+const LIGHT_IS_INK = { smbc: ["#b3d056"], commbank: ["#ffcc00"] };
+// The reverse: mid-tone colours knocked out of a darker box, just under the lightness cut-off.
+const KNOCKOUT = { scb: ["#feac00"] };
 
 function deriveMono(colorSvg, id) {
   // Own ids and class names, so a page that inlines both the colour and the mono SVG doesn't cross-wire them.
@@ -39,8 +45,11 @@ function deriveMono(colorSvg, id) {
     return [attrs.match(/\bid="([^"]+)"/)?.[1], stops.reduce((a, b) => a + b, 0) / stops.length];
   }));
   const isLightUrl = (ref) => gradients.get(ref) > 0.7;
+  const inkLight = new Set((LIGHT_IS_INK[id] ?? []).map((p) => p.toLowerCase()));
+  const knockout = new Set((KNOCKOUT[id] ?? []).map((p) => p.toLowerCase()));
+  const light = (paint) => isLight(paint) || knockout.has(paint.toLowerCase());
   const lights = [
-    ...[...colorSvg.matchAll(PAINT)].map((m) => isLight(m[3])),
+    ...[...colorSvg.matchAll(PAINT)].map((m) => light(m[3])),
     ...[...colorSvg.matchAll(URL_PAINT)].map((m) => isLightUrl(m[3])),
   ];
   if (!lights.some(Boolean) || lights.every(Boolean)) {
@@ -50,12 +59,11 @@ function deriveMono(colorSvg, id) {
   }
   // Light lettering on a darker box: print it the way a one-colour press would. Dark paints become ink, light
   // paints become paper (a hole in the ink), through a luminance mask that keeps the logo's own drawing order.
-  const inkLight = new Set((LIGHT_IS_INK[id] ?? []).map((p) => p.toLowerCase()));
   const open = colorSvg.match(/<svg\b[^>]*>/i)[0];
   const [x, y, w, h] = open.match(/viewBox="([^"]+)"/i)[1].trim().split(/[\s,]+/).map(Number);
   const inner = colorSvg.slice(colorSvg.indexOf(open) + open.length, colorSvg.lastIndexOf("</svg>"));
   const toMask = inner
-    .replace(PAINT, (_, prop, sep, paint) => `${prop}${sep}${isLight(paint) && !inkLight.has(paint.toLowerCase()) ? "#000" : "#fff"}`)
+    .replace(PAINT, (_, prop, sep, paint) => `${prop}${sep}${light(paint) && !inkLight.has(paint.toLowerCase()) ? "#000" : "#fff"}`)
     .replace(URL_PAINT, (_, prop, sep, ref) => `${prop}${sep}${isLightUrl(ref) ? "#000" : "#fff"}`);
   const mask = `mono-${id}`;
   return `${open.replace(/\sfill="[^"]*"/i, "")}

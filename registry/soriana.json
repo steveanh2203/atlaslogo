@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "soriana",
+  "type": "registry:component",
+  "title": "Soriana",
+  "description": "Soriana (merchant, mx) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/soriana.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0Q1MkIxRSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI1LjYwIDI1LjYwKSBzY2FsZSgzLjIwMDApIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xOC45OTQgMy4yYy0xLjE2IDAtMi43NzIuNDk0LTMuOTQgMi4xMDQtLjIyMy4zMTQtLjM5LjY2NC0uNDk0IDEuMDM0YTQuMjcgNC4yNyAwIDAgMCAuNjc4IDMuNjkyYy42LjgxMiAxLjM2OCAxLjQyIDIuMDQ0IDEuOTYuMzMyLjI2IDEuMDM0LjkyNiAxLjI2IDEuMjA4LjM0LjQyMi41OTYuNjc0LjkwMiAxLjYwNi4xODYuNTY0LjIxMiAxLjMwOC4xMiAxLjczQzIxLjY4NCAxNC4zODQgMjQgMTEuNTk0IDI0IDguNTZjMC0zLjQ4Ni0yLjQ5OC01LjM2LTUuMDA2LTUuMzZNMTUuMDUgMTQuOTg2Yy0uODg2LTEuMjA0LTEuOTA4LTEuOTM2LTIuNzU0LTIuNzA2LS4zNjgtLjMzNi0uNzcyLS41ODQtMS4wNy0uODgtMS40MzQtMS40MjQtMi4xMDItMy4xOC0xLjc2NC01LjM0LjI2OC0xLjY5MiAxLjEwOC0yLjgwNiAyLjEyNC0zLjYyMmE3LjA5OCA3LjA5OCAwIDAgMC00LjI3OC0xLjM3MkMzLjI3NCAxLjA2Ni0uMSA0LjMxLjAwMiA4LjMwNmMuMTg0IDcuMjIgOS4yMjQgMTMuMzcgMTIuOTQ4IDE0LjYyOCAxLjk5Mi0xLjAyIDMuMDUtMi45MjggMy4wNS00Ljg4NCAwLTEuNDI2LS42MTItMi42LS45NS0zLjA2NCIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface SorianaLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function SorianaLogo({ size = 40, radius = 10, alt = \"Soriana\", style, ...props }: SorianaLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

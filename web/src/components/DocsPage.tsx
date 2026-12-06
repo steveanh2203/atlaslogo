@@ -257,7 +257,7 @@ getBank("chase")?.color; // "#117ACA"
                 <span key="cur" className="font-mono text-xs">
                   {c.currency}
                 </span>,
-                `${data.banks.filter((b) => b.country === c.code).length} banks · ${data.merchants.filter((m) => m.country === c.code).length} local merchants · ${c.flagshipCity} artwork`,
+                `${data.banks.filter((b) => b.country === c.code).length} banks · ${data.merchants.filter((m) => m.country === c.code).length} local merchants${c.flagshipCity ? ` · ${c.flagshipCity} artwork` : ""}`,
               ])}
             />
             <CodeBlock
@@ -294,7 +294,7 @@ const jp = getCountryPack("jp");
                   <code key="list" className={ic}>
                     atlaslogo list [query]
                   </code>,
-                  "Search IDs, names, aliases, categories, and MCCs. Filter with --country <us|gb|fr|de|jp>, --banks, --merchants, --networks, --categories, --atlas, --json.",
+                  `Search IDs, names, aliases, categories, and MCCs. Filter with --country <${data.countries.map((c) => c.code).join("|")}>, --banks, --merchants, --networks, --categories, --atlas, --json.`,
                 ],
                 [
                   <code key="info" className={ic}>

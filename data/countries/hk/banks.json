@@ -1,0 +1,10 @@
+[
+  { "id": "hsbc-hk", "name": "HSBC Hong Kong", "mark": "HSBC", "color": "#DB0011", "accent": "#111111", "website": "https://www.hsbc.com.hk/" },
+  { "id": "hang-seng-bank", "name": "Hang Seng Bank", "mark": "HASE", "color": "#00857D", "accent": "#005C56", "website": "https://www.hangseng.com/" },
+  { "id": "bochk", "name": "Bank of China (Hong Kong)", "mark": "BCHK", "color": "#A30236", "accent": "#231F20", "website": "https://www.bochk.com/" },
+  { "id": "standard-chartered-hk", "name": "Standard Chartered Hong Kong", "mark": "SCB", "color": "#0473EA", "accent": "#38D200", "website": "https://www.sc.com/hk/" },
+  { "id": "bea", "name": "Bank of East Asia", "mark": "BEA", "color": "#ED1B2E", "accent": "#333333", "website": "https://www.hkbea.com/" },
+  { "id": "dah-sing-bank", "name": "Dah Sing Bank", "mark": "DSB", "color": "#003B71", "accent": "#E31837", "website": "https://www.dahsing.com/" },
+  { "id": "za-bank", "name": "ZA Bank", "mark": "ZA", "color": "#00CF9A", "accent": "#0A1628", "website": "https://bank.za.group/" },
+  { "id": "mox-bank", "name": "Mox Bank", "mark": "MOX", "color": "#002D72", "accent": "#00D4B6", "website": "https://mox.com/" }
+]

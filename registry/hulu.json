@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "hulu",
+  "type": "registry:component",
+  "title": "Hulu",
+  "description": "Hulu (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/hulu.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwMDAwMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE2LjAwIDQ4LjE5KSBzY2FsZSgwLjQ0NDQpIj4KICAgIDxnIHN0eWxlPSJmaWxsOiMxQ0U3ODMiPgogPHBhdGggZD0iTTEwMi4wNywyMi4yYzAsMCwwLDI3Ljc1LDAsMjguNzFjMCwyLjU0LTIuMDUsNC42LTQuNiw0LjZIODcuNWMtMi41NCwwLTQuNi0yLjA2LTQuNi00LjYgYzAtMC45NiwwLTI4LjcxLDAtMjguNzFINjUuNzR2MzAuMTRjMCwxMi4zMiw3Ljg4LDE4LjgxLDE5LjUzLDE4LjgxSDk5LjdjMTEuNjUsMCwxOS41My02LjQ5LDE5LjUzLTE4LjgxVjIyLjJIMTAyLjA3eiIvPgogPHBhdGggZD0iTTE5OC44NSwyMi4yYzAsMCwwLDI3Ljc1LDAsMjguNzFjMCwyLjU0LTIuMDUsNC42LTQuNiw0LjZoLTkuOThjLTIuNTQsMC00LjYtMi4wNi00LjYtNC42IGMwLTAuOTYsMC0yOC43MSwwLTI4LjcxaC0xNy4xNnYzMC4xNGMwLDEyLjMyLDcuODgsMTguODEsMTkuNTMsMTguODFoMTQuNDJjMTEuNjUsMCwxOS41My02LjQ5LDE5LjUzLTE4LjgxVjIyLjJIMTk4Ljg1eiIvPgogPHBhdGggZD0iTTMzLjk1LDIyLjJjMCwwLTguOTQsMC0xMSwwYy0zLjg2LDAtNS44LDEuMDQtNS44LDEuMDRWMEgwdjcxLjE1aDE3LjE1VjQyLjQ0YzAtMi41NCwyLjA2LTQuNiw0LjYtNC42aDkuOTggYzIuNTQsMCw0LjU5LDIuMDYsNC41OSw0LjZ2MjguNzFsMTcuMTYsMFY0MC4yMUM1My40OCwyNy4yMSw0NC44MSwyMi4yLDMzLjk1LDIyLjJ6Ii8+CiA8cmVjdCB4PSIxMzIuMyIgd2lkdGg9IjE3LjE2IiBoZWlnaHQ9IjcxLjE1Ii8+CjwvZz4KICA8L2c+CiAgCjwvc3ZnPgo=\";\n\nexport interface HuluLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function HuluLogo({ size = 40, radius = 10, alt = \"Hulu\", style, ...props }: HuluLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

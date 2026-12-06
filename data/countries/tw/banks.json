@@ -1,0 +1,10 @@
+[
+  { "id": "ctbc-bank", "name": "CTBC Bank", "mark": "CTBC", "color": "#007B76", "accent": "#E60012", "website": "https://www.ctbcbank.com/" },
+  { "id": "cathay-united-bank", "name": "Cathay United Bank", "mark": "CUB", "color": "#008F43", "accent": "#231815", "website": "https://www.cathaybk.com.tw/" },
+  { "id": "esun-bank", "name": "E.SUN Bank", "mark": "ESUN", "color": "#0B8F7A", "accent": "#8E7328", "website": "https://www.esunbank.com/" },
+  { "id": "taipei-fubon-bank", "name": "Taipei Fubon Bank", "mark": "FUBN", "color": "#0089C4", "accent": "#00A651", "website": "https://www.fubon.com/banking/" },
+  { "id": "taishin-bank", "name": "Taishin Bank", "mark": "TSIB", "color": "#D71920", "accent": "#333333", "website": "https://www.taishinbank.com.tw/" },
+  { "id": "bank-of-taiwan", "name": "Bank of Taiwan", "mark": "BOT", "color": "#AB005F", "accent": "#D4AF37", "website": "https://www.bot.com.tw/" },
+  { "id": "bank-sinopac", "name": "Bank SinoPac", "mark": "SINO", "color": "#D10F24", "accent": "#333333", "website": "https://bank.sinopac.com/" },
+  { "id": "line-bank-tw", "name": "LINE Bank Taiwan", "mark": "LBTW", "color": "#06C755", "accent": "#111111", "website": "https://www.linebank.com.tw/" }
+]

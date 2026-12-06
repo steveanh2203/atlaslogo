@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "meituan",
+  "type": "registry:component",
+  "title": "Meituan",
+  "description": "Meituan (merchant, cn) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/meituan.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZGRDEwMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI2Ljg4IDI2Ljg4KSBzY2FsZSgzLjA5MzMpIiBmaWxsPSIjMTExMTExIj4KICAgIDxwYXRoIGQ9Ik02LjkyMyAwYy0yLjQwOCAwLTMuMjguMjUtNC4xNi43MjFBNC45MDYgNC45MDcgMCAwIDAgLjcyMiAyLjc2M0MuMjUgMy42NDMgMCA0LjUxNiAwIDYuOTIzdjEwLjE1NGMwIDIuNDA3LjI1IDMuMjguNzIgNC4xNmE0LjkwNSA0LjkwNiAwIDAgMCAyLjA0MiAyLjA0MmMuODguNDcgMS43NTIuNzIxIDQuMTYuNzIxaDEwLjE1NmMyLjQwNyAwIDMuMjgtLjI1IDQuMTYtLjcyMWE0LjkwNiA0LjkwNyAwIDAgMCAyLjA0LTIuMDQyYy40NzEtLjg4LjcyMi0xLjc1My43MjItNC4xNlY2LjkyM2MwLTIuNDA3LS4yNS0zLjI4LS43MjItNC4xNkE0LjkwNiA0LjkwNyAwIDAgMCAyMS4yMzguNzJDMjAuMzU3LjI1MSAxOS40ODQgMCAxNy4wNzcgMFpNNC4xNyA3LjUxaDEuMDg0Yy4wNC4yNC4wNy40ODguMTEuNzM3aDMuNDdjLjA1LS4yNS4wOC0uNDk3LjEtLjczNmgxLjEwNWE5Ljg0OSA5Ljg1IDAgMCAxLS4wOS43MzZoMS41NjJ2Ljg2Nkg3LjYydi42OTZoMy42NDJ2Ljg1NWgtMy42NHYuNjY3aDMuNjR2Ljg1NGgtMy42NHYuODE2aDMuODl2Ljg2NUg3Ljg4Yy43NzUuOTM1IDIuMjE4IDEuNTMyIDMuNzggMS42NTFsLS41MzguOTM2Yy0xLjQ0Mi0uMTctMy4xMDMtLjg0Ni00LjAyOC0yLjA0LS44NTYgMS4xOTQtMi40ODcgMS45Mi00LjUyNSAyLjA3bC4zMTgtMS4wMDVjMS4zODItLjAyIDIuODE0LS43MzYgMy40MzEtMS42MTJoLTMuNjJ2LS44NjVoMy44NnYtLjgxNmgtMy42NHYtLjg1NGgzLjY0di0uNjY3aC0zLjY0di0uODU1aDMuNjR2LS42OTdIMi43di0uODY2aDEuNTZ6bTguNjAzLjE4Mmg3Ljk3NmMuMzU4IDAgLjU2Ny4xOTguNTY3LjU0N3Y4LjE0NkgxMy4zM2MtLjM1OCAwLS41NTctLjE5OS0uNTU3LS41NDd6bTEuMDQ0Ljg4NVYxNS41aDYuNDU1VjguNTc3Wm0zLjk5OS40NzZoMS4wMjR2Ljc1NmguOTc1di44MzVoLS45NzVWMTNjMCAuODA2LS4xIDEuNDAyLS4zMTggMi4wMmgtMS4xMTNjLjMzOC0uNzE3LjQwOC0xLjIyNC40MDgtMS45OXYtMi4zODdoLS45MzVjLS4xNCAxLjU0MS0uNzM2IDMuNDUxLTEuMzYzIDQuMzc2aC0xLjEzNGMuNjA3LS44NTUgMS4zMDMtMi41MjYgMS40NzItNC4zNzZoLTEuNTEydi0uODM1aDMuNDcyeiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface MeituanLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function MeituanLogo({ size = 40, radius = 10, alt = \"Meituan\", style, ...props }: MeituanLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

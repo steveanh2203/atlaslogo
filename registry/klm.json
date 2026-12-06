@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "klm",
+  "type": "registry:component",
+  "title": "KLM Royal Dutch Airlines",
+  "description": "KLM Royal Dutch Airlines (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/klm.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwMzE0NSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI1LjYwIDI1LjYwKSBzY2FsZSgzLjIwMDApIiBmaWxsPSIjMDBBMURFIj4KICAgIDxwYXRoIGQ9Ik02Ljc1IDEzLjAzNEg0LjVsLTIuMjUgMi4yNTd2LTIuMjU3SDB2Ni4wMThoMi4yNXYtMi4yNTdsMi4yNSAyLjI1N2gzbC0zLjM3NS0zLjM4NXptMyAwSDcuNXY2LjAxOGg2di0xLjUxOEg5Ljc1em0xMC41IDBsLTEuMTI1IDMuMzg1TDE4IDEzLjAzNGgtMy43NXY2LjAxOGgyLjI1di00LjUxNGwxLjUgNC41MTRoMi4yNWwxLjUtNC41MTR2NC41MTRIMjR2LTYuMDE4ek0xMC41IDkuNjQ5Yy43MjUgMCAxLjMxMy0uNTg5IDEuMzEzLTEuMzE2cy0uNTg4LTEuMzE3LTEuMzEzLTEuMzE3LTEuMzEyLjU4OS0xLjMxMiAxLjMxNy41ODcgMS4zMTYgMS4zMTIgMS4zMTZ6bTEuNjg4LTEuMzE2YzAgLjcyNy41ODggMS4zMTYgMS4zMTIgMS4zMTYuNzI1IDAgMS4zMTMtLjU4OSAxLjMxMy0xLjMxNnMtLjU4OC0xLjMxNy0xLjMxMy0xLjMxNy0xLjMxMi41ODktMS4zMTIgMS4zMTd6bTIuOTk5IDBjMCAuNzI3LjU4OCAxLjMxNiAxLjMxMiAxLjMxNi43MjUgMCAxLjMxMy0uNTg5IDEuMzEzLTEuMzE2cy0uNTg4LTEuMzE3LTEuMzEzLTEuMzE3LTEuMzEyLjU4OS0xLjMxMiAxLjMxN3ptLTYuMzc1IDBjMC0uNzI3LS41ODgtMS4zMTctMS4zMTMtMS4zMTdzLTEuMzEyLjU4OS0xLjMxMiAxLjMxNy41ODggMS4zMTYgMS4zMTMgMS4zMTYgMS4zMTItLjU4OSAxLjMxMi0xLjMxNnpNNy41IDEwLjAyNWg5djEuNTA1aC05em00LjEyNS0yLjgyMWguNzV2LS43NTJoLjc1VjUuN2gtLjc1di0uNzUzaC0uNzVWNS43aC0uNzV2Ljc1MmguNzV6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface KlmLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function KlmLogo({ size = 40, radius = 10, alt = \"KLM Royal Dutch Airlines\", style, ...props }: KlmLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

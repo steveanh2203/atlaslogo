@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "wix",
+  "type": "registry:component",
+  "title": "Wix.com",
+  "description": "Wix.com (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/wix.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwMDAwMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Im0wIDcuMzU0IDIuMTEzIDkuMjkyaC44MDFhMS41NCAxLjU0IDAgMCAwIDEuNTA2LTEuMjE4bDEuMzUxLTYuMzRhLjE3MS4xNzEgMCAwIDEgLjE2Ny0uMTM3Yy4wOCAwIC4xNS4wNTguMTY3LjEzN2wxLjM1MiA2LjM0YTEuNTQgMS41NCAwIDAgMCAxLjUwNiAxLjIxOGguODA1bDIuMTEzLTkuMjkyaC0uNTY1Yy0uNjIgMC0xLjE1OS40My0xLjI5NiAxLjAzNWwtMS4yNiA1LjU0NS0xLjEwNi01LjE3NmExLjc2IDEuNzYgMCAwIDAtMi4xOS0xLjMyNGMtLjYzOS4xNzYtMS4xMTMuNzE2LTEuMjUxIDEuMzY1bC0xLjA5NCA1LjEyNy0xLjI2LTUuNTM3QTEuMzMgMS4zMyAwIDAgMCAuNTYzIDcuMzU0SDB6bTEzLjk5MiAwYS45NTEuOTUxIDAgMCAwLS45NTEuOTV2OC4zNDJoLjYzNWEuOTUyLjk1MiAwIDAgMCAuOTUxLS45NVY3LjM1M2gtLjYzNXptMS43NzggMCAzLjE1OCA0LjY2LTMuMTQgNC42MzJoMS4zMjVjLjM2OCAwIC43MTItLjE4MS45MTgtLjQ4NmwxLjc1Ni0yLjU5YS4xMi4xMiAwIDAgMSAuMTk3IDBsMS43NTQgMi41OWMuMjA2LjMwNS41NS40ODYuOTE4LjQ4NmgxLjMyNmwtMy4xNC00LjYzMkwyNCA3LjM1NGgtMS4zMjZjLS4zNjggMC0uNzEyLjE4MS0uOTE4LjQ4NmwtMS43NzIgMi42MTdhLjEyLjEyIDAgMCAxLS4xOTcgMEwxOC4wMTQgNy44NGExLjEwOCAxLjEwOCAwIDAgMC0uOTE4LS40ODZIMTUuNzd6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface WixLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function WixLogo({ size = 40, radius = 10, alt = \"Wix.com\", style, ...props }: WixLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

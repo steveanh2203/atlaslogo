@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "airtel",
+  "type": "registry:component",
+  "title": "Airtel",
+  "description": "Airtel (merchant, in) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/airtel.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0U0MDAwMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI2Ljg4IDI2Ljg4KSBzY2FsZSgzLjA5MzMpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik03LjEzNyAyMy44NjJjLjc5IDAgMS43MDgtLjE5IDIuNzUxLS41NTQgMS41NS0uNTM4IDIuNzg0LTEuMjgxIDMuOTg2LTIuMDA5bC4zMTYtLjIwNWEyOS43MzMgMjkuNzMzIDAgMCAwIDMuNzY0LTIuNzIgMTYuNTc0IDE2LjU3NCAwIDAgMCA1LjQ1Ny03LjUyOWMuMzk1LTEuMTM4Ljk0OS0zLjM4NC4yNjgtNS40ODdhNy4xMTcgNy4xMTcgMCAwIDAtMi44NjItMy43NDljLS4xNTgtLjEyNi0xLjg5OC0xLjQ3LTUuMjAzLTEuNDctMy4wMDUgMC02LjMxIDEuMTA3LTkuODA2IDMuMzJsLS4xMS4wOC0uMzE3LjIwNWEyMC4xMzMgMjAuMTMzIDAgMCAwLTIuMzA5IDEuNjkzQzEuNTg1IDYuODEzLS4wOTEgOS4xMDYuMDA0IDExLjA2N2MuMDMxLjc5LjQyNyAxLjUzNCAxLjA3NSAyLjAwOGEzLjQ3MiAzLjQ3MiAwIDAgMCAyLjIxNC42OGMxLjgwMyAwIDMuNzY1LS45NDggNS4xMDktMS43NGwuMjUzLS4xNTcuNjk2LS40NDMuMjM3LS4xNThjMS44OTgtMS4yMzQgMy44NzUtMi41MTUgNi4xMDUtMy4yNThhNS4yNTUgNS4yNTUgMCAwIDEgMS41NS0uMjg1IDMuMTYzIDMuMTYzIDAgMCAxIC42NjQuMDggMi4xMTIgMi4xMTIgMCAwIDEgMS40NyAxLjEwNmMuNTIzIDEuMDEyLjM5NiAyLjYxLS4zMTYgNC4wOGExNy44NzEgMTcuODcxIDAgMCAxLTQuODg3IDUuODM2IDE5LjQ4OCAxOS40ODggMCAwIDEtMy4xOTQgMi4yMTVsLS4wOTUuMDMxYTkuNjM0IDkuNjM0IDAgMCAxLTEuNDcxLjY5NmwtLjA4LjAzMi0uNDEuMTU4Yy0yLjIzLjU3LS44Ny0xLjMyOS0uODctMS4zMjkuNDc0LS41MzcuOTgtMS4wMjggMS41MTgtMS41MDIuMzE2LS4yNjkuNjMzLS41NTQuOTMzLS44NTRsLjA2NC0uMDYzYy4zOTUtLjM4LjkzMy0uOTAyLjkwMS0xLjY0NS0uMDQ3LS45OC0xLjA3NS0xLjU4Mi0yLjA1Ni0xLjYxM2gtLjA2M2MtLjk1IDAtMS44MTkuNTIyLTIuNDA0Ljk4YTcuMjcgNy4yNyAwIDAgMC0xLjU5OCAxLjc0Yy0uNi45MDEtMS44NSAzLjIyNi0uNjMyIDUuMDc3LjQ5Ljc0MyAxLjMxMyAxLjEyMyAyLjQyIDEuMTIzeiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface AirtelLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function AirtelLogo({ size = 40, radius = 10, alt = \"Airtel\", style, ...props }: AirtelLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "expressvpn",
+  "type": "registry:component",
+  "title": "ExpressVPN",
+  "description": "ExpressVPN (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/expressvpn.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0RBMzk0MCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI1LjYwIDI1LjYwKSBzY2FsZSgzLjIwMDApIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMS43MDUgMi4zNDlhNC44NzQgNC44NzQgMCAwMC00LjM5IDIuNzk3TDYuMDMzIDcuODkzaDE0LjYwNmMuNDEgMCAuNjkyLjMwOC42OTIuNjY4IDAgLjM1OS0uMjgyLjY2Ni0uNjkyLjY2NkgyLjU5MkwwIDE0Ljc3MmgyLjgyNGMtLjc5NiAxLjcyLTEuMDAyIDIuNTY3LTEuMDAyIDMuMjYgMCAyLjEwNSAxLjcyIDMuNjIgNC40MTYgMy42Mmg4LjIzOWMxLjc3MSAwIDMuMzM3LTEuNDEyIDMuMzM3LTMuMDMgMC0xLjQxMS0xLjIwNi0yLjUxNS0yLjc3Mi0yLjUxNUg1LjU5NmMtLjg3MyAwLTEuMjg0LS41OS0uOTI0LTEuMzM1aDExLjg1OWM0LjAwNCAwIDcuNDY5LTMuMDI5IDcuNDY5LTYuODAyIDAtMy4xODMtMi42MTgtNS42MjEtNi4xNi01LjYyMXoiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface ExpressvpnLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function ExpressvpnLogo({ size = 40, radius = 10, alt = \"ExpressVPN\", style, ...props }: ExpressvpnLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "ubisoft",
+  "type": "registry:component",
+  "title": "Ubisoft",
+  "description": "Ubisoft (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/ubisoft.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwMDAwMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI2Ljg4IDI2Ljg4KSBzY2FsZSgzLjA5MzMpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0yMy41NjEgMTEuOTg4QzIzLjMwMS0uMzA0IDYuOTU0LTQuODkuNjU2IDYuNjM0Yy4yODIuMjA2LjY2MS40NzcuOTQzLjY3MmExMS43NDcgMTEuNzQ3IDAgMDAtLjk3NiAzLjA2NyAxMS44ODUgMTEuODg1IDAgMDAtLjE4NCAyLjA3MUMuNDM5IDE4LjgxOCA1LjYyMSAyNCAxMi4wMDUgMjRjNi4zODUgMCAxMS41NTYtNS4xNyAxMS41NTYtMTEuNTU2di0uNDU1em0tMjAuMjcgMi4wNmMtLjE1MiAxLjI0Ni0uMDU0IDEuNjM2LS4wNTQgMS43ODhsLS4yODIuMDk4Yy0uMTA4LS4yMDYtLjM3LS45MzItLjQ4OC0xLjkwOEMyLjE2MyAxMC4zMDggNC43IDYuOTYgOC41NyA2LjMzYzMuNTQ0LS41MiA2LjkzNyAxLjY4IDcuNzI4IDQuNzU4bC0uMjgyLjA5OGMtLjA4Ny0uMDg3LS4yMjgtLjMzNi0uNzctLjg3OC00LjI4MS00LjI4MS0xMS4wMDItMi4zMi0xMS45NTYgMy43NHptMTEuMDAyIDIuMDgxYTMuMTQ1IDMuMTQ1IDAgMDEtMi41OSAxLjM1NSAzLjE1IDMuMTUgMCAwMS0zLjE1NS0zLjE1NSAzLjE1OSAzLjE1OSAwIDAxMi45MjctMy4xNDRjMS4wMTgtLjA0MyAxLjk3Mi41MSAyLjQxNiAxLjM5OGEyLjU4IDIuNTggMCAwMS0uNDU1IDIuOTVjLjI5My4yMDUuNTc1LjQuODU2LjU5NXptNi41OC4xMmMtMS42NjkgMy43ODItNS4xMDYgNS43NjYtOC43NyA1LjcxMi03LjAzNC0uMzQ3LTkuMDgzLTguNDY2LTQuMzgtMTEuMzkzbC4yMDcuMjA2Yy0uMDc2LjEwOC0uMzU4LjMyNS0uNzkxIDEuMTgyLS41MSAxLjA0MS0uNjcyIDIuMDgxLS42MDcgMi43MzIuMzY5IDUuNjcgOC4zMTQgNi44MyAxMS4wNDUgMS4yMTRDMjEuMDU3IDguMjE3IDExLjgyMi40MDEgMy42MjYgNi4zNzRsLS4xODQtLjE4NEM1LjU5OSAyLjgwOCA5LjgxNiAxLjMgMTMuODM3IDIuMzA5YzYuMTQ3IDEuNTUgOS40NTMgNy45NTYgNy4wMzUgMTMuOTR6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface UbisoftLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function UbisoftLogo({ size = 40, radius = 10, alt = \"Ubisoft\", style, ...props }: UbisoftLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

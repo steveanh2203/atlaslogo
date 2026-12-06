@@ -1,0 +1,15 @@
+[
+  { "id": "taobao", "name": "Taobao", "mark": "TB", "background": "#FF5000", "foreground": "#FFFFFF", "domain": "taobao.com", "category": "shopping", "mccs": ["5399", "5311"], "aliases": ["taobao.com", "tmall", "tmall.com"] },
+  { "id": "jd-com", "name": "JD.com", "mark": "JD", "background": "#E1251B", "foreground": "#FFFFFF", "domain": "jd.com", "category": "shopping", "mccs": ["5399", "5732"], "aliases": ["jingdong", "jd mall", "360buy"] },
+  { "id": "meituan", "name": "Meituan", "mark": "MT", "background": "#FFD100", "foreground": "#111111", "domain": "meituan.com", "category": "dining", "mccs": ["5814", "5812"], "aliases": ["meituan dianping", "meituan waimai", "dianping"] },
+  { "id": "didi", "name": "DiDi", "mark": "DIDI", "background": "#FF7E33", "foreground": "#111111", "domain": "didiglobal.com", "category": "transport", "mccs": ["4121"], "aliases": ["didi chuxing", "didi mobility", "xiaoju keji"] },
+  { "id": "pinduoduo", "name": "Pinduoduo", "mark": "PDD", "background": "#E02E24", "foreground": "#FFFFFF", "domain": "pinduoduo.com", "category": "shopping", "mccs": ["5399"], "aliases": ["yangkeduo", "pinduoduo.com"] },
+  { "id": "china-eastern", "name": "China Eastern Airlines", "mark": "MU", "background": "#1A2477", "foreground": "#FFFFFF", "domain": "ceair.com", "category": "travel", "mccs": ["4511"], "aliases": ["china eastern", "ceair"] },
+  { "id": "air-china", "name": "Air China", "mark": "CA", "background": "#E30E17", "foreground": "#FFFFFF", "domain": "airchina.com.cn", "category": "travel", "mccs": ["4511"], "aliases": ["airchina", "air china ltd"] },
+  { "id": "china-southern", "name": "China Southern Airlines", "mark": "CZ", "background": "#008BCB", "foreground": "#FFFFFF", "domain": "csair.com", "category": "travel", "mccs": ["4511"], "aliases": ["china southern", "csair"] },
+  { "id": "luckin-coffee", "name": "Luckin Coffee", "mark": "LK", "background": "#0B2D82", "foreground": "#FFFFFF", "domain": "luckincoffee.com", "category": "coffee", "mccs": ["5814"], "aliases": ["luckin", "luckincoffee"] },
+  { "id": "mixue", "name": "Mixue", "mark": "MX", "background": "#E60012", "foreground": "#FFFFFF", "domain": "mxbc.com", "category": "coffee", "mccs": ["5814"], "aliases": ["mixue bingcheng", "mixue ice cream"] },
+  { "id": "china-railway", "name": "China Railway 12306", "mark": "CR", "background": "#D7000F", "foreground": "#FFFFFF", "domain": "12306.cn", "category": "transport", "mccs": ["4112"], "aliases": ["china railway", "china railway 12306"] },
+  { "id": "china-mobile", "name": "China Mobile", "mark": "CMCC", "background": "#0085D0", "foreground": "#FFFFFF", "domain": "chinamobile.com", "category": "utilities", "mccs": ["4814"], "aliases": ["china mobile", "chinamobile"] },
+  { "id": "haidilao", "name": "Haidilao", "mark": "HDL", "background": "#E60012", "foreground": "#FFFFFF", "domain": "haidilao.com", "category": "dining", "mccs": ["5812"], "aliases": ["haidilao hot pot", "hai di lao"] }
+]

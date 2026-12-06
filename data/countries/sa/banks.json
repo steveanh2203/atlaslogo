@@ -1,0 +1,10 @@
+[
+  { "id": "al-rajhi-bank", "name": "Al Rajhi Bank", "mark": "ARB", "color": "#221AFB", "accent": "#00A651", "website": "https://www.alrajhibank.com.sa/" },
+  { "id": "snb", "name": "Saudi National Bank", "mark": "SNB", "color": "#006847", "accent": "#00A651", "website": "https://www.alahli.com/" },
+  { "id": "riyad-bank", "name": "Riyad Bank", "mark": "RB", "color": "#008E7F", "accent": "#382E7F", "website": "https://www.riyadbank.com/" },
+  { "id": "sab", "name": "Saudi Awwal Bank", "mark": "SAB", "color": "#ED1D24", "accent": "#111111", "website": "https://www.sab.com/" },
+  { "id": "alinma-bank", "name": "Alinma Bank", "mark": "INMA", "color": "#400700", "accent": "#B58500", "website": "https://www.alinma.com/" },
+  { "id": "bank-albilad", "name": "Bank Albilad", "mark": "BLD", "color": "#CF202E", "accent": "#F6B333", "website": "https://www.bankalbilad.com/" },
+  { "id": "anb", "name": "Arab National Bank", "mark": "ANB", "color": "#0057B8", "accent": "#00A9E0", "website": "https://www.anb.com.sa/" },
+  { "id": "stc-bank", "name": "stc bank", "mark": "STCB", "color": "#4F008C", "accent": "#FF375E", "website": "https://stcbank.com.sa/" }
+]

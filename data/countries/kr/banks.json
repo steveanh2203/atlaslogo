@@ -1,0 +1,10 @@
+[
+  { "id": "kb-kookmin", "name": "KB Kookmin Bank", "mark": "KB", "color": "#FFBC00", "accent": "#60584C", "website": "https://www.kbstar.com/" },
+  { "id": "shinhan-bank", "name": "Shinhan Bank", "mark": "SHB", "color": "#0046FF", "accent": "#14286E", "website": "https://www.shinhan.com/" },
+  { "id": "woori-bank", "name": "Woori Bank", "mark": "WOORI", "color": "#0067AC", "accent": "#00B3E3", "website": "https://www.wooribank.com/" },
+  { "id": "hana-bank", "name": "Hana Bank", "mark": "HANA", "color": "#008485", "accent": "#E7242A", "website": "https://www.kebhana.com/" },
+  { "id": "nh-nonghyup", "name": "NH NongHyup Bank", "mark": "NH", "color": "#00A05B", "accent": "#FFC20E", "website": "https://banking.nonghyup.com/" },
+  { "id": "kakaobank", "name": "KakaoBank", "mark": "KKB", "color": "#FFE600", "accent": "#1E1E1E", "website": "https://www.kakaobank.com/" },
+  { "id": "toss", "name": "Toss", "mark": "TOSS", "color": "#0064FF", "accent": "#202632", "website": "https://toss.im/" },
+  { "id": "ibk", "name": "IBK Industrial Bank of Korea", "mark": "IBK", "color": "#005BAC", "accent": "#00A3E0", "website": "https://www.ibk.co.kr/" }
+]

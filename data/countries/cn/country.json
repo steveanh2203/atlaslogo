@@ -1,0 +1,10 @@
+{
+  "code": "cn",
+  "name": "China",
+  "nativeName": "中国",
+  "flag": "🇨🇳",
+  "currency": "CNY",
+  "accent": "#EE1C25",
+  "capital": "Beijing",
+  "flagshipCity": null
+}

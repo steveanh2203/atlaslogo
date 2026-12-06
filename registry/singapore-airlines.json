@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "singapore-airlines",
+  "type": "registry:component",
+  "title": "Singapore Airlines",
+  "description": "Singapore Airlines (merchant, sg) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/singapore-airlines.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwMjY2QiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI1LjYwIDI1LjYwKSBzY2FsZSgzLjIwMDApIiBmaWxsPSIjRjk5RjFDIj4KICAgIDxwYXRoIGQ9Ik04Ljk4MSAwIDcuNzg2IDEuNzljLS40NzMuNzI4LS4wNjIgMS41MS0uMDYyIDEuNTFsNS40NzUgOS4wNTVjMS4yNjMgMi4xNy0uNTM2IDQuNTM1LS41MzYgNC41MzVMOS4zNiAyMi4wMTVoMi43MzhjMS4zODcgMCAyLjAxNC0xLjEzMyAyLjAxNC0xLjEzM2wxLjczLTIuNjczYy42MjgtLjk3OCAxLjQ1LTEuMDA4IDEuNDUtMS4wMDhoMS41NzJjLS45NzcuNDEtMS40MTggMS40MTgtMS40MTggMS40MThsLTEuOTQ2IDIuOTkzYy0uNzYgMS4xMzMtMS42NDMuOTY5LTEuNjQzLjk2OWgtNy44M2wzLjcxMy01Ljc5MmMuODc1LTEuMzE4IDAtMi40MiAwLTIuNDJMNC43OTYgNi4zNTUgMy43NTYgNy45M2MtLjkwNyAxLjQ1LS4wMzIgMi4yOTQtLjAzMiAyLjI5NGwzLjU2IDUuNzIyYy43OSAxLjE5My4yMjQgMS45MTQuMjI0IDEuOTE0bC00IDYuMTRoMTAuNTEzYTIuOTcgMi45NyAwIDAgMCAyLjY3NC0xLjU3NGwyLjIzMi0zLjM2NGMuNTM1LS44NTIgMS43MjgtLjcyOCAxLjcyOC0uNzI4bC0xLjUxMi0yLjM4OGgtMi4xN2MtMS41NDIgMC0yLjE0IDEuMjg2LTIuMTQgMS4yODZsLTIuMDQ1IDMuMTE3aC0uMDAyYy0uMTg3LjIyNS0uNDA0LjUwNS0uNjI4LjM1LS4yMTctLjE1NS4wOTMtLjU2Ni4wOTMtLjU2NmwyLjc0NC00LjI4Yy40MDQtLjY2NiAxLjEzMy0xLjk4NiAxLjEzMy0zLjE0OCAwLTEuMTYyLS45MTUtMi42NjYtLjkxNS0yLjY2NnpNNy4wMDQgMy4xNDYgNS42MTggNS4yMjRjLS40MS42OSAwIDEuNDEgMCAxLjQxbDQuNjkgNy43N2MuNjU5IDEuMTYxLjE1NCAyLjI2Mi4xNTQgMi4yNjJsLTMuMzY0IDUuMzFoMS42NjhsMy42Mi01LjYyMmMxLjU0My0yLjMzMi4xMjQtNC4yMTYuMTI0LTQuMjE2eiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface SingaporeAirlinesLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function SingaporeAirlinesLogo({ size = 40, radius = 10, alt = \"Singapore Airlines\", style, ...props }: SingaporeAirlinesLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

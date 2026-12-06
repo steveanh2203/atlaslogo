@@ -1,0 +1,14 @@
+[
+  { "id": "stc", "name": "stc", "mark": "STC", "background": "#4F008C", "foreground": "#FFFFFF", "domain": "stc.com.sa", "category": "utilities", "mccs": ["4814"], "aliases": ["saudi telecom", "stc ksa", "mystc", "stc sawa"] },
+  { "id": "mobily", "name": "Mobily", "mark": "MBLY", "background": "#005C82", "foreground": "#FFFFFF", "domain": "mobily.com.sa", "category": "utilities", "mccs": ["4814"], "aliases": ["mobily ksa", "etihad etisalat", "mobily pay"] },
+  { "id": "zain-ksa", "name": "Zain KSA", "mark": "ZAIN", "background": "#111111", "foreground": "#FFFFFF", "domain": "sa.zain.com", "category": "utilities", "mccs": ["4814"], "aliases": ["zain ksa", "zain saudi", "zain telecom"] },
+  { "id": "panda", "name": "Panda", "mark": "PNDA", "background": "#008752", "foreground": "#FFFFFF", "domain": "panda.com.sa", "category": "groceries", "mccs": ["5411"], "aliases": ["panda retail", "hyperpanda", "panda supermarket", "panda click"] },
+  { "id": "al-othaim", "name": "Abdullah Al Othaim Markets", "mark": "OTHM", "background": "#D70015", "foreground": "#FFFFFF", "domain": "othaimmarkets.com", "category": "groceries", "mccs": ["5411"], "aliases": ["al othaim", "othaim markets", "abdullah al othaim"] },
+  { "id": "albaik", "name": "AlBaik", "mark": "BAIK", "background": "#D71920", "foreground": "#FFFFFF", "domain": "albaik.com", "category": "dining", "mccs": ["5814"], "aliases": ["albaik", "al baik", "albaik food systems"] },
+  { "id": "hungerstation", "name": "HungerStation", "mark": "HNGS", "background": "#FBEF00", "foreground": "#5E2D20", "domain": "hungerstation.com", "category": "dining", "mccs": ["5814", "5812"], "aliases": ["hungerstation", "hunger station", "hungerstation market"] },
+  { "id": "jahez", "name": "Jahez", "mark": "JAHZ", "background": "#D61626", "foreground": "#FFFFFF", "domain": "jahez.net", "category": "dining", "mccs": ["5814", "5812"], "aliases": ["jahez", "jahez international", "jahez app"] },
+  { "id": "saudia", "name": "Saudia", "mark": "SV", "background": "#026938", "foreground": "#FFFFFF", "domain": "saudia.com", "category": "travel", "mccs": ["4511"], "aliases": ["saudia", "saudi arabian airlines", "saudia.com"] },
+  { "id": "flynas", "name": "flynas", "mark": "XY", "background": "#00827D", "foreground": "#FFFFFF", "domain": "flynas.com", "category": "travel", "mccs": ["4511"], "aliases": ["flynas", "flynas.com", "nas air"] },
+  { "id": "jarir-bookstore", "name": "Jarir Bookstore", "mark": "JRIR", "background": "#D71920", "foreground": "#FFFFFF", "domain": "jarir.com", "category": "shopping", "mccs": ["5732", "5942"], "aliases": ["jarir bookstore", "jarir.com", "jarir marketing"] },
+  { "id": "sasco", "name": "SASCO", "mark": "SASC", "background": "#007A7D", "foreground": "#FFFFFF", "domain": "sasco.com.sa", "category": "transport", "mccs": ["5541", "5542"], "aliases": ["sasco", "sasco palm", "saudi automotive services"] }
+]

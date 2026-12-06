@@ -1,0 +1,9 @@
+[
+  { "id": "bbva-mexico", "name": "BBVA México", "mark": "BBVA", "color": "#001090", "accent": "#FFFFFF", "website": "https://www.bbva.mx/" },
+  { "id": "banorte", "name": "Banorte", "mark": "BNTE", "color": "#EB0029", "accent": "#5B6670", "website": "https://www.banorte.com/" },
+  { "id": "banamex", "name": "Banamex", "mark": "BNMX", "color": "#06315B", "accent": "#E1091D", "website": "https://www.banamex.com/" },
+  { "id": "banco-azteca", "name": "Banco Azteca", "mark": "BAZ", "color": "#24633C", "accent": "#B8222D", "website": "https://www.bancoazteca.com.mx/" },
+  { "id": "bancoppel", "name": "BanCoppel", "mark": "BCPL", "color": "#3B6CB1", "accent": "#F9DB44", "website": "https://www.bancoppel.com/" },
+  { "id": "inbursa", "name": "Inbursa", "mark": "INB", "color": "#0A2C5A", "accent": "#FFFFFF", "website": "https://www.inbursa.com/" },
+  { "id": "mercado-pago", "name": "Mercado Pago", "mark": "MP", "color": "#00B1EA", "accent": "#FFFFFF", "website": "https://www.mercadopago.com.mx/" }
+]

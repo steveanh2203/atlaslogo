@@ -1,0 +1,8 @@
+[
+  { "id": "abn-amro", "name": "ABN AMRO", "mark": "ABN", "color": "#004C4C", "accent": "#F3C000", "website": "https://www.abnamro.nl/" },
+  { "id": "rabobank", "name": "Rabobank", "mark": "RABO", "color": "#283A93", "accent": "#FF6600", "website": "https://www.rabobank.nl/" },
+  { "id": "bunq", "name": "bunq", "mark": "BUNQ", "color": "#3394D7", "accent": "#111111", "website": "https://www.bunq.com/" },
+  { "id": "asn-bank", "name": "ASN Bank", "mark": "ASN", "color": "#00594F", "accent": "#FFFFFF", "website": "https://www.asnbank.nl/" },
+  { "id": "triodos", "name": "Triodos Bank", "mark": "TRIO", "color": "#004B32", "accent": "#98D39A", "website": "https://www.triodos.nl/" },
+  { "id": "knab", "name": "Knab", "mark": "KNAB", "color": "#003B5A", "accent": "#FFFFFF", "website": "https://www.knab.nl/" }
+]

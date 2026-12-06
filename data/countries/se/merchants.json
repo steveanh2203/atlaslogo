@@ -1,0 +1,14 @@
+[
+  { "id": "ica", "name": "ICA", "mark": "ICA", "background": "#E3000B", "foreground": "#FFFFFF", "domain": "ica.se", "category": "groceries", "mccs": ["5411"], "aliases": ["ica supermarket", "ica kvantum", "ica maxi", "ica nara"] },
+  { "id": "coop-se", "name": "Coop", "mark": "COOP", "background": "#008234", "foreground": "#FFFFFF", "domain": "coop.se", "category": "groceries", "mccs": ["5411"], "aliases": ["stora coop", "coop konsum", "coop.se", "coop sverige"] },
+  { "id": "systembolaget", "name": "Systembolaget", "mark": "SYST", "background": "#00813C", "foreground": "#FFFFFF", "domain": "systembolaget.se", "category": "groceries", "mccs": ["5921"], "aliases": ["systembolaget", "systembolaget ab", "systembolaget.se"] },
+  { "id": "pressbyran", "name": "Pressbyrån", "mark": "PRBY", "background": "#256BA8", "foreground": "#FFFFFF", "domain": "pressbyran.se", "category": "groceries", "mccs": ["5499"], "aliases": ["pressbyran", "pressbyran central", "reitan pressbyran"] },
+  { "id": "sj", "name": "SJ", "mark": "SJ", "background": "#111111", "foreground": "#FFFFFF", "domain": "sj.se", "category": "transport", "mccs": ["4112"], "aliases": ["sj ab", "sj.se", "sj biljett", "sj bistro"] },
+  { "id": "sl-stockholm", "name": "SL", "mark": "SL", "background": "#0073B1", "foreground": "#FFFFFF", "domain": "sl.se", "category": "transport", "mccs": ["4111"], "aliases": ["sl.se", "storstockholms lokaltrafik", "sl biljett", "ab storstockholms lokaltrafik"] },
+  { "id": "sas", "name": "SAS Scandinavian Airlines", "mark": "SAS", "background": "#0002BE", "foreground": "#FFFFFF", "domain": "flysas.com", "category": "travel", "mccs": ["4511"], "aliases": ["scandinavian airlines", "sas.se", "flysas"] },
+  { "id": "telia", "name": "Telia", "mark": "TELA", "background": "#990AE3", "foreground": "#FFFFFF", "domain": "telia.se", "category": "utilities", "mccs": ["4814"], "aliases": ["telia sverige", "telia.se", "telia mobil"] },
+  { "id": "preem", "name": "Preem", "mark": "PREM", "background": "#006341", "foreground": "#FFFFFF", "domain": "preem.se", "category": "transport", "mccs": ["5541", "5542"], "aliases": ["preem ab", "preem station", "preem automat"] },
+  { "id": "max-burgers", "name": "MAX Burgers", "mark": "MAX", "background": "#D6151E", "foreground": "#FFFFFF", "domain": "max.se", "category": "dining", "mccs": ["5814"], "aliases": ["max burgers", "max hamburgare", "max restaurang"] },
+  { "id": "foodora", "name": "Foodora", "mark": "FDRA", "background": "#D70F64", "foreground": "#FFFFFF", "domain": "foodora.se", "category": "dining", "mccs": ["5814", "5812"], "aliases": ["foodora.se", "foodora market", "foodora ab"] },
+  { "id": "elgiganten", "name": "Elgiganten", "mark": "ELGG", "background": "#006E47", "foreground": "#FFFFFF", "domain": "elgiganten.se", "category": "shopping", "mccs": ["5732"], "aliases": ["elgiganten.se", "elgiganten ab", "elgiganten phonehouse"] }
+]

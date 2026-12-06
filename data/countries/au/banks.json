@@ -1,0 +1,9 @@
+[
+  { "id": "commbank", "name": "Commonwealth Bank", "mark": "CBA", "color": "#FFCC00", "accent": "#000000", "website": "https://www.commbank.com.au/" },
+  { "id": "westpac", "name": "Westpac", "mark": "WBC", "color": "#ED1A3A", "accent": "#2D373C", "website": "https://www.westpac.com.au/" },
+  { "id": "anz", "name": "ANZ", "mark": "ANZ", "color": "#007DBA", "accent": "#004165", "website": "https://www.anz.com.au/" },
+  { "id": "nab", "name": "NAB", "mark": "NAB", "color": "#C20000", "accent": "#000000", "website": "https://www.nab.com.au/" },
+  { "id": "macquarie", "name": "Macquarie Bank", "mark": "MQG", "color": "#000000", "accent": "#000000", "website": "https://www.macquarie.com.au/" },
+  { "id": "bendigo-bank", "name": "Bendigo Bank", "mark": "BEN", "color": "#9B1B30", "accent": "#000000", "website": "https://www.bendigobank.com.au/" },
+  { "id": "up-bank", "name": "Up", "mark": "UP", "color": "#FF7A64", "accent": "#242430", "website": "https://up.com.au/" }
+]

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "air-china",
+  "type": "registry:component",
+  "title": "Air China",
+  "description": "Air China (merchant, cn) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/air-china.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0UzMEUxNyIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI2Ljg4IDI2Ljg4KSBzY2FsZSgzLjA5MzMpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik02Ljc1IDIzLjM3N2MzLjQzMS45NiA3LjM2MS0xLjQ0OSA3LjM2MS01LjQ0MnYtNC43MTNjMC0xLjM3NyAxLjE0Ny0zLjE5IDMuMjEyLTMuMTkgMi4xNyAwIDMuMjAxIDEuOTQ5IDMuMjAxIDMuMTkgMCAuNzkyLS4zMTMgMi4zNzctMS44MDQgMi4zNzctMS4xODggMC0xLjk1LTEuMjEtMS41NzQtMi4yLS4wODMuMzMzLjA5My42NTcuNDQ5LjY1Ny4zNDMgMCAuNTMyLS4zMjQuNDY4LS43MyAwLS4wODMtLjEwNC0uODM0LS45MzktLjgzNC0uNjk4IDAtLjkyNy42MzYtLjkyNy45NDh2NC4xOTNjMCA0LjQ4My00Ljg4IDcuNzk4LTkuNDQ3IDUuNzQ0TTMuNTA4IDE5Ljk5czIuMzAzIDIuMzM2IDUuMzM4LjU3M2MyLjAxMi0xLjE2NyAyLjA3NS0zLjU5OCAyLjA3NS0zLjU5OHYtNS40MzFzLS4wODQtMi43MjIgMi4zNjYtNC42NzJjMS43MTEtMS4zNDUgMy4yOTYtMS4yNTIgNC4zOS0xLjM4NyAyLjgwNi0uMzQ0IDQuMDU3LTIuMTE2IDQuMDU3LTIuMTE2LjAzMS4zMDItLjI3MiAzLjU1NS0zLjc4NSA0LjQ4My0uNzIuMTg4LTQuNTc4LS4xODctNC41NzggNC4yNzV2NS4zOGMwIDEuMTI2LS4yNyAzLjExOC0yLjM3NyA0LjUyNi0yLjE2OSAxLjQzOS01LjY4MyAxLjIxLTcuNDg2LTIuMDMzTTEuMDQ3IDguNzU5SDMuODVjMC0uNS40MjgtMS40NzEgMS41MjMtMS40NzEuNDI3IDAgLjUuMDk1IDEuMDUyLS4wMi43Mi0uMjQgMS4wNDMtLjY1NyAxLjE5LS45OSAwIDAgLjI4IDEuMTg3LS44NDUgMS44MTMtLjYzNy4zNDUtMS42MTYuMDc0LTEuNjE2LjA3NHMtLjc5Mi0uMTE1LS44OTcuNTkzYy40NDkgMCAxLjE0Ny40NDkgMS4xNDcgMS4yMnY2LjUyOGMwIC40NjkuMzc1Ljk2Ljk0OS45NmEuOTUuOTUgMCAwIDAgLjk0OS0uOTZ2LTQuNTc4YzAtNi43NTcgNS4yNTUtOS41NiA4LjMxLTkuNzkgMi41MzMtLjE4OCA0LjI0NC4wNCA3LjM0LTIuMTM4IDAgMC0uOTcgMy43OTYtNS4zNTggNC43MDMtLjgwNC4xNjYtMy4yMjQtLjExNS01LjQ5NyAyLjI1Mi0xLjgwMyAxLjg3Ny0xLjk5IDMuNjA4LTEuOTkgNS44OTF2NC4wMzVjMCAxLjc2Mi0xLjQxOSAzLjU0NS0zLjU4NyAzLjU0NS0yLjA5NiAwLTMuNTY2LTEuNjY4LTMuNTY2LTMuNTQ1di02Ljg1YzAtLjU2My0uNDA2LTEuMDc0LTEuMDU0LTEuMDc0aC0uODU0WiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface AirChinaLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function AirChinaLogo({ size = 40, radius = 10, alt = \"Air China\", style, ...props }: AirChinaLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}
