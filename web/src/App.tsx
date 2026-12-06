@@ -169,7 +169,7 @@ export default function App() {
             <BrandLogo className="h-7 w-7 transition-transform duration-300 group-hover:scale-105" />
             AtlasLogo
           </Link>
-          <nav className="hidden items-center gap-6 text-sm text-ink-2 md:flex">
+          <nav className="hidden items-center gap-6 text-sm text-ink-2 xl:flex">
             {NAV.map(([href, n, label]) => {
               const here = href === loc.path || (href === "/#sponsor" && onSponsor);
               return (
@@ -205,14 +205,14 @@ export default function App() {
               aria-expanded={menuOpen}
               aria-controls="mobile-nav"
               aria-label={menuOpen ? "Close menu" : "Open menu"}
-              className="inline-flex h-9 w-9 items-center justify-center border border-line-strong text-ink transition-colors hover:border-ink md:hidden"
+              className="inline-flex h-9 w-9 items-center justify-center border border-line-strong text-ink transition-colors hover:border-ink xl:hidden"
             >
               {menuOpen ? <X className="h-4 w-4" /> : <Menu className="h-4 w-4" />}
             </button>
           </div>
         </div>
         {menuOpen && (
-          <nav id="mobile-nav" onClick={() => setMenuOpen(false)} className="border-t border-line px-4 pb-4 sm:px-6 md:hidden">
+          <nav id="mobile-nav" onClick={() => setMenuOpen(false)} className="border-t border-line px-4 pb-4 sm:px-6 xl:hidden">
             {NAV.map(([href, n, label]) => {
               const here = href === loc.path || (href === "/#sponsor" && onSponsor);
               return (
