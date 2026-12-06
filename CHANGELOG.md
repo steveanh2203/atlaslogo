@@ -2,10 +2,10 @@
 
 All notable changes to the `atlaslogo` npm and PyPI packages. Versions follow [Semantic Versioning](https://semver.org/).
 
-## Unreleased
+## 0.1.5 — 2026-12-06
 
 ### Added
-- **524 new verified multi-industry brands** (117 + 200 + 207 across 3 waves; 100% pure-vector official SVGs from Simple Icons v14, Wikimedia Commons, and `svgl.app`, plus 524 matching card statement fixtures), bringing AtlasLogo to **1,283 total registry assets** (**94.2% official color logos: 1,189/1,262**):
+- **524 new verified multi-industry brands** (117 + 200 + 207 across 3 waves; 100% pure-vector official SVGs from Simple Icons v14, Wikimedia Commons, and `svgl.app`, plus 524 matching card statement fixtures), bringing AtlasLogo to **1,283 total registry assets** (**93.9% official color logos: 1,185/1,262**):
   - **Finance (`1 → 35`):** Robinhood, Coinbase, Binance, OKX, KuCoin, Uphold, Ledger, Trezor, Zerodha, TradingView, Intuit, QuickBooks, Xero, Afterpay, AXA, Allianz, Fidelity, AIA, Manulife, Adyen, Mollie, SumUp, Experian, Sage, Gusto, Deel, Ramp, Expensify, Paddle, Gumroad, Lemon Squeezy, MetaMask, Whop, Y Combinator...
   - **Housing (`1 → 19`):** The Home Depot, Lowe's, B&Q, HORNBACH, Castorama, OBI (2026), Nitori, JYSK, Ace Hardware, funda, Trulia, Wayfair, Dyson, Sonos, Philips Hue, iRobot, Bosch, Siemens, Miele, Electrolux, Kärcher, Makita, Husqvarna, Honeywell, Caterpillar, John Deere...
   - **Education (`3 → 31`):** Khan Academy, Skillshare, Codecademy, edX, Quizlet, Pluralsight, DataCamp, Kahoot!, Udacity, LeetCode, Anki, Overleaf, Zotero, Readwise, Scribd, Kobo, O'Reilly, Packt, Pearson, Wolfram, MathWorks, HackerRank, Codewars, Exercism, Sololearn, Kaggle, Frontend Masters, Scrimba, Platzi, OpenClassrooms, Babbel, Busuu, Brilliant, Chegg, Zhihu...
@@ -16,12 +16,11 @@ All notable changes to the `atlaslogo` npm and PyPI packages. Versions follow [S
   - **Cloud (`9 → 76`) & Software (`23 → 121`):** Grok, Suno, Runway, Windsurf, Lovable, Groq, Cohere, Together AI, OpenRouter, Perplexity, Mistral AI, DeepSeek, Midjourney, Hetzner, OVHcloud, Scaleway, Supabase, Render, Railway, Fly.io, MongoDB, Datadog, Sentry, Fastly, Akamai, Vultr, Alibaba Cloud, Netlify, Heroku, WorkOS, Mintlify, Inngest, Axiom, CrowdStrike, Palo Alto Networks, Fortinet, Zscaler, HashiCorp, Red Hat, VMware, Databricks, Snowflake, JetBrains, GitLab, Postman, Miro, Airtable, ClickUp, Asana, HubSpot, Salesforce, Zendesk, WeTransfer, Sketch, Blender, Autodesk...
   - **Automotive, Airlines, Logistics & Transit (`Transport 69 → 123`, `Travel 65 → 83`):** BMW, Mercedes-Benz, Audi, Porsche, Volkswagen, Ferrari, Lamborghini, Maserati, Alfa Romeo, Fiat, Ducati, Bugatti, Renault, Peugeot, Citroën, Dacia, Michelin, Volvo, Polestar, Scania, Toyota, Honda, Nissan, Mazda, Subaru, Suzuki, Mitsubishi, Hyundai, Kia, Ford, Chevrolet, Cadillac, Jeep, Rivian, Lucid, Bentley, Rolls-Royce, Aston Martin, Jaguar, Land Rover, McLaren, Škoda, BYD, NIO, XPENG, Geely, Tata, Boeing, Airbus, SpaceX, Eurostar, Amtrak, Renfe, JR Group, Tokyo Metro, Yamato Transport, Royal Mail, Deutsche Post, La Poste, InPost, PostNL, Air France, SAS, SWISS, Southwest, JetBlue, Alaska Airlines, Virgin Atlantic, ITA Airways, Malaysia Airlines, AirAsia, Asiana, EVA Air, Hyatt, IHG, Radisson...
   - **Fashion, Luxury, Consumer Tech & Retail (`Shopping 86 → 152`):** Louis Vuitton, Gucci, CHANEL, Dior, Prada, Hermès, Burberry, Ralph Lauren, Tommy Hilfiger, Calvin Klein, HUGO BOSS, Lacoste, Levi's, ASOS, SHEIN, Temu, Sephora, Fnac, Best Buy, Macy's, Nordstrom, El Corte Inglés, Selfridges, Harrods, Lenovo, Dell, ASUS, Acer, Xiaomi, Huawei, OnePlus, OPPO, Panasonic, Philips, Canon, Nikon, FUJIFILM, GoPro, DJI, Bose, Sennheiser, JBL, Logitech, Razer, NVIDIA, Intel, AMD, Rolex, OMEGA, Leica, Yamaha, Fender...
-- Official logos replace 38 monogram placeholders across banks, networks and merchants:
-  - **Banks:** RBC, CIBC, NAB, DBS, EQ Bank, bunq, Nubank, stc bank, Kotak Mahindra Bank, Techcombank, ASN Bank,
+- Official logos replace 34 monogram placeholders across banks, networks and merchants (merged from PR #18):
+  - **Banks:** RBC, CIBC, NAB, DBS, EQ Bank, bunq, Nubank, Kotak Mahindra Bank, Techcombank, ASN Bank,
     LINE BK, Emirates NBD, Yapı Kredi, Yuh, Wio Bank (plus derived mono variants).
-  - **Networks:** WeChat Pay.
-  - **Merchants:** Lieferando, Thuisbezorgd, Pyszne.pl, 99, Empik, Blibli, TotalEnergies, Loblaws, Accor, bp,
-    Luckin Coffee, Ampol, StarHub, Conad, Al-Othaim, PX Mart, THSR, migrolino, k kiosk, Transport for NSW, Cold Storage.
+  - **Merchants:** Lieferando, Thuisbezorgd, Pyszne.pl, 99, Empik, Blibli, TotalEnergies, Accor, bp,
+    Luckin Coffee, Ampol, StarHub, Conad, Al-Othaim, PX Mart, THSR, migrolino, k kiosk, Transport for NSW.
 
 ### Changed
 - Upgraded 15 logos to their latest official rebrands, full emblems, or pure-vector files (eliminating raster-embedded SVGs):

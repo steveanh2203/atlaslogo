@@ -258,7 +258,6 @@ const WIKI_NETWORKS = {
 
 const VLZ_NETWORKS = {
   stripe: "https://www.vectorlogo.zone/logos/stripe/stripe-ar21.svg",
-  "wechat-pay": "https://www.vectorlogo.zone/logos/wechat/wechat-ar21.svg",
 };
 
 const WIKI_BANKS = {
@@ -413,7 +412,6 @@ const WIKI_BANKS = {
   "mox-bank": "Mox logo.svg",
   bunq: "Bunq (bank) company logo 2017.svg",
   nubank: "Nubank logo 2021.svg",
-  "stc-bank": "STC-01.svg",
 };
 
 const VLZ_BANKS = {
@@ -749,7 +747,6 @@ const WIKI_MERCHANTS = {
   totalenergies: { file: "TotalEnergies wordmark (2021-present).svg", bg: "#FFFFFF", border: "#FEE2E2", pad: 14 },
   "99app": { file: "Logotipo da 99.svg", bg: "#FFFFFF", border: "#FEF08A", pad: 14 },
   blibli: { file: "Blibli (2023).svg", bg: "#FFFFFF", border: "#DBEAFE", pad: 14 },
-  loblaws: { file: "Loblaw Companies Limited logo EN.svg", bg: "#FFFFFF", border: "#E2E8F0", pad: 14 },
   "lowes": { file: "Lowes Companies Logo.svg", bg: "#FFFFFF", border: "#E2E8F0", pad: 14 },
   "axa": { file: "AXA Logo.svg", bg: "#FFFFFF", border: "#E2E8F0", pad: 14 },
   "home-depot": { file: "The Home Depot logo.svg", bg: "#FFFFFF", border: "#E2E8F0", pad: 14 },
@@ -1485,7 +1482,6 @@ const OFFICIAL_SITE = {
   migrolino: { kind: "merchant", page: "https://www.migrolino.ch/", find: 'viewBox="0 0 1539 393"', bg: "#FFFFFF", border: "#E2E8F0", pad: 12 },
   "k-kiosk": { kind: "merchant", page: "https://kkiosk.ch/de", find: 'viewBox="0 0 381.7 83.01"', recolor: { currentColor: "#111111" }, bg: "#FFFFFF", border: "#E2E8F0", pad: 12 },
   "transport-nsw": { kind: "merchant", page: "https://transportnsw.info/", find: 'viewBox="0 0 117 56"', bg: "#FFFFFF", border: "#E2E8F0", pad: 14 },
-  "cold-storage": { kind: "merchant", file: "https://csp.coldstorage.com.sg//media/uploads/files/d8d74c6d1bd6be291de9a51b402668de.svg", bg: "#006B3F", border: null, pad: 14 },
   "vietnam-airlines": { kind: "merchant", file: "https://www.vietnamairlines.com/content/dam/vna/logos/vna-logo.svg", bg: "#005E80", border: null, pad: 12 },
   wise: { kind: "bank", page: "https://wise.com/", find: "NavigationDesktop_navigation_primary__logo", recolor: { "var\\(--color-interactive-primary\\)": "#163300" } },
   swedbank: { kind: "bank", file: "https://www.swedbank.se/content/dam/global/brand/logotypes/8999-swedbank-logo-default.svg" },

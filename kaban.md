@@ -16,7 +16,7 @@
 - [x] Đóng gói bộ **AI Agent Skill** (`AGENTS.md`, `CLAUDE.md`, `skills/atlaslogo/SKILL.md`, `.claude-plugin/plugin.json`).
 
 ### 2. Kho tài sản SVG & Đồ hoạ MIT gốc
-- [x] Đồng bộ & làm sạch XML **1.189 SVG màu chính thức** (đạt **94.2%** trên tổng 1.262 thương hiệu/ngân hàng/mạng thẻ, chỉ còn 73 placeholder) từ Wikimedia Commons, VectorLogoZone, svgl.app, Simple Icons và website chính chủ, kèm nhật ký nguồn `extra/sources.json` (mọi SVG hợp lệ XML, qua kiểm duyệt bảo mật SVG). Bản mono của ngân hàng không có trên Simple Icons được in một màu từ logo màu chính chủ (`scripts/derive-mono.mjs`: 169 bản mono).
+- [x] Đồng bộ & làm sạch XML **1.185 SVG màu chính thức** (đạt **93.9%** trên tổng 1.262 thương hiệu/ngân hàng/mạng thẻ, chỉ còn 77 placeholder) từ Wikimedia Commons, VectorLogoZone, svgl.app, Simple Icons và website chính chủ, kèm nhật ký nguồn `extra/sources.json` (mọi SVG hợp lệ XML, qua kiểm duyệt bảo mật SVG). Bản mono của ngân hàng không có trên Simple Icons được in một màu từ logo màu chính chủ (`scripts/derive-mono.mjs`: 169 bản mono).
 - [x] Sửa độ tương phản logo `sweetgreen.svg` và giữ nguyên `fill` gốc của `stripe.svg`.
 - [x] Thiết kế **16 Fintech Category Icons** gốc (MIT) tại `logos/categories/`.
 - [x] Vẽ tay **15 tác phẩm City Atlas** gốc (MIT) cho 5 thành phố (`new-york`, `london`, `paris`, `berlin`, `tokyo` — mỗi thành phố 3 bản `line`, `duotone`, `seal`).
@@ -48,8 +48,8 @@
 | ~~`L-01`~~ | ~~Mua tên miền & trỏ DNS~~ ✅ `atlaslogo.com` (Spaceship → Cloudflare), custom domain trong `wrangler.jsonc` | | | |
 | ~~`L-02`~~ | ~~GitHub Secrets (Cloudflare, Docker) + branch protection cho `main`~~ ✅ auto-deploy + Docker Cloud Sandbox đã chạy thật | | | |
 | `L-03` | Tạo trang **Polar.sh** (`polar.sh/atlaslogo`) + sản phẩm *Any amount* & gắn `VITE_POLAR_DONATE_URL`, `VITE_WAITLIST_URL` | `P0` | `S` (1h) | Gắn `POLAR_WEBHOOK_SECRET` trên Cloudflare Worker để nhận webhook |
-| ~~`L-04`~~ | ~~Publish bản đầu lên **npm** & **PyPI**~~ ✅ npm `0.1.0`, trusted publisher trên npm + PyPI; `v0.1.1`–`v0.1.4` phát hành qua workflow | | | |
-| `L-05` | Thay nốt **73 logo màu placeholder** còn lại sau đợt mở rộng 27 quốc gia (đã thay 38 logo chính thức trên PR #18) | `P2` | `M` (0.5 ngày) | ✅ `lieferando`, `techcombank`, `kotak`, `emirates-nbd`, `bp`, `accor`, `wechat-pay` và 31 logo khác đã xong. Còn lại 73 thương hiệu (đa phần bị chặn Cloudflare hoặc chưa có SVG trên Commons) |
+| ~~`L-04`~~ | ~~Publish bản đầu lên **npm** & **PyPI**~~ ✅ npm `0.1.0`, trusted publisher trên npm + PyPI; `v0.1.1`–`v0.1.5` phát hành qua workflow | | | |
+| `L-05` | Thay nốt **77 logo màu placeholder** còn lại sau đợt mở rộng 27 quốc gia (đã thay 34 logo chính thức trên PR #18) | `P2` | `M` (0.5 ngày) | ✅ `lieferando`, `techcombank`, `kotak`, `emirates-nbd`, `bp`, `accor` và 28 logo khác đã xong. Còn lại 77 thương hiệu (đa phần bị chặn Cloudflare hoặc chưa có SVG trên Commons) |
 | ~~`L-06`~~ | ~~Ảnh Open Graph & meta `og:*`/`twitter:*`~~ ✅ `web/public/og.png` | | | |
 
 ---

@@ -164,7 +164,7 @@ Workflow `.github/workflows/release.yml` tự verify, đăng npm + PyPI (OIDC, k
 
 ## 7. Các điểm tồn đọng nhỏ cần xử lý sớm
 
-- **73 logo màu vẫn là placeholder monogram** (trên tổng 1.262 thương hiệu/ngân hàng/mạng thẻ; **1.189 logo màu đã là SVG chính thức đạt 94.2%**). Khi tìm được nguồn chính thức, thêm vào `scripts/sync-logos.mjs`, chạy `ONLY=<id> node scripts/sync-logos.mjs` rồi `npm run verify`.
+- **77 logo màu vẫn là placeholder monogram** (trên tổng 1.262 thương hiệu/ngân hàng/mạng thẻ; **1.185 logo màu đã là SVG chính thức đạt 93.9%**). Khi tìm được nguồn chính thức, thêm vào `scripts/sync-logos.mjs`, chạy `ONLY=<id> node scripts/sync-logos.mjs` rồi `npm run verify`.
 - **Bản mono ngân hàng** không có trên Simple Icons được dựng từ logo màu bằng `scripts/derive-mono.mjs`: màu tối thành mực, màu sáng (chữ trắng/vàng trên khối màu) thành lỗ khoét qua `<mask>`. Màu sáng thực ra là một phần logo (vd. lá xanh nhạt của SMBC) thì khai báo trong `LIGHT_IS_INK`. Sau khi đổi logo màu, xem lại bản mono bằng mắt.
 - **12 logo lấy từ website chính chủ** (`provider: "official-site"`): `qonto`, `mercury`, `boursobank`, `nationwide`, `halifax`, `volksbank`, `costa`, `chipotle`, `trainline`, `doutor`, `greggs`, `blue-bottle`. Nếu website đổi markup, `ONLY=<id> node scripts/sync-logos.mjs` sẽ báo lỗi và giữ nguyên file cũ. `bluebottlecoffee.com` trả 403 cho script, nên file đã commit được dựng từ SVG lấy bằng trình duyệt; sync sẽ luôn báo lỗi cho id này, đó là bình thường.
 - **Ảnh Open Graph**: `web/public/og.png` (1200×630) dựng bằng Chrome headless từ logo thật; muốn đổi thì dựng lại ảnh mới, meta nằm trong `web/index.html`.

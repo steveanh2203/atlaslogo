@@ -2219,9 +2219,8 @@
   "logos/networks/wechat-pay.svg": {
     "kind": "network",
     "id": "wechat-pay",
-    "status": "official",
-    "provider": "vectorlogo.zone",
-    "sourceUrl": "https://www.vectorlogo.zone/logos/wechat/wechat-ar21.svg"
+    "status": "placeholder",
+    "website": "https://pay.weixin.qq.com/"
   },
   "logos/networks/samsung-pay.svg": {
     "kind": "network",
@@ -3728,9 +3727,9 @@
   "logos/merchants/loblaws.svg": {
     "kind": "merchant",
     "id": "loblaws",
-    "status": "official",
-    "provider": "wikimedia",
-    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/d/db/Loblaw_Companies_Limited_logo_EN.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    "country": "ca",
+    "status": "placeholder",
+    "domain": "loblaws.ca"
   },
   "logos/merchants/shoppers-drug-mart.svg": {
     "kind": "merchant",
@@ -3944,10 +3943,8 @@
     "kind": "merchant",
     "id": "cold-storage",
     "country": "sg",
-    "status": "official",
-    "domain": "coldstorage.com.sg",
-    "provider": "official-site",
-    "sourceUrl": "https://csp.coldstorage.com.sg//media/uploads/files/d8d74c6d1bd6be291de9a51b402668de.svg"
+    "status": "placeholder",
+    "domain": "coldstorage.com.sg"
   },
   "logos/merchants/sheng-siong.svg": {
     "kind": "merchant",
@@ -5744,19 +5741,16 @@
   "logos/banks/stc-bank.svg": {
     "kind": "bank",
     "id": "stc-bank",
-    "status": "official",
-    "provider": "wikimedia",
-    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e3/STC-01.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    "country": "sa",
+    "status": "placeholder",
+    "website": "https://stcbank.com.sa/"
   },
   "logos/banks/stc-bank-mono.svg": {
     "kind": "bank-mono",
     "id": "stc-bank",
     "country": "sa",
-    "status": "official",
-    "website": "https://stcbank.com.sa/",
-    "provider": "wikimedia",
-    "derivedFrom": "logos/banks/stc-bank.svg",
-    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e3/STC-01.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    "status": "placeholder",
+    "website": "https://stcbank.com.sa/"
   },
   "logos/merchants/stc.svg": {
     "kind": "merchant",
