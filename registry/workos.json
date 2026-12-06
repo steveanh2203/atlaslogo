@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "workos",
+  "type": "registry:component",
+  "title": "WorkOS",
+  "description": "WorkOS (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/workos.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZGRkZGRiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIwLjAwIDI1Ljg4KSBzY2FsZSgxLjU4ODQpIj4KICAgIDxzdHlsZSB0eXBlPSJ0ZXh0L2NzcyI+CiAgLnN0MHtmaWxsOiM2MzYzRjE7fQogPC9zdHlsZT4KIAogPGc+CiAgPHBhdGggaWQ9Im0td29ya29zLWxvZ28taWNvbiIgY2xhc3M9InN0MCIgZD0iTTAsMjRjMCwxLjEsMC4zLDIuMSwwLjgsM2w5LjcsMTYuOGMxLDEuNywyLjUsMy4xLDQuNCwzLjdjMy42LDEuMiw3LjUtMC4zLDkuNC0zLjVsMi4zLTQuMQoJCWwtOS4yLTE2bDkuOC0xNi45TDI5LjUsM2MwLjctMS4yLDEuNi0yLjIsMi43LTNIMTcuMmMtMi42LDAtNS4xLDEuNC02LjQsMy43TDAuOCwyMUMwLjMsMjEuOSwwLDIyLjksMCwyNHoiPgogIDwvcGF0aD4KICA8cGF0aCBpZD0ibS13b3Jrb3MtbG9nby1pY29uXzFfIiBjbGFzcz0ic3QwIiBkPSJNNTUuNCwyNGMwLTEuMS0wLjMtMi4xLTAuOC0zbC05LjgtMTdjLTEuOS0zLjMtNS44LTQuNy05LjQtMy41Yy0xLjksMC42LTMuNCwyLTQuNCwzLjcKCQlMMjguNyw4TDM4LDI0bC05LjgsMTYuOUwyNS45LDQ1Yy0wLjcsMS4yLTEuNiwyLjItMi43LDNoMTUuMWMyLjYsMCw1LjEtMS40LDYuNC0zLjdsMTAtMTcuM0M1NS4xLDI2LjEsNTUuNCwyNS4xLDU1LjQsMjR6Ij4KICA8L3BhdGg+CiA8L2c+CiAgPC9nPgogIDxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSIxMjYiIGhlaWdodD0iMTI2IiByeD0iMjciIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0UyRThGMCIgc3Ryb2tlLXdpZHRoPSIyIi8+Cjwvc3ZnPgo=\";\n\nexport interface WorkosLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function WorkosLogo({ size = 40, radius = 10, alt = \"WorkOS\", style, ...props }: WorkosLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

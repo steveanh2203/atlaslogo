@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "scaleway",
+  "type": "registry:component",
+  "title": "Scaleway",
+  "description": "Scaleway (merchant, fr) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/scaleway.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzRGMDU5OSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xNi42MDUgMTEuMTF2NS43MmExLjc3IDEuNzcgMCAwMS0xLjU0IDEuNjloLTRhMS40MyAxLjQzIDAgMDEtMS4zMS0xLjIyIDEuMDkgMS4wOSAwIDAxMC0uMTggMS4zNyAxLjM3IDAgMDExLjM3LTEuMzZoMS43NGExIDEgMCAwMDEtMXYtMy42MmExLjQgMS40IDAgMDExLjE4LTEuMzloLjE3YTEuMzcgMS4zNyAwIDAxMS4zOSAxLjM2em0tNi40NiAxLjc0VjkuMjZhMSAxIDAgMDExLTFoMS44NWExLjM3IDEuMzcgMCAwMDEuMzctMS4zNyAxIDEgMCAwMDAtLjE3IDEuNDUgMS40NSAwIDAwLTEuNDEtMS4yaC0zLjk2YTEuODEgMS44MSAwIDAwLTEuNTggMS42NnY1LjdhMS4zNyAxLjM3IDAgMDAxLjM3IDEuMzdoLjIxYTEuNCAxLjQgMCAwMDEuMTUtMS40em0xMi00LjI5VjIwYTQuNTMgNC41MyAwIDAxLTQuMTUgNGgtNy41OGE4LjU3IDguNTcgMCAwMS04LjU2LTguNTdWNC41NEE0LjU0IDQuNTQgMCAwMTYuMzk1IDBoNy4xOGE4LjU2IDguNTYgMCAwMTguNTYgOC41NnptLTIuNzQgMGE1LjgzIDUuODMgMCAwMC01LjgyLTUuODJoLTcuMTlhMS43OSAxLjc5IDAgMDAtMS44IDEuOHYxMC44OWE1LjgzIDUuODMgMCAwMDUuODIgNS44aDcuNDRhMS43OSAxLjc5IDAgMDAxLjU0LTEuNDh6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface ScalewayLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function ScalewayLogo({ size = 40, radius = 10, alt = \"Scaleway\", style, ...props }: ScalewayLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

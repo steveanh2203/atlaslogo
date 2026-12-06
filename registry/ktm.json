@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "ktm",
+  "type": "registry:component",
+  "title": "KTM",
+  "description": "KTM (merchant, de) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/ktm.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZGNjYwMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0wIDE1LjczNWgzLjM1NGwuODQzLTIuMDYgMS41NSAyLjA2aDcuMjI1bDIuMjM0LTIuMDgxLS4zNzIgMi4wODFoMi44M0wyMCAxMy42NzVsLS4zMiAyLjA2aDMuMDUyTDI0IDkuOTloLTMuMDY4bC0yLjQ4NiAyLjE5MS40OC0yLjE5aC0yLjk0MmwtMy4yMDkgMy4yMTYgMS4zNDItMy45MzhoNC45MDdsLjIyNS0xLjAwM0g2LjM4MWwtLjM3OCAxLjAwM2g0LjczMmwtMS45OTQgNS4wNTQtMS41NzItMi4wNjZMOS44ODYgOS45OUg3LjYxMmwtMi43ODcgMi4yMy45MzgtMi4yM0gyLjQ0TDAgMTUuNzM1WiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface KtmLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function KtmLogo({ size = 40, radius = 10, alt = \"KTM\", style, ...props }: KtmLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "saturn-de",
+  "type": "registry:component",
+  "title": "Saturn",
+  "description": "Saturn (merchant, de) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/saturn-de.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0VCNjgwQiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xOS4wMzkgMTEuNDU5Yy4wMDEuMDE1LjAyMi4yNDQuMDMuNDA3LjAwNi4xMTMgMCAuMjkgMCAuMy4wMDMgMCAuMDI5LjAyMy4wMy4wMjQgMS40MjggMS4xNyAyLjk0MyAyLjc2NyAzLjIwNCAzLjk0LjA3My4zMjUuMDU2LjYxOC0uMDcyLjg2OC0uMTUyLjI5My0uNDM5LjUwMy0uODM0LjYzOC0yLjA0Ni43LTYuOTI1LS42NDItMTAuOTA3LTIuNjA5LTIuODQ1LTEuNDA2LTUuMzQyLTMuMDgxLTcuMDMyLTQuNzE5LTEuNTctMS41MjMtMS45OTUtMi43MS0xLjU5LTMuNDI3LjE1NS0uMjcxLjQyLS40NzIuNzc2LS42MDkgMS4yOTktLjUwNyAzLjc4OC0uMTUyIDYuMjM5LjU3OS0xLjE2Ljg2Ni0xLjk2OCAyLjAzNC0yLjM0MiAzLjIwMmwtLjAwMS4wMDdhLjA1MS4wNTEgMCAwIDEtLjAwMS4wMDZjLS4xMTUgMS4wNyAxLjQzNCAyLjQ3IDMgMy4yNS0uMDAyLS4wMDYuMDg0LjAzMi4wODQuMDI2LS4wMDItLjAwNi0uMDE1LS4xMDktLjAxNy0uMTEzLS4zNjYtMi42NiAxLjY0OC02LjY0IDMuNzY1LTcuNTEzLjEzNi0uMDU2LjI1NC0uMDkuMjctLjA5NWwtLjI3My0uMDI3Yy0uMDc0LS4wMDYtLjE0OC0uMDEzLS4yMjgtLjAxNWE3LjQ2NCA3LjQ2NCAwIDAgMC0uMjcyLS4wMSA2LjQ0MyA2LjQ0MyAwIDAgMC0zLjQuODkyQzUuMzc4IDUuMDU3IDIuMzgzIDQuODkyIDEuMTMgNS4zMWMtLjQ5Ny4xNjctLjgzMy40MTgtMSAuNzUxLS4xNzQuMzUtLjE3NS43OS0uMDAyIDEuMzA2LjU3IDEuNzA0IDMuMDU4IDQuMDMyIDYuMjExIDYuMDk5LjQ1NyAyLjQwNyAyLjYxNSA0Ljg3NSA1LjcwMyA1LjIwNGwuMTQyLjAxNWEuMjc4LjI3OCAwIDAgMSAuMDUgMCA2LjYxOCA2LjYxOCAwIDAgMC0uMTczLS4xMzJjLS45NTUtLjczNi0xLjgxMy0xLjk0OS0yLjEwNy0zbC4xODUuMDkzLjE0My4wN2M0Ljk4NSAyLjQ2NSAxMC4yMTUgMy43MiAxMi41MyAyLjk0Ny41MTktLjE3NC45LS40MTggMS4wNzUtLjc2OC4xNjctLjMzNS4xMzktLjc4LS4wMjktMS4yNzgtLjQzNi0xLjMtMi4zMDQtMy4yODQtNC42NzUtNS4wNTJhNS4wMDMgNS4wMDMgMCAwIDAtLjE0NS0uMTA3Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface SaturnDeLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function SaturnDeLogo({ size = 40, radius = 10, alt = \"Saturn\", style, ...props }: SaturnDeLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

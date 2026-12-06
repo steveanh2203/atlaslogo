@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "elgato",
+  "type": "registry:component",
+  "title": "Elgato",
+  "description": "Elgato (merchant, de) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/elgato.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzEwMTAxMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Im0xMy44ODE4IDguMzk2NC4wMjYxLjAxOTYgOS45NDk0IDUuNzE3MmMtLjQ4ODQgMi43MjktMS45MTk2IDUuMjIyMy00LjAzODQgNy4wMjUzQTExLjkyNjIgMTEuOTI2MiAwIDAgMSAxMi4wOTcgMjRjLTMuMTkyNSAwLTYuMTkzOS0xLjI0NzctOC40NTI3LTMuNTE0NEMxLjM4NjggMTguMjE4OC4xNDI3IDE1LjIwNDQuMTQyNyAxMmMwLTMuMjA0MiAxLjI0NC02LjIxODcgMy41MDE1LTguNDg1NEM1LjkwMTkgMS4yNDggOC45MDMyIDAgMTIuMDk3IDBjMi40Mzk0IDAgNC43ODQ3LjczMzMgNi43ODMgMi4xMTg3IDEuOTUyNiAxLjM1NCAzLjQ0NjYgMy4yMzU3IDQuMzIyNyA1LjQ0MjIuMTExMi4yODI5LjIxNDkuNTczNi4zMDUxLjg2NTdsLTIuMTI1NSAxLjIzNTlhOS40OTI0IDkuNDkyNCAwIDAgMC0uMjYxOS0uODY5NGMtMS4zNTQtMy44MzAzLTQuOTgxMy02LjQwNDgtOS4wMjM3LTYuNDA0OEM2LjgxNzEgMi4zODgzIDIuNTIyIDYuNzAwNSAyLjUyMiAxMmMwIDUuMjk5NSA0LjI5NSA5LjYxMTUgOS41NzQ4IDkuNjExNSAyLjA1MiAwIDQuMDA4NC0uNjQ0MiA1LjY1OTYtMS44NjQ3IDEuNjE3Mi0xLjE5NTUgMi44MDM2LTIuODMzNyAzLjQzMDktNC43MzY0bC4wMDY1LS4wNDE5TDkuNTkwNiA4LjMwNDh2Ny4yMjU2bDQuMDAwNC0yLjMxMzggMi4wNiAxLjE4MTEtNS45OTYyIDMuNDY4OC0yLjEyLTEuMjEyNlY3LjE5NDNsMi4xMTc0LTEuMjI0NSA0LjIzMDkgMi40Mjc5LS4wMDEzLS4wMDEzIi8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface ElgatoLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function ElgatoLogo({ size = 40, radius = 10, alt = \"Elgato\", style, ...props }: ElgatoLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

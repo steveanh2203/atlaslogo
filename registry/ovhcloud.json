@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "ovhcloud",
+  "type": "registry:component",
+  "title": "OVHcloud",
+  "description": "OVHcloud (merchant, fr) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/ovhcloud.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzEyM0Y2RCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xOS44ODEgMTAuMDk1bDIuNTYzLTQuNDVDMjMuNDM0IDcuMzg5IDI0IDkuNDA0IDI0IDExLjU1NWMwIDIuODgtMS4wMTcgNS41MjMtMi43MSA3LjU5NGgtNi42MmwyLjA0LTMuNTQxaC0yLjY5NmwzLjE3Ni01LjUxM2gyLjY5MXptLTIuMzItNS4yNDNMOS4zMzMgMTkuMTRsLjAwMy4wMDlIMi43MDlDMS4wMTQgMTcuMDc3IDAgMTQuNDM1IDAgMTEuNTU1YzAtMi4xNTIuNTctNC4xNyAxLjU2MS01LjkxOEw1Ljg1NSAxMy4xIDEwLjYgNC44NTJoNi45NjF6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface OvhcloudLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function OvhcloudLogo({ size = 40, radius = 10, alt = \"OVHcloud\", style, ...props }: OvhcloudLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

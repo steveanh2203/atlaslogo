@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "nyt",
+  "type": "registry:component",
+  "title": "The New York Times",
+  "description": "The New York Times (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/nyt.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwMDAwMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0yMS4yNzIsMTQuODE1aC0wLjA5OGMtMC43NDcsMi4wNDktMi4zMzUsMy42ODEtNC4zNjMsNC40ODN2LTQuNDgzbDIuNDQ0LTIuMTgybC0yLjQ0NC0yLjE4MlY3LjM5NyBjMi4xMzgsMC4wMDYsMy44ODUtMS43MDMsMy45MjctMy44NGMwLTIuNjI5LTIuNTA5LTMuNTU2LTMuOTI3LTMuNTU2Yy0wLjM2Ny0wLjAwNy0wLjczNCwwLjAzMy0xLjA5MSwwLjEydjAuMTMxaDAuNTU2IGMwLjgwMS0wLjE0MSwxLjU2NSwwLjM5NCwxLjcwNiwxLjE5NUMxNy45OSwxLjQ5MSwxNy45OTYsMS41MzcsMTgsMS41ODNjLTAuMDMzLDAuNzg5LTAuNywxLjQwMS0xLjQ4OCwxLjM2NyBjLTAuMDItMC4wMDEtMC4wNDEtMC4wMDItMC4wNjEtMC4wMDRjLTIuNDQ0LDAtNS4zMjMtMS45ODUtOC40NTQtMS45ODVDNS41NDcsMC44MywzLjQ0OCwyLjY5MiwzLjI4NCw1LjEzOSBDMy4yMDgsNi42NzEsNC4yNTgsOC4wMzEsNS43Niw4LjM0NnYtMC4xMkM1LjMwMSw3LjkzMSw1LjA0MSw3LjQwNyw1LjA4NCw2Ljg2MmMwLjA3NC0xLjAxNSwwLjk1Ny0xLjc3OSwxLjk3My0xLjcwNSBDNy4wNjgsNS4xNTksNy4wOCw1LjE2LDcuMDkxLDUuMTYxYzIuNjI5LDAsNi44NzIsMi4xODIsOS41MDEsMi4xODJoMC4wOTh2My4xNDJsLTIuNDQ0LDIuMTgybDIuNDQ0LDIuMTgydjQuNTQ5IGMtMC45NzgsMC4zMjItMi4wMDMsMC40ODEtMy4wMzMsMC40NjljLTEuNjczLDAuMDg0LTMuMzE4LTAuNDU2LTQuNjE0LTEuNTE2bDQuNDI5LTEuOTg1VjcuNDUxbC02LjE5NiwyLjcyNyBjMC41OTItMS43NSwxLjg5NS0zLjE2OCwzLjU4OS0zLjkwNVY2LjE3NWMtNC41MTYsMS4wMDQtOC4xMzgsNC4yNDMtOC4xMzgsOC43MDVjMCw1LjE5Myw0LjAyNSw5LjEyLDkuODE4LDkuMTIgYzYuMDExLDAsOC43MjctNC4zNjMsOC43MjctOC44MTRWMTQuODE1eiBNOC44NTgsMTguMTg2Yy0xLjM2My0xLjM2Mi0yLjA5MS0zLjIzNS0yLjAwNy01LjE2Yy0wLjAxNi0wLjg4LDAuMTA5LTEuNzU2LDAuMzcxLTIuNTk2IGwyLjA1MS0wLjkzOHY4LjQ3Nkw4Ljg1OCwxOC4xODZ6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface NytLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function NytLogo({ size = 40, radius = 10, alt = \"The New York Times\", style, ...props }: NytLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

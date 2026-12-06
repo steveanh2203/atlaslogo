@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "vimeo",
+  "type": "registry:component",
+  "title": "Vimeo",
+  "description": "Vimeo (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/vimeo.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzFBQjdFQSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0yMy45NzY1IDYuNDE2OGMtLjEwNSAyLjMzOC0xLjczOSA1LjU0MjktNC44OTQgOS42MDg4LTMuMjY3OSA0LjI0Ny02LjAyNTggNi4zNjk5LTguMjg5OCA2LjM2OTktMS40MDkgMC0yLjU3OC0xLjI5NC0zLjU1My0zLjg4MWwtMS45MTc5LTcuMTEzOGMtLjcxOS0yLjU4NC0xLjQ4OC0zLjg3OC0yLjMxMi0zLjg3OC0uMTc5IDAtLjgwNi4zNzgtMS44ODA5IDEuMTMybC0xLjEyOS0xLjQ1N2EzMTUuMDYgMzE1LjA2IDAgMDAzLjUwMS0zLjEyNzljMS41NzktMS4zNjggMi43NjUtMi4wODUgMy41NTM5LTIuMTU5IDEuODY3LS4xOCAzLjAxNiAxLjEgMy40NDcgMy44MzguNDY1IDIuOTUzLjc4OSA0Ljc4OS45NzEgNS41MDY5LjUzODkgMi40NSAxLjEzMDkgMy42NzQgMS43NzU5IDMuNjc0LjUwMiAwIDEuMjU2LS43OTYgMi4yNjUtMi4zODUgMS4wMDQtMS41ODkgMS41NC0yLjc5NyAxLjYxMi0zLjYyOC4xNDQtMS4zNzEtLjM5NS0yLjA2MS0xLjYxNC0yLjA2MS0uNTc0IDAtMS4xNjcuMTIxLTEuNzc3LjM5MSAxLjE4Ni0zLjg2NzkgMy40MzQtNS43NTY4IDYuNzYxOS01LjYzNjggMi40NzI5LjA2IDMuNjI3OSAxLjY2NCAzLjQ5MjkgNC43OTY5eiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface VimeoLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function VimeoLogo({ size = 40, radius = 10, alt = \"Vimeo\", style, ...props }: VimeoLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

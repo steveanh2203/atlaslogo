@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "bugatti",
+  "type": "registry:component",
+  "title": "Bugatti",
+  "description": "Bugatti (merchant, fr) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/bugatti.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwMDAwMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0wIDIuOTc4aDE4LjU5M2MuMDIxLjAwNC4wNDIuMDEyLjA2My4wMTMuNDM2LjAxOS44NjMuMDkgMS4yNzkuMjE4IDEuNDU5LjQ1MSAyLjUwNyAxLjM2NyAzLjExNyAyLjc3Mi40NTQgMS4wNDYuNSAyLjI1OS4zMTYgMy4xNTZhNC42MzQgNC42MzQgMCAwIDEtMS4zNyAyLjQ4MmMtLjAxNC4wMTQtLjAyNy4wMy0uMDQuMDQ1LjAyMS4wMjYuMDUyLjA0LjA3Ny4wNjFhNC43NzQgNC43NzQgMCAwIDEgMS45NTEgMy41NjRjLjAwMS4wMjEuMDEuMDQyLjAxNC4wNjN2Ljc5Yy0uMDA1LjAyNy0uMDEyLjA1My0uMDE0LjA4LS4wMDQuMDQ2LS4wMDIuMDkzLS4wMDcuMTRhNS41MDEgNS41MDEgMCAwIDEtLjIxIDEuMDQ3Yy0uMzk4IDEuMjc4LTEuMTY3IDIuMjYyLTIuMzM2IDIuOTI0LS44MzYuNDc0LTEuNzQ0LjY4Ni0yLjcuNjg3LTYuMjQuMDA0LTEyLjQ4LjAwMi0xOC43Mi4wMDJ2LTQuNzRoMi45ODhsLjAwMSAxLjczOGMuMTM0LjAxNiA3LjIyNi4wMSA3LjI4Ni0uMDA2di00LjY2OGgtMy4wNnYxLjQyNWMtLjEwMi4wMTktMi45MjguMDE0LTIuOTg2LS4wMDRWOC45MTJoMi45ODZ2MS40MjRjLjEwMy4wMTkgMy4wMDMuMDE0IDMuMDYtLjAwM1Y1Ljk3NkgzVjcuNTFILjAwOFptMTMuNzUzIDE1LjA1aDQuNzQ0Yy4yNTQgMCAuNTA1LS4wMjMuNzUtLjA5Ljc3LS4yMSAxLjMtLjY4MyAxLjU0Ni0xLjQ0N2EyLjYwNSAyLjYwNSAwIDAgMC0uMDA3LTEuNjM2IDIuMDY4IDIuMDY4IDAgMCAwLTEuMTItMS4yNzQgMi41NTMgMi41NTMgMCAwIDAtMS4wOTItLjIzOWgtNC44MnptLjAwMy0xMi4wNTh2NC4zNzdoNC4zOTdhMi41IDIuNSAwIDAgMCAuNzIzLS4xMDNjLjY3OC0uMjAzIDEuMTQ3LS42MyAxLjM3Ni0xLjMwNC4xNDUtLjQyOC4xNjMtLjg2OC4wNjgtMS4zMDgtLjE2MS0uNzQyLS41OTgtMS4yNTEtMS4zMTMtMS41MTVhMi43MTEgMi43MTEgMCAwIDAtLjk0Ny0uMTQ3WiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface BugattiLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function BugattiLogo({ size = 40, radius = 10, alt = \"Bugatti\", style, ...props }: BugattiLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

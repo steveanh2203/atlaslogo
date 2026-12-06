@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "quickbooks",
+  "type": "registry:component",
+  "title": "QuickBooks",
+  "description": "QuickBooks (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/quickbooks.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzJDQTAxQyIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMiAwQTEyIDEyIDAgMCAwIDAgMTJhMTIgMTIgMCAwIDAgMTIgMTIgMTIgMTIgMCAwIDAgMTItMTJBMTIgMTIgMCAwIDAgMTIgMHptLjY0MiA0LjEzMzVjLjk1NTQgMCAxLjcyOTYuNzc2IDEuNzI5NiAxLjczMzJ2OS4wNjY3aDEuNmMxLjYxNCAwIDIuOTI3NS0xLjMxNTYgMi45Mjc1LTIuOTMzIDAtMS42MTczLTEuMzEzNi0yLjkzMzMtMi45Mjc2LTIuOTMzM2gtLjY2NTRWNy4zMzM0aC42NjU0YzIuNTcyMiAwIDQuNjU3NyAyLjA4OTcgNC42NTc3IDQuNjY3IDAgMi41Nzc0LTIuMDg1NSA0LjY2NjYtNC42NTc3IDQuNjY2NkgxMi42NDJ6TTcuOTgzNyA3LjMzM2gzLjMyOTF2MTIuNTMzYy0uOTU1NSAwLTEuNzMtLjc3NTktMS43My0xLjczMzJWOS4wNjYySDcuOTgzN2MtMS42MTQ2IDAtMi45Mjc3IDEuMzE2LTIuOTI3NyAyLjkzMzQgMCAxLjYxNzUgMS4zMTMxIDIuOTMzMyAyLjkyNzcgMi45MzMzaC42NjU0djEuNzMzMmgtLjY2NTRjLTIuNTcyNSAwLTQuNjU3Ny0yLjA4OTItNC42NTc3LTQuNjY2NSAwLTIuNTc3MSAyLjA4NTItNC42NjY2IDQuNjU3Ny00LjY2NjZaIi8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface QuickbooksLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function QuickbooksLogo({ size = 40, radius = 10, alt = \"QuickBooks\", style, ...props }: QuickbooksLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

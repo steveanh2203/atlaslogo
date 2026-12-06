@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "humble-bundle",
+  "type": "registry:component",
+  "title": "Humble Bundle",
+  "description": "Humble Bundle (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/humble-bundle.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0NDMjkyOSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xNy44OTUgMTkuMzQxYy0zLjM4NCAwIDEuODI2LTE5LjE4NiAxLjgyNi0xOS4xODZMMTYuMjMzLjE1MXMtMS40MjcgNC41MTUtMi4zNyA5LjUzM2gtMy4wMDVjLjA3OC0xLjAzMi4xMTYtMi4wNzYuMDk5LTMuMTE0LS4xMzUtOC4yNi00Ljk3NC02LjczLTcuMTQtNC44MzVDMS43NTggMy41MzguMDMzIDYuOTYyIDAgOS42Yy4zMjgtLjAxNiAxLjYyNC0uMDIyIDEuNjI0LS4wMjJTMi43MDIgNC42NiA2LjA4NiA0LjY2YzMuMzg1IDAtMS44MzQgMTkuMTg3LTEuODM0IDE5LjE4N2wzLjQ5LjAwMnMxLjgwMy01LjEzNiAyLjctMTAuODcybDIuODctLjAxN2MtLjE2NyAxLjQ4NS0uMjIgMy4xMjQtLjE5NiA0LjY0Ni4xMzYgOC4yNiA0Ljk1NiA2LjQ4OCA3LjEyMiA0LjU5MyAyLjE2Ni0xLjg5NiAzLjc4Mi01LjkgMy43NjItNy44MjIuMDAyLS4wMDItMS42NDUuMDEzLTEuNjY1LjAxMy4wMDYuMTUyLTEuMDU2IDQuOTUxLTQuNDQgNC45NTF6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface HumbleBundleLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function HumbleBundleLogo({ size = 40, radius = 10, alt = \"Humble Bundle\", style, ...props }: HumbleBundleLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

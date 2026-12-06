@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "packt",
+  "type": "registry:component",
+  "title": "Packt",
+  "description": "Packt (merchant, gb) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/packt.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0YzNzE0MyIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMi45NjUgNC44OThjLS43MDcgMC0xLjM0NC4xNTItMS45MDguNDUyYTMuOTAxIDMuOTAxIDAgMCAwLS44OTEuNjQydi0uOTM3SDcuNDg4djE0LjA0N2gyLjY1N1YxNC4xYy4yNi4yNDkuNTU5LjQ2My44OTguNjM4LjU3Mi4yOTQgMS4yMTMuNDQgMS45Mi40NC45MTQgMCAxLjczLS4yMjQgMi40NTMtLjY3NCAxLjIzNy0uNzcgMi4zMjgtMi4yNyAyLjMyOC00LjQ1MyAwLTIuMjA2LTEuMDktMy43MDQtMi4zMjgtNC40NzctLjcyMS0uNDUtMS41MzctLjY3Ni0yLjQ1MS0uNjc2ek0zLjggNS4wNTUgMCA5Ljc5bDMuODIyIDUuMTMzSDcuMDlMMy4wMTIgOS43OWwzLjg3NS00LjczNlptMTMuMzEyIDAgMy44NzUgNC43MzYtNC4wNzggNS4xMzNoMy4yNjhMMjQgOS43OWwtMy44LTQuNzM2Wm0tNC42MTkgMi4zMThjMS4wMDcgMCAxLjc4OC40OTMgMi4yIDEuMjc1LjQ1Mi44Ni4zOTUgMi4wMzQgMCAyLjc4LS4yMjEuNDE5LS44NCAxLjI3Ny0yLjIgMS4yNzctLjQ5IDAtLjkyNS0uMTEtMS4yOTktLjMzNmEyLjMzOCAyLjMzOCAwIDAgMS0uODc5LS45NDFjLS4yMTEtLjQwMy0uMzE2LS44NjktLjMxNi0xLjM5OXMuMTA1LS45NzguMzE2LTEuMzhjLjM5My0uNzQ4IDEuMTU2LTEuMjc2IDIuMTc4LTEuMjc2eiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface PacktLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function PacktLogo({ size = 40, radius = 10, alt = \"Packt\", style, ...props }: PacktLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

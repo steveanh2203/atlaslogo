@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "asus",
+  "type": "registry:component",
+  "title": "ASUS",
+  "description": "ASUS (merchant, tw) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/asus.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwMDAwMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0yMy45MDQgMTAuNzg4VjkuNTIyaC00LjY1NmMtLjk3MiAwLTEuNDEuNi0xLjQ4MiAxLjE4MnYuMDE4LTEuMmgtMS4zNjh2MS4yNjZoMS4zNjJ6bS02LjE0NC40NTZsLTEuMzY4LS4wNzh2MS40NThjMCAuNDU2LS4yMjguNTk0LTEuMDIuNTk0SDE0LjI4Yy0uNjU0IDAtLjkzLS4xODYtLjkzLS41OTR2LTEuNTk2bC0xLjM4Ni0uMTAydjEuODEyaC0uMDNjLS4wNzgtLjUyOC0uMjc2LTEuMTQtMS41OTYtMS4yM0w2IDExLjIyYzAgLjY2Ni40NzQgMS4wNjIgMS4yMTggMS4xNGwzLjAyNC4zMDZjLjI0LjAxOC40MTQuMDkuNDE0LjI4OCAwIC4yMTYtLjE4LjI0LS40NTYuMjRINS45NDZWMTEuMjJsLTEuMzg2LS4wOXYzLjM0OGg1LjY0NmMxLjI2IDAgMS42NjItLjY1NCAxLjcyMi0xLjJoLjAzYy4xNTYuODY0LjkxMiAxLjIgMi4xOSAxLjJoMS40MWMxLjQ5NCAwIDIuMjAyLS40NTYgMi4yMDItMS41MjR6bTQuMzk4LjI1OGwtNC4zMzgtLjI1OGMwIC42NjYuNDM4IDEuMTEgMS4xODIgMS4xN2wzLjA5LjI0Yy4yNC4wMTguMzg0LjA3OC4zODQuMjc2IDAgLjE4Ni0uMTY4LjI1OC0uNTE2LjI1OGgtNC4yMTJ2MS4yOWg0LjMwMmMxLjM1NiAwIDEuOTUtLjQ3NCAxLjk1LTEuNTU0IDAtLjk3Mi0uNTM0LTEuMzM4LTEuODQyLTEuNDIyem0tMTAuMTk0LTEuOThoMS4zODZ2MS4yNjZoLTEuMzg2ek0zLjc5OCAxMS4wN2wtMS41MDYtLjE1TDAgMTQuNDc4aDEuNjg2em03LjkxNC0xLjU0OGgtNC4yM2MtLjk4NCAwLTEuNDE2LjYxMi0xLjUxOCAxLjJ2LTEuMkgzLjYxOGMtLjMzIDAtLjQ4Ni4xMDItLjY0Mi4zM2wtLjY0OC45MzZoOS4zODRaIi8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface AsusLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function AsusLogo({ size = 40, radius = 10, alt = \"ASUS\", style, ...props }: AsusLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

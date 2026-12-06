@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "mlb",
+  "type": "registry:component",
+  "title": "MLB",
+  "description": "MLB (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/mlb.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzA0MUU0MiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0yMi4wMDMgNS41M2ExLjk4OCAxLjk4OCAwIDAxMS45OSAxLjgyN2wuMDA3LjE3N3Y4LjkyN2EyLjAwNyAyLjAwNyAwIDAxLTEuODQ4IDIuMDAybC0uMTUuMDA2SDIuMDAyYTIuMDAzIDIuMDAzIDAgMDEtMS40Mi0uNTg2IDEuOTc5IDEuOTc5IDAgMDEtLjU3NS0xLjI0NUwwIDE2LjQ2VjcuNTM1YTEuOTk0IDEuOTk0IDAgMDEuNTgzLTEuNDI3IDIuMDE2IDIuMDE2IDAgMDExLjI0Mi0uNTdsLjE3Ni0uMDA3aDIwLjAwMnptLTcuNS43MDNIMi4wMDFhMS4zMTIgMS4zMTIgMCAwMC0uOTI2LjM3NSAxLjI5OSAxLjI5OSAwIDAwLS4zNzQuOTI2djguOTI3YTEuMjgyIDEuMjgyIDAgMDAuMzc0LjkyMmMuMjQ2LjI0NS41NzkuMzgzLjkyNi4zODRoOC4xMTZhOTIuMjc1IDkyLjI3NSAwIDAwLS40OTUtLjg0M0g4LjY2YzAtMi40MDIuODEyLTMuNzMgMS43ODQtMy45OTUuMTMzLS4wMjQuMDctLjY4LS4xLS44OGgtLjU2MWMtLjA5IDAtLjAzOC0uMTY5LS4wMzgtLjE2OWwuNDU2LS45NzItLjA2Mi0uMjY2SDguNDU1bDEuMzgzLS45NjdjLjA2NC0yLjU1IDIuNjgtMi43NDggNC4yNTUtMS42ODYuOTM3LjYyIDEuMDA4IDEuODQ5LjkzNyAyLjY5OC0uMDEyLjA1NC0uMjQ0LjAxOC0uMjQ0LjAxOHMtLjE2LjkzNy4yNTcuOTM3aDEuODM4Yy43NDktLjAzIDEuNDcyLjQ3OCAxLjQ3Mi40NzhsLjE3Ni0uNjQzLTQuMDI2LTUuMjQ0em03LjUgMGgtNS41OWwzLjIwNyA1LjM2LjI5Ni4wMzguMTg3LjI0NXYuMjI5bC4yMDIuMDQxLjE4OC4yNTV2LjIyMWwuMjEuMDM3LjIxMS4yM3YuNTFjLjI1Mi4yMjguNTM2LjQxOC44NDMuNTYzLjI4My4xMDguMzE1LjU2Mi40ODYuODAzLjIxMy4zNTIuNTA1LjQ5My40NDQuNjktLjE0My41MjYtLjY4MiAxLjQxNC0xLjE4NCAxLjQ1NmgtMS45ODZ2Ljg1aDIuNDg4YTEuMyAxLjMgMCAwMDEuMjk0LTEuMzExVjcuNTM0aC0uMDAyYTEuMjg1IDEuMjg1IDAgMDAtMS4yOTQtMS4zek00LjAyMiAxNC40MDRhLjg4OC44ODggMCAwMS0uNjM4IDEuNTEzLjg3OS44NzkgMCAwMS0uODgtLjg4OC44ODguODg4IDAgMDExLjUxOC0uNjI1eiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface MlbLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function MlbLogo({ size = 40, radius = 10, alt = \"MLB\", style, ...props }: MlbLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

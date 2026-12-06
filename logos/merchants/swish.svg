@@ -1,0 +1,347 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="28" fill="#FFFFFF"/>
+  <g transform="translate(14.00 14.00) scale(0.1342)">
+    <defs
+     id="m-swish-defs4">
+    <linearGradient
+       id="m-swish-linearGradient4579">
+      <stop
+         style="stop-color:#0960ba;stop-opacity:1;"
+         offset="0"
+         id="m-swish-stop4581" />
+      <stop
+         style="stop-color:#d3dfec;stop-opacity:1;"
+         offset="1"
+         id="m-swish-stop4583" />
+    </linearGradient>
+    <linearGradient
+       id="m-swish-linearGradient4571">
+      <stop
+         style="stop-color:#ffa714;stop-opacity:1;"
+         offset="0"
+         id="m-swish-stop4573" />
+      <stop
+         style="stop-color:#f6f3ee;stop-opacity:1;"
+         offset="1"
+         id="m-swish-stop4575" />
+    </linearGradient>
+    <linearGradient
+       id="m-swish-linearGradient4563">
+      <stop
+         style="stop-color:#72c509;stop-opacity:1;"
+         offset="0"
+         id="m-swish-stop4565" />
+      <stop
+         style="stop-color:#cdefa3;stop-opacity:1;"
+         offset="1"
+         id="m-swish-stop4567" />
+    </linearGradient>
+    <linearGradient
+       id="m-swish-linearGradient4555">
+      <stop
+         style="stop-color:#c83906;stop-opacity:1;"
+         offset="0"
+         id="m-swish-stop4557" />
+      <stop
+         style="stop-color:#e0ae9c;stop-opacity:1;"
+         offset="1"
+         id="m-swish-stop4559" />
+    </linearGradient>
+    <linearGradient
+       id="m-swish-linearGradient4536">
+      <stop
+         id="m-swish-stop4538"
+         offset="0"
+         style="stop-color:#ffffff;stop-opacity:1;" />
+      <stop
+         style="stop-color:#f6911e;stop-opacity:1;"
+         offset="0.5"
+         id="m-swish-stop4593" />
+      <stop
+         id="m-swish-stop4540"
+         offset="1"
+         style="stop-color:#e2f676;stop-opacity:1;" />
+    </linearGradient>
+    <linearGradient
+       id="m-swish-linearGradient3341">
+      <stop
+         style="stop-color:#d5330c;stop-opacity:1;"
+         offset="0"
+         id="m-swish-stop3343" />
+      <stop
+         style="stop-color:#ebe375;stop-opacity:1;"
+         offset="1"
+         id="m-swish-stop3345" />
+    </linearGradient>
+    <filter
+      
+       id="m-swish-filter3203">
+      <feGaussianBlur
+        
+         stdDeviation="0.50123745"
+         id="m-swish-feGaussianBlur3205" />
+    </filter>
+    <filter
+      
+       x="-1.2724267"
+       width="3.5448535"
+       y="-0.018258285"
+       height="1.0365166"
+       id="m-swish-filter3253">
+      <feGaussianBlur
+        
+         stdDeviation="1.0603556"
+         id="m-swish-feGaussianBlur3255" />
+    </filter>
+    <linearGradient
+      
+       href="#m-swish-linearGradient3341"
+       id="m-swish-linearGradient3351"
+       x1="251.53813"
+       y1="285.88568"
+       x2="481.83261"
+       y2="435.38824"
+       gradientUnits="userSpaceOnUse"
+       spreadMethod="pad" />
+    <linearGradient
+      
+       href="#m-swish-linearGradient3341"
+       id="m-swish-linearGradient3353"
+       x1="295.23225"
+       y1="249.7733"
+       x2="438.1385"
+       y2="249.7733"
+       gradientUnits="userSpaceOnUse" />
+    <linearGradient
+      
+       href="#m-swish-linearGradient3341"
+       id="m-swish-linearGradient4454"
+       gradientUnits="userSpaceOnUse"
+       x1="295.23225"
+       y1="249.7733"
+       x2="438.1385"
+       y2="249.7733"
+       gradientTransform="translate(35.35534,45.456865)" />
+    <linearGradient
+      
+       href="#m-swish-linearGradient3341"
+       id="m-swish-linearGradient4479"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="translate(35.35534,45.456865)"
+       x1="295.23225"
+       y1="249.7733"
+       x2="438.1385"
+       y2="249.7733" />
+    <linearGradient
+      
+       href="#m-swish-linearGradient3341"
+       id="m-swish-linearGradient4481"
+       gradientUnits="userSpaceOnUse"
+       spreadMethod="pad"
+       x1="251.53813"
+       y1="285.88568"
+       x2="366.68536"
+       y2="406.02994" />
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="m-swish-clipPath4507">
+      <path
+         style="opacity:1;fill:#f6c62c;fill-opacity:1;stroke:none;stroke-width:4;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         d="M 397.99696,32.618881 C 191.12628,32.618879 23.201578,196.5629 23.201578,398.51962 C 23.201578,600.47633 191.12628,764.35609 397.99696,764.35613 C 604.86763,764.3561 772.72811,600.47632 772.72811,398.51962 C 772.72814,196.5629 604.86763,32.618881 397.99696,32.618881 z "
+         id="m-swish-path4509" />
+    </clipPath>
+    <radialGradient
+      
+       href="#m-swish-linearGradient4536"
+       id="m-swish-radialGradient4542"
+       cx="372.62595"
+       cy="374.72537"
+       fx="372.62595"
+       fy="374.72537"
+       r="366.78912"
+       gradientTransform="matrix(1,0,0,0.9763692,0,8.8550742)"
+       gradientUnits="userSpaceOnUse" />
+    <radialGradient
+      
+       href="#m-swish-linearGradient4536"
+       id="m-swish-radialGradient4552"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(1.0089563,-0.3021815,0.5369668,1.7928831,-189.1701,-263.24781)"
+       cx="337.18814"
+       cy="412.66415"
+       fx="337.18814"
+       fy="412.66415"
+       r="366.78912" />
+    <linearGradient
+      
+       href="#m-swish-linearGradient4555"
+       id="m-swish-linearGradient4561"
+       x1="313.90668"
+       y1="285.06595"
+       x2="87.88327"
+       y2="88.400848"
+       gradientUnits="userSpaceOnUse" />
+    <linearGradient
+      
+       href="#m-swish-linearGradient4563"
+       id="m-swish-linearGradient4569"
+       x1="495.85715"
+       y1="314.42426"
+       x2="710.13721"
+       y2="129.43149"
+       gradientUnits="userSpaceOnUse" />
+    <linearGradient
+      
+       href="#m-swish-linearGradient4571"
+       id="m-swish-linearGradient4577"
+       x1="554.57373"
+       y1="511.08939"
+       x2="710.13721"
+       y2="710.65479"
+       gradientUnits="userSpaceOnUse" />
+    <linearGradient
+      
+       href="#m-swish-linearGradient4579"
+       id="m-swish-linearGradient4585"
+       x1="340.36462"
+       y1="496.37473"
+       x2="87.88327"
+       y2="710.65479"
+       gradientUnits="userSpaceOnUse" />
+  </defs>
+  
+  
+  <g
+    
+    
+     id="m-swish-layer1"
+     style="display:inline">
+    <g
+       id="m-swish-g4473"
+       transform="matrix(0.9731977,0,0,0.9731977,-15.690861,-14.100817)"
+       clip-path="url(#m-swish-clipPath4507)">
+      <rect
+         y="88.400848"
+         x="87.88327"
+         height="311.12698"
+         width="311.12698"
+         id="m-swish-rect2160"
+         style="opacity:1;fill:url(#m-swish-linearGradient4561);fill-opacity:1.0;stroke:none;stroke-width:0.24699999;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      <rect
+         y="88.400848"
+         x="399.01025"
+         height="311.12698"
+         width="311.12698"
+         id="m-swish-rect3134"
+         style="opacity:1;fill:url(#m-swish-linearGradient4569);fill-opacity:1.0;stroke:none;stroke-width:0.24699999;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      <rect
+         y="399.52783"
+         x="87.88327"
+         height="311.12698"
+         width="311.12698"
+         id="m-swish-rect3136"
+         style="opacity:1;fill:url(#m-swish-linearGradient4585);fill-opacity:1.0;stroke:none;stroke-width:0.24699999;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      <rect
+         y="399.52783"
+         x="399.01025"
+         height="311.12698"
+         width="311.12698"
+         id="m-swish-rect3138"
+         style="opacity:1;fill:url(#m-swish-linearGradient4577);fill-opacity:1.0;stroke:none;stroke-width:0.24699999;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    </g>
+  </g>
+  <g
+    
+     id="m-swish-layer2"
+    
+     style="display:inline" />
+  <g
+    
+     id="m-swish-layer3"
+    >
+    <g
+       id="m-swish-g4456"
+       transform="matrix(0.9731977,0,0,0.9731977,-18.639149,-1.6887745)">
+      <path
+         id="m-swish-path3293"
+         d="M 402.02509,260.13641 C 363.2716,260.13641 331.83758,291.57042 331.83759,330.32391 L 402.02509,330.32391 L 472.24384,330.32391 C 472.24384,291.57043 440.77859,260.13641 402.02509,260.13641 z M 402.02509,281.35516 C 428.91965,281.35516 450.77509,303.06592 450.77509,329.82391 L 402.02509,329.82391 L 353.30634,329.82391 C 353.30633,303.0659 375.13053,281.35516 402.02509,281.35516 z "
+         style="fill:url(#m-swish-linearGradient4479);fill-opacity:1;stroke:#000000;stroke-width:6.16524268;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;display:inline" />
+      <g
+         transform="translate(35.35534,45.456865)"
+         id="m-swish-g3308">
+        <path
+           style="fill:url(#m-swish-linearGradient4481);fill-opacity:1;stroke:#000000;stroke-width:6.16524268;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;display:inline;filter:url(#m-swish-filter3203);stroke-dasharray:none"
+           d="M 252.53813,289.4212 C 252.53813,289.4212 308.6016,279.31967 365.67522,279.31967 C 422.74884,279.31967 480.83261,289.4212 480.83261,289.4212 L 480.83261,458.11668 C 480.83261,458.11668 424.76914,468.21821 367.69552,468.21821 C 310.6219,468.21821 252.53813,458.11668 252.53813,458.11668 L 252.53813,289.4212 z "
+           id="m-swish-rect3141"
+           />
+        <g
+           style="display:inline"
+           id="m-swish-g3281"
+           transform="translate(-2.0203101,0.2525307)">
+          <g
+             transform="translate(2.0203051,-1.0101525)"
+             id="m-swish-g3271">
+            <path
+               style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;filter:url(#m-swish-filter3253)"
+               d="M 273.75134,305.83619 C 273.75134,443.21694 273.75134,443.21694 273.75134,443.21694"
+               id="m-swish-path3223" />
+            <path
+               style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;display:inline;filter:url(#m-swish-filter3253)"
+               d="M 295.97471,305.58364 C 295.97471,442.96439 295.97471,442.96439 295.97471,442.96439"
+               id="m-swish-path3259"
+               transform="matrix(1,0,0,1.0579781,1.0101471,-21.447149)" />
+            <path
+               style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;display:inline;filter:url(#m-swish-filter3253)"
+               d="M 320.21836,305.58364 C 320.21836,442.96439 320.21836,442.96439 320.21836,442.96439"
+               id="m-swish-path3263"
+               transform="matrix(1,0,0,1.1087291,0,-40.44193)" />
+          </g>
+          <g
+             transform="translate(2.0203051,-1.0101525)"
+             id="m-swish-g3276">
+            <path
+               style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;display:inline;filter:url(#m-swish-filter3253)"
+               d="M 459.61941,305.83619 C 459.61941,443.21694 459.61941,443.21694 459.61941,443.21694"
+               id="m-swish-path3257" />
+            <path
+               style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;display:inline;filter:url(#m-swish-filter3253)"
+               d="M 295.97471,305.58364 C 295.97471,442.96439 295.97471,442.96439 295.97471,442.96439"
+               id="m-swish-path3267"
+               transform="matrix(1,0,0,1.0579781,141.42134,-21.447149)" />
+            <path
+               style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;display:inline;filter:url(#m-swish-filter3253)"
+               d="M 320.21836,305.58364 C 320.21836,442.96439 320.21836,442.96439 320.21836,442.96439"
+               id="m-swish-path3269"
+               transform="matrix(1,0,0,1.1087291,94.954336,-40.44193)" />
+          </g>
+        </g>
+        <g
+           id="m-swish-g3219">
+          <path
+             transform="matrix(0.5624578,0,0,0.5624578,168.96285,199.36601)"
+             d="M 402.04071 260.12677 A 50.507626 50.507626 0 1 1  301.02546,260.12677 A 50.507626 50.507626 0 1 1  402.04071 260.12677 z"
+            
+            
+            
+            
+             id="m-swish-path3209"
+             style="opacity:1;fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:2;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             />
+          <rect
+             y="364.06616"
+             x="345.35013"
+             height="70.244423"
+             width="42.670471"
+             id="m-swish-rect3211"
+             style="opacity:1;fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:1.12491548;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+        </g>
+      </g>
+    </g>
+    <path
+       style="fill:url(#m-swish-radialGradient4552);fill-opacity:1.0;stroke:#000000;stroke-width:6;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.39130434"
+       d="M 372.65625 18.65625 C 171.33017 18.65625 7.90625 178.20619 7.90625 374.75 C 7.90625 571.29382 171.33018 730.78122 372.65625 730.78125 C 573.9823 730.78127 737.34375 571.2938 737.34375 374.75 C 737.34378 178.2062 573.98231 18.65625 372.65625 18.65625 z M 372.625 74.09375 C 538.34419 74.093751 672.84375 208.77598 672.84375 374.71875 C 672.84375 540.66151 538.34418 675.34375 372.625 675.34375 C 206.90583 675.34376 72.40625 540.66152 72.40625 374.71875 C 72.406252 208.77598 206.90582 74.09375 372.625 74.09375 z "
+       id="m-swish-path3375" />
+  </g>
+  </g>
+  <rect x="1" y="1" width="126" height="126" rx="27" fill="none" stroke="#E2E8F0" stroke-width="2"/>
+</svg>

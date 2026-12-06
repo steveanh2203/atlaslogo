@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "citroen",
+  "type": "registry:component",
+  "title": "Citroën",
+  "description": "Citroën (merchant, fr) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/citroen.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0RBMjkxQyIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMiAwQzYuNjg0IDAgMi4yOTIgNS4zOCAyLjI5MiAxMlM2LjY1MiAyNCAxMiAyNGM1LjM0NyAwIDkuNzA4LTUuMzggOS43MDgtMTJTMTcuMzE2IDAgMTIgMHpNNC4xMDYgMTYuMjMzYy0uMTktLjYwNC0uMzUtMS4yNDEtLjQxNC0xLjg3OEwxMiA4LjE4bDguMzcxIDYuMTc1YTEyLjMzNCAxMi4zMzQgMCAwIDEtLjQxMyAxLjg3OHYuMDMyaC0uMDMyTDEyIDEwLjM0NXptLjkyMyAyLjEwMS0uMDMyLS4wMzJMMTIgMTMuMTE0bDcuMDAzIDUuMTg4di4wMzJjLTEuNjU1IDIuODk3LTQuMjAyIDQuNjE2LTYuOTg3IDQuNjE2cy01LjM2My0xLjc1MS02Ljk4Ny00LjYxNnpNMTIgNS4zNDdsLTguNTMgNi4zMzV2LS4wMzJjLjA2My0yLjY3NC45NTQtNS4yODQgMi42MS03LjM4NUM3LjY3IDIuMzI0IDkuNzcyIDEuMjEgMTIgMS4yMWMyLjIyOCAwIDQuMzYgMS4xMTQgNS45MiAzLjA1NSAxLjU2IDEuOTQyIDIuNTE1IDQuNjE2IDIuNjEgNy40MTd2LjAzMmwtLjAzMS0uMDMyeiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface CitroenLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function CitroenLogo({ size = 40, radius = 10, alt = \"Citroën\", style, ...props }: CitroenLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "darty",
+  "type": "registry:component",
+  "title": "Darty",
+  "description": "Darty (merchant, fr) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/darty.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0VCMUIyMyIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0wIDB2MjRoMjRWMHptMTEuODMgMS41MDNBMTAuNTYgMTAuNTYgMCAwIDEgMjIuNjIgMTIuMDZjLjA2IDUuNzYtNC42OCAxMC41LTEwLjU2IDEwLjVBMTAuNTYgMTAuNTYgMCAwIDEgMS41IDEyLjA2YTEwLjU2IDEwLjU2IDAgMCAxIDkuNzctMTAuNTMgMTAuNTYgMTAuNTYgMCAwIDEgLjU2LS4wMjd6TTIuNCA5LjI0cy4xOCAxLjIuMTggMi44MmMwIDEuNTYtLjE4IDIuNzYtLjE4IDIuNzZoMi4wNGMuNjYgMCAxLjg2LS40OCAxLjg2LTIuNzYtLjA2LTIuMzQtMS4yLTIuODItMS44Ni0yLjgyem00LjY4IDBzLS4xMiAxLjQ0LS40MiAyLjgyYy0uMyAxLjMyLS43MiAyLjc2LS43MiAyLjc2aDEuOHMtLjA2LS4yNCAwLS43Mi4xOC0uNzIuMTgtLjcyaC44NHMuMTIuMy4xOC43MmMuMDYuNDggMCAuNzIgMCAuNzJoMy40MnMtLjEyLS4zNi0uMTgtLjk2IDAtLjk2IDAtLjk2LjI0LjM2LjQ4Ljk2Yy4xOC42LjE4Ljk2LjE4Ljk2aDEuOThzLS4zLS42Ni0uNzItMS4zOGMtLjQyLS43Mi0uNjYtMS4wOC0uNjYtMS4wOHMuOTYtLjMuOTYtMS41NnYtLjNjLjEyLS4wNi40Mi0uMTIuOS0uMTIgMCAwIC4wNiAxLjAyIDAgMS45OHMtLjE4IDIuNTItLjE4IDIuNTJoMS44cy0uMTItMS41Ni0uMTgtMi41MiAwLTEuOTggMC0xLjk4LjQ4IDAgLjk2LjE4VjkuNDJjLjE4LjM2LjcyIDEuNS45NiAyLjY0LjMgMS40NC4xMiAyLjc2LjEyIDIuNzZoMS44cy0uMTgtMS4zOC4xMi0yLjc2IDEuMDgtMi44MiAxLjA4LTIuODJoLTEuNjJsLS40MiAxLjYyLS40Mi0xLjYyaC00Ljk4di45NmExLjM1IDEuMzUgMCAwIDAtMS4yLS45NmgtMi41MnMuMTggMS4wMi4xOCAyLjgyYzAgMS4wOC0uMDYgMS45Mi0uMTIgMi4zNC0uMTgtLjU0LS40Mi0xLjQ0LS42LTIuMzQtLjMtMS4zMi0uNDItMi44Mi0uNDItMi44MnptNS4xNi45NnMuNiAwIC42LjcyYy4wNi43Mi0uNi43Mi0uNi43MnptLTguMTg3LjExNWMuMTUtLjAwOS43NDcuMDU4Ljc0NyAxLjY4NSAwIDEuOTItLjc4IDEuNjgtLjc4IDEuNjh2LTMuMzZzLjAxMi0uMDAzLjAzMy0uMDA1em00LjM0Ni4wNjUuMzYgMS44NmgtLjcxOHoiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface DartyLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function DartyLogo({ size = 40, radius = 10, alt = \"Darty\", style, ...props }: DartyLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "moneygram",
+  "type": "registry:component",
+  "title": "MoneyGram",
+  "description": "MoneyGram (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/moneygram.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0RBMjkxQyIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0yNCAxMmMwIDYuNjI3NC01LjM3MjYgMTItMTIgMTJTMCAxOC42Mjc0IDAgMTJjMC0xLjgyNTcuNDA3MS0zLjU1NTQgMS4xMzc0LTUuMTA1MUMuNjUxNCA4LjEyNTcuNDMzIDkuMzQ0Ni40MzMgMTAuNDg2M2MwIDUuNDMzNCA0LjM4NjggNi4yMjAzIDYuMjUzNyA2LjIwMjMgMi44MzcxLS4wMjU3IDYuMTU0My0xLjQxNiA4Ljk0ODUtMy45OTA5bC0uNDcxNCAyLjY0OTRjLS4xMDU0LjYwNi4yOTA2IDEuMTM5Mi44OTU3IDEuMTQyNmguMjUwM2MuNjI3NCAwIDEuMDczMi0uNTEwOCAxLjE4NjMtMS4xNDI2bDEuMDA2My01LjY2MjJjLjEyLS42MjgzLS4yOTMyLTEuMTQtLjkyMTQtMS4xNGgtNS42NzI2Yy0uNjMwOSAwLTEuMjA3Ny4zMzQyLTEuMzIuOTY3N2wtLjA0NDYuMjU1NGMtLjA5LjYwMjYuMzMgMS4wNTY5LjkzMTcgMS4wNTY5aDIuOTU4OWE5LjQ4IDkuNDggMCAwIDAtLjE0MTQuMTM4OGMtMi4wNCAxLjkzMTItNC41NTU4IDIuOTg4LTYuNjQwMyAyLjk4OC0yLjA4MDMgMC00LjQxLTEuMzEyMy00LjQxLTQuMjY4NkMzLjI0MjYgMy41NTQ2IDguOTkwNiAwIDEyIDBjNi42MTM3IDAgMTIgNS4zNzI2IDEyIDEyIi8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface MoneygramLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function MoneygramLogo({ size = 40, radius = 10, alt = \"MoneyGram\", style, ...props }: MoneygramLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

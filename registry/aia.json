@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "aia",
+  "type": "registry:component",
+  "title": "AIA",
+  "description": "AIA (merchant, hk) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/aia.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZGRkZGRiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE0LjAwIDQ0Ljg5KSBzY2FsZSgwLjgyMzcpIj4KICAgIDxkZWZzCiAgIGlkPSJtLWFpYS1kZWZzOSIgLz4KCjxwYXRoCiAgIGZpbGw9IiNENDEyNDUiCiAgIGQ9Im0gOTYuMiwyNi44IGMgLTIuOCwwIC01LC0wLjMgLTcuMiwtMSAyLjYsLTcuMSA0LjksLTEzLjUgNS4xLC0xNC4zIDAuNywtMS45IDEuMiwtMi41IDIsLTIuNSAwLjgsMCAxLjMsMC42IDIsMi41IDAuMywwLjggMi42LDcuMiA1LjIsMTQuMiAtMiwwLjggLTQuMywxLjEgLTcuMSwxLjEgTSAxMDUuNSw2LjEgQyAxMDMuNSwxLjcgMTAwLjUsMCA5Ni42LDAgSCA5Ni4yIDk1LjggViAwIEMgOTEuOSwwIDg4LjksMS44IDg2LjksNi4yIDg0LjEsMTIuMyA3MS4zLDQ2LjQgNzEuMyw0Ni40IGggMTAuNSBjIDAsMCAxLjksLTUuNSA0LjIsLTExLjkgMy4zLDAuNyA2LjcsMS4xIDEwLjMsMS4xIDMuNiwwIDcuMSwtMC40IDEwLjMsLTEuMiAyLjMsNi40IDQuNCwxMiA0LjQsMTIgaCAxMC40IGMgLTAuMSwwIC0xMy4xLC0zNC4yIC0xNS45LC00MC4zIE0gMjQuOCwyNi44IGMgLTIuOCwwIC01LC0wLjMgLTcuMiwtMSAyLjUsLTcuMSA0LjgsLTEzLjUgNS4xLC0xNC4zIDAuNywtMS45IDEuMiwtMi41IDIsLTIuNSAwLjgsMCAxLjMsMC42IDIsMi41IDAuMywwLjggMi42LDcuMiA1LjIsMTQuMiAtMiwwLjggLTQuMywxLjEgLTcuMSwxLjEgTSAyNS4yLDAgSCAyNC44IDI0LjQgQyAyMC41LDAgMTcuNSwxLjggMTUuNSw2LjIgMTIuNywxMi4zIDAsNDYuNCAwLDQ2LjQgaCAxMC41IGMgMCwwIDEuOSwtNS41IDQuMiwtMTEuOSAzLjIsMC43IDYuNywxLjEgMTAuMywxLjEgMy42LDAgNy4xLC0wLjQgMTAuMywtMS4yIDIuMyw2LjQgNC40LDEyIDQuNCwxMiBoIDEwLjQgYyAwLDAgLTEzLC0zNC4yIC0xNS45LC00MC4yIEMgMzIsMS44IDI5LjEsMCAyNS4yLDAgTSA1NS41LDQ2LjQgSCA2NS42IFYgMC42IEggNTUuNSBaIgogICBpZD0ibS1haWEtcGF0aDQiCiAgIC8+CiAgPC9nPgogIDxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSIxMjYiIGhlaWdodD0iMTI2IiByeD0iMjciIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0UyRThGMCIgc3Ryb2tlLXdpZHRoPSIyIi8+Cjwvc3ZnPgo=\";\n\nexport interface AiaLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function AiaLogo({ size = 40, radius = 10, alt = \"AIA\", style, ...props }: AiaLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

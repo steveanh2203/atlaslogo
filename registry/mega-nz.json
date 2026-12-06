@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "mega-nz",
+  "type": "registry:component",
+  "title": "MEGA",
+  "description": "MEGA (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/mega-nz.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0Q5MjcyRSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMiAwQzUuMzcyIDAgMCA1LjM3MiAwIDEyczUuMzcyIDEyIDEyIDEyIDEyLTUuMzcyIDEyLTEyUzE4LjYyOCAwIDEyIDB6bTYuMjMgMTYuMjQ0YS4zNzEuMzcxIDAgMCAxLS4zNzMuMzcySDE2LjI5YS4zNzEuMzcxIDAgMCAxLS4zNzItLjM3MnYtNC44MjhjMC0uMDQtLjA0Ni0uMDYtLjA4LS4wMzNsLTMuMzIgMy4zMmEuNzQyLjc0MiAwIDAgMS0xLjA0MyAwbC0zLjMyLTMuMzJjLS4wMjctLjAyNy0uMDgtLjAwNy0uMDguMDMzdjQuODI4YS4zNzEuMzcxIDAgMCAxLS4zNzIuMzcySDYuMTM2YS4zNzEuMzcxIDAgMCAxLS4zNzItLjM3MlY3Ljc1N2MwLS4yMDYuMTY2LS4zNzIuMzcyLS4zNzJoMS4wNzZhLjc1Ljc1IDAgMCAxIC41MjUuMjJsNC4xMyA0LjEzYS4xOC4xOCAwIDAgMCAuMjYgMGw0LjEzLTQuMTNjLjE0LS4xNC4zMjUtLjIyLjUyNS0uMjJoMS4wNzVjLjIwNiAwIC4zNzIuMTY2LjM3Mi4zNzJ6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface MegaNzLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function MegaNzLogo({ size = 40, radius = 10, alt = \"MEGA\", style, ...props }: MegaNzLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

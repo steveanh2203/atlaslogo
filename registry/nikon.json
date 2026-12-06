@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "nikon",
+  "type": "registry:component",
+  "title": "Nikon",
+  "description": "Nikon (merchant, jp) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/nikon.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZGRTEwMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjMTExMTExIj4KICAgIDxwYXRoIGQ9Ik04LjI2NyA4LjY4MWMtLjY5IDAtMS4wNTQuNDYzLTEuMDU0Ljg3MyAwIC4xNDQuMDMyLjY1My45NDkuNjUzLjc2MiAwIDEuMDU3LS40ODggMS4wNTctLjg1NCAwLS4yNDQtLjItLjY3Mi0uOTUyLS42NzJ6bS02Ljg3LjIxNUwwIDE1LjE0NmgxLjcyYy4xOTQtMSAuNDU1LTIuMDU2LjcxMS0zLjEzOGwxLjIwNiAzLjEzNkg1LjI3TDYuNjgxIDguOUg1bC0uNzE1IDMuMTc2LTEuMTgtMy4xOFptOC41ODcuMDA0TDguNiAxNS4xNDRoMS42NjNsLjU1OC0yLjM3NS43MDMgMi4zNzVoMS43MDVsLS43MDctMi41MDggMS43MTUtMi4wOGgtMS45MWwtMS4zOCAxLjY2NC43NDMtMy4zMnptNi42MDggMS40NjVjLTIuNTgyIDAtMi45NjIgMi4wMS0zLjAzNCAyLjM3OS0uMTkuOTMuMDIgMi4xMzcgMS4yMzUgMi40NTcuOC4yMSAyLjA1MS4xODcgMi44NTUtLjQ3LjczNi0uNiAxLjEtMS42MTkgMS4wODgtMi41NzUtLjAxMi0uOTItLjc5LTEuNzkxLTIuMTQ0LTEuNzkxem02LjE5My4wNzJjLS41NzMuMDM4LTEuMTU2LjM1LTEuNDg2LjgwNy4wNDQtLjE4OC4wODgtLjQwNC4xNC0uNjU4aC0xLjdsLS45OTkgNC41NThoMS42OTVsLjU2My0yLjU4NmMuMTA0LS40NzYuNDg4LS42OC44MjYtLjU5MS4xNDYuMDQuMzUuMTUuMjgxLjU0OGwtLjU3NCAyLjYzaDEuNjc0bC43NjctMy41MWEuOTYuOTYgMCAwIDAtLjYyNy0xLjE0IDEuNTk0IDEuNTk0IDAgMCAwLS41Ni0uMDU4em0tMTUuNjYuMTIxLTEuMDIgNC41ODZoMS42NzZsMS4wMjItNC41ODZ6bTkuMjMgMS4xMDRjLjM3Mi0uMDAyLjQ3Mi4yMTguNDQuNDI2LS4wOS41NDUtLjI0NSAxLjA4MS0uMzYyIDEuNTM5LS4wODIuMjU0LS4zMjEuNC0uNjAxLjQtLjI4NiAwLS40NTgtLjE3OC0uNDMyLS40MDYuMDQtLjM4NC4yODYtMS4zNTcuMzU2LTEuNTQ5LjEyLS4zMzQuNDUxLS40MDguNi0uNDF6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface NikonLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function NikonLogo({ size = 40, radius = 10, alt = \"Nikon\", style, ...props }: NikonLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

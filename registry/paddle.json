@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "paddle",
+  "type": "registry:component",
+  "title": "Paddle",
+  "description": "Paddle (merchant, gb) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/paddle.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZEREQzNSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjMTExMTExIj4KICAgIDxwYXRoIGQ9Ik0yLjM2MyA3LjkwNHYuODQ5YTMuOTUgMy45NSAwIDAgMSAzLjY1IDIuNDI1Yy4xOTguNDc2LjMuOTg3LjI5OSAxLjUwMmguNzkxYzAtMS4wNC40MTYtMi4wMzcgMS4xNTctMi43NzJhMy45NjIgMy45NjIgMCAwIDEgMi43OTItMS4xNDlWNy45MWEzLjk1OSAzLjk1OSAwIDAgMS0zLjY1LTIuNDI1IDMuODkzIDMuODkzIDAgMCAxLS4yOTktMS41MDJoLS43OTFjMCAxLjA0LS40MTYgMi4wMzctMS4xNTcgMi43NzJhMy45NiAzLjk2IDAgMCAxLTIuNzkyIDEuMTQ5TTEzLjEwNSAyLjUxSDYuMzEyVjBoNi43OTNjNC43NzIgMCA4LjUzMiAzLjczNSA4LjUzMiA4LjMxNCAwIDQuNTgtMy43NiA4LjMxNC04LjUzMiA4LjMxNEg5LjE1NlYyNEg2LjMxMnYtOS44ODJoNi43OTNjMy4zMTkgMCA1LjY4OC0yLjM1MiA1LjY4OC01LjgwNCAwLTMuNDUxLTIuMzctNS44MDQtNS42ODgtNS44MDQiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface PaddleLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function PaddleLogo({ size = 40, radius = 10, alt = \"Paddle\", style, ...props }: PaddleLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

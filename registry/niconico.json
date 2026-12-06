@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "niconico",
+  "type": "registry:component",
+  "title": "niconico",
+  "description": "niconico (merchant, jp) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/niconico.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzIzMTgxNSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0uNDc4NyA3LjUzNHYxMi4xMjc5QTIuMDIxMyAyLjAyMTMgMCAwIDAgMi41IDIxLjY4MzJoMi4zODg4bDEuMzIzIDIuMDk0OGEuNDc3OC40Nzc4IDAgMCAwIC40MDQzLjIyMDUuNDc3OC40Nzc4IDAgMCAwIC40NDEtLjIyMDVsMS4zMjMtMi4wOTQ4aDYuOTgyOGwxLjMyMyAyLjA5NDhhLjQ3NzguNDc3OCAwIDAgMCAuNDQxLjIyMDVjLjE4MzggMCAuMzMwOC0uMDczNS40MDQzLS4yMjA1bDEuMzIzLTIuMDk0OGgyLjY0NjJhMi4wMjEzIDIuMDIxMyAwIDAgMCAyLjAyMTMtMi4wMjEzVjcuNTMzOWEyLjAyMTMgMi4wMjEzIDAgMCAwLTIuMDIxMy0xLjk4NDVoLTcuNjgxbDQuNDQ2OC00LjQ0NjlMMTcuMTYzNyAwbC01LjE0NTIgNS4xNDUyTDYuOCAwIDUuNjk3MyAxLjEwMjVsNC40MTAyIDQuNDEwMkgyLjUzNjdhMi4wMjEzIDIuMDIxMyAwIDAgMC0yLjA1OCAyLjA1OHoiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface NiconicoLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function NiconicoLogo({ size = 40, radius = 10, alt = \"niconico\", style, ...props }: NiconicoLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

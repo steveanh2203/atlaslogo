@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "red-hat",
+  "type": "registry:component",
+  "title": "Red Hat",
+  "description": "Red Hat (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/red-hat.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0VFMDAwMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xNi4wMDkgMTMuMzg2YzEuNTc3IDAgMy44Ni0uMzI2IDMuODYtMi4yMDJhMS43NjUgMS43NjUgMCAwIDAtLjA0LS40MzFsLS45NC00LjA4Yy0uMjE2LS44OTgtLjQwNi0xLjMwNS0xLjk4Mi0yLjA5My0xLjIyMy0uNjI1LTMuODg4LTEuNjU4LTQuNjc2LTEuNjU4LS43MzMgMC0uOTQ3Ljk0Ni0xLjgyMi45NDYtLjg0MiAwLTEuNDY3LS43MDYtMi4yNTUtLjcwNi0uNzU3IDAtMS4yNS41MTUtMS42MyAxLjU3NiAwIDAtMS4wNiAyLjk5LTEuMTk3IDMuNDI0YS44MS44MSAwIDAgMC0uMDI4LjI0NWMwIDEuMTYyIDQuNTc3IDQuOTc0IDEwLjcxIDQuOTc0bTQuMTAxLTEuNDM1Yy4yMTggMS4wMzIuMjE4IDEuMTQuMjE4IDEuMjc3IDAgMS43NjUtMS45ODQgMi43NDUtNC41OTMgMi43NDUtNS44OTUuMDA0LTExLjA2LTMuNDUxLTExLjA2LTUuNzM0YTIuMzI2IDIuMzI2IDAgMCAxIC4xOS0uOTI1QzIuNzQ2IDkuNDE1IDAgOS43OTQgMCAxMi4yMTdjMCAzLjk2OSA5LjQwNSA4Ljg2MSAxNi44NTEgOC44NjEgNS43MSAwIDcuMTQ5LTIuNTgyIDcuMTQ5LTQuNjIgMC0xLjYwNS0xLjM4Ny0zLjQyNS0zLjg4Ny00LjUxMiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface RedHatLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function RedHatLogo({ size = 40, radius = 10, alt = \"Red Hat\", style, ...props }: RedHatLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

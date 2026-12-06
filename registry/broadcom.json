@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "broadcom",
+  "type": "registry:component",
+  "title": "Broadcom",
+  "description": "Broadcom (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/broadcom.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0UzMTgzNyIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMiAwYzYuNjI4IDAgMTIgNS4zNzIgMTIgMTJhMTIgMTIgMCAwIDEtLjU2IDMuNjMgMTMuNjQxIDEzLjY0MSAwIDAgMC0uODY3LS4zODhjLTEuMzcyLS41NDYtMi42MjktLjM2My0zLjg4OC40IDAgMC0uNDU5LjI4LS41OTcuMzY2LS41ODYuMzctMS4xNC43MTctMS42NzIuNzE3LS41MDggMC0xLjAwNy0uMTM1LTEuMjE4LTEuMTE3LS4zMy0xLjUzMy0xLjEzNS01LjI5OC0xLjQ4Ni03LjE2Mi0uMjA2LTEuMDk3LS4zMTktMS42ODgtLjQzNi0yLjA4OC0uMjA4LS43MDYtLjU4Ni0xLjA5LTEuMTI0LTEuMTUgMCAwLS4wODQtLjAxMy0uMTUyLS4wMTMtLjA2OCAwLS4xNjIuMDE0LS4xNjIuMDE0LS41MzEuMDY0LS45MDcuNDQ3LTEuMTE0IDEuMTUtLjExNy40LS4yMy45OS0uNDM2IDIuMDg3LS4zNTEgMS44NjQtMS4xNTYgNS42My0xLjQ4NiA3LjE2Mi0uMjEuOTgyLS43MSAxLjExNy0xLjIxOCAxLjExNy0uNTMxIDAtMS4wODYtLjM0OC0xLjY3Mi0uNzE3LS4xMzgtLjA4Ni0uNTk3LS4zNjYtLjU5Ny0uMzY2LTEuMjU5LS43NjMtMi41MTYtLjk0Ni0zLjg4OC0uNC0uMzAxLjEyLS41ODYuMjUxLS44NjcuMzg3QTExLjk5NSAxMS45OTUgMCAwIDEgMCAxMkMwIDUuMzcyIDUuMzcyIDAgMTIgMG04LjM3NSAxNi45NzZjLS40NTMuMTUyLS44NTUuNDItMS4yNTYuNjcyLS43NTYuNDc1LTEuNjEzIDEuMDE0LTIuNzA0IDEuMDE0LTEuNjE0IDAtMi43NDktLjk2NC0zLjExMi0yLjY0N0MxMy4wMjMgMTQuNzEyIDEyIDkuNzkzIDEyIDkuNzkzYTQ5Ni4yOCA0OTYuMjggMCAwIDEtMS4zMDMgNi4yMjJjLS4zNjIgMS42ODMtMS40OTcgMi42NDctMy4xMTIgMi42NDctMS4wOSAwLTEuOTQ2LS41MzktMi43MDMtMS4wMTQtLjQwMS0uMjUyLS44MDQtLjUyLTEuMjU2LS42NzJhMi4zMTkgMi4zMTkgMCAwIDAtMS40MTQtLjAxYy0uMzMuMDk3LS42NDQuMjM0LS45NTEuMzg2QzMuMjI3IDIxLjI5MiA3LjIwNyAyNCAxMS45MSAyNHM4Ljg2My0yLjcwOCAxMC44My02LjY0OGE1Ljk1OCA1Ljk1OCAwIDAgMC0uOTUtLjM4NiAyLjMyMiAyLjMyMiAwIDAgMC0xLjQxNS4wMSIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface BroadcomLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function BroadcomLogo({ size = 40, radius = 10, alt = \"Broadcom\", style, ...props }: BroadcomLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

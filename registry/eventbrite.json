@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "eventbrite",
+  "type": "registry:component",
+  "title": "Eventbrite",
+  "description": "Eventbrite (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/eventbrite.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0YwNTUzNyIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMC41NDIgNS44MWMyLjY1My0uNiA1LjMuNDg3IDYuNzc1IDIuNTRMNS41OTEgMTFjLjQwNS0yLjQ3OSAyLjI5OC00LjU5MSA0Ljk1MS01LjE5em02Ljg0IDkuNzQ2YTYuNDcgNi40NyAwIDAgMS0zLjkxOSAyLjYzNGMtMi42Ny42MDQtNS4zMzUtLjUwMS02LjgwNC0yLjU4MmwxMS43NjMtMi42NTcgMS45MTUtLjQzM0wyNCAxMS42OTFhMTEuNTcgMTEuNTcgMCAwIDAtLjMwNS0yLjMzM0MyMi4yMDUgMy4wNCAxNS43Ni0uOSA5LjMwMy41NTggMi44NDYgMi4wMTctMS4xOCA4LjMyMi4zMSAxNC42NDJjMS40OTEgNi4zMTkgNy45MzUgMTAuMjU5IDE0LjM5MiA4LjggMy44MDUtLjg2IDYuNzY1LTMuNDAyIDguMjUtNi42Mzh6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface EventbriteLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function EventbriteLogo({ size = 40, radius = 10, alt = \"Eventbrite\", style, ...props }: EventbriteLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

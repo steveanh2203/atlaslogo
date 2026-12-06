@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "mclaren",
+  "type": "registry:component",
+  "title": "McLaren",
+  "description": "McLaren (merchant, gb) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/mclaren.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZGMDAwMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xOS4wNjIgMTEuNzEzYzMuMzA1LTIuMTM5IDcuNzQ4LTIuMjA4IDIuNTY0IDEuMjQ4bC4wODItLjExYzEuNDY3LTIuMDE2LTEuNTIyLTEuNTYzLTIuNTc4LTEuMTY2bC0uMDY4LjAyOHpNNi45NjcgMTMuMjM2aDEuMzk5di41NDlINi43NDdjLS42ODYgMC0uOTg3LS4yMDYtLjk4Ny0uNzU0di0uMTIzYzAtLjQ2Ni4yNzQtLjc2OC45Ni0uNzY4aDEuNjQ2di41NDlINi45NjdhLjI0OC4yNDggMCAwIDAtLjI0Ny4yNDd2LjA2OWEuMjQ2LjI0NiAwIDAgMCAuMjQ3LjIzMXpNOS42IDExLjg2NHYxLjM3MWguODIzdi41NDloLTEuOTJ2LTEuOTJIOS42em0tNS4xOTguMjQ3Yy4xOTEtLjE1NC40MjctLjI0MS42NzItLjI0N2guNTQ5djEuOTJINC41MjV2LS45NmwtMS4wNTYuOTZIMi40Njh2LS45NmwtMS4yMjEuOTZIMGwyLjE4LTEuNjQ2Yy4yMDYtLjE1MS4zNDMtLjI3NC42OTktLjI3NGguNjg2di45NmwuODM3LS43MTN6bTkuMzEyLjIwNmEuMzE2LjMxNiAwIDAgMSAuMzQzLS4zMTZoMS4zMDN2LjU0OWgtLjY4NnYxLjIzNGgtLjk2di0xLjQ2N3ptNi40MzEtLjMxNmMuODIzIDAgMS4xMTEuMTc4IDEuMTExLjc4MnYxLjAwMWgtLjk2di0uNjg2YS40MTEuNDExIDAgMCAwLS40MTEtLjQxMWgtLjQxMXYxLjA5N2gtLjk2di0xLjc4M2gxLjYzMXptLTcuNDg3IDBjLjYzMSAwIC45MTkuMjYxLjkxOS42OTl2LjQxMWMwIC41MDctLjI4OC42NzItLjk4Ny42NzJoLTEuMDgzYy0uMzk4IDAtLjY4Ni0uMDQxLS44MzctLjE3OGEuNDk1LjQ5NSAwIDAgMS0uMTEtLjMxNXYtLjA2OWMwLS4yNzQuMTY1LS41MzUuNjg2LS41MzVoMS4yMzRjMC0uMTIzLjAxNC0uMTM3LS4xMzctLjEzN2gtMS42NDZWMTJoMS45NjF6bS0uMTc5IDEuMTY2di0uMDY5aC0uNzU0YS4wNy4wNyAwIDAgMCAwIC4xMzhoLjY4NmEuMDY4LjA2OCAwIDAgMCAuMDY4LS4wNjl6bTUuMDItMS4xNjZjLjcyNyAwIC44NzguMjE5Ljg3OC41MjF2LjA2OWMwIC4zMjktLjI2MS41MDctLjY4Ni41MDdoLTEuMjM0YzAgLjEyMy4xMjMuMTM3LjI3NC4xMzdoMS41MDh2LjU0OUgxNi4zNmMtLjU5IDAtLjg2NC0uMjQ3LS44NjQtLjY5OXYtLjMxNWMwLS41MjEuMjg4LS43NjguOTQ2LS43NjhoMS4wNTd6bS0uMTUxLjY4NmEuMDcuMDcgMCAwIDAgMC0uMTM4aC0uODIzYS4wNy4wNyAwIDAgMC0uMDY5LjA2OXYuMDY5aC44OTJ6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface MclarenLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function MclarenLogo({ size = 40, radius = 10, alt = \"McLaren\", style, ...props }: MclarenLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

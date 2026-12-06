@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "sololearn",
+  "type": "registry:component",
+  "title": "Sololearn",
+  "description": "Sololearn (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/sololearn.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzE0OUVGMiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xOC42MjEgMTYuMDg0YTguNDgzIDguNDgzIDAgMCAxLTIuOTIyIDYuNDI3Yy0uNjAzLjUzLS4xOSAxLjUyMi42MTMgMS40NDJhOS4wMzkgOS4wMzkgMCAwIDAgMS41ODctLjMgOC4zMiA4LjMyIDAgMCAwIDUuNzg3LTUuODg3IDguNTU1IDguNTU1IDAgMCAwLTguMjU4LTEwLjgzMiA5LjAxMiA5LjAxMiAwIDAgMC0xLjA0NS4wNmMtLjc5NC4xLS45OTUgMS4xNjEtLjI5IDEuNTQyIDIuNzAxIDEuNDUyIDQuNTMgNC4yODUgNC41MyA3LjU0OHpNNy45MDYgMTguNTk3YTguNTM4IDguNTM4IDAgMCAxLTYuNDUtMi45MTNjLS41MzItLjYtMS41MjctLjE5LTEuNDQ2LjYxYTguOTQzIDguOTQzIDAgMCAwIC4zIDEuNTgyYy43OTQgMi44MjMgMy4wNjQgNS4wMjYgNS45MDcgNS43NjYgNS43MjcgMS40OTIgMTAuODctMi43NzMgMTAuODctOC4yMjkgMC0uMzUtLjAyLS43LS4wNi0xLjA0LS4xLS43OTItMS4xNjUtLjk5Mi0xLjU0Ny0uMjlhOC41OTcgOC41OTcgMCAwIDEtNy41NzQgNC41MTR6TTUuMzgyIDcuOTE2YTguNDgzIDguNDgzIDAgMCAxIDIuOTI0LTYuNDI3Yy42MDMtLjUzMS4xOS0xLjUyMi0uNjEzLTEuNDQyYTkuOTMgOS45MyAwIDAgMC0xLjU5OC4yOUE4LjMzOSA4LjMzOSAwIDAgMCAuMzEgNi4yMjRhOC41NTUgOC41NTUgMCAwIDAgOC4yNTggMTAuODMyYy4zNTIgMCAuNzA0LS4wMiAxLjA0NS0uMDYuNzk0LS4xLjk5NS0xLjE2Mi4yOS0xLjU0MmE4LjU0IDguNTQxIDAgMCAxLTQuNTItNy41Mzh6bTEwLjcyLTIuNTEzYTguNTM4IDguNTM4IDAgMCAxIDYuNDUgMi45MTNjLjUzLjYgMS41MjYuMTkgMS40NDUtLjYxYTguOTQ1IDguOTQ1IDAgMCAwLS4zLTEuNTgzQzIyLjkwMiAzLjMgMjAuNjMyIDEuMDk4IDE3Ljc4OC4zNTcgMTIuMDcxLTEuMTQ1IDYuOTI4IDMuMTIgNi45MjggOC41NzZjMCAuMzUuMDIuNy4wNiAxLjA0MS4xLjc5MSAxLjE2OC45OTEgMS41NDkuMjlBOC41OCA4LjU4IDAgMCAxIDE2LjEgNS40MDR6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface SololearnLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function SololearnLogo({ size = 40, radius = 10, alt = \"Sololearn\", style, ...props }: SololearnLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

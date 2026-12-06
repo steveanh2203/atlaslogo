@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "viaplay",
+  "type": "registry:component",
+  "title": "Viaplay",
+  "description": "Viaplay (merchant, se) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/viaplay.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZFMzY1RiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xLjI3NjYgNi42MzgzQy40NzQyIDguMjQzMiAwIDEwLjA2NjkgMCAxMnMuNDc0MiAzLjc1NjggMS4yNzY2IDUuMzYxN0wxMiAxMlpNMTIgMEM5LjA0NTYgMCA2LjM0NjUgMS4wNTc4IDQuMjMxIDIuODQ1bDEyLjU0NzEgNi43NDc3djQuODE0Nkw0LjIzMSAyMS4xNTVDNi4zMSAyMi45NDIyIDkuMDQ1NiAyNCAxMiAyNGM2LjYzODMgMCAxMi01LjM2MTcgMTItMTJTMTguNjM4MyAwIDEyIDBaIi8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface ViaplayLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function ViaplayLogo({ size = 40, radius = 10, alt = \"Viaplay\", style, ...props }: ViaplayLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

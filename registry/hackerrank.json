@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "hackerrank",
+  "type": "registry:component",
+  "title": "HackerRank",
+  "description": "HackerRank (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/hackerrank.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwRUE2NCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjMTExMTExIj4KICAgIDxwYXRoIGQ9Ik0wIDB2MjRoMjRWMHptOS45NSA4LjAwMmgxLjgwNWMuMDYxIDAgLjExMS4wNS4xMTEuMTExdjcuNzY3YzAgLjA2MS0uMDUuMTExLS4xMS4xMTFIOS45NWMtLjA2MSAwLS4xMTEtLjA1LS4xMTEtLjExdi0yLjg3SDcuODk0djIuODdjMCAuMDYtLjA1LjExLS4xMS4xMUg1Ljk3NmEuMTEuMTEgMCAwMS0uMTEtLjExVjguMTEyYzAtLjA2LjA1LS4xMS4xMS0uMTFoMS44MDZjLjA2MSAwIC4xMS4wNS4xMS4xMXYyLjg2OUg5Ljg0di0yLjg3YzAtLjA2LjA1LS4xMS4xMS0uMTF6bTIuOTk5IDBoNS43NzhjLjA2MSAwIC4xMTEuMDUuMTExLjExdjcuNzY3YS4xMS4xMSAwIDAxLS4xMS4xMTJoLTUuNzhhLjExLjExIDAgMDEtLjExLS4xMVY4LjExMWMwLS4wNi4wNS0uMTEuMTEtLjExeiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface HackerrankLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function HackerrankLogo({ size = 40, radius = 10, alt = \"HackerRank\", style, ...props }: HackerrankLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

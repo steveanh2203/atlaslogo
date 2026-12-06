@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "philips-hue",
+  "type": "registry:component",
+  "title": "Philips Hue",
+  "description": "Philips Hue (merchant, nl) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/philips-hue.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwNjVEMyIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0yMC42NzIgOS42Yy0yLjA0MyAwLTMuNTA1IDEuMzg2LTMuNjgyIDMuNDE2aC0uNjY0Yy0uMjQ3IDAtLjM5NS4xNDQtLjM5NS4zODQgMCAuMjQuMTQ4LjM4NC4zOTUuMzg0aC42NjFjLjE1MiAyLjA5IDEuNjUyIDMuNDIzIDMuOTE1IDMuNDIzLjk0NCAwIDEuNjg1LS4xNDQgMi4zMzItLjQ1My4xNTgtLjA3NS4zMzctLjIxNy4yOTItLjQ3MWEuMzM0LjMzNCAwIDAgMC0uMTUtLjI0MmMtLjEwNC0uMDY1LS4yNS0uMDcyLS40MjItLjAyYTcuOTMgNy45MyAwIDAgMC0uMzUyLjEyYy0uNDE0LjE0Ni0uNzcxLjI3My0xLjU5OS4yNzMtMS43NSAwLTIuOTA4LTEuMDIzLTIuOTUyLTIuNjA1di0uMDI1aDUuNDQ0Yy4zMTMgMCAuNDkyLS4xNjQuNTA1LS40NjN2LS4wNThDMjMuOTk0IDkuODY1IDIxLjQ1MiA5LjYgMjAuNjcyIDkuNnptMi4zNzYgMy40MTZoLTVsLjAwNC0uMDM1Yy4xMjEtMS41OCAxLjE2MS0yLjYwMSAyLjY0OS0yLjYwMSAxLjEzNCAwIDIuMzQ3LjY4NSAyLjM0NyAyLjYwNnpNOS41NDIgMTAuMjIxYzAtLjMzNS0uMTk1LS41MzQtLjUyLS41MzRzLS41Mi4yLS41Mi41MzR2Mi43OTVoMS4wNHptNC4yOSAzLjgxN2MwIDEuMzI0LS45NDggMi4zNjEtMi4xNiAyLjM2MS0xLjQzMyAwLTIuMTMtLjc2My0yLjEzLTIuMzMzdi0uMjgyaC0xLjA0di4zNGMwIDIuMDQ2Ljk2NSAzLjA4MyAyLjg2OCAzLjA4MyAxLjEyIDAgMS45NDMtLjQ4NiAyLjQ0My0xLjQ0NWwuMDItLjAzNnYuODYxYzAgLjMzNC4xOTMuNTM0LjUxOS41MzQuMzI1IDAgLjUyLS4yLjUyLS41MzR2LTIuODAzaC0xLjA0em0uNTItNC4zNTFjLS4zMjYgMC0uNTIuMi0uNTIuNTM0djIuNzk1aDEuMDR2LTIuNzk1YzAtLjMzNS0uMTk1LS41MzQtLjUyLS41MzR6TTMuNjQ1IDkuNmMtMS42NiAwLTIuMzEgMS4wNzItMi40NzEgMS40bC0uMTM1LjI3OFY3LjM1NWMwLS4zNDctLjE5OS0uNTYyLS41Mi0uNTYyLS4zMiAwLS41MTkuMjE1LS41MTkuNTYydjUuNjYxaDEuMDM5di0uMDE1YzAtMS4yNDkuNzItMi41OTIgMi4zMDQtMi41OTIgMS4yOSAwIDIuMDAxLjgyOCAyLjAwMSAyLjMzMnYuMjc1aDEuMDR2LS4yNDZjMC0yLjA0NC0uOTczLTMuMTctMi43MzktMy4xN3pNMCAxNi41NThjMCAuMzQ3LjE5OS41NjMuNTIuNTYzLjMyIDAgLjUxOS0uMjE2LjUxOS0uNTYzdi0yLjc3NEgwem01LjM0NCAwYzAgLjM0Ny4yLjU2My41Mi41NjNzLjUyLS4yMTYuNTItLjU2M3YtMi43NzRoLTEuMDR6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface PhilipsHueLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function PhilipsHueLogo({ size = 40, radius = 10, alt = \"Philips Hue\", style, ...props }: PhilipsHueLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

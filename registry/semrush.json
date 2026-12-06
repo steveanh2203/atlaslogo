@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "semrush",
+  "type": "registry:component",
+  "title": "Semrush",
+  "description": "Semrush (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/semrush.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZGNjQyRCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0yMC42OTggMTEuOTExYzAgLjQ0NC0uMjI2LjUxNi0uNzkuNTE2LS41OTYgMC0uNzA2LS4xLS43Ny0uNTU0LS4xMTgtMS4xNTItLjg5Ni0yLjEzLTIuMjAxLTIuMjQtLjQxOC0uMDM0LS41MTgtLjE5LS41MTgtLjcwNiAwLS40OC4wNzQtLjcwOC40NDYtLjcwOCAyLjI2NS4wMSAzLjgzMyAxLjgzMiAzLjgzMyAzLjY5di4wMDJ6bTMuMyAwYzAtMy40NTYtMi4zMzgtNy4xMS03Ljc0LTcuMTFINS41MmMtLjIxOCAwLS4zNTQuMTEtLjM1NC4zMSAwIC4xMDkuMDgyLjIwOS4xNTYuMjYuMzg4LjMxLjk3LjY1NCAxLjczIDEuMDM2Ljc0My4zNzIgMS4zMjMuNjE2IDEuOTAzLjg1Mi4yNDYuMS4zMzYuMjA4LjMzNi4zNDQgMCAuMTktLjEzNi4zMDgtLjQuMzA4SC4zNzJjLS4yNTQgMC0uMzcyLjE2NC0uMzcyLjMyNiAwIC4xMzYuMDQ0LjI1NC4xNjIuMzcyLjY5LjcyNiAxLjc5NiAxLjU5NiAzLjQgMi42MDQgMS40NjYuOTEgMi45OCAxLjc0IDQuNTMzIDIuNDkyLjIzNi4xMS4zMDguMjM2LjMwOC4zNzItLjAwOC4xNTQtLjEyNi4yOC0uNC4yOEg0LjFjLS4yMTYgMC0uMzQ0LjEyLS4zNDQuMyAwIC4xLjA4LjIyNi4xOS4zMjYuODg4LjgwOCAyLjMxMSAxLjY4OCA0LjIwNyAyLjQ5NCAyLjUzIDEuMDggNS4wOTQgMS43MjEgNy45OCAxLjcyMSA1LjQ2NSAwIDcuODY3LTQuMDg3IDcuODY3LTcuMjg5bC0uMDAyLjAwMnptLTcuMTMzIDUuMTA0Yy0yLjc5NCAwLTUuMTMyLTIuMjc2LTUuMTMyLTUuMTE0IDAtMi43OTQgMi4zMy01LjA0IDUuMTMyLTUuMDQgMi44NjMgMCA1LjExMSAyLjI0IDUuMTExIDUuMDRhNS4wODYgNS4wODYgMCAwIDEtNS4xMTEgNS4xMTR6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface SemrushLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function SemrushLogo({ size = 40, radius = 10, alt = \"Semrush\", style, ...props }: SemrushLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

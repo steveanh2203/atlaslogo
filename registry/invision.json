@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "invision",
+  "type": "registry:component",
+  "title": "InVision",
+  "description": "InVision (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/invision.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZGMzM2NiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik01LjI2NSAxNS4xMDhhNC43MTUgNC43MTUgMCAwIDAtLjEyNCAxLjAzNmMwIDEuMjE1LjY1OCAyLjAyMSAyLjA1OCAyLjAyMSAxLjE2IDAgMi4xMDItLjY5IDIuNzgtMS44MDNsLS40MTUgMS42NjFoMi4zMDRsMS4zMTktNS4yOGMuMzI5LTEuMzM4Ljk2Ni0yLjAzMiAxLjkzNC0yLjAzMi43NjEgMCAxLjIzNS40NzMgMS4yMzUgMS4yNTVhMi40NiAyLjQ2IDAgMCAxLS4xMDMuNzQybC0uNjc5IDIuNDI3YTMuNjMgMy42MyAwIDAgMC0uMTQ0IDEuMDNjMCAxLjE1MS42NzkgMS45OTYgMi4wOTkgMS45OTYgMS4yMTQgMCAyLjE4Mi0uNzgxIDIuNzE2LTIuNjU0bC0uOTA1LS4zNWMtLjQ1MyAxLjI1NS0uODQ0IDEuNDgyLTEuMTUyIDEuNDgyLS4zMDggMC0uNDc0LS4yMDYtLjQ3NC0uNjE4YTIuNzM3IDIuNzM3IDAgMCAxIC4xMDMtLjYzOGwuNjYtMi4zNjZhNS4yMyA1LjIzIDAgMCAwIC4yMjYtMS41YzAtMS43NzEtMS4wNy0yLjY5NS0yLjM2OC0yLjY5NS0xLjIxNCAwLTIuNDQ5IDEuMDk2LTMuMDY2IDIuMjQ5TDEzLjcyMSA5aC0zLjUxOGwtLjQ5NSAxLjgyNGgxLjY0OGwtMS4wMTQgNC4wNTVjLS43OTcgMS43Ny0yLjI2IDEuNzk5LTIuNDQzIDEuNzU4LS4zMDItLjA2OC0uNDk0LS4xODMtLjQ5NC0uNTc2YTMuODQ3IDMuODQ3IDAgMCAxIC4xNDQtLjk0MmwxLjU0NC02LjEyNEg1LjE4NGwtLjQ5MyAxLjgyNGgxLjYyNXptMi45MDItNy4zODVhMS4zOCAxLjM4IDAgMSAwLTEuNC0xLjM4IDEuMzg0IDEuMzg0IDAgMCAwIDEuNCAxLjM4ek0wIDBoMjR2MjRIMFoiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface InvisionLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function InvisionLogo({ size = 40, radius = 10, alt = \"InVision\", style, ...props }: InvisionLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

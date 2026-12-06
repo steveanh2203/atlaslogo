@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "whop",
+  "type": "registry:component",
+  "title": "Whop",
+  "description": "Whop (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/whop.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZGRkZGRiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIwLjAwIDQxLjQ1KSBzY2FsZSgwLjIyOTYpIj4KICAgIDxzdHlsZSB0eXBlPSJ0ZXh0L2NzcyI+Cgkuc3Qwe2ZpbGw6I0ZGNjE0Mzt9Cjwvc3R5bGU+CjxnPgoJPHBhdGggY2xhc3M9InN0MCIgZD0iTTYwLjksMEMzNS43LDAsMTguNCwxMS4xLDUuMiwyMy41YzAsMC01LjMsNS01LjIsNS4ybDU1LjIsNTUuMmw1NS4yLTU1LjJDOTkuOSwxNC4zLDgwLjIsMCw2MC45LDB6Ii8+Cgk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNMTk3LjIsMGMtMjUuMiwwLTQyLjUsMTEuMS01NS43LDIzLjVjMCwwLTQuOCw0LjktNS4xLDUuMkw2OC4yLDk2LjlsNTUuMSw1NS4xTDI0Ni42LDI4LjcKCQlDMjM2LjEsMTQuMywyMTYuNSwwLDE5Ny4yLDB6Ii8+Cgk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNMzMzLjgsMGMtMjUuMiwwLTQyLjUsMTEuMS01NS43LDIzLjVjMCwwLTUsNC45LTUuMiw1LjJMMTM2LjQsMTY1LjJsMTQuNCwxNC40YzIyLjMsMjIuMyw1OC45LDIyLjMsODEuMywwCgkJTDM4MywyOC43aDAuMkMzNzIuOCwxNC4zLDM1My4xLDAsMzMzLjgsMHoiLz4KPC9nPgogIDwvZz4KICA8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMTI2IiBoZWlnaHQ9IjEyNiIgcng9IjI3IiBmaWxsPSJub25lIiBzdHJva2U9IiNFMkU4RjAiIHN0cm9rZS13aWR0aD0iMiIvPgo8L3N2Zz4K\";\n\nexport interface WhopLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function WhopLogo({ size = 40, radius = 10, alt = \"Whop\", style, ...props }: WhopLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

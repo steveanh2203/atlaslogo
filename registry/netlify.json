@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "netlify",
+  "type": "registry:component",
+  "title": "Netlify",
+  "description": "Netlify (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/netlify.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwQzdCNyIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik02LjQ5IDE5LjA0aC0uMjNMNS4xMyAxNy45di0uMjNsMS43My0xLjcxaDEuMmwuMTUuMTV2MS4yTDYuNSAxOS4wNFpNNS4xMyA2LjMxVjYuMWwxLjEzLTEuMTNoLjIzTDguMiA2LjY4djEuMmwtLjE1LjE1aC0xLjJMNS4xMyA2LjMxWm05Ljk2IDkuMDloLTEuNjVsLS4xNC0uMTN2LTMuODNjMC0uNjgtLjI3LTEuMi0xLjEtMS4yMy0uNDIgMC0uOSAwLTEuNDMuMDJsLS4wNy4wOHY0Ljk2bC0uMTQuMTRIOC45bC0uMTMtLjE0VjguNzNsLjEzLS4xNGgzLjdhMi42IDIuNiAwIDAgMSAyLjYxIDIuNnY0LjA4bC0uMTMuMTRabS04LjM3LTIuNDRILjE0TDAgMTIuODJ2LTEuNjRsLjE0LS4xNGg2LjU4bC4xNC4xNHYxLjY0bC0uMTQuMTRabTE3LjE0IDBoLTYuNThsLS4xNC0uMTR2LTEuNjRsLjE0LS4xNGg2LjU4bC4xNC4xNHYxLjY0bC0uMTQuMTRaTTExLjA1IDYuNTVWMS42NGwuMTQtLjE0aDEuNjVsLjE0LjE0djQuOWwtLjE0LjE0aC0xLjY1bC0uMTQtLjEzWm0wIDE1Ljgxdi00LjlsLjE0LS4xNGgxLjY1bC4xNC4xM3Y0LjkxbC0uMTQuMTRoLTEuNjVsLS4xNC0uMTRaIi8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface NetlifyLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function NetlifyLogo({ size = 40, radius = 10, alt = \"Netlify\", style, ...props }: NetlifyLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

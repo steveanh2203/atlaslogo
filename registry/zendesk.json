@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "zendesk",
+  "type": "registry:component",
+  "title": "Zendesk",
+  "description": "Zendesk (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/zendesk.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAzMzYzRCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMi45MTQgMi45MDRWMTYuMjlMMjQgMi45MDVIMTIuOTE0ek0wIDIuOTA2QzAgNS45NjYgMi40ODMgOC40NSA1LjU0MyA4LjQ1czUuNTQyLTIuNDg0IDUuNTQzLTUuNTQ0SDB6bTExLjA4NiA0LjgwN0wwIDIxLjA5NmgxMS4wODZWNy43MTN6bTcuMzcgNy44NGMtMy4wNjMgMC01LjU0MiAyLjQ4LTUuNTQyIDUuNTQzSDI0YzAtMy4wNi0yLjQ4LTUuNTQzLTUuNTQzLTUuNTQzeiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface ZendeskLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function ZendeskLogo({ size = 40, radius = 10, alt = \"Zendesk\", style, ...props }: ZendeskLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

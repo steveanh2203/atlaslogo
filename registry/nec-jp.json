@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "nec-jp",
+  "type": "registry:component",
+  "title": "NEC",
+  "description": "NEC (merchant, jp) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/nec-jp.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzE0MTRBMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0yMS40OTYgOC44YTEzLjg5MiAxMy44OTIgMCAwIDAtMi40NTMuMTk4Yy0uNi4xMS0xLjE2NS4yMjMtMS42OTMuNTctLjgwNy41MjYtMS4wNzYgMS40OS0xLjA4NiAyLjM5NC0uMDEyLjk4LjI4MyAyLjA2IDEuMjEgMi41NC43MzUuMzg0IDEuNTM3LjU1MiAyLjM1NS42MjQgMS4zOTcuMTE4IDIuNzkyLjEgNC4xNzEtLjA5di0uOThjLTEuMDQuMTktMi4xMDcuMzEtMy4xODQuMTUyLTEuNjUyLS4yNC0xLjkzLTEuNDczLTEuOTMtMi4yODYgMC0uNDUxLjA2LS45ODcuNDgyLTEuNTI2LjY3Ni0uODY1IDIuNjY3LS45NTYgNC41NS0uNTlWOC45NWEyMi43NzcgMjIuNzc3IDAgMCAwLTIuNDIyLS4xNXptLTEyLjgxMi4xOTd2NC40NDZjLjAzLjc0NC4yOTUgMS41MTggMS44MzQgMS41ODEgMS44MTQuMDc1IDMuNTQuMDQ1IDUuMzM0LS4wMjR2LS44OTZjLS44OS4wMTQtMy40ODcuMDAxLTMuNjUgMC0uNzA0LS4wNDItLjk3My0uMjU2LS45OTgtLjgzN2EzMi4xMiAzMi4xMiAwIDAgMS0uMDItMS4wNTVoNC4xNzd2LS44MzRoLTQuMTc2VjkuODUxaDQuNTgydi0uODU0ek0wIDguOTk3djUuOTk5aDEuMTQ2di00LjI1NGwzLjM4MyAzLjc2NGMuNDEuNDA0Ljc2My40NzggMS4xMjIuNDloMi4wMTVWOC45OTdoLTEuMTV2NC4zOTdsLTMuMzktMy43NTdjLS4yMzItLjIyNy0uNzUzLS42NC0xLjE5NC0uNjR6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface NecJpLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function NecJpLogo({ size = 40, radius = 10, alt = \"NEC\", style, ...props }: NecJpLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

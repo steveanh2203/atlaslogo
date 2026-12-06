@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "khan-academy",
+  "type": "registry:component",
+  "title": "Khan Academy",
+  "description": "Khan Academy (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/khan-academy.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzE0QkY5NiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0yMS43MjQgNC45NzNMMTMuNDE4LjMyOGEzLjIxNCAzLjIxNCAwIDAgMC0yLjgyOCAwTDIuMjc2IDQuOTczQTMuMDUgMy4wNSAwIDAgMCAuODYyIDcuMzcxdjkuMjU2YTMuMDUgMy4wNSAwIDAgMCAxLjQxNCAyLjRsOC4zMDYgNC42NDVhMy4yMTQgMy4yMTQgMCAwIDAgMi44MjggMGw4LjMxNC00LjY0NWEzLjA1IDMuMDUgMCAwIDAgMS40MTQtMi40VjcuMzczYTMuMDUgMy4wNSAwIDAgMC0xLjQxNC0yLjR6TTEyIDQuOTIxYTIuNTcxIDIuNTcxIDAgMSAxIC4wMDEgNS4xNDNBMi41NzEgMi41NzEgMCAwIDEgMTIgNC45MnptMy4wOTQgMTMuNjI3YTkuMTE5IDkuMTE5IDAgMCAxLTMuMTAzLjU0OSA4Ljk3MiA4Ljk3MiAwIDAgMS0zLjA3Ni0uNTUgOC40OTMgOC40OTMgMCAwIDEtNS40ODYtNy45ODd2LS44NTdjNC42NDYuMDE3IDguMDc0IDMuODIzIDguMDc0IDguNTF2LjE5OGguOTI2di0uMTk3YzAtNC42ODggMy40NDUtOC41MSA4LjA1Ni04LjUxLjAyNi4yOS4wNDMuNTgyLjA4Ni44NTZhOC41MDIgOC41MDIgMCAwIDEtNS40NzcgNy45ODh6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface KhanAcademyLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function KhanAcademyLogo({ size = 40, radius = 10, alt = \"Khan Academy\", style, ...props }: KhanAcademyLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

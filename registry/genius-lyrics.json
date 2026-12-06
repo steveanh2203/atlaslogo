@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "genius-lyrics",
+  "type": "registry:component",
+  "title": "Genius",
+  "description": "Genius (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/genius-lyrics.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZGRkY2NCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjMTExMTExIj4KICAgIDxwYXRoIGQ9Ik0wIDYuODI3YzAgMi4xNjQuNzkgNC4xMzMgMi4xNjcgNS41MS4zOTMuMzkzLjc4Ni41OSAxLjE4Ljk4M2guMTk1Yy4xOTcgMCAuMTk2LS4xOTYuMTk2LS4xOTYtLjM5My0uNzg3LS41ODgtMS43Ny0uNTg4LTIuNzU0IDAtMi4xNjQuOTgyLTQuMzI5IDIuMzYtNS43MDZWMS41MThjMC0uMTk3LS4xOTctLjE5Ni0uMTk3LS4xOTZoLTIuOTVDLjc4OSAyLjg5NiAwIDQuNjY0IDAgNi44Mjd6bTIuNTU5IDEyLjU5YzIuMzYgMi4xNjQgNS4zMSAzLjM0MyA4Ljg1MSAzLjM0MyA3LjA4MiAwIDEyLjU5LTUuNzAyIDEyLjU5LTEyLjU4NiAwLTMuMzQ0LTEuMzc4LTYuNDkyLTMuNTQyLTguNjU2aC0uMTk2YzAtLjE5Ny0uMTk2IDAtLjE5NiAwIC41OSAxLjU3NC45ODMgMy4xNDcuOTgzIDQuOTE4IDAgNy4yNzgtNS45MDIgMTMuMzczLTEzLjM3NyAxMy4zNzMtMS43NyAwLTMuMzQ0LS4zOTMtNC45MTctLjk4My0uMTk3IDAtLjE5Ni4xOTktLjE5Ni4zOTV6bTUuOS0xMS45OThjMCAuNTkuMzk1IDEuMTc4Ljc4OCAxLjU3MWguMzkyYzMuNTQgMS4xOCA0LjcyMi0uMTkzIDQuNzIyLTEuNzY3VjUuMDU2YzAtLjE5Ni4xOTYtLjE5Ni4xOTYtLjE5NmguNzg3Yy4xOTcgMCAuMTk2LS4xOTYuMTk2LS4xOTYtLjE5Ni0xLjE4LS43ODQtMi4zNTgtMS41NzEtMy4zNDJoLTIuMzYzYzAtLjE5Ny0uMTk2IDAtLjE5Ni4xOTZ2Mi45NWMwIDEuNTc0LTEuMTggMi43NTQtMi43NTQgMi45NTEgMC0uMTk3LS4xOTYgMC0uMTk2IDB6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface GeniusLyricsLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function GeniusLyricsLogo({ size = 40, radius = 10, alt = \"Genius\", style, ...props }: GeniusLyricsLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

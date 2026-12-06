@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "chess-com",
+  "type": "registry:component",
+  "title": "Chess.com",
+  "description": "Chess.com (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/chess-com.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzgxQjY0QyIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMiAwYTMuODUgMy44NSAwIDAgMC0zLjg3NSAzLjg0NkEzLjg0IDMuODQgMCAwIDAgOS43MyA2Ljk2OWwtMi43OSAxLjg1YzAgLjYyMi4xNDQgMS4xMTQuNDM0IDEuNjQ5SDkuODNjLS4wMTQuMjQ1LS4wMTQuNTQ5LS4wMTQuOTI1IDAgLjAyNS4wMDMuMDQ4LjAwNi4wNzEtLjA2NCAxLjM1My0uNTA3IDMuNDcyLTMuNjIgNS44NDItLjgxNi42MjUtMS40MjMgMS40OTUtMS44MDYgMi41MzNhLjMzLjMzIDAgMCAwLS4wNDUuMDg0IDguMTI0IDguMTI0IDAgMCAwLS4zOSAyLjUxNmMwIC4xLjIxNiAxLjU2MSA4LjAzOCAxLjU2MXM4LjAzOC0xLjQ2IDguMDM4LTEuNTYxYzAtMi4yMjctLjgyNC00LjA0OC0yLjI0LTUuMTMzLTQuMDM0LTMuMDgtMy41ODYtNS43NC0zLjY0NC02LjgzOGgyLjQ1OGMuMjktLjUzNS40MzQtMS4wMjcuNDM0LTEuNjQ5bC0yLjc5LTEuODM2YTMuODYgMy44NiAwIDAgMCAxLjYwNC0zLjEyM0EzLjg3MyAzLjg3MyAwIDAgMCAxMy40NDUuMjc1Yy0uMDA0LS4wMDItLjAxLjAwNC0uMDE1LjAwNEEzLjc2IDMuNzYgMCAwIDAgMTIgMFoiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface ChessComLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function ChessComLogo({ size = 40, radius = 10, alt = \"Chess.com\", style, ...props }: ChessComLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

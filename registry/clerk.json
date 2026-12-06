@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "clerk",
+  "type": "registry:component",
+  "title": "Clerk",
+  "description": "Clerk (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/clerk.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzZDNDdGRiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Im0yMS40NyAyMC44MjktMi44ODEtMi44ODFhLjU3Mi41NzIgMCAwIDAtLjctLjA4NCA2Ljg1NCA2Ljg1NCAwIDAgMS03LjA4MSAwIC41NzYuNTc2IDAgMCAwLS43LjA4NGwtMi44ODEgMi44ODFhLjU3Ni41NzYgMCAwIDAtLjEwMy42OS41Ny41NyAwIDAgMCAuMTY2LjE4NiAxMiAxMiAwIDAgMCAxNC4xMTMgMCAuNTguNTggMCAwIDAgLjIzOS0uNDIzLjU3Ni41NzYgMCAwIDAtLjE3Mi0uNDUzWm0uMDAyLTE3LjY2OC0yLjg4IDIuODhhLjU2OS41NjkgMCAwIDEtLjcwMS4wODRBNi44NTcgNi44NTcgMCAwIDAgOC43MjQgOC4wOGE2Ljg2MiA2Ljg2MiAwIDAgMC0xLjIyMiAzLjY5MiA2Ljg2IDYuODYgMCAwIDAgLjk3OCAzLjc2NC41NzMuNTczIDAgMCAxLS4wODMuNjk5bC0yLjg4MSAyLjg4YS41NjcuNTY3IDAgMCAxLS44NjQtLjA2M0ExMS45OTMgMTEuOTkzIDAgMCAxIDYuNzcxIDIuN2ExMS45OSAxMS45OSAwIDAgMSAxNC42MzctLjQwNS41NjYuNTY2IDAgMCAxIC4yMzIuNDE4LjU3LjU3IDAgMCAxLS4xNjguNDQ4Wm0tNy4xMTggMTIuMjYxYTMuNDI3IDMuNDI3IDAgMSAwIDAtNi44NTQgMy40MjcgMy40MjcgMCAwIDAgMCA2Ljg1NFoiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface ClerkLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function ClerkLogo({ size = 40, radius = 10, alt = \"Clerk\", style, ...props }: ClerkLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

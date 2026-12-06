@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "usps",
+  "type": "registry:component",
+  "title": "USPS",
+  "description": "USPS (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/usps.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzMzMzM2NiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0zLjE0NSA0LjU3N0wwIDE5LjQyM2gyMC44NTVMMjQgNC41NzdIMy4xNDV6bS0uMTU3IDMuODA2aDkuNDM2Yy4xNTcgMCA1LjA2NCAwIDUuMTU5Ljk3NUg5LjA5bDEuMzIxIDQuMDI2YzEuNTEtLjcyMyA1LjIyMi0yLjIzMyA3LjQ1NS0yLjMyOC45NDQtLjAzMSAxLjMyMS4xMjYgMS4xMzIuMjUyLS4xMjYuMDYzLTEuMDM4LjE4OS0xLjc2MS4zNzctMS4yNTguMzE1LTEuMzIxLjMxNS0yLjY0Mi43NTUtMS40NzguNTAzLTIuNzA1IDEuMDY5LTQuNTMgMS45MTlMLjcyMyAxOC45ODNsMi4yNjUtMTAuNnptMTYuNDgzIDEuNjk4Yy0uNTM1LS4wOTQtMi43NjguMDYzLTMuMzM0LjA2My0uMTI2IDAtLjQ3Mi4wMzEtLjQ3Mi0uMDYzIDAtLjA2My4xMjYtLjA2My4zNzctLjA5NHMxLjAwNi0uMTU3IDEuMjU4LS4yODNjLjA2My0uMDYzLjIyLS4xNTcuMzE1LS4yNTIuMDMxLS4wNjMuMDYzLS4wOTQuMTU3LS4wOTRoMS4xNjRjLjc1NSAwIDEuMTk1LjA5NCAxLjEzMi43MjMtLjAzMS4zMTUtLjQ3MiAxLjEzMi0uNjI5IDEuMzg0LS4wNjMuMDk0LS4xODkuMTg5LS4xNTcgMCAuMTI2LS41MDMuNTk3LTEuMzIxLjE4OS0xLjM4NHptLjg4IDguOTAySDIuMDc2czE3LjM2My02Ljc5NCAxNy41NTItNi45MmMwIDAgMS41NDEtMi4wNzYuNjI5LTIuOTI1LS4yODMtLjI4My0uNjkyLS4yODMtMi4yNjUtLjI4MyAwIDAtLjA2My0uNTk4LTIuNDg1LTEuMTY0LS4yODMtLjA2My0xMS44NTgtMi41MTctMTEuODU4LTIuNTE3aDE5LjYyOGwtMi45MjYgMTMuODA5em0yLjkyNS0uNjk1YzAtLjE5NS0uMTE0LS4yOTMtLjM1OC0uMjkzaC0uNDA2djEuMDA4aC4xNDZ2LS40MzloLjE3OWwuMjc2LjQ1NWguMTc5TDIzIDE4LjU2NGMuMTYyLS4wMTYuMjc2LS4wOTcuMjc2LS4yNzZ6bS0uNDU1LjE0NmgtLjE2M3YtLjM0MWguMjExYy4xMTQgMCAuMjI4LjAxNi4yMjguMTYzIDAgLjE2Mi0uMTMuMTc4LS4yNzYuMTc4em0uMDE2LS44MjlhLjg2OC44NjggMCAwIDAtLjg5NC44NzhjMCAuNTA0LjQwNi44OTQuODk0Ljg5NHMuODk0LS4zOS44OTQtLjg5NGEuODc4Ljg3OCAwIDAgMC0uODk0LS44Nzh6bTAgMS42NDJjLS40MjMgMC0uNzMxLS4zMjUtLjczMS0uNzY0IDAtLjQyMy4zMjUtLjc0OC43MzEtLjc0OC40MDYgMCAuNzMxLjMyNS43MzEuNzQ4IDAgLjQzOS0uMzI1Ljc2NC0uNzMxLjc2NHoiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface UspsLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function UspsLogo({ size = 40, radius = 10, alt = \"USPS\", style, ...props }: UspsLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

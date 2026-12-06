@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "skoda",
+  "type": "registry:component",
+  "title": "Škoda",
+  "description": "Škoda (merchant, de) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/skoda.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzBFM0EyRiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMiAwQzUuMzcyNiAwIDAgNS4zNzI2IDAgMTJzNS4zNzI2IDEyIDEyIDEyIDEyLTUuMzcyNiAxMi0xMlMxOC42Mjc0IDAgMTIgMFptMCAyMi45NjM2QzUuOTQ1IDIyLjk2MzYgMS4wMzY0IDE4LjA1NSAxLjAzNjQgMTIgMS4wMzY0IDUuOTQ1IDUuOTQ1IDEuMDM2NCAxMiAxLjAzNjRTMjIuOTYzNiA1Ljk0NSAyMi45NjM2IDEyIDE4LjA1NSAyMi45NjM2IDEyIDIyLjk2MzZabTUuMTg5LTcuMjMyNS0uMjY5LjcyNjNoLS45ODRjLjI2My0uNzA4OSAzLjU3ODMtOC42MTc3LTIuOTM2Mi0xMy45ODE5YTkuNTI1NCA5LjUyNTQgMCAwIDAtNC4wNTMxLjQ0ODNjLjIxNzIuMTc1IDIuNDc0IDIuMDI3NiAzLjUzNzMgNC4zMTVsLS4zMTIuMDg0Yy0uNTg2MS0uNjM4Ny0yLjcxNTYtMi45ODMzLTQuNzQ0OC0zLjczNzlhOS42MTg0IDkuNjE4NCAwIDAgMC0yLjg0NDggMi4zNTk3Yy45NTMuNDg3NSAzLjQ0MzIgMS45NzQ4IDQuMzg5NiAzLjEzMDItLjA1NDIuMDI0NC0uMjY3LjEzOS0uMjY3LjEzOS0xLjczNi0xLjMxOTUtNC44MTk5LTIuMDA0My00Ljk3NzUtMi4wMzgzYTkuNTEyNiA5LjUxMjYgMCAwIDAtMS4yMjY3IDMuNjA5OGM0Ljc3NTkuOTYxMyA2LjA2MTggMy4xNzE1IDYuMjgxOCA1LjY3MjFINy44NzhsLTEuNTU0NS0uNjc3NmEuODU2My44NTYzIDAgMCAwLS4yNTI0LS4wNTMxSDMuMTc2N2E5LjU4NyA5LjU4NyAwIDAgMCAxLjkyNjcgMi45MTU1aDEuMjMzNGMuMTA2MyAwIC4xOTkzLS4wMTMzLjI5MjMtLjA2NjRsMS4yNDg5LS42Mzc4aDkuMDQybC4yNjkuNzI2NGE0LjgzODYgNC44Mzg2IDAgMCAwIDIuOTQ2Ni0xLjQ2NjcgNC44MzkgNC44MzkgMCAwIDAtMi45NDY3LTEuNDY2NnptLTQuMTQtLjU3ODZhMS4xODYzIDEuMTg2MyAwIDAgMS0uNTAzOC0xLjIxNjIgMS4xODYyIDEuMTg2MiAwIDAgMSAuOTMxLS45MzA5IDEuMTg2MyAxLjE4NjMgMCAwIDEgMS4yMTYxLjUwMzhjLjMwOTguNDYzNi4yNTYzIDEuMDkyNC0uMTQ3MyAxLjQ5Ni0uNDAzMi40MDMyLTEuMDMxOC40NTc0LTEuNDk2LjE0NzN6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface SkodaLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function SkodaLogo({ size = 40, radius = 10, alt = \"Škoda\", style, ...props }: SkodaLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

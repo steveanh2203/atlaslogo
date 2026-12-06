@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "gameloft",
+  "type": "registry:component",
+  "title": "Gameloft",
+  "description": "Gameloft (merchant, fr) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/gameloft.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwMDAwMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0uODQxIDE4LjkzOGMuNDk0Ljg2IDEuMjQ3IDEuMjYyIDIuMTkyIDEuMzY4IDMuMzk0LjM4NyAxMy41MTkuMTc2IDEzLjUzNC4xNzYgMi40MDIgMCA0LjMzLTEuMSA0Ljg1Mi0zLjM3Mi4xMzMtLjU3OS4yMzgtMi41NC4xMTctNC42MTktLjEyNi0yLjE2LTEuMTEtMy41ODctNC4wNDgtMy43ODctMy45MDEtLjI2NC05LjQyLS4xNC0xMS42NTEuMDktMS4xOTMuMTI0LTEuODg3LjkzOS0xLjg3MiAyLjA1LjAzNiAyLjY0Ny4wNjUgMy4wNTQuMDkzIDMuMTk3IDEuMTg1LjE3IDEuMTcuMTggMS4yMDYuMTE2LjIxLS4zODUuNTk2LS42NDIgMS4wMzItLjY4OC41MDMtLjA2Ni4xMjQtLjA0NiAxMC41OTgtLjIwNS40MSAwIC42NTMuMTg1LjcyOS41ODguMDg2LjUyMi4xMDIgMS4wNTQuMDQ3IDEuNTgtLjAzNC40NS0uNDA0IDEuMTY2LTEuMDggMS4xNzUtLjAxNSAwLTcuNTAzLjAzNS0xMS4wNzYtLjEzLTEuMDgtLjA1LTIuMjYzLTEuMTE0LTIuMjYzLTMuMDk0IDAtLjg0MSAwLTMuNTQ4LjA3LTQuMzlBMi4yMzUgMi4yMzUgMCAwIDEgNS4xNzQgNi45NmMxLjMzMy0uMjQyIDEzLjc1My0uMDk1IDE0LjU0Mi4wODUgMi4yNDEuNTEzIDIuNDMgMy4xOTggMi40MzcgMy4yNTUuMjEgMS41NDMuMjMgMy4yODMuMjExIDQuODU1LS4wNDYgMy41NDgtMS4zNzEgNC4zMjctMS44MTQgNC44NC0uMTMzLjE1NC4wMzkuMjI1LjMuNDE1IDEuMTE1LS4yMDkgMi43MDgtMS40MjcgMy4wMi00LjAxMS4xMi0uOTk5LjIxMy0zLjI4My4wMi03LjM4Mi0uMTI1LTIuNjYxLTEuMjQzLTQuOTU0LTQuOTUyLTUuMzc2LTMuMjE3LS4zNjYtMTAuMy0uMDc0LTEzLjQ4MiAwQy0uMDk3IDMuNzY3LjAwOCA2LjkzNy4wMDYgOC4yMjljLS4wMjEgOC4xNzQtLjAxNCA5LjIzMy44MzYgMTAuNzA5WiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface GameloftLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function GameloftLogo({ size = 40, radius = 10, alt = \"Gameloft\", style, ...props }: GameloftLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

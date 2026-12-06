@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "airasia",
+  "type": "registry:component",
+  "title": "AirAsia",
+  "description": "AirAsia (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/airasia.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZGMDAwMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMS41NCAxNC40OWMtMS4yNzggMC0yLjI2NC0uOTk4LTIuMjY0LTIuMjc2IDAtMS4yNTIuOTgtMi4yNyAyLjI2NC0yLjI3IDEuMjMyIDAgMi4yMzggMS4wMTggMi4yMzggMi4yNyAwIDEuMjc4LTEuMDA1IDIuMjc3LTIuMjM5IDIuMjc3em0zLjA3NC03Ljg1NGwtLjIxNC45OThjLS41OS0xLjE4LTIuMzQ4LTEuMjk3LTMuMjk1LTEuMjk3LTIuOTUyIDAtNS41MjcgMi44NDEtNS41MjcgNi43NDYgMCAzLjE0IDEuODc1IDUuMTExIDQuMjMgNS4xMTEgMS4zMTYgMCAyLjQzMi0uMzA0IDMuMzUzLTEuNGwtLjI0IDEuMTAyaDMuNzExbDEuNjkyLTExLjI2Yy0xLjIzOC0uMDAxLTIuNDgyLjAxLTMuNzEgMHpNMTIgMGM2LjYzIDAgMTIgNS4zNyAxMiAxMnMtNS4zNyAxMi0xMiAxMlMwIDE4LjYzIDAgMTIgNS4zNyAwIDEyIDBaIi8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface AirasiaLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function AirasiaLogo({ size = 40, radius = 10, alt = \"AirAsia\", style, ...props }: AirasiaLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

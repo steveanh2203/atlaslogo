@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "ericsson",
+  "type": "registry:component",
+  "title": "Ericsson",
+  "description": "Ericsson (merchant, se) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/ericsson.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwODJGMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0yMC43NiAxLjU5M0EyLjM2IDIuMzYgMCAwIDAgMTkuNTcyLjIyNWMtLjU0LS4yNy0xLjE4OC0uMzM2LTIuMjU2LjAyTDUuMTg3IDQuMjljLTEuMDY4LjM1Ny0xLjU0OC43OTUtMS44MTggMS4zMzhhMi4zNiAyLjM2IDAgMCAwIDEuMDU5IDMuMTc0Yy41NC4yNyAxLjE4OC4zMzYgMi4yNTYtLjAyMWwxMi4xMjktNC4wNDRjMS4wNjgtLjM1NCAxLjU0OC0uNzk1IDEuODE4LTEuMzM4YTIuMzUgMi4zNSAwIDAgMCAuMTMtMS44MDZ6bTAgNy40ODVhMi4zNiAyLjM2IDAgMCAwLTEuMTg4LTEuMzY4Yy0uNTQtLjI3LTEuMTg4LS4zMzYtMi4yNTYuMDIxTDUuMTg3IDExLjc3NWMtMS4wNjguMzU3LTEuNTQ4Ljc5NS0xLjgxOCAxLjMzOGEyLjM2IDIuMzYgMCAwIDAgMS4wNTkgMy4xNzRjLjU0LjI3IDEuMTg4LjMzNiAyLjI1Ni0uMDIxbDEyLjEyOS00LjA0MWMxLjA2OC0uMzU3IDEuNTQ4LS43OTUgMS44MTgtMS4zNDFhMi4zNSAyLjM1IDAgMCAwIC4xMy0xLjgwNnptMCA3LjQ4OGEyLjM2IDIuMzYgMCAwIDAtMS4xODgtMS4zNjhjLS41NC0uMjctMS4xODgtLjMzNi0yLjI1Ni4wMjFMNS4xODcgMTkuMjYzYy0xLjA2OC4zNTctMS41NDguNzk1LTEuODE4IDEuMzM4YTIuMzYgMi4zNiAwIDAgMCAxLjA1OSAzLjE3NGMuNTQuMjcgMS4xODguMzM2IDIuMjU2LS4wMmwxMi4xMjktNC4wNDVjMS4wNjgtLjM1NCAxLjU0OC0uNzk1IDEuODE4LTEuMzM4YTIuMzUgMi4zNSAwIDAgMCAuMTMtMS44MDZ6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface EricssonLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function EricssonLogo({ size = 40, radius = 10, alt = \"Ericsson\", style, ...props }: EricssonLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

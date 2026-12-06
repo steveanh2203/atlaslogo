@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "subaru",
+  "type": "registry:component",
+  "title": "Subaru",
+  "description": "Subaru (merchant, jp) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/subaru.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAxM0M3NCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMiA0Ljk4M2MzLjAwNCAwIDYuMjI0LjYxMiA4Ljc4NiAyLjIzOUMyMi40NTEgOC4yODYgMjQgOS45IDI0IDEyLjAwMmMwIDIuNDU2LTIuMDk3IDQuMjQyLTQuMTA2IDUuMjg3LTIuMzkxIDEuMjM4LTUuMjE2IDEuNzI4LTcuODk0IDEuNzI4LTMuMDAzIDAtNi4yMTctLjYwNS04Ljc4LTIuMjM4QzEuNTU2IDE1LjcxNCAwIDE0LjEwMSAwIDEyLjAwMyAwIDkuNTM2IDIuMDkyIDcuNzU3IDQuMTA2IDYuNzEgNi41MDQgNS40NzQgOS4zMjMgNC45ODMgMTIgNC45ODN6bS0uMDI1Ljc0NmMtMi43OTMgMC01LjgwMi41MjMtOC4yMjUgMS45ODMtMS41MjQuOTEyLTMuMDMgMi4zNDctMy4wMyA0LjI1MyAwIDIuMjM5IDIuMDQgMy44MDYgMy44NjQgNC43MDYgMi4yNTggMS4xMDIgNC44OTcgMS41MyA3LjM5MSAxLjUzIDIuNzk4IDAgNS44MDktLjUyMyA4LjIzMi0xLjk4MyAxLjUxNy0uOTE4IDMuMDI5LTIuMzQ2IDMuMDI5LTQuMjUzIDAtMi4yNDMtMi4wMzUtMy44MTMtMy44NjQtNC43MDUtMi4yNTgtMS4xMDQtNC44OTgtMS41My03LjM5Ny0xLjUzem0tMTAuNTQgNC42ODZsNC41OTctLjc4NCAxLjM4NC0zLjAwM0w4Ljc5NCA5LjYzbDQuNTk2Ljc4NC00LjU5Ni43OTItMS4zNzggMy4wMS0xLjM4NC0zLjAxem0xMC4xMDYgMi4yODlsMi4wMjgtLjM1Ni42MDUtMS4zNTkuNjA2IDEuMzU5IDIuMDI4LjM1Ni0yLjAyOC4zNS0uNjA2IDEuMzYtLjYwNS0xLjM2em00LjE5Ni0zLjYyMWwyLjAyOC0uMzUuNjA1LTEuMzY1LjYwNiAxLjM2NCAyLjAyOC4zNS0yLjAyOC4zNTctLjYwNiAxLjM2LS42MDYtMS4zNnpNMTMuNTcgMTUuNTFsMi4wMi0uMzUuNjA3LTEuMzY1LjYxMiAxLjM2NSAyLjAyNy4zNS0yLjAyNy4zNTctLjYxMiAxLjM2LS42MDYtMS4zNnptLTYuMjMuNDkxbDIuMDI4LS4zNS42MTItMS4zNjYuNjA1IDEuMzY2IDIuMDI4LjM1LTIuMDI4LjM1Ny0uNjA1IDEuMzU5LS42MTItMS4zNTl6bTEwLjE5Ni0zLjM1M2wyLjAyMi0uMzU3LjYwNS0xLjM1OS42MTIgMS4zNTkgMi4wMjguMzU3LTIuMDI4LjM1LS42MTIgMS4zNTctLjYwNi0xLjM1N1oiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface SubaruLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function SubaruLogo({ size = 40, radius = 10, alt = \"Subaru\", style, ...props }: SubaruLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

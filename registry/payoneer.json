@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "payoneer",
+  "type": "registry:component",
+  "title": "Payoneer",
+  "description": "Payoneer (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/payoneer.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZGNDgwMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xLjQ3NCAzLjMxYy4yMzQgMS44MDIgMS4wMzUgNS42NDIgMS4zOTggNy4yNjMuMDk1LjQ1OS4yMDEuODUzLjI5OCAxLjAxMy41MDEuODY1LjkwNy0uMjg3LjkwNy0uMjg3QzUuNjQ0IDYuNjE2IDMuMTcgMy41OTcgMi4zOCAyLjc4N2MtLjEzOS0uMTUtLjM4NC0uMzMyLS42MDgtLjM5Ni0uMzItLjA5NS0uMzc0LjA4Ni0uMzc0LjIzNi4wMS4xNDguMDY1LjU2NS4wNzUuNjgyem0yMS44MzUtMS40NjNjLjMxLjIyNCAxLjM4NiAxLjM1NSAwIDEuNTI2LTEuOTg0LjIzNC01Ljc2LjM3My0xMi4wMjIgNS42MUM4LjkyIDEwLjk2OCAzLjYwNyAxNi4zMTEuNzYgMjIuOTU3YS4xODEuMTgxIDAgMDEtLjIxNi4xMDZjLS4yNTUtLjA3NC0uNzE0LS4zNTItLjQ4LTEuNDE4LjMyLTEuNDQgMy4yMDEtOC45MzggMTAuODE3LTE1LjU1MiAyLjQ4NS0yLjE1NSA4LjQxNi03LjIzMiAxMi40MjYtNC4yNDV6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface PayoneerLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function PayoneerLogo({ size = 40, radius = 10, alt = \"Payoneer\", style, ...props }: PayoneerLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

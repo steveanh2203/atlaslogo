@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "lastpass",
+  "type": "registry:component",
+  "title": "LastPass",
+  "description": "LastPass (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/lastpass.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0QzMkQyNyIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0yMi42MjksNi44NTdjMC0wLjM3OSwwLjMwNC0wLjY4NiwwLjY4Ni0wLjY4NkMyMy42OTMsNi4xNzEsMjQsNi40ODMsMjQsNi44NTcgdjEwLjI4NmMwLDAuMzc5LTAuMzA0LDAuNjg2LTAuNjg2LDAuNjg2Yy0wLjM3OSwwLTAuNjg2LTAuMzEyLTAuNjg2LTAuNjg2VjYuODU3eiBNMi4wNTcsMTAuMjg2YzEuMTM2LDAsMi4wNTcsMC45MjEsMi4wNTcsMi4wNTcgUzMuMTkzLDE0LjQsMi4wNTcsMTQuNFMwLDEzLjQ3OSwwLDEyLjM0M1MwLjkyMSwxMC4yODYsMi4wNTcsMTAuMjg2eiBNOS42LDEwLjI4NmMxLjEzNiwwLDIuMDU3LDAuOTIxLDIuMDU3LDIuMDU3IFMxMC43MzYsMTQuNCw5LjYsMTQuNHMtMi4wNTctMC45MjEtMi4wNTctMi4wNTdTOC40NjQsMTAuMjg2LDkuNiwxMC4yODZ6IE0xNy4xNDMsMTAuMjg2YzEuMTM2LDAsMi4wNTcsMC45MjEsMi4wNTcsMi4wNTcgUzE4LjI3OSwxNC40LDE3LjE0MywxNC40cy0yLjA1Ny0wLjkyMS0yLjA1Ny0yLjA1N1MxNi4wMDcsMTAuMjg2LDE3LjE0MywxMC4yODZ6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface LastpassLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function LastpassLogo({ size = 40, radius = 10, alt = \"LastPass\", style, ...props }: LastpassLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "alltrails",
+  "type": "registry:component",
+  "title": "AllTrails",
+  "description": "AllTrails (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/alltrails.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzE0MjgwMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xOS40NDEgOC40NTFjLS42NTMtMS4yNDctMS4xNTgtMS44NDEtMS44MTMtMS44NDEtLjczMSAwLTEuMDUzLjM4Ny0xLjQ5NCAxLjA3OS0uMzU3LjQ2NC0uNyAxLjEtMS4yNzMgMS4wMzYtLjYwNC0uMDYzLS45NTQtMS40OTEtMS40MS0yLjY4Ni0uNjI1LTEuNjMtLjk4NS0zLjMyMi0yLjAyNC0zLjMyMi0uNTkzIDAtMS4xMTEuNTQtMS45MTUgMS43NDdsLTguMzAxIDEyLjczYy0uOTU0IDEuNTkzLTEuNzUzIDIuNzA0LS43NDIgMy43NDggMS4xODcgMS4xNDIgMy45NzUtLjg1NyA1Ljg4My0yLjA2MyAxLjkwOC0xLjIwNSAzLjg1OS0yLjM4IDYuNjE1LTIuMzE2IDMuNzEuMDg1IDUuNTEyIDMuODA4IDcuNzYgNC41MTYgMS41MjYuNDg3IDIuOTI2LS4wNzQgMy4yMjMtMS42NS4xNzQtLjg2Ni0uMTI5LTEuNzA3LS41NDctMi42MDR6bS0uMjU0IDcuNDY3Yy0uNzUzLjU2LTEuODAzLS4zMzktMi40ODEtLjcyLS43Mi0uNDAxLTEuOTQtMS4zNjQtNC4xMjQtMS4zMzItMS43OC4wMjEtMi43NDUuNjg3LTMuODA1IDEuNDA3LTIuMyAxLjU2NS00LjM3OSAzLjM4NC00Ljk3MiAyLjQ0My0uMzgyLS42MDMuNjQ2LTEuODA5IDMuMDYzLTUuNTc0IDEuNzE4LTIuNjc2IDIuOTI3LTQuODEzIDMuNzg1LTQuODEzLjk0OCAwIDEgLjkzIDEuMTQ1IDEuODgzLjI3MiAxLjUxOCAxLjAxNCAyLjMwOCAxLjk3OCAyLjQzMyAxLjA4LjE0NiAyLjAxNC0uNzYgMi43NTYtLjc1MS42OTMuMDE0IDEuMTUgMS4wMTggMS43MjIgMi4wNjUuNzI1IDEuMzAxIDEuNDgyIDIuNTQ2LjkzMyAyLjk1OXoiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface AlltrailsLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function AlltrailsLogo({ size = 40, radius = 10, alt = \"AllTrails\", style, ...props }: AlltrailsLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "proton",
+  "type": "registry:component",
+  "title": "Proton",
+  "description": "Proton (merchant, ch) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/proton.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzZENEFGRiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0yLjQ3NCAxNy43NVYyNGg0LjQwMXYtNS45NzljMC0uNTgyLjIzMi0xLjE0LjY0NS0xLjU1MWEyLjIwNCAyLjIwNCAwIDAgMSAxLjU1Ni0uNjQzaDQuNTEzYTcuOTU1IDcuOTU1IDAgMCAwIDUuNjEyLTIuMzE4IDcuOTA3IDcuOTA3IDAgMCAwIDIuMzI1LTUuNTk1IDcuOTEgNy45MSAwIDAgMC0yLjMyNS01LjU5NkE3Ljk1OCA3Ljk1OCAwIDAgMCAxMy41ODcgMEgyLjQ3NHY3LjgxMmg0LjQwMVY0LjEyOWg2LjQxNmMuOTk1IDAgMS45NTEuMzk0IDIuNjU2IDEuMDk3LjcwNC43IDEuMSAxLjY1MyAxLjEwMSAyLjY0NmEzLjc0MiAzLjc0MiAwIDAgMS0xLjEwMSAyLjY0OCAzLjc2NiAzLjc2NiAwIDAgMS0yLjY1NiAxLjA5N0g4LjYyN2E2LjE1OCA2LjE1OCAwIDAgMC00LjM1MiAxLjc5NSA2LjEzMyA2LjEzMyAwIDAgMC0xLjgwMSA0LjMzOFoiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface ProtonLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function ProtonLogo({ size = 40, radius = 10, alt = \"Proton\", style, ...props }: ProtonLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

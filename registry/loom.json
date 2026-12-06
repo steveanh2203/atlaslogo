@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "loom",
+  "type": "registry:component",
+  "title": "Loom",
+  "description": "Loom (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/loom.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzYyNURGNSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0yNCAxMC42NjVoLTcuMDE4bDYuMDc4LTMuNTA5LTEuMzM1LTIuMzEyLTYuMDc4IDMuNTA5IDMuNTA4LTYuMDc3TDE2Ljg0My45NGwtMy41MDggNi4wNzdWMGgtMi42N3Y3LjAxOEw3LjE1Ni45NCA0Ljg0NCAyLjI3NWwzLjUwOSA2LjA3Ny02LjA3OC0zLjUwOEwuOTQgNy4xNTZsNi4wNzggMy41MDlIMHYyLjY3aDcuMDE3TC45NCAxNi44NDRsMS4zMzUgMi4zMTMgNi4wNzctMy41MDgtMy41MDkgNi4wNzcgMi4zMTIgMS4zMzUgMy41MDktNi4wNzhWMjRoMi42N3YtNy4wMTdsMy41MDggNi4wNzcgMi4zMTItMS4zMzUtMy41MDktNi4wNzggNi4wNzggMy41MDkgMS4zMzUtMi4zMTMtNi4wNzctMy41MDhoNy4wMTd2LTIuNjdIMjR6bS0xMiA0Ljk2NmEzLjY0NSAzLjY0NSAwIDEgMSAwLTcuMjkgMy42NDUgMy42NDUgMCAwIDEgMCA3LjI5eiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface LoomLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function LoomLogo({ size = 40, radius = 10, alt = \"Loom\", style, ...props }: LoomLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

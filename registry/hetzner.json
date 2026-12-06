@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "hetzner",
+  "type": "registry:component",
+  "title": "Hetzner",
+  "description": "Hetzner (merchant, de) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/hetzner.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0Q1MEMyRCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0wIDB2MjRoMjRWMEgwem00LjYwMiA0LjAyNWgyLjI0NGMuNTA5IDAgLjcxNi4yMTUuNzE2LjcxN3Y1LjY0aDguODgzdi01LjY0YzAtLjUwOS4yMTUtLjcxNy43MTctLjcxN2gyLjIyOWMuNSAwIC43MS4yMy43MjQuNzE3djE0LjUxNmMwIC41MDktLjIxNS43MTctLjcxNy43MTdoLTIuMjNjLS41MSAwLS43MTctLjIxNS0uNzE3LS43MTd2LTUuNzM1SDcuNTYydjUuNzM1YzAgLjUxNi0uMjE1LjcxNy0uNzE2LjcxN0g0LjYwMmMtLjUxIDAtLjcxNy0uMjA4LS43MTctLjcxN1Y0Ljc0MmMwLS41MDkuMjA3LS43MTcuNzE3LS43MTd6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface HetznerLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function HetznerLogo({ size = 40, radius = 10, alt = \"Hetzner\", style, ...props }: HetznerLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

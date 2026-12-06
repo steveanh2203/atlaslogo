@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "tata-motors",
+  "type": "registry:component",
+  "title": "Tata",
+  "description": "Tata (merchant, in) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/tata-motors.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzQ4NkFBRSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik05Ljc3NCAxMS41NjhjLjE5My0xLjMyMi4xNjgtMi4wMTMtMS43NjgtMS45MDYtMi4yMjMuMTI0LTQuNDc2LjI2NS03Ljg0OSAxLjAyN0E1LjYzIDUuNjMgMCAwIDAgMCAxMmMwIDEuNTIuNjE4IDIuOTkgMS43ODcgNC4yNTQgMS4wNiAxLjE0NCAyLjU1NiAyLjA5NSA0LjMyNiAyLjc1MmExNS40OCAxNS40OCAwIDAgMCAyLjAxNC41ODhjLjEzLS41MjcuOTU5LTMuOTA3IDEuNjE2LTcuODIzbC4wMy0uMjAybTE0LjA3LS44OGMtMy4zNzItLjc2Mi01LjYyNC0uOTAyLTcuODQ2LTEuMDI2LTEuOTM3LS4xMDctMS45NjIuNTg0LTEuNzY4IDEuOTA2bC4wNDYuMjk4Yy42NSAzLjg0OCAxLjQ1OCA3LjE2IDEuNTk4IDcuNzJDMjAuNTk1IDE4LjUwOCAyNCAxNS41MTYgMjQgMTJjMC0uNDQzLS4wNTQtLjg4LS4xNTctMS4zMTFtLS40OTEtMS4zMjRhNy4xNjMgNy4xNjMgMCAwIDAtMS4xNC0xLjYxOGMtMS4wNi0xLjE0NC0yLjU1NS0yLjA5NS00LjMyNS0yLjc1Mi0xLjc4NC0uNjYyLTMuODItMS4wMTEtNS44ODctMS4wMTEtMi4wNjggMC00LjEwMy4zNS01Ljg4NyAxLjAxLTEuNzcuNjU4LTMuMjY2IDEuNjEtNC4zMjYgMi43NTNBNy4xNyA3LjE3IDAgMCAwIC42NDggOS4zNjZjMi4zMDQtLjU1NyA2LjI0NS0xLjI5MyA5LjkwNC0xLjM3LjM1My0uMDA4LjU5Ni4xMDUuNzU2LjMwNy4xOTYuMjQ4LjE4IDEuMTI4LjE3NSAxLjUyMmwtLjEwNCAxMC4xOGExOC41MDcgMTguNTA3IDAgMCAwIDEuMjQ0IDBsLS4xMDQtMTAuMThjLS4wMDUtLjM5NC0uMDItMS4yNzQuMTc1LTEuNTIyLjE2LS4yMDIuNDAzLS4zMTUuNzU2LS4zMDggMy42NTguMDc4IDcuNTk3LjgxMyA5LjkwMiAxLjM3eiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface TataMotorsLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function TataMotorsLogo({ size = 40, radius = 10, alt = \"Tata\", style, ...props }: TataMotorsLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

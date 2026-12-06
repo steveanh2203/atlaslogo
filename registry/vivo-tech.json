@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "vivo-tech",
+  "type": "registry:component",
+  "title": "vivo",
+  "description": "vivo (merchant, cn) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/vivo-tech.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzQxNUZGRiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xOS42MDQgMTQuMTAxYy0xLjE1OSAwLTEuMjYyLS45NS0xLjI2Mi0xLjI0IDAtLjI5LjEwMy0xLjI0MiAxLjI2Mi0xLjI0MmgyLjA2MmMxLjE2IDAgMS4yNjMuOTUxIDEuMjYzIDEuMjQyIDAgLjI5LS4xMDQgMS4yNC0xLjI2MyAxLjI0bS0yLjA2Mi0zLjUyN2MtMi4xNDIgMC0yLjMzMyAxLjc1Mi0yLjMzMyAyLjI4NyAwIC41MzUuMTkgMi4yODYgMi4zMzMgMi4yODZoMi4wNjJjMi4xNDMgMCAyLjMzNC0xLjc1MSAyLjMzNC0yLjI4NiAwLS41MzUtLjE5LTIuMjg3LTIuMzM0LTIuMjg3bS01LjQ3Ny4xMDdjLS4yODYgMC0uMzQ1LjA1LS40NTYuMjEzLS4xMS4xNjQtMi4wMjIgMy4wODItMi4wMjIgMy4wODItLjA2LjA5LS4xMjYuMTI2LS4yMDYuMTI2LS4wOCAwLS4xNDUtLjAzNi0uMjA2LS4xMjYgMCAwLTEuOTEyLTIuOTE4LTIuMDIyLTMuMDgyLS4xMS0uMTY0LS4xNy0uMjEzLS40NTYtLjIxM2gtLjY2OGMtLjE1NCAwLS4yMjQuMTItLjEyNy4yNjdsMi4yODMgMy40NjdjLjM1NC41MjEuNjE0LjczMiAxLjE5Ni43MzJzLjg0Mi0uMjEgMS4xOTYtLjczMmwyLjI4NC0zLjQ2N2MuMDk2LS4xNDYuMDI2LS4yNjctLjEyOC0uMjY3bS04Ljg3Ni4yODRjMC0uMjAzLjA4LS4yODQuMjgzLS4yODRoLjUwNWMuMjAzIDAgLjI4My4wOC4yODMuMjgzdjMuOWMwIC4yMDItLjA4LjI4My0uMjgzLjI4M2gtLjUwNWMtLjIwMyAwLS4yODMtLjA4LS4yODMtLjI4M3ptLTEuNzY5LS4yODVjLS4yODcgMC0uMzQ2LjA1LS40NTYuMjEzLS4xMS4xNjQtMi4wMjIgMy4wODItMi4wMjIgMy4wODItLjA2MS4wOS0uMTI2LjEyNi0uMjA2LjEyNi0uMDggMC0uMTQ1LS4wMzYtLjIwNi0uMTI2IDAgMC0xLjkxMi0yLjkxOC0yLjAyMy0zLjA4Mi0uMTEtLjE2NC0uMTY5LS4yMTMtLjQ1NS0uMjEzSC4xNzVjLS4xNzEgMC0uMjI0LjEyLS4xMjcuMjY3bDIuMjgzIDMuNDY3Yy4zNTUuNTIxLjYxNS43MzIgMS4xOTcuNzMyLjU4MiAwIC44NDItLjIxIDEuMTk2LS43MzJsMi4yODMtMy40NjdjLjA5Ny0uMTQ2LjA0NC0uMjY3LS4xMjctLjI2N20xLjA1NS0uODkzYy0uMTY1LS4xNjQtLjE2NS0uMjk1IDAtLjQ2bC4zNTEtLjM1MWMuMTY1LS4xNjUuMjk2LS4xNjUuNDYgMGwuMzUyLjM1MWMuMTY1LjE2NS4xNjUuMjk2IDAgLjQ2bC0uMzUyLjM1MmMtLjE2NC4xNjUtLjI5NS4xNjUtLjQ2IDB6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface VivoTechLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function VivoTechLogo({ size = 40, radius = 10, alt = \"vivo\", style, ...props }: VivoTechLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

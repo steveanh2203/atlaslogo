@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "valve",
+  "type": "registry:component",
+  "title": "Valve",
+  "description": "Valve (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/valve.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0Y3NDg0MyIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0wIDguNTc5djYuODQyaDI0VjguNTh6bTEuOCAxLjQxNWguNzkzbC43NzYgMy4wNDQuNzYtMy4wNDRoLjgzNmwtMS4yMjcgNC4wMjlIM3ptNS40ODggMGgxLjA4NGwxLjE0NSA0LjAzNGgtLjgxNGwtLjI3LTEuMDA3SDcuMjI4cy0uMjEuODEtLjI1NC45OWMtLjI0Mi4wMTctLjgzIDAtLjgzIDB6bTQuMTg0IDBoLjc5MnYzLjM1MmgxLjY5di42NzdoLTIuNDgyem0zLjQ1IDBoLjgxNmwuNzc2IDMuMDA1Ljc1NC0zLjAwNWguODE1bC0xLjIyMiA0LjAzNGgtLjcxNnptNC44MjggMGgxLjY5di41MjJoLTEuMDg0di41ODRoLjk5di41MjNoLS45OXYuNmgxLjA4NHYuNTIzaC0xLjY5em0tMTEuOTAyLjY4bC0uNDI2IDEuNzAyaC44OXoiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface ValveLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function ValveLogo({ size = 40, radius = 10, alt = \"Valve\", style, ...props }: ValveLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "corsair",
+  "type": "registry:component",
+  "title": "Corsair",
+  "description": "Corsair (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/corsair.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwMDAwMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMy4wNzIuNDEyczEuOTEzIDMuODgxIDEuNTYzIDUuNWMwIDAgNC45ODcgMS42MTIgNS41NCA0LjI3MiAwIDAgMi43My0zLjU5NC03LjEwMy05Ljc3MnpNNy45MDggNC4wNjdzMS42NzggMi42MjUgMS40MTcgNC4zNWwyLjgxOCAxLjA2N2ExNy41NiAxNy41NiAwIDAgMC0uOTkxLTMuMjQ4em0zLjc4NC42OTFhMTQuMTYyIDE0LjE2MiAwIDAgMSAuMTYzIDEzLjc5NCAxNy43MDIgMTcuNzAyIDAgMCAwIC41OTQtNi41ODVjLS4wMTctLjE4Ni0uMDMxLS4zNjgtLjA1My0uNTVMNi45MDggNy43NTlhMTQuMTMgMTQuMTMgMCAwIDEgMS4xMzMgNC40NjUgMTQuMDIgMTQuMDIgMCAwIDEtMS4zMDUgNy4zNDcgMTcuNzUgMTcuNzUgMCAwIDAgLjQ0Mi01Ljk4OC45Mi45MiAwIDAgMS0uMDIyLS4yNDNsLTUuMTMzLTIuNzI2YTExLjYzOSAxMS42MzkgMCAwIDEgMS4wNzUgMy45M0ExMS43ODUgMTEuNzg1IDAgMCAxIDAgMjMuNTg3YzIxLjkxLTkuMjkgMjIuNzk1LTMuMTczIDIyLjc5NS0zLjE3M3MxLjY1Ni0yLjE2NCAxLjA4NS00LjUxQzIzLjEyOCAxMi43OSAxMS42OTIgNC43NTkgMTEuNjkyIDQuNzU5ek0zLjA0IDcuMjQ1czEuNjI5IDIuMDkgMS4zNjMgMy44MTVsMi41NjcuNjM3YTIwLjM1NyAyMC4zNTcgMCAwIDAtLjg2My0yLjc4OHoiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface CorsairLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function CorsairLogo({ size = 40, radius = 10, alt = \"Corsair\", style, ...props }: CorsairLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

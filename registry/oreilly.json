@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "oreilly",
+  "type": "registry:component",
+  "title": "O'Reilly",
+  "description": "O'Reilly (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/oreilly.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0QzMDAyRCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMi4wNyAxMC42Nzl2LS42NzJIOS4zMnYzLjk3aDIuNzUxdi0uNjU2SDkuOTc1di0xaDIuMDAydi0uNjU3SDkuOTc1di0uOTg1em0yLjA0OSAzLjI5OXYtMy45NzFoLjY1NnYzLjMxNGgxLjkwOHYuNjU3em0zLjExMSAwdi0zLjk3MWguNjU3djMuMzE0aDEuOTA3di42NTd6bS00LjQ1Ni0zLjk3MWguNjU3djMuOTdoLS42NTd6TTEuMDc5IDExLjAyM2MtLjI1LjI1LS40MDcuNTk0LS40MDcuOTg1IDAgLjM5LjE1Ny43MzUuNDA3IDFhMS40MTggMS40MTggMCAwIDAgMS45ODYgMGMuMjUtLjI2NS40MDYtLjYxLjQwNi0xIDAtLjM5MS0uMTU2LS43MzUtLjQwNy0uOTg1YTEuNDE4IDEuNDE4IDAgMCAwLTEuOTg1IDBNMCAxMi4wMDhjMC0xLjE0Mi45MjItMi4wNjQgMi4wNjQtMi4wNjQgMS4xNDEgMCAyLjA2NC45MjIgMi4wNjQgMi4wNjRhMi4wNjIgMi4wNjIgMCAwIDEtMi4wNjQgMi4wNjRBMi4wNjIgMi4wNjIgMCAwIDEgMCAxMi4wMDhabTYuMTc2LS4zNDR2LS45ODVoMS4zMjlhLjUuNSAwIDAgMSAuNS40ODVjMCAuMjgxLS4yMzQuNS0uNS41em0xLjY1Ny42MWMuNDg1LS4xNDEuODI5LS41NzkuODI5LTEuMTEgMC0uNjQyLS41MTYtMS4xNTctMS4xNTctMS4xNTdINS41MTl2My45N2guNjU3di0xLjY1NmguOTIybC45ODUgMS42NTdoLjc4MnpNNS4wNSAxMC40MjlhLjQ3Ny40NzcgMCAwIDEtLjQ4NS40ODQuNDY4LjQ2OCAwIDAgMS0uNDg0LS40ODRjMC0uMjY2LjIwMy0uNDg1LjQ4NC0uNDg1LjI2NiAwIC40ODUuMjE5LjQ4NS40ODV6bTE3LjY4NC0uNDIyaC0uNzk4bC0xLjAxNiAxLjQ3LTEuMDE2LTEuNDdoLS44MTNsMS40ODUgMi4xNTd2MS44MTRoLjY3MnYtMS44MTR6bS43ODEuODEzYS40MDQuNDA0IDAgMCAxLS40MDYtLjQwN2MwLS4yMTkuMTcyLS40MDYuNDA2LS40MDYuMjIgMCAuNDA3LjE4Ny40MDcuNDA2YS40MTQuNDE0IDAgMCAxLS40MDcuNDA3bTAtLjg5MmEuNDg3LjQ4NyAwIDAgMC0uNDg0LjQ4NWMwIC4yNjYuMjE5LjQ4NS40ODQuNDg1YS40ODcuNDg3IDAgMCAwIC40ODUtLjQ4NS40ODcuNDg3IDAgMCAwLS40ODUtLjQ4NXptLS4xMjUuMzEzaC4yMDNjLjAzMiAwIC4wNjMuMDMxLjA2My4wNjNhLjA2Ny4wNjcgMCAwIDEtLjA2My4wNjJoLS4yMDN6bS4zNDQuMDYzYS4xNC4xNCAwIDAgMC0uMTQtLjE0MWgtLjI4MnYuNWguMDc4di0uMjE5aC4xNGwuMTEuMjJoLjA5NGwtLjExLS4yMmEuMTUuMTUgMCAwIDAgLjExLS4xNCIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface OreillyLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function OreillyLogo({ size = 40, radius = 10, alt = \"O'Reilly\", style, ...props }: OreillyLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

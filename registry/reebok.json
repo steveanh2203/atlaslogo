@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "reebok",
+  "type": "registry:component",
+  "title": "Reebok",
+  "description": "Reebok (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/reebok.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0U0MUQxQiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xNC45OTEgMTEuNDhDMTcuNzQ0IDEwLjM4IDE5LjQ1OCA5Ljc0OCAyNCA4LjY0Yy0yLjQ2Ny4xNjMtNy45MjIuNTM3LTExLjY4MiAxLjI3MWwyLjY3MyAxLjU3bS04LjU2IDMuNjUxaDMuNmMuNzEzLTEuMDggMS40MjItMS42MDYgMi4yNDgtMi4xOTFhNzEuMzgyIDcxLjM4MiAwIDAwLTEuODkyLS43MDFjLTIuMjk3IDEuMDE0LTMuNTc1IDIuMzc1LTMuOTUzIDIuODkybS43MDktMy45MjhjLTMuMjEgMS4xNDctNC45OTQgMi4zOTMtNi4xOTkgMy45MjhoMy45NzVjLjM4Ny0uNTM5IDEuODYyLTIuMDkzIDQuNjMzLTMuMTc0YTU3LjA5MiA1Ny4wOTIgMCAwMC0yLjQxLS43NTRNOC43OSA4Ljc4OEgwYzguODYyIDEuNiAxMy4xMzMgMy42NiAyMCA2LjU3Mi0uNTg3LS40MzktMTAuMDUxLTYuMDEzLTExLjIwOS02LjU3MiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface ReebokLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function ReebokLogo({ size = 40, radius = 10, alt = \"Reebok\", style, ...props }: ReebokLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

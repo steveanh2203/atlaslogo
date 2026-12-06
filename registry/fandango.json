@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "fandango",
+  "type": "registry:component",
+  "title": "Fandango",
+  "description": "Fandango (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/fandango.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZGNzMwMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMy42NjQgNi45NTZMOC4wNSA4LjQ5NiA5LjE5IDEyLjcybDUuNjE1LTEuNTRMMTUuOTUgMTUuNGwtNS42MTUgMS40OSAxLjA5MyA0LjIyNC01LjYxNSAxLjQ5TDQuNDIgMTcuNTRjLjg0Ni0uOTk1IDEuMTk0LTIuMzg2Ljg0Ni0zLjcyOC0uMzk4LTEuMzQyLTEuMzkyLTIuMzg1LTIuNTg0LTIuODMyTDEuMjkgNS43NjMgMTIuNTcgMi43OHptNy4xMDYtLjE5OEwxOC45MzIuMDUgMCA1LjA2OGwxLjgzOCA2Ljc1OGMxLjA5My4yIDIuMDg3IDEuMDQzIDIuMzg1IDIuMjM2LjM0OCAxLjE5My0uMSAyLjM4NS0uOTQ0IDMuMThsMS43ODggNi43MDhMMjQgMTguODgybC0xLjc5LTYuNzA4Yy0xLjE0Mi0uMi0yLjA4Ni0xLjA0My0yLjQzNC0yLjIzNi0uMjk4LTEuMTkzLjEtMi40MzUuOTk0LTMuMTh6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface FandangoLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function FandangoLogo({ size = 40, radius = 10, alt = \"Fandango\", style, ...props }: FandangoLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

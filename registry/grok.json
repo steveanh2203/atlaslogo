@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "grok",
+  "type": "registry:component",
+  "title": "Grok",
+  "description": "Grok (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/grok.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZGRkZGRiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIwLjAwIDIwLjAwKSBzY2FsZSgwLjA4NTkpIiBmaWxsPSJub25lIj4KICAgIDxwYXRoIGQ9Ik0zOTUuNDc5IDYzMy44MjhMNzM1LjkxIDM4MS4xMDVDNzUyLjU5OSAzNjguNzE1IDc3Ni40NTQgMzczLjU0OCA3ODQuNDA2IDM5Mi43OTJDODI2LjI2IDQ5NC4yODUgODA3LjU2MSA2MTYuMjUzIDcyNC4yODggNjk5Ljk5NkM2NDEuMDE2IDc4My43MzkgNTI1LjE1MSA4MDIuMTA0IDQxOS4yNDcgNzYwLjI3N0wzMDMuNTU2IDgxNC4xNDNDNDY5LjQ5IDkyOC4yMDIgNjcwLjk4NyA4OTkuOTk1IDc5Ni45MDEgNzczLjI4MkM4OTYuNzc2IDY3Mi44NDMgOTI3LjcwOCA1MzUuOTM3IDg5OC43ODUgNDEyLjQ3Nkw4OTkuMDQ3IDQxMi43MzlDODU3LjEwNSAyMzEuMzcgOTA5LjM1OCAxNTguODc0IDEwMTYuNCAxMC42MzI2QzEwMTguOTMgNy4xMTc3MSAxMDIxLjQ3IDMuNjAyNzkgMTAyNCAwTDg4My4xNDQgMTQxLjY1MVYxNDEuMjEyTDM5NS4zOTIgNjMzLjkxNiIgZmlsbD0iIzBBMEEwQSIvPgo8cGF0aCBkPSJNMzI1LjIyNiA2OTUuMjUxQzIwNi4xMjggNTgwLjg0IDIyNi42NjIgNDAzLjc3NiAzMjguMjg1IDMwMS42NjhDNDAzLjQzMSAyMjYuMDk3IDUyNi41NDkgMTk1LjI1NCA2MzQuMDI2IDI0MC41OTZMNzQ5LjQ1NCAxODYuOTk0QzcyOC42NTcgMTcxLjg4IDcwMi4wMDcgMTU1LjYyMyA2NzEuNDI0IDE0NC4yQzUzMy4xOSA4Ni45OTQyIDM2Ny42OTMgMTE1LjQ2NSAyNTUuMzIzIDIyOC4zODJDMTQ3LjIzNCAzMzcuMDgxIDExMy4yNDQgNTA0LjIxNSAxNzEuNjEzIDY0Ni44MzNDMjE1LjIxNiA3NTMuNDIzIDE0My43MzkgODI4LjgxOCA3MS43Mzg1IDkwNC45MTZDNDYuMjIzNyA5MzEuODkzIDIwLjYyMTYgOTU4Ljg3IDAgOTg3LjQyOUwzMjUuMTM5IDY5NS4zMzkiIGZpbGw9IiMwQTBBMEEiLz4KICA8L2c+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjEyNiIgaGVpZ2h0PSIxMjYiIHJ4PSIyNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRTJFOEYwIiBzdHJva2Utd2lkdGg9IjIiLz4KPC9zdmc+Cg==\";\n\nexport interface GrokLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function GrokLogo({ size = 40, radius = 10, alt = \"Grok\", style, ...props }: GrokLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

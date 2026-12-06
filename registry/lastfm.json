@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "lastfm",
+  "type": "registry:component",
+  "title": "Last.fm",
+  "description": "Last.fm (merchant, gb) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/lastfm.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0Q1MTAwNyIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMC41ODQgMTcuMjFsLS44OC0yLjM5MnMtMS40MyAxLjU5NC0zLjU3MyAxLjU5NGMtMS44OTcgMC0zLjI0NC0xLjY0OS0zLjI0NC00LjI4OCAwLTMuMzgyIDEuNzA0LTQuNTkxIDMuMzgxLTQuNTkxIDIuNDIgMCAzLjE4OSAxLjU2NyAzLjg0OSAzLjU3NGwuODggMi43NDljLjg4IDIuNjY2IDIuNTI5IDQuODEgNy4yODUgNC44MSAzLjQwOSAwIDUuNzE4LTEuMDQ0IDUuNzE4LTMuNzkzIDAtMi4yMjctMS4yNjUtMy4zODEtMy42My0zLjkzMWwtMS43NTgtLjM4NWMtMS4yMS0uMjc1LTEuNTY3LS43Ny0xLjU2Ny0xLjU5NSAwLS45MzQuNzQyLTEuNDg0IDEuOTUyLTEuNDg0IDEuMzIgMCAyLjAzNC40OTUgMi4xNDQgMS42NzdsMi43NDktLjMzYy0uMjItMi40NzQtMS45MjQtMy40OTItNC43MjktMy40OTItMi40NzQgMC00Ljg5My45MzUtNC44OTMgMy45MzIgMCAxLjg3LjkwNyAzLjA1MSAzLjE4OSAzLjYwMWwxLjg3LjQ0YzEuNDAyLjMzIDEuODY5LjkwNyAxLjg2OSAxLjcwNCAwIDEuMDE3LS45OSAxLjQzLTIuODYgMS40My0yLjc3NiAwLTMuOTMtMS40NTctNC41OS0zLjQ2NGwtLjkwNy0yLjc1Yy0xLjE1NS0zLjU3My0yLjk5Ny00Ljg5My02LjY1My00Ljg5M0MyLjE0NCA1LjMzMyAwIDcuODkgMCAxMi4yMzNjMCA0LjE4IDIuMTQ0IDYuNDM0IDUuOTkzIDYuNDM0IDMuMTA2IDAgNC41OTEtMS40NTcgNC41OTEtMS40NTd6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface LastfmLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function LastfmLogo({ size = 40, radius = 10, alt = \"Last.fm\", style, ...props }: LastfmLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

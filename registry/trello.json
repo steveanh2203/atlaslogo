@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "trello",
+  "type": "registry:component",
+  "title": "Trello",
+  "description": "Trello (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/trello.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwNTJDQyIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0yMS4xNDcgMEgyLjg1M0EyLjg2IDIuODYgMCAwMDAgMi44NTN2MTguMjk0QTIuODYgMi44NiAwIDAwMi44NTMgMjRoMTguMjk0QTIuODYgMi44NiAwIDAwMjQgMjEuMTQ3VjIuODUzQTIuODYgMi44NiAwIDAwMjEuMTQ3IDB6TTEwLjM0IDE3LjI4N2EuOTUzLjk1MyAwIDAxLS45NTMuOTUzaC00YS45NTQuOTU0IDAgMDEtLjk1NC0uOTUzVjUuMzhhLjk1My45NTMgMCAwMS45NTQtLjk1M2g0YS45NTQuOTU0IDAgMDEuOTUzLjk1M3ptOS4yMzMtNS40NjdhLjk0NC45NDQgMCAwMS0uOTUzLjk0N2gtNGEuOTQ3Ljk0NyAwIDAxLS45NTMtLjk0N1Y1LjM4YS45NTMuOTUzIDAgMDEuOTUzLS45NTNoNGEuOTU0Ljk1NCAwIDAxLjk1My45NTN6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface TrelloLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function TrelloLogo({ size = 40, radius = 10, alt = \"Trello\", style, ...props }: TrelloLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

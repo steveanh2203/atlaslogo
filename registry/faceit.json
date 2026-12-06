@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "faceit",
+  "type": "registry:component",
+  "title": "FACEIT",
+  "description": "FACEIT (merchant, gb) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/faceit.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZGNTUwMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0yMy45OTkgMi43MDVhLjE2Ny4xNjcgMCAwMC0uMzEyLS4xIDExNDEuMjcgMTE0MS4yNyAwIDAwLTYuMDUzIDkuMzc1SC4yMThjLS4yMjEgMC0uMzAxLjI4Mi0uMTEuMzUyIDcuMjI3IDIuNzMgMTcuNjY3IDYuODM2IDIzLjUgOS4xMzQuMTUuMDYuMzktLjA4LjM5LS4xOHoiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface FaceitLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function FaceitLogo({ size = 40, radius = 10, alt = \"FACEIT\", style, ...props }: FaceitLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

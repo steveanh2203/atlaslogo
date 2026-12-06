@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "maserati",
+  "type": "registry:component",
+  "title": "Maserati",
+  "description": "Maserati (merchant, it) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/maserati.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzBDMjM0MCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik05LjY3OCAyMS4yMTNoNC42N3YuOTA5aC00LjY3di0uOTA5em0uODcgMi43ODdoMi45M3YtMS40MDloLTIuOTNWMjR6bS0uODQ0LTUuMzEzYy41NzUuNTIzLjg4MSAxLjI4LjgzIDIuMDU2aDIuOTQ0YTIuNTc1IDIuNTc1IDAgMCAxIC44MTgtMi4wNTZIOS43MDR6bS0zLjA1Mi0yLjE3di42ODNoMTAuNjk2di0uNjgzSDYuNjUyem0uNDc4IDMuMDg3YTMuODMzIDMuODMzIDAgMCAwIDEuNzQtLjkxN0g3LjAwOWwuMTIxLjkxN3ptOS43NCAwbC4xMjEtLjkxN2gtMS44NmMuNDkuNDUxIDEuMDg5Ljc2OCAxLjczOS45MTd6bS04LjY2Ni00LjU1NkE3My42NDUgNzMuNjQ1IDAgMCAwIDUuOTEzIDguNjNjLjY0NC4xMDIgMS4yODMuMjM3IDEuOTEzLjQwNUExOC44ODUgMTguODg1IDAgMCAwIDMuNTEgNS41ODNjMS4yMjYgMi4zNzggMi4zNzggNS45ODcgMi45NjUgOS40NjVoMS43M3ptOS4zMjYgMGMuNTg3LTMuNDc4IDEuNzQtNy4wODcgMi45NjEtOS40NjVhMTguODc3IDE4Ljg3NyAwIDAgMC00LjMwOCAzLjQ1MmMuNjMtLjE2OSAxLjI2OC0uMzA0IDEuOTEzLS40MDVhNjUuOTY2IDY1Ljk2NiAwIDAgMC0yLjI5MiA2LjQxOGgxLjcyNnpNNi4wODcgMTYuMTdoMTEuODN2LS42NzlINi4wODd2LjY3OXptNS4xMzUtMS4xNDRjLjMxMi0uNzQuNTY5LTEuNS43Ny0yLjI3OC4yMDMuNzc3LjQ2MiAxLjUzOC43NzMgMi4yNzhoMi4wNTJjLTEuNzQzLTIuODctMi4yMzQtNi42NjUtMi4zNDMtMTAtLjAwOS0uMzQzLjEzLS40My40Ni0uMjgzbDEuMDUzLjQ3NEExNS41MDEgMTUuNTAxIDAgMCAxIDExLjk5MSAwIDE1LjQ5NCAxNS40OTQgMCAwIDEgMTAgNS4yMTdsMS4wNTItLjQ3NGMuMzMtLjE1Mi40NTctLjA2LjQ1Ny4yODMtLjEwOSAzLjMxMy0uNiA3LjEwOS0yLjM0IDEwaDIuMDUzem0tNS4xMzUgMy4xOTFoMTEuODN2LS42NzhINi4wODd2LjY3OHoiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface MaseratiLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function MaseratiLogo({ size = 40, radius = 10, alt = \"Maserati\", style, ...props }: MaseratiLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

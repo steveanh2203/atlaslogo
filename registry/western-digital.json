@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "western-digital",
+  "type": "registry:component",
+  "title": "Western Digital",
+  "description": "Western Digital (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/western-digital.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzk5NURGRiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xLjQ5MTYgNC42MTk4Qy4xNzY2IDQuNjIzNS0uNDkxNyA2LjIwMjYuNDIxNCA3LjE0OWMxLjE1NzggMS4xNTUyIDIuMzEzOSAyLjMxMiAzLjQ3MDUgMy40Njg0IDIuNDA1OSAyLjM4MTUgNC44MDg4IDQuNzY2IDcuMjAyNSA3LjE1OTZsMS4wNzAzIDEuMTE1MmMuOTQwMi45NTI1IDIuNTYxMS4yNjU4IDIuNTMxLTEuMDcyMnYtMy40MjU1Yy0uMDEwNS0uODI0Ny0uNjc3LTEuNDkwNS0xLjUwMTgtMS40OTk5aC00LjE1NmMtMS40NDgxLjAwOTUtMi42MjQ1LTEuMTY2OS0yLjYxNS0yLjYxNXYtNC4xNmMtLjAxMDQtLjgyNDgtLjY3Ny0xLjQ5MDUtMS41MDE4LTEuNVptOS4yNjEgMGMtMS4zMTYuMDAyLTEuOTg1OCAxLjU4Mi0xLjA3MjIgMi41MjkyIDMuOTMxNyAzLjkyNyA3Ljg1ODggNy44NTg4IDExLjc4ODEgMTEuNzg4LjkzOTYuOTUxOSAyLjU1OTQuMjY3IDIuNTMxMS0xLjA3MDJ2LTMuNDI5M2MtLjAxMDUtLjgyNDctLjY3Ny0xLjQ5MDUtMS41MDE5LTEuNDk5OS0xLjQwMDQuMDEzNy0yLjgwMDUtLjAxODQtNC4yMDA3LS4wNDMtMS40NDc1LjAwODUtMi42MjI3LTEuMTY3Ni0yLjYxMzEtMi42MTV2LTQuMTZjLS4wMTA1LS44MjQ3LS42NzctMS40OTA0LTEuNTAyLTEuNDk5OFptOC4yNzI4IDBjLTEuMzUxNi0uMDA3Mi0yLjAxMjcgMS42NDUtMS4wMjkyIDIuNTcyMmwzLjQzMTMgMy40MjkzYy45NDcyLjkxMzcgMi41MjczLjI0MzkgMi41MjkxLTEuMDcyMVY2LjExOTZjLS4wMTA0LS44MjM5LS42NzYtMS40ODkzLTEuNDk5OC0xLjQ5OTh6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface WesternDigitalLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function WesternDigitalLogo({ size = 40, radius = 10, alt = \"Western Digital\", style, ...props }: WesternDigitalLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

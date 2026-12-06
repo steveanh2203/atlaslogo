@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "wasabi-cloud",
+  "type": "registry:component",
+  "title": "Wasabi",
+  "description": "Wasabi (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/wasabi-cloud.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAxQ0QzRSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0yMC40ODMgMy41MTdBMTEuOTEgMTEuOTEgMCAwIDAgMTIgMGExMS45MSAxMS45MSAwIDAgMC04LjQ4MyAzLjUxN0ExMS45MSAxMS45MSAwIDAgMCAwIDEyYTExLjkxIDExLjkxIDAgMCAwIDMuNTE3IDguNDgzQTExLjkxIDExLjkxIDAgMCAwIDEyIDI0YTExLjkxIDExLjkxIDAgMCAwIDguNDgzLTMuNTE3QTExLjkxIDExLjkxIDAgMCAwIDI0IDEyYTExLjkxIDExLjkxIDAgMCAwLTMuNTE3LTguNDgzWm0xLjI5IDcuMzg3LTUuMTYtNC42ODMtNS4yODUgNC45ODQtMi43NzQgMi42MTVWOS45MzJsNC4yMDYtMy45OTQgMy4xNDYtMi45NjljMy4xNjMgMS4zNzkgNS40NzggNC4zNjUgNS44NjcgNy45MzV6bS0uMDg4IDIuODI4YTEwLjYzMiAxMC42MzIgMCAwIDEtMS4wMjUgMi45NTFsLTIuOTUyLTIuNjY4di0zLjg3Wm0tOC4xODMtMTEuNDctMi4yMjcgMi4xMDMtMi43MzkgMi41OTh2LTQuMTdBOS43OTggOS43OTggMCAwIDEgMTIgMi4xNTVjLjUxMyAwIDEuMDA3LjAzNSAxLjUwMi4xMDZ6TTYuMzk4IDEzLjg5MWwtNC4wODMtMy42NThhOS43NDQgOS43NDQgMCAwIDEgMS4wNzgtMi45ODdMNi4zOTggOS45NXptMC05Ljk2OHYzLjEyOWwtMS43NS0xLjU3M2E4LjYyMyA4LjYyMyAwIDAgMSAxLjc1LTEuNTU2Wm0tNC4xODkgOS4xMDIgNS4yODQgNC43MzYgNS4zMDItNC45ODMgMi43NC0yLjU5OHYzLjgxN2wtNy40MjMgNy4wMTZhOS44MjMgOS44MjMgMCAwIDEtNS45MDMtNy45ODhabTguMzA2IDguNjk1IDUuMDItNC43NTR2NC4yMDZhOS44MzMgOS44MzMgMCAwIDEtMy41NTMuNjU0Yy0uNDk1IDAtLjk5LS4wMzUtMS40NjctLjEwNnptNy4xNzYtMS43MTR2LTMuMTFsMS43MTQgMS41NTVhOS42MDQgOS42MDQgMCAwIDEtMS43MTQgMS41NTV6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface WasabiCloudLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function WasabiCloudLogo({ size = 40, radius = 10, alt = \"Wasabi\", style, ...props }: WasabiCloudLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

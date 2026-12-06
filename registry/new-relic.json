@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "new-relic",
+  "type": "registry:component",
+  "title": "New Relic",
+  "description": "New Relic (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/new-relic.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzFDRTc4MyIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjMTExMTExIj4KICAgIDxwYXRoIGQ9Ik04LjAwMTUgMTQuMzA5MXY3LjM4NEwxMi4wMDA4IDI0VjEyLjAwMDhMMS42MDc4IDUuOTk5NnY0LjYxNjdaTTEyLjAwMDggMCAyLjgyMzIgNS4yOTc2IDYuODIwOSA3LjYwNmw1LjE3OTktMi45ODkzIDYuMzkzNiAzLjY5MTN2Ny4zODRsLTUuMTc4MyAyLjk5MDh2NC42MTY3bDkuMTc2LTUuMjk5MVY1Ljk5OTZaIi8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface NewRelicLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function NewRelicLogo({ size = 40, radius = 10, alt = \"New Relic\", style, ...props }: NewRelicLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

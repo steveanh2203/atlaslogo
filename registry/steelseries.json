@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "steelseries",
+  "type": "registry:component",
+  "title": "SteelSeries",
+  "description": "SteelSeries (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/steelseries.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZGNTIwMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xNC4wODAwOCAwYy0xLjAwMjM0IDAtMS44MTI1LjgwODkzLTEuODEyNSAxLjgwODZ2Mi41NzIyNmMtNC4wMTg3MS43NDQ0LTcuMTk1MDUgMy45MTE5LTcuOTM5NDYgNy45MTk5MkgxLjgxMjVjLTEuMDAxIDAtMS44MTI1LjgwNjk4LTEuODEyNSAxLjgwNjY0IDAgLjk5ODMzLjgxMTUgMS44MDg2IDEuODEyNSAxLjgwODZoMi41MTU2M0M1LjE4MDc3IDIwLjUwOTQgOS4yMjg3NSAyNCAxNC4wODAwOCAyNCAxOS41NDg4NCAyNCAyNCAxOS41NjE0OCAyNCAxNC4xMDc0MmMwLTQuODM2NjItMy41MDA2Ny04Ljg3NTI0LTguMTA3NDItOS43MjY1NlYxLjgwODU5QzE1Ljg5MjU4LjgwODkzIDE1LjA4MTA4IDAgMTQuMDgwMDggMFpNNC42OTMzNiAzLjE3NTc4Yy0xLjAwMzY4IDAtMS44MTY0LjgwOTU1LTEuODE2NCAxLjgxMDU1IDAgLjk5OTY2LjgxMjcyIDEuODEyNSAxLjgxNjQgMS44MTI1IDEuMDAxIDAgMS44MTY0LS44MTI4NCAxLjgxNjQtMS44MTI1IDAtMS4wMDEtLjgxNTQtMS44MTA1NS0xLjgxNjQtMS44MTA1NXptOS4zODY3MiA0LjY1NjI1YzMuNDY4MDkgMCA2LjI5Mjk3IDIuODEzOTggNi4yOTI5NyA2LjI3NTQgMCAzLjQ2MDA2LTIuODI0ODggNi4yNzczNC02LjI5Mjk3IDYuMjc3MzQtMy40Njk0MyAwLTYuMjkyOTctMi44MTcyOC02LjI5Mjk3LTYuMjc3MzUgMC0zLjQ2MTQgMi44MjM1NC02LjI3NTM5IDYuMjkyOTctNi4yNzUzOXptLS4wMTc1OCAyLjQwNDNjLTIuMTQ2MzQgMC0zLjg5MjU4IDEuNzM5ODYtMy44OTI1OCAzLjg4MDg2UzExLjkxNjE2IDE4IDE0LjA2MjUgMThjMi4xNDYzNCAwIDMuODkyNTgtMS43NDE4MiAzLjg5MjU4LTMuODgyODEgMC0yLjE0MS0xLjc0NjI0LTMuODgwODYtMy44OTI1OC0zLjg4MDg2em0wIDIuNzE2OGMuNjQ1NSAwIDEuMTY3OTcuNTE5ODkgMS4xNjc5NyAxLjE2NDA2IDAgLjY0MjgzLS41MjI0NiAxLjE2Nzk3LTEuMTY3OTcgMS4xNjc5Ny0uNjQ0MTcgMC0xLjE2OTkyLS41MjUxNC0xLjE2OTkyLTEuMTY3OTcgMC0uNjQ0MTcuNTI1NzUtMS4xNjQwNyAxLjE2OTkyLTEuMTY0MDd6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface SteelseriesLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function SteelseriesLogo({ size = 40, radius = 10, alt = \"SteelSeries\", style, ...props }: SteelseriesLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

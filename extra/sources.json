@@ -776,7 +776,7 @@
     "id": "cvs",
     "status": "official",
     "provider": "wikimedia",
-    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8e/CVS_Health_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0b/CVS_Pharmacy_Logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
   },
   "logos/merchants/delta.svg": {
     "kind": "merchant",
@@ -1146,7 +1146,7 @@
     "id": "best-buy",
     "status": "official",
     "provider": "wikimedia",
-    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Best_Buy_logo_2018.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Best_Buy_Logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
   },
   "logos/merchants/walgreens.svg": {
     "kind": "merchant",
@@ -1321,7 +1321,7 @@
     "id": "dominos",
     "status": "official",
     "provider": "wikimedia",
-    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Domino%27s_pizza_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/7/74/Dominos_pizza_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
   },
   "logos/merchants/cash-app.svg": {
     "kind": "merchant",
@@ -2609,7 +2609,7 @@
     "id": "sixt",
     "status": "official",
     "provider": "wikimedia",
-    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Sixt_Logo_2023.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Sixt-Logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
   },
   "logos/merchants/accor.svg": {
     "kind": "merchant",
@@ -3722,7 +3722,7 @@
     "id": "tim-hortons",
     "status": "official",
     "provider": "wikimedia",
-    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/5/57/Tim_Hortons_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/Tim_Hortons_Logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
   },
   "logos/merchants/loblaws.svg": {
     "kind": "merchant",
@@ -7343,5 +7343,3673 @@
     "status": "official",
     "provider": "wikimedia",
     "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/31/Vietnam_Electricity_full_textlogo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/merchants/lowes.svg": {
+    "kind": "merchant",
+    "id": "lowes",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Lowes_Companies_Logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/merchants/axa.svg": {
+    "kind": "merchant",
+    "id": "axa",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/AXA_Logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/merchants/bizum.svg": {
+    "kind": "merchant",
+    "id": "bizum",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Bizum.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/merchants/allianz.svg": {
+    "kind": "merchant",
+    "id": "allianz",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Allianz.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/merchants/hornbach.svg": {
+    "kind": "merchant",
+    "id": "hornbach",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Hornbach_Logo_black.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/merchants/interac.svg": {
+    "kind": "merchant",
+    "id": "interac",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/31/InteracLogo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/merchants/swish.svg": {
+    "kind": "merchant",
+    "id": "swish",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Swish_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/merchants/bandq.svg": {
+    "kind": "merchant",
+    "id": "bandq",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c0/B%26Q_company_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/merchants/funda.svg": {
+    "kind": "merchant",
+    "id": "funda",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/Funda_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/merchants/ovo.svg": {
+    "kind": "merchant",
+    "id": "ovo",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Logo_ovo_purple.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/merchants/dana.svg": {
+    "kind": "merchant",
+    "id": "dana",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/7/72/Logo_dana_blue.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/merchants/krispy-kreme.svg": {
+    "kind": "merchant",
+    "id": "krispy-kreme",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Krispy_Kreme_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/merchants/lavazza.svg": {
+    "kind": "merchant",
+    "id": "lavazza",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/04/Lavazza_-_logo_%28Italy%2C_1995%29.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/merchants/tchibo.svg": {
+    "kind": "merchant",
+    "id": "tchibo",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/1/10/Tchibo_Logo_Kachel_Ohne_Schutzzone_2009.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/merchants/panera-bread.svg": {
+    "kind": "merchant",
+    "id": "panera-bread",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/4/49/Panera_Bread_wordmark.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/merchants/capcom.svg": {
+    "kind": "merchant",
+    "id": "capcom",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Capcom_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/merchants/cinepolis.svg": {
+    "kind": "merchant",
+    "id": "cinepolis",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/5/53/Cin%C3%A9polis_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/merchants/swiss-air.svg": {
+    "kind": "merchant",
+    "id": "swiss-air",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Swiss_International_Air_Lines_Logo_2011.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/merchants/europcar.svg": {
+    "kind": "merchant",
+    "id": "europcar",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Europcar-Logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/merchants/robinhood.svg": {
+    "kind": "merchant",
+    "id": "robinhood",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/robinhood.svg"
+  },
+  "logos/merchants/coinbase.svg": {
+    "kind": "merchant",
+    "id": "coinbase",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/coinbase.svg"
+  },
+  "logos/merchants/binance.svg": {
+    "kind": "merchant",
+    "id": "binance",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/binance.svg"
+  },
+  "logos/merchants/zerodha.svg": {
+    "kind": "merchant",
+    "id": "zerodha",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/zerodha.svg"
+  },
+  "logos/merchants/tradingview.svg": {
+    "kind": "merchant",
+    "id": "tradingview",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/tradingview.svg"
+  },
+  "logos/merchants/intuit.svg": {
+    "kind": "merchant",
+    "id": "intuit",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/intuit.svg"
+  },
+  "logos/merchants/quickbooks.svg": {
+    "kind": "merchant",
+    "id": "quickbooks",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/quickbooks.svg"
+  },
+  "logos/merchants/xero.svg": {
+    "kind": "merchant",
+    "id": "xero",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/xero.svg"
+  },
+  "logos/merchants/afterpay.svg": {
+    "kind": "merchant",
+    "id": "afterpay",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/afterpay.svg"
+  },
+  "logos/merchants/castorama.svg": {
+    "kind": "merchant",
+    "id": "castorama",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/castorama.svg"
+  },
+  "logos/merchants/trulia.svg": {
+    "kind": "merchant",
+    "id": "trulia",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/trulia.svg"
+  },
+  "logos/merchants/khan-academy.svg": {
+    "kind": "merchant",
+    "id": "khan-academy",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/khanacademy.svg"
+  },
+  "logos/merchants/skillshare.svg": {
+    "kind": "merchant",
+    "id": "skillshare",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/skillshare.svg"
+  },
+  "logos/merchants/codecademy.svg": {
+    "kind": "merchant",
+    "id": "codecademy",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/codecademy.svg"
+  },
+  "logos/merchants/edx.svg": {
+    "kind": "merchant",
+    "id": "edx",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/edx.svg"
+  },
+  "logos/merchants/quizlet.svg": {
+    "kind": "merchant",
+    "id": "quizlet",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/quizlet.svg"
+  },
+  "logos/merchants/pluralsight.svg": {
+    "kind": "merchant",
+    "id": "pluralsight",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/pluralsight.svg"
+  },
+  "logos/merchants/datacamp.svg": {
+    "kind": "merchant",
+    "id": "datacamp",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/datacamp.svg"
+  },
+  "logos/merchants/kahoot.svg": {
+    "kind": "merchant",
+    "id": "kahoot",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/kahoot.svg"
+  },
+  "logos/merchants/udacity.svg": {
+    "kind": "merchant",
+    "id": "udacity",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/udacity.svg"
+  },
+  "logos/merchants/leetcode.svg": {
+    "kind": "merchant",
+    "id": "leetcode",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/leetcode.svg"
+  },
+  "logos/merchants/anki.svg": {
+    "kind": "merchant",
+    "id": "anki",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/anki.svg"
+  },
+  "logos/merchants/moneygram.svg": {
+    "kind": "merchant",
+    "id": "moneygram",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/moneygram.svg"
+  },
+  "logos/merchants/payoneer.svg": {
+    "kind": "merchant",
+    "id": "payoneer",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/payoneer.svg"
+  },
+  "logos/merchants/phonepe.svg": {
+    "kind": "merchant",
+    "id": "phonepe",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/phonepe.svg"
+  },
+  "logos/merchants/razorpay.svg": {
+    "kind": "merchant",
+    "id": "razorpay",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/razorpay.svg"
+  },
+  "logos/merchants/pix.svg": {
+    "kind": "merchant",
+    "id": "pix",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/pix.svg"
+  },
+  "logos/merchants/picpay.svg": {
+    "kind": "merchant",
+    "id": "picpay",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/picpay.svg"
+  },
+  "logos/merchants/strava.svg": {
+    "kind": "merchant",
+    "id": "strava",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/strava.svg"
+  },
+  "logos/merchants/headspace.svg": {
+    "kind": "merchant",
+    "id": "headspace",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/headspace.svg"
+  },
+  "logos/merchants/fitbit.svg": {
+    "kind": "merchant",
+    "id": "fitbit",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/fitbit.svg"
+  },
+  "logos/merchants/garmin.svg": {
+    "kind": "merchant",
+    "id": "garmin",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/garmin.svg"
+  },
+  "logos/merchants/alltrails.svg": {
+    "kind": "merchant",
+    "id": "alltrails",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/alltrails.svg"
+  },
+  "logos/merchants/komoot.svg": {
+    "kind": "merchant",
+    "id": "komoot",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/komoot.svg"
+  },
+  "logos/merchants/eventbrite.svg": {
+    "kind": "merchant",
+    "id": "eventbrite",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/eventbrite.svg"
+  },
+  "logos/merchants/stubhub.svg": {
+    "kind": "merchant",
+    "id": "stubhub",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/stubhub.svg"
+  },
+  "logos/merchants/seatgeek.svg": {
+    "kind": "merchant",
+    "id": "seatgeek",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/seatgeek.svg"
+  },
+  "logos/merchants/fandango.svg": {
+    "kind": "merchant",
+    "id": "fandango",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/fandango.svg"
+  },
+  "logos/merchants/square-enix.svg": {
+    "kind": "merchant",
+    "id": "square-enix",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/squareenix.svg"
+  },
+  "logos/merchants/sega.svg": {
+    "kind": "merchant",
+    "id": "sega",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/sega.svg"
+  },
+  "logos/merchants/gog.svg": {
+    "kind": "merchant",
+    "id": "gog",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/gogdotcom.svg"
+  },
+  "logos/merchants/humble-bundle.svg": {
+    "kind": "merchant",
+    "id": "humble-bundle",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/humblebundle.svg"
+  },
+  "logos/merchants/itch-io.svg": {
+    "kind": "merchant",
+    "id": "itch-io",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/itchdotio.svg"
+  },
+  "logos/merchants/chess-com.svg": {
+    "kind": "merchant",
+    "id": "chess-com",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/chessdotcom.svg"
+  },
+  "logos/merchants/tidal.svg": {
+    "kind": "merchant",
+    "id": "tidal",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/tidal.svg"
+  },
+  "logos/merchants/soundcloud.svg": {
+    "kind": "merchant",
+    "id": "soundcloud",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/soundcloud.svg"
+  },
+  "logos/merchants/bilibili.svg": {
+    "kind": "merchant",
+    "id": "bilibili",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/bilibili.svg"
+  },
+  "logos/merchants/mubi.svg": {
+    "kind": "merchant",
+    "id": "mubi",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/mubi.svg"
+  },
+  "logos/merchants/substack.svg": {
+    "kind": "merchant",
+    "id": "substack",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/substack.svg"
+  },
+  "logos/merchants/medium.svg": {
+    "kind": "merchant",
+    "id": "medium",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/medium.svg"
+  },
+  "logos/merchants/nebula.svg": {
+    "kind": "merchant",
+    "id": "nebula",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/nebula.svg"
+  },
+  "logos/merchants/plex.svg": {
+    "kind": "merchant",
+    "id": "plex",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/plex.svg"
+  },
+  "logos/merchants/sky.svg": {
+    "kind": "merchant",
+    "id": "sky",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/sky.svg"
+  },
+  "logos/merchants/viaplay.svg": {
+    "kind": "merchant",
+    "id": "viaplay",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/viaplay.svg"
+  },
+  "logos/merchants/nyt.svg": {
+    "kind": "merchant",
+    "id": "nyt",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/newyorktimes.svg"
+  },
+  "logos/merchants/hetzner.svg": {
+    "kind": "merchant",
+    "id": "hetzner",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/hetzner.svg"
+  },
+  "logos/merchants/ovhcloud.svg": {
+    "kind": "merchant",
+    "id": "ovhcloud",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/ovh.svg"
+  },
+  "logos/merchants/scaleway.svg": {
+    "kind": "merchant",
+    "id": "scaleway",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/scaleway.svg"
+  },
+  "logos/merchants/supabase.svg": {
+    "kind": "merchant",
+    "id": "supabase",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/supabase.svg"
+  },
+  "logos/merchants/render.svg": {
+    "kind": "merchant",
+    "id": "render",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/render.svg"
+  },
+  "logos/merchants/railway.svg": {
+    "kind": "merchant",
+    "id": "railway",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/railway.svg"
+  },
+  "logos/merchants/fly-io.svg": {
+    "kind": "merchant",
+    "id": "fly-io",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/flydotio.svg"
+  },
+  "logos/merchants/mongodb.svg": {
+    "kind": "merchant",
+    "id": "mongodb",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/mongodb.svg"
+  },
+  "logos/merchants/datadog.svg": {
+    "kind": "merchant",
+    "id": "datadog",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/datadog.svg"
+  },
+  "logos/merchants/sentry.svg": {
+    "kind": "merchant",
+    "id": "sentry",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/sentry.svg"
+  },
+  "logos/merchants/fastly.svg": {
+    "kind": "merchant",
+    "id": "fastly",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/fastly.svg"
+  },
+  "logos/merchants/akamai.svg": {
+    "kind": "merchant",
+    "id": "akamai",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/akamai.svg"
+  },
+  "logos/merchants/vultr.svg": {
+    "kind": "merchant",
+    "id": "vultr",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/vultr.svg"
+  },
+  "logos/merchants/alibaba-cloud.svg": {
+    "kind": "merchant",
+    "id": "alibaba-cloud",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/alibabacloud.svg"
+  },
+  "logos/merchants/netlify.svg": {
+    "kind": "merchant",
+    "id": "netlify",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/netlify.svg"
+  },
+  "logos/merchants/heroku.svg": {
+    "kind": "merchant",
+    "id": "heroku",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/heroku.svg"
+  },
+  "logos/merchants/perplexity.svg": {
+    "kind": "merchant",
+    "id": "perplexity",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/perplexity.svg"
+  },
+  "logos/merchants/jetbrains.svg": {
+    "kind": "merchant",
+    "id": "jetbrains",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/jetbrains.svg"
+  },
+  "logos/merchants/gitlab.svg": {
+    "kind": "merchant",
+    "id": "gitlab",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/gitlab.svg"
+  },
+  "logos/merchants/postman.svg": {
+    "kind": "merchant",
+    "id": "postman",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/postman.svg"
+  },
+  "logos/merchants/miro.svg": {
+    "kind": "merchant",
+    "id": "miro",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/miro.svg"
+  },
+  "logos/merchants/loom.svg": {
+    "kind": "merchant",
+    "id": "loom",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/loom.svg"
+  },
+  "logos/merchants/airtable.svg": {
+    "kind": "merchant",
+    "id": "airtable",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/airtable.svg"
+  },
+  "logos/merchants/clickup.svg": {
+    "kind": "merchant",
+    "id": "clickup",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/clickup.svg"
+  },
+  "logos/merchants/asana.svg": {
+    "kind": "merchant",
+    "id": "asana",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/asana.svg"
+  },
+  "logos/merchants/hubspot.svg": {
+    "kind": "merchant",
+    "id": "hubspot",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/hubspot.svg"
+  },
+  "logos/merchants/salesforce.svg": {
+    "kind": "merchant",
+    "id": "salesforce",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/salesforce.svg"
+  },
+  "logos/merchants/zendesk.svg": {
+    "kind": "merchant",
+    "id": "zendesk",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/zendesk.svg"
+  },
+  "logos/merchants/intercom.svg": {
+    "kind": "merchant",
+    "id": "intercom",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/intercom.svg"
+  },
+  "logos/merchants/mailchimp.svg": {
+    "kind": "merchant",
+    "id": "mailchimp",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/mailchimp.svg"
+  },
+  "logos/merchants/webflow.svg": {
+    "kind": "merchant",
+    "id": "webflow",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/webflow.svg"
+  },
+  "logos/merchants/framer.svg": {
+    "kind": "merchant",
+    "id": "framer",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/framer.svg"
+  },
+  "logos/merchants/raycast.svg": {
+    "kind": "merchant",
+    "id": "raycast",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/raycast.svg"
+  },
+  "logos/merchants/bitwarden.svg": {
+    "kind": "merchant",
+    "id": "bitwarden",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/bitwarden.svg"
+  },
+  "logos/merchants/proton.svg": {
+    "kind": "merchant",
+    "id": "proton",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/proton.svg"
+  },
+  "logos/merchants/mullvad.svg": {
+    "kind": "merchant",
+    "id": "mullvad",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/mullvad.svg"
+  },
+  "logos/merchants/tailscale.svg": {
+    "kind": "merchant",
+    "id": "tailscale",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/tailscale.svg"
+  },
+  "logos/merchants/replit.svg": {
+    "kind": "merchant",
+    "id": "replit",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/replit.svg"
+  },
+  "logos/merchants/elevenlabs.svg": {
+    "kind": "merchant",
+    "id": "elevenlabs",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/elevenlabs.svg"
+  },
+  "logos/merchants/bukalapak.svg": {
+    "kind": "merchant",
+    "id": "bukalapak",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/bukalapak.svg"
+  },
+  "logos/merchants/klook.svg": {
+    "kind": "merchant",
+    "id": "klook",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/klook.svg"
+  },
+  "logos/merchants/airasia.svg": {
+    "kind": "merchant",
+    "id": "airasia",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/airasia.svg"
+  },
+  "logos/merchants/tesla-supercharger.svg": {
+    "kind": "merchant",
+    "id": "tesla-supercharger",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/tesla.svg"
+  },
+  "logos/merchants/specsavers.svg": {
+    "kind": "merchant",
+    "id": "specsavers",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/7/78/Specsavers_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/merchants/superdrug.svg": {
+    "kind": "merchant",
+    "id": "superdrug",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/36/Superdrug_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/merchants/doctolib.svg": {
+    "kind": "merchant",
+    "id": "doctolib",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/1/15/Doctolib_Logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/merchants/shake-shack.svg": {
+    "kind": "merchant",
+    "id": "shake-shack",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/96/Shake_Shack_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/merchants/popeyes.svg": {
+    "kind": "merchant",
+    "id": "popeyes",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/24/Logo_of_Popeyes_Louisiana_Kitchen.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/merchants/baskin-robbins.svg": {
+    "kind": "merchant",
+    "id": "baskin-robbins",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/97/Baskin-Robbins_logo_2022.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/merchants/jollibee.svg": {
+    "kind": "merchant",
+    "id": "jollibee",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Jollibee_Foods_Corporation_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/merchants/nandos.svg": {
+    "kind": "merchant",
+    "id": "nandos",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Nando%27s_wordmark.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/merchants/nespresso.svg": {
+    "kind": "merchant",
+    "id": "nespresso",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Nespresso_logo_%28monogram_%2B_wordmark%29.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/merchants/dairy-queen.svg": {
+    "kind": "merchant",
+    "id": "dairy-queen",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Dairy_Queen_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/merchants/nitori.svg": {
+    "kind": "merchant",
+    "id": "nitori",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/NITORI_Logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/merchants/obi.svg": {
+    "kind": "merchant",
+    "id": "obi",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/d/de/OBI-Logo-2026.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/merchants/jysk.svg": {
+    "kind": "merchant",
+    "id": "jysk",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Jysk_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/merchants/caffe-nero.svg": {
+    "kind": "merchant",
+    "id": "caffe-nero",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/21/Caff%C3%A8_Nero_Logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/merchants/peets-coffee.svg": {
+    "kind": "merchant",
+    "id": "peets-coffee",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Peet%27s_Coffee_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/merchants/fidelity.svg": {
+    "kind": "merchant",
+    "id": "fidelity",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/4/47/Logo_Fidelity_2011-09-12.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/merchants/ace-hardware.svg": {
+    "kind": "merchant",
+    "id": "ace-hardware",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Ace_Hardware_Logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/merchants/aia.svg": {
+    "kind": "merchant",
+    "id": "aia",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/7/73/AIA_wordmark_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/merchants/manulife.svg": {
+    "kind": "merchant",
+    "id": "manulife",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/1/11/Manulife_logo_%282018%29.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/merchants/satispay.svg": {
+    "kind": "merchant",
+    "id": "satispay",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Logo_di_Satispay.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/merchants/twint.svg": {
+    "kind": "merchant",
+    "id": "twint",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Twint.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/merchants/skrill.svg": {
+    "kind": "merchant",
+    "id": "skrill",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Skrill_logo_2025.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/merchants/asiana-airlines.svg": {
+    "kind": "merchant",
+    "id": "asiana-airlines",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Asiana_Airlines_logo_in_Korean.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/merchants/avis.svg": {
+    "kind": "merchant",
+    "id": "avis",
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f3/AVIS_logo_2012.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "logos/merchants/okx.svg": {
+    "kind": "merchant",
+    "id": "okx",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/okx.svg"
+  },
+  "logos/merchants/kucoin.svg": {
+    "kind": "merchant",
+    "id": "kucoin",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/kucoin.svg"
+  },
+  "logos/merchants/uphold.svg": {
+    "kind": "merchant",
+    "id": "uphold",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/uphold.svg"
+  },
+  "logos/merchants/kickstarter.svg": {
+    "kind": "merchant",
+    "id": "kickstarter",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/kickstarter.svg"
+  },
+  "logos/merchants/gofundme.svg": {
+    "kind": "merchant",
+    "id": "gofundme",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/gofundme.svg"
+  },
+  "logos/merchants/buy-me-a-coffee.svg": {
+    "kind": "merchant",
+    "id": "buy-me-a-coffee",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/buymeacoffee.svg"
+  },
+  "logos/merchants/ko-fi.svg": {
+    "kind": "merchant",
+    "id": "ko-fi",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/kofi.svg"
+  },
+  "logos/merchants/opencollective.svg": {
+    "kind": "merchant",
+    "id": "opencollective",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/opencollective.svg"
+  },
+  "logos/merchants/gumroad.svg": {
+    "kind": "merchant",
+    "id": "gumroad",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/gumroad.svg"
+  },
+  "logos/merchants/paddle.svg": {
+    "kind": "merchant",
+    "id": "paddle",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/paddle.svg"
+  },
+  "logos/merchants/lemon-squeezy.svg": {
+    "kind": "merchant",
+    "id": "lemon-squeezy",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/lemonsqueezy.svg"
+  },
+  "logos/merchants/adyen.svg": {
+    "kind": "merchant",
+    "id": "adyen",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/adyen.svg"
+  },
+  "logos/merchants/sage.svg": {
+    "kind": "merchant",
+    "id": "sage",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/sage.svg"
+  },
+  "logos/merchants/gusto.svg": {
+    "kind": "merchant",
+    "id": "gusto",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/gusto.svg"
+  },
+  "logos/merchants/expensify.svg": {
+    "kind": "merchant",
+    "id": "expensify",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/expensify.svg"
+  },
+  "logos/merchants/coinmarketcap.svg": {
+    "kind": "merchant",
+    "id": "coinmarketcap",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/coinmarketcap.svg"
+  },
+  "logos/merchants/crunchbase.svg": {
+    "kind": "merchant",
+    "id": "crunchbase",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/crunchbase.svg"
+  },
+  "logos/merchants/philips-hue.svg": {
+    "kind": "merchant",
+    "id": "philips-hue",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/philipshue.svg"
+  },
+  "logos/merchants/sonos.svg": {
+    "kind": "merchant",
+    "id": "sonos",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/sonos.svg"
+  },
+  "logos/merchants/irobot.svg": {
+    "kind": "merchant",
+    "id": "irobot",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/irobot.svg"
+  },
+  "logos/merchants/bosch.svg": {
+    "kind": "merchant",
+    "id": "bosch",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/bosch.svg"
+  },
+  "logos/merchants/siemens.svg": {
+    "kind": "merchant",
+    "id": "siemens",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/siemens.svg"
+  },
+  "logos/merchants/husqvarna.svg": {
+    "kind": "merchant",
+    "id": "husqvarna",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/husqvarna.svg"
+  },
+  "logos/merchants/overleaf.svg": {
+    "kind": "merchant",
+    "id": "overleaf",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/overleaf.svg"
+  },
+  "logos/merchants/zotero.svg": {
+    "kind": "merchant",
+    "id": "zotero",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/zotero.svg"
+  },
+  "logos/merchants/scribd.svg": {
+    "kind": "merchant",
+    "id": "scribd",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/scribd.svg"
+  },
+  "logos/merchants/rakuten-kobo.svg": {
+    "kind": "merchant",
+    "id": "rakuten-kobo",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/rakutenkobo.svg"
+  },
+  "logos/merchants/oreilly.svg": {
+    "kind": "merchant",
+    "id": "oreilly",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/oreilly.svg"
+  },
+  "logos/merchants/packt.svg": {
+    "kind": "merchant",
+    "id": "packt",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/packt.svg"
+  },
+  "logos/merchants/pearson.svg": {
+    "kind": "merchant",
+    "id": "pearson",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/pearson.svg"
+  },
+  "logos/merchants/wolfram.svg": {
+    "kind": "merchant",
+    "id": "wolfram",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/wolfram.svg"
+  },
+  "logos/merchants/hackerrank.svg": {
+    "kind": "merchant",
+    "id": "hackerrank",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/hackerrank.svg"
+  },
+  "logos/merchants/codewars.svg": {
+    "kind": "merchant",
+    "id": "codewars",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/codewars.svg"
+  },
+  "logos/merchants/exercism.svg": {
+    "kind": "merchant",
+    "id": "exercism",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/exercism.svg"
+  },
+  "logos/merchants/sololearn.svg": {
+    "kind": "merchant",
+    "id": "sololearn",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/sololearn.svg"
+  },
+  "logos/merchants/kaggle.svg": {
+    "kind": "merchant",
+    "id": "kaggle",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/kaggle.svg"
+  },
+  "logos/merchants/scrimba.svg": {
+    "kind": "merchant",
+    "id": "scrimba",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/scrimba.svg"
+  },
+  "logos/merchants/platzi.svg": {
+    "kind": "merchant",
+    "id": "platzi",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/platzi.svg"
+  },
+  "logos/merchants/treehouse.svg": {
+    "kind": "merchant",
+    "id": "treehouse",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/treehouse.svg"
+  },
+  "logos/merchants/under-armour.svg": {
+    "kind": "merchant",
+    "id": "under-armour",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/underarmour.svg"
+  },
+  "logos/merchants/yelp.svg": {
+    "kind": "merchant",
+    "id": "yelp",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/yelp.svg"
+  },
+  "logos/merchants/bandcamp.svg": {
+    "kind": "merchant",
+    "id": "bandcamp",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/bandcamp.svg"
+  },
+  "logos/merchants/discogs.svg": {
+    "kind": "merchant",
+    "id": "discogs",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/discogs.svg"
+  },
+  "logos/merchants/mixcloud.svg": {
+    "kind": "merchant",
+    "id": "mixcloud",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/mixcloud.svg"
+  },
+  "logos/merchants/lastfm.svg": {
+    "kind": "merchant",
+    "id": "lastfm",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/lastdotfm.svg"
+  },
+  "logos/merchants/letterboxd.svg": {
+    "kind": "merchant",
+    "id": "letterboxd",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/letterboxd.svg"
+  },
+  "logos/merchants/goodreads.svg": {
+    "kind": "merchant",
+    "id": "goodreads",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/goodreads.svg"
+  },
+  "logos/merchants/imdb.svg": {
+    "kind": "merchant",
+    "id": "imdb",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/imdb.svg"
+  },
+  "logos/merchants/rottentomatoes.svg": {
+    "kind": "merchant",
+    "id": "rottentomatoes",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/rottentomatoes.svg"
+  },
+  "logos/merchants/rumble.svg": {
+    "kind": "merchant",
+    "id": "rumble",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/rumble.svg"
+  },
+  "logos/merchants/vimeo.svg": {
+    "kind": "merchant",
+    "id": "vimeo",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/vimeo.svg"
+  },
+  "logos/merchants/dailymotion.svg": {
+    "kind": "merchant",
+    "id": "dailymotion",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/dailymotion.svg"
+  },
+  "logos/merchants/onlyfans.svg": {
+    "kind": "merchant",
+    "id": "onlyfans",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/onlyfans.svg"
+  },
+  "logos/merchants/valve.svg": {
+    "kind": "merchant",
+    "id": "valve",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/valve.svg"
+  },
+  "logos/merchants/unity.svg": {
+    "kind": "merchant",
+    "id": "unity",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/unity.svg"
+  },
+  "logos/merchants/unreal-engine.svg": {
+    "kind": "merchant",
+    "id": "unreal-engine",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/unrealengine.svg"
+  },
+  "logos/merchants/rockstar-games.svg": {
+    "kind": "merchant",
+    "id": "rockstar-games",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/rockstargames.svg"
+  },
+  "logos/merchants/activision.svg": {
+    "kind": "merchant",
+    "id": "activision",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/activision.svg"
+  },
+  "logos/merchants/cd-projekt.svg": {
+    "kind": "merchant",
+    "id": "cd-projekt",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/cdprojekt.svg"
+  },
+  "logos/merchants/konami.svg": {
+    "kind": "merchant",
+    "id": "konami",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/konami.svg"
+  },
+  "logos/merchants/faceit.svg": {
+    "kind": "merchant",
+    "id": "faceit",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/faceit.svg"
+  },
+  "logos/merchants/curseforge.svg": {
+    "kind": "merchant",
+    "id": "curseforge",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/curseforge.svg"
+  },
+  "logos/merchants/nexus-mods.svg": {
+    "kind": "merchant",
+    "id": "nexus-mods",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/nexusmods.svg"
+  },
+  "logos/merchants/pandora-music.svg": {
+    "kind": "merchant",
+    "id": "pandora-music",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/pandora.svg"
+  },
+  "logos/merchants/iheartradio.svg": {
+    "kind": "merchant",
+    "id": "iheartradio",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/iheartradio.svg"
+  },
+  "logos/merchants/pocket-casts.svg": {
+    "kind": "merchant",
+    "id": "pocket-casts",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/pocketcasts.svg"
+  },
+  "logos/merchants/overcast.svg": {
+    "kind": "merchant",
+    "id": "overcast",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/overcast.svg"
+  },
+  "logos/merchants/tunein.svg": {
+    "kind": "merchant",
+    "id": "tunein",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/tunein.svg"
+  },
+  "logos/merchants/niconico.svg": {
+    "kind": "merchant",
+    "id": "niconico",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/niconico.svg"
+  },
+  "logos/merchants/netease-cloud-music.svg": {
+    "kind": "merchant",
+    "id": "netease-cloud-music",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/neteasecloudmusic.svg"
+  },
+  "logos/merchants/channel-4.svg": {
+    "kind": "merchant",
+    "id": "channel-4",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/channel4.svg"
+  },
+  "logos/merchants/the-guardian.svg": {
+    "kind": "merchant",
+    "id": "the-guardian",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/theguardian.svg"
+  },
+  "logos/merchants/washington-post.svg": {
+    "kind": "merchant",
+    "id": "washington-post",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/thewashingtonpost.svg"
+  },
+  "logos/merchants/techcrunch.svg": {
+    "kind": "merchant",
+    "id": "techcrunch",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/techcrunch.svg"
+  },
+  "logos/merchants/southwest-airlines.svg": {
+    "kind": "merchant",
+    "id": "southwest-airlines",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/southwestairlines.svg"
+  },
+  "logos/merchants/jetblue.svg": {
+    "kind": "merchant",
+    "id": "jetblue",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/jetblue.svg"
+  },
+  "logos/merchants/virgin-atlantic.svg": {
+    "kind": "merchant",
+    "id": "virgin-atlantic",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/virginatlantic.svg"
+  },
+  "logos/merchants/aer-lingus.svg": {
+    "kind": "merchant",
+    "id": "aer-lingus",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/aerlingus.svg"
+  },
+  "logos/merchants/norwegian.svg": {
+    "kind": "merchant",
+    "id": "norwegian",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/norwegian.svg"
+  },
+  "logos/merchants/avianca.svg": {
+    "kind": "merchant",
+    "id": "avianca",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/avianca.svg"
+  },
+  "logos/merchants/copa-airlines.svg": {
+    "kind": "merchant",
+    "id": "copa-airlines",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/copaairlines.svg"
+  },
+  "logos/merchants/trivago.svg": {
+    "kind": "merchant",
+    "id": "trivago",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/trivago.svg"
+  },
+  "logos/merchants/fedex.svg": {
+    "kind": "merchant",
+    "id": "fedex",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/fedex.svg"
+  },
+  "logos/merchants/usps.svg": {
+    "kind": "merchant",
+    "id": "usps",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/usps.svg"
+  },
+  "logos/merchants/lenovo.svg": {
+    "kind": "merchant",
+    "id": "lenovo",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/lenovo.svg"
+  },
+  "logos/merchants/dell.svg": {
+    "kind": "merchant",
+    "id": "dell",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/dell.svg"
+  },
+  "logos/merchants/asus.svg": {
+    "kind": "merchant",
+    "id": "asus",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/asus.svg"
+  },
+  "logos/merchants/acer.svg": {
+    "kind": "merchant",
+    "id": "acer",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/acer.svg"
+  },
+  "logos/merchants/xiaomi.svg": {
+    "kind": "merchant",
+    "id": "xiaomi",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/xiaomi.svg"
+  },
+  "logos/merchants/huawei.svg": {
+    "kind": "merchant",
+    "id": "huawei",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/huawei.svg"
+  },
+  "logos/merchants/oneplus.svg": {
+    "kind": "merchant",
+    "id": "oneplus",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/oneplus.svg"
+  },
+  "logos/merchants/oppo.svg": {
+    "kind": "merchant",
+    "id": "oppo",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/oppo.svg"
+  },
+  "logos/merchants/vivo-tech.svg": {
+    "kind": "merchant",
+    "id": "vivo-tech",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/vivo.svg"
+  },
+  "logos/merchants/panasonic.svg": {
+    "kind": "merchant",
+    "id": "panasonic",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/panasonic.svg"
+  },
+  "logos/merchants/nikon.svg": {
+    "kind": "merchant",
+    "id": "nikon",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/nikon.svg"
+  },
+  "logos/merchants/fujifilm.svg": {
+    "kind": "merchant",
+    "id": "fujifilm",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/fujifilm.svg"
+  },
+  "logos/merchants/dji.svg": {
+    "kind": "merchant",
+    "id": "dji",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/dji.svg"
+  },
+  "logos/merchants/bose.svg": {
+    "kind": "merchant",
+    "id": "bose",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/bose.svg"
+  },
+  "logos/merchants/sennheiser.svg": {
+    "kind": "merchant",
+    "id": "sennheiser",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/sennheiser.svg"
+  },
+  "logos/merchants/jbl.svg": {
+    "kind": "merchant",
+    "id": "jbl",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/jbl.svg"
+  },
+  "logos/merchants/logitech.svg": {
+    "kind": "merchant",
+    "id": "logitech",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/logitech.svg"
+  },
+  "logos/merchants/razer.svg": {
+    "kind": "merchant",
+    "id": "razer",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/razer.svg"
+  },
+  "logos/merchants/corsair.svg": {
+    "kind": "merchant",
+    "id": "corsair",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/corsair.svg"
+  },
+  "logos/merchants/steelseries.svg": {
+    "kind": "merchant",
+    "id": "steelseries",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/steelseries.svg"
+  },
+  "logos/merchants/nvidia.svg": {
+    "kind": "merchant",
+    "id": "nvidia",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/nvidia.svg"
+  },
+  "logos/merchants/intel.svg": {
+    "kind": "merchant",
+    "id": "intel",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/intel.svg"
+  },
+  "logos/merchants/amd.svg": {
+    "kind": "merchant",
+    "id": "amd",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/amd.svg"
+  },
+  "logos/merchants/new-balance.svg": {
+    "kind": "merchant",
+    "id": "new-balance",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/newbalance.svg"
+  },
+  "logos/merchants/reebok.svg": {
+    "kind": "merchant",
+    "id": "reebok",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/reebok.svg"
+  },
+  "logos/merchants/north-face.svg": {
+    "kind": "merchant",
+    "id": "north-face",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/thenorthface.svg"
+  },
+  "logos/merchants/dior.svg": {
+    "kind": "merchant",
+    "id": "dior",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/dior.svg"
+  },
+  "logos/merchants/newegg.svg": {
+    "kind": "merchant",
+    "id": "newegg",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/newegg.svg"
+  },
+  "logos/merchants/planetscale.svg": {
+    "kind": "merchant",
+    "id": "planetscale",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/planetscale.svg"
+  },
+  "logos/merchants/upstash.svg": {
+    "kind": "merchant",
+    "id": "upstash",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/upstash.svg"
+  },
+  "logos/merchants/turso.svg": {
+    "kind": "merchant",
+    "id": "turso",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/turso.svg"
+  },
+  "logos/merchants/algolia.svg": {
+    "kind": "merchant",
+    "id": "algolia",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/algolia.svg"
+  },
+  "logos/merchants/twilio.svg": {
+    "kind": "merchant",
+    "id": "twilio",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/twilio.svg"
+  },
+  "logos/merchants/resend.svg": {
+    "kind": "merchant",
+    "id": "resend",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/resend.svg"
+  },
+  "logos/merchants/sendgrid.svg": {
+    "kind": "merchant",
+    "id": "sendgrid",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/sendgrid.svg"
+  },
+  "logos/merchants/auth0.svg": {
+    "kind": "merchant",
+    "id": "auth0",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/auth0.svg"
+  },
+  "logos/merchants/clerk.svg": {
+    "kind": "merchant",
+    "id": "clerk",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/clerk.svg"
+  },
+  "logos/merchants/okta.svg": {
+    "kind": "merchant",
+    "id": "okta",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/okta.svg"
+  },
+  "logos/merchants/snowflake.svg": {
+    "kind": "merchant",
+    "id": "snowflake",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/snowflake.svg"
+  },
+  "logos/merchants/databricks.svg": {
+    "kind": "merchant",
+    "id": "databricks",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/databricks.svg"
+  },
+  "logos/merchants/elastic.svg": {
+    "kind": "merchant",
+    "id": "elastic",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/elastic.svg"
+  },
+  "logos/merchants/new-relic.svg": {
+    "kind": "merchant",
+    "id": "new-relic",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/newrelic.svg"
+  },
+  "logos/merchants/grafana.svg": {
+    "kind": "merchant",
+    "id": "grafana",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/grafana.svg"
+  },
+  "logos/merchants/pagerduty.svg": {
+    "kind": "merchant",
+    "id": "pagerduty",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/pagerduty.svg"
+  },
+  "logos/merchants/cloudinary.svg": {
+    "kind": "merchant",
+    "id": "cloudinary",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/cloudinary.svg"
+  },
+  "logos/merchants/backblaze.svg": {
+    "kind": "merchant",
+    "id": "backblaze",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/backblaze.svg"
+  },
+  "logos/merchants/wasabi-cloud.svg": {
+    "kind": "merchant",
+    "id": "wasabi-cloud",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/wasabi.svg"
+  },
+  "logos/merchants/docker.svg": {
+    "kind": "merchant",
+    "id": "docker",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/docker.svg"
+  },
+  "logos/merchants/huggingface.svg": {
+    "kind": "merchant",
+    "id": "huggingface",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/huggingface.svg"
+  },
+  "logos/merchants/replicate.svg": {
+    "kind": "merchant",
+    "id": "replicate",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/replicate.svg"
+  },
+  "logos/merchants/zapier.svg": {
+    "kind": "merchant",
+    "id": "zapier",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/zapier.svg"
+  },
+  "logos/merchants/n8n.svg": {
+    "kind": "merchant",
+    "id": "n8n",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/n8n.svg"
+  },
+  "logos/merchants/trello.svg": {
+    "kind": "merchant",
+    "id": "trello",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/trello.svg"
+  },
+  "logos/merchants/basecamp.svg": {
+    "kind": "merchant",
+    "id": "basecamp",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/basecamp.svg"
+  },
+  "logos/merchants/coda.svg": {
+    "kind": "merchant",
+    "id": "coda",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/coda.svg"
+  },
+  "logos/merchants/obsidian.svg": {
+    "kind": "merchant",
+    "id": "obsidian",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/obsidian.svg"
+  },
+  "logos/merchants/evernote.svg": {
+    "kind": "merchant",
+    "id": "evernote",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/evernote.svg"
+  },
+  "logos/merchants/todoist.svg": {
+    "kind": "merchant",
+    "id": "todoist",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/todoist.svg"
+  },
+  "logos/merchants/calendly.svg": {
+    "kind": "merchant",
+    "id": "calendly",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/calendly.svg"
+  },
+  "logos/merchants/cal-com.svg": {
+    "kind": "merchant",
+    "id": "cal-com",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/caldotcom.svg"
+  },
+  "logos/merchants/typeform.svg": {
+    "kind": "merchant",
+    "id": "typeform",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/typeform.svg"
+  },
+  "logos/merchants/surveymonkey.svg": {
+    "kind": "merchant",
+    "id": "surveymonkey",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/surveymonkey.svg"
+  },
+  "logos/merchants/wetransfer.svg": {
+    "kind": "merchant",
+    "id": "wetransfer",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/wetransfer.svg"
+  },
+  "logos/merchants/mega-nz.svg": {
+    "kind": "merchant",
+    "id": "mega-nz",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/mega.svg"
+  },
+  "logos/merchants/surfshark.svg": {
+    "kind": "merchant",
+    "id": "surfshark",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/surfshark.svg"
+  },
+  "logos/merchants/protonvpn.svg": {
+    "kind": "merchant",
+    "id": "protonvpn",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/protonvpn.svg"
+  },
+  "logos/merchants/lastpass.svg": {
+    "kind": "merchant",
+    "id": "lastpass",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/lastpass.svg"
+  },
+  "logos/merchants/dashlane.svg": {
+    "kind": "merchant",
+    "id": "dashlane",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/dashlane.svg"
+  },
+  "logos/merchants/sketch.svg": {
+    "kind": "merchant",
+    "id": "sketch",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/sketch.svg"
+  },
+  "logos/merchants/invision.svg": {
+    "kind": "merchant",
+    "id": "invision",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/invision.svg"
+  },
+  "logos/merchants/affinity.svg": {
+    "kind": "merchant",
+    "id": "affinity",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/affinity.svg"
+  },
+  "logos/merchants/blender.svg": {
+    "kind": "merchant",
+    "id": "blender",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/blender.svg"
+  },
+  "logos/merchants/brevo.svg": {
+    "kind": "merchant",
+    "id": "brevo",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/brevo.svg"
+  },
+  "logos/merchants/convertkit.svg": {
+    "kind": "merchant",
+    "id": "convertkit",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/kit.svg"
+  },
+  "logos/merchants/ghost-cms.svg": {
+    "kind": "merchant",
+    "id": "ghost-cms",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/ghost.svg"
+  },
+  "logos/merchants/wordpress.svg": {
+    "kind": "merchant",
+    "id": "wordpress",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/wordpress.svg"
+  },
+  "logos/merchants/sanity.svg": {
+    "kind": "merchant",
+    "id": "sanity",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/sanity.svg"
+  },
+  "logos/merchants/contentful.svg": {
+    "kind": "merchant",
+    "id": "contentful",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/contentful.svg"
+  },
+  "logos/merchants/strapi.svg": {
+    "kind": "merchant",
+    "id": "strapi",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/strapi.svg"
+  },
+  "logos/merchants/mixpanel.svg": {
+    "kind": "merchant",
+    "id": "mixpanel",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/mixpanel.svg"
+  },
+  "logos/merchants/posthog.svg": {
+    "kind": "merchant",
+    "id": "posthog",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/posthog.svg"
+  },
+  "logos/merchants/plausible.svg": {
+    "kind": "merchant",
+    "id": "plausible",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/plausibleanalytics.svg"
+  },
+  "logos/merchants/hotjar.svg": {
+    "kind": "merchant",
+    "id": "hotjar",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/hotjar.svg"
+  },
+  "logos/merchants/semrush.svg": {
+    "kind": "merchant",
+    "id": "semrush",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/semrush.svg"
+  },
+  "logos/merchants/hootsuite.svg": {
+    "kind": "merchant",
+    "id": "hootsuite",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/hootsuite.svg"
+  },
+  "logos/merchants/buffer.svg": {
+    "kind": "merchant",
+    "id": "buffer",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/buffer.svg"
+  },
+  "logos/merchants/porkbun.svg": {
+    "kind": "merchant",
+    "id": "porkbun",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/porkbun.svg"
+  },
+  "logos/merchants/gandi.svg": {
+    "kind": "merchant",
+    "id": "gandi",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/gandi.svg"
+  },
+  "logos/merchants/ionos.svg": {
+    "kind": "merchant",
+    "id": "ionos",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/ionos.svg"
+  },
+  "logos/merchants/virgin-media.svg": {
+    "kind": "merchant",
+    "id": "virgin-media",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/virginmedia.svg"
+  },
+  "logos/merchants/spectrum.svg": {
+    "kind": "merchant",
+    "id": "spectrum",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/spectrum.svg"
+  },
+  "logos/merchants/telefonica.svg": {
+    "kind": "merchant",
+    "id": "telefonica",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/telefonica.svg"
+  },
+  "logos/merchants/grok.svg": {
+    "kind": "merchant",
+    "id": "grok",
+    "status": "official",
+    "provider": "svgl",
+    "sourceUrl": "https://svgl.app/library/grok-light.svg"
+  },
+  "logos/merchants/windsurf.svg": {
+    "kind": "merchant",
+    "id": "windsurf",
+    "status": "official",
+    "provider": "svgl",
+    "sourceUrl": "https://svgl.app/library/windsurf-light.svg"
+  },
+  "logos/merchants/lovable.svg": {
+    "kind": "merchant",
+    "id": "lovable",
+    "status": "official",
+    "provider": "svgl",
+    "sourceUrl": "https://svgl.app/library/lovable.svg"
+  },
+  "logos/merchants/suno.svg": {
+    "kind": "merchant",
+    "id": "suno",
+    "status": "official",
+    "provider": "svgl",
+    "sourceUrl": "https://svgl.app/library/suno.svg"
+  },
+  "logos/merchants/runway.svg": {
+    "kind": "merchant",
+    "id": "runway",
+    "status": "official",
+    "provider": "svgl",
+    "sourceUrl": "https://svgl.app/library/runway.svg"
+  },
+  "logos/merchants/groq.svg": {
+    "kind": "merchant",
+    "id": "groq",
+    "status": "official",
+    "provider": "svgl",
+    "sourceUrl": "https://svgl.app/library/groq.svg"
+  },
+  "logos/merchants/cohere.svg": {
+    "kind": "merchant",
+    "id": "cohere",
+    "status": "official",
+    "provider": "svgl",
+    "sourceUrl": "https://svgl.app/library/cohere.svg"
+  },
+  "logos/merchants/together-ai.svg": {
+    "kind": "merchant",
+    "id": "together-ai",
+    "status": "official",
+    "provider": "svgl",
+    "sourceUrl": "https://svgl.app/library/togetherai_light.svg"
+  },
+  "logos/merchants/openrouter.svg": {
+    "kind": "merchant",
+    "id": "openrouter",
+    "status": "official",
+    "provider": "svgl",
+    "sourceUrl": "https://svgl.app/library/openrouter_light.svg"
+  },
+  "logos/merchants/midjourney.svg": {
+    "kind": "merchant",
+    "id": "midjourney",
+    "status": "official",
+    "provider": "svgl",
+    "sourceUrl": "https://svgl.app/library/midjourney.svg"
+  },
+  "logos/merchants/metamask.svg": {
+    "kind": "merchant",
+    "id": "metamask",
+    "status": "official",
+    "provider": "svgl",
+    "sourceUrl": "https://svgl.app/library/metamask.svg"
+  },
+  "logos/merchants/workos.svg": {
+    "kind": "merchant",
+    "id": "workos",
+    "status": "official",
+    "provider": "svgl",
+    "sourceUrl": "https://svgl.app/library/workos.svg"
+  },
+  "logos/merchants/mintlify.svg": {
+    "kind": "merchant",
+    "id": "mintlify",
+    "status": "official",
+    "provider": "svgl",
+    "sourceUrl": "https://svgl.app/library/mintlify.svg"
+  },
+  "logos/merchants/inngest.svg": {
+    "kind": "merchant",
+    "id": "inngest",
+    "status": "official",
+    "provider": "svgl",
+    "sourceUrl": "https://svgl.app/library/inngest-light.svg"
+  },
+  "logos/merchants/axiom-cloud.svg": {
+    "kind": "merchant",
+    "id": "axiom-cloud",
+    "status": "official",
+    "provider": "svgl",
+    "sourceUrl": "https://svgl.app/library/axiom-light.svg"
+  },
+  "logos/merchants/whop.svg": {
+    "kind": "merchant",
+    "id": "whop",
+    "status": "official",
+    "provider": "svgl",
+    "sourceUrl": "https://svgl.app/library/whop.svg"
+  },
+  "logos/merchants/zen-browser.svg": {
+    "kind": "merchant",
+    "id": "zen-browser",
+    "status": "official",
+    "provider": "svgl",
+    "sourceUrl": "https://svgl.app/library/zen-browser-light.svg"
+  },
+  "logos/merchants/opera-browser.svg": {
+    "kind": "merchant",
+    "id": "opera-browser",
+    "status": "official",
+    "provider": "svgl",
+    "sourceUrl": "https://svgl.app/library/opera.svg"
+  },
+  "logos/merchants/bmw.svg": {
+    "kind": "merchant",
+    "id": "bmw",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/bmw.svg"
+  },
+  "logos/merchants/mercedes.svg": {
+    "kind": "merchant",
+    "id": "mercedes",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/mercedes.svg"
+  },
+  "logos/merchants/audi.svg": {
+    "kind": "merchant",
+    "id": "audi",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/audi.svg"
+  },
+  "logos/merchants/porsche.svg": {
+    "kind": "merchant",
+    "id": "porsche",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/porsche.svg"
+  },
+  "logos/merchants/volkswagen.svg": {
+    "kind": "merchant",
+    "id": "volkswagen",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/volkswagen.svg"
+  },
+  "logos/merchants/opel.svg": {
+    "kind": "merchant",
+    "id": "opel",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/opel.svg"
+  },
+  "logos/merchants/ferrari.svg": {
+    "kind": "merchant",
+    "id": "ferrari",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/ferrari.svg"
+  },
+  "logos/merchants/lamborghini.svg": {
+    "kind": "merchant",
+    "id": "lamborghini",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/lamborghini.svg"
+  },
+  "logos/merchants/maserati.svg": {
+    "kind": "merchant",
+    "id": "maserati",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/maserati.svg"
+  },
+  "logos/merchants/alfaromeo.svg": {
+    "kind": "merchant",
+    "id": "alfaromeo",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/alfaromeo.svg"
+  },
+  "logos/merchants/fiat.svg": {
+    "kind": "merchant",
+    "id": "fiat",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/fiat.svg"
+  },
+  "logos/merchants/ducati.svg": {
+    "kind": "merchant",
+    "id": "ducati",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/ducati.svg"
+  },
+  "logos/merchants/bugatti.svg": {
+    "kind": "merchant",
+    "id": "bugatti",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/bugatti.svg"
+  },
+  "logos/merchants/renault.svg": {
+    "kind": "merchant",
+    "id": "renault",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/renault.svg"
+  },
+  "logos/merchants/peugeot.svg": {
+    "kind": "merchant",
+    "id": "peugeot",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/peugeot.svg"
+  },
+  "logos/merchants/dacia.svg": {
+    "kind": "merchant",
+    "id": "dacia",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/dacia.svg"
+  },
+  "logos/merchants/volvo.svg": {
+    "kind": "merchant",
+    "id": "volvo",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/volvo.svg"
+  },
+  "logos/merchants/polestar.svg": {
+    "kind": "merchant",
+    "id": "polestar",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/polestar.svg"
+  },
+  "logos/merchants/scania.svg": {
+    "kind": "merchant",
+    "id": "scania",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/scania.svg"
+  },
+  "logos/merchants/toyota.svg": {
+    "kind": "merchant",
+    "id": "toyota",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/toyota.svg"
+  },
+  "logos/merchants/honda.svg": {
+    "kind": "merchant",
+    "id": "honda",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/honda.svg"
+  },
+  "logos/merchants/nissan.svg": {
+    "kind": "merchant",
+    "id": "nissan",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/nissan.svg"
+  },
+  "logos/merchants/mazda.svg": {
+    "kind": "merchant",
+    "id": "mazda",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/mazda.svg"
+  },
+  "logos/merchants/subaru.svg": {
+    "kind": "merchant",
+    "id": "subaru",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/subaru.svg"
+  },
+  "logos/merchants/suzuki.svg": {
+    "kind": "merchant",
+    "id": "suzuki",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/suzuki.svg"
+  },
+  "logos/merchants/mitsubishi.svg": {
+    "kind": "merchant",
+    "id": "mitsubishi",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/mitsubishi.svg"
+  },
+  "logos/merchants/yamaha-motor.svg": {
+    "kind": "merchant",
+    "id": "yamaha-motor",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/yamahamotorcorporation.svg"
+  },
+  "logos/merchants/hyundai.svg": {
+    "kind": "merchant",
+    "id": "hyundai",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/hyundai.svg"
+  },
+  "logos/merchants/kia.svg": {
+    "kind": "merchant",
+    "id": "kia",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/kia.svg"
+  },
+  "logos/merchants/ford.svg": {
+    "kind": "merchant",
+    "id": "ford",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/ford.svg"
+  },
+  "logos/merchants/chevrolet.svg": {
+    "kind": "merchant",
+    "id": "chevrolet",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/chevrolet.svg"
+  },
+  "logos/merchants/cadillac.svg": {
+    "kind": "merchant",
+    "id": "cadillac",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/cadillac.svg"
+  },
+  "logos/merchants/jeep.svg": {
+    "kind": "merchant",
+    "id": "jeep",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/jeep.svg"
+  },
+  "logos/merchants/chrysler.svg": {
+    "kind": "merchant",
+    "id": "chrysler",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/chrysler.svg"
+  },
+  "logos/merchants/lucid-motors.svg": {
+    "kind": "merchant",
+    "id": "lucid-motors",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/lucid.svg"
+  },
+  "logos/merchants/bentley.svg": {
+    "kind": "merchant",
+    "id": "bentley",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/bentley.svg"
+  },
+  "logos/merchants/rolls-royce.svg": {
+    "kind": "merchant",
+    "id": "rolls-royce",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/rollsroyce.svg"
+  },
+  "logos/merchants/aston-martin.svg": {
+    "kind": "merchant",
+    "id": "aston-martin",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/astonmartin.svg"
+  },
+  "logos/merchants/jaguar.svg": {
+    "kind": "merchant",
+    "id": "jaguar",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/jaguar.svg"
+  },
+  "logos/merchants/land-rover.svg": {
+    "kind": "merchant",
+    "id": "land-rover",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/landrover.svg"
+  },
+  "logos/merchants/mclaren.svg": {
+    "kind": "merchant",
+    "id": "mclaren",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/mclaren.svg"
+  },
+  "logos/merchants/ktm.svg": {
+    "kind": "merchant",
+    "id": "ktm",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/ktm.svg"
+  },
+  "logos/merchants/tata-motors.svg": {
+    "kind": "merchant",
+    "id": "tata-motors",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/tata.svg"
+  },
+  "logos/merchants/boeing.svg": {
+    "kind": "merchant",
+    "id": "boeing",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/boeing.svg"
+  },
+  "logos/merchants/airbus.svg": {
+    "kind": "merchant",
+    "id": "airbus",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/airbus.svg"
+  },
+  "logos/merchants/spacex.svg": {
+    "kind": "merchant",
+    "id": "spacex",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/spacex.svg"
+  },
+  "logos/merchants/tokyo-metro.svg": {
+    "kind": "merchant",
+    "id": "tokyo-metro",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/tokyometro.svg"
+  },
+  "logos/merchants/deutsche-post.svg": {
+    "kind": "merchant",
+    "id": "deutsche-post",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/deutschepost.svg"
+  },
+  "logos/merchants/hermes-parcel.svg": {
+    "kind": "merchant",
+    "id": "hermes-parcel",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/hermes.svg"
+  },
+  "logos/merchants/waze.svg": {
+    "kind": "merchant",
+    "id": "waze",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/waze.svg"
+  },
+  "logos/merchants/flightaware.svg": {
+    "kind": "merchant",
+    "id": "flightaware",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/flightaware.svg"
+  },
+  "logos/merchants/foursquare.svg": {
+    "kind": "merchant",
+    "id": "foursquare",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/foursquare.svg"
+  },
+  "logos/merchants/air-serbia.svg": {
+    "kind": "merchant",
+    "id": "air-serbia",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/airserbia.svg"
+  },
+  "logos/merchants/coca-cola.svg": {
+    "kind": "merchant",
+    "id": "coca-cola",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/cocacola.svg"
+  },
+  "logos/merchants/red-bull.svg": {
+    "kind": "merchant",
+    "id": "red-bull",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/redbull.svg"
+  },
+  "logos/merchants/monster-energy.svg": {
+    "kind": "merchant",
+    "id": "monster-energy",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/monster.svg"
+  },
+  "logos/merchants/unilever.svg": {
+    "kind": "merchant",
+    "id": "unilever",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/unilever.svg"
+  },
+  "logos/merchants/co-op-uk.svg": {
+    "kind": "merchant",
+    "id": "co-op-uk",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/coop.svg"
+  },
+  "logos/merchants/iceland-foods.svg": {
+    "kind": "merchant",
+    "id": "iceland-foods",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/iceland.svg"
+  },
+  "logos/merchants/hellofresh.svg": {
+    "kind": "merchant",
+    "id": "hellofresh",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/hellofresh.svg"
+  },
+  "logos/merchants/intermarche.svg": {
+    "kind": "merchant",
+    "id": "intermarche",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/intermarche.svg"
+  },
+  "logos/merchants/picnic-grocery.svg": {
+    "kind": "merchant",
+    "id": "picnic-grocery",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/picnic.svg"
+  },
+  "logos/merchants/farfetch.svg": {
+    "kind": "merchant",
+    "id": "farfetch",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/farfetch.svg"
+  },
+  "logos/merchants/stockx.svg": {
+    "kind": "merchant",
+    "id": "stockx",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/stockx.svg"
+  },
+  "logos/merchants/macys.svg": {
+    "kind": "merchant",
+    "id": "macys",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/macys.svg"
+  },
+  "logos/merchants/saturn-de.svg": {
+    "kind": "merchant",
+    "id": "saturn-de",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/saturn.svg"
+  },
+  "logos/merchants/boulanger.svg": {
+    "kind": "merchant",
+    "id": "boulanger",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/boulanger.svg"
+  },
+  "logos/merchants/darty.svg": {
+    "kind": "merchant",
+    "id": "darty",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/darty.svg"
+  },
+  "logos/merchants/motorola.svg": {
+    "kind": "merchant",
+    "id": "motorola",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/motorola.svg"
+  },
+  "logos/merchants/nokia.svg": {
+    "kind": "merchant",
+    "id": "nokia",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/nokia.svg"
+  },
+  "logos/merchants/ericsson.svg": {
+    "kind": "merchant",
+    "id": "ericsson",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/ericsson.svg"
+  },
+  "logos/merchants/qualcomm.svg": {
+    "kind": "merchant",
+    "id": "qualcomm",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/qualcomm.svg"
+  },
+  "logos/merchants/broadcom.svg": {
+    "kind": "merchant",
+    "id": "broadcom",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/broadcom.svg"
+  },
+  "logos/merchants/western-digital.svg": {
+    "kind": "merchant",
+    "id": "western-digital",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/westerndigital.svg"
+  },
+  "logos/merchants/seagate.svg": {
+    "kind": "merchant",
+    "id": "seagate",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/seagate.svg"
+  },
+  "logos/merchants/sandisk.svg": {
+    "kind": "merchant",
+    "id": "sandisk",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/sandisk.svg"
+  },
+  "logos/merchants/kingston.svg": {
+    "kind": "merchant",
+    "id": "kingston",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/kingstontechnology.svg"
+  },
+  "logos/merchants/synology.svg": {
+    "kind": "merchant",
+    "id": "synology",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/synology.svg"
+  },
+  "logos/merchants/qnap.svg": {
+    "kind": "merchant",
+    "id": "qnap",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/qnap.svg"
+  },
+  "logos/merchants/ubiquiti.svg": {
+    "kind": "merchant",
+    "id": "ubiquiti",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/ubiquiti.svg"
+  },
+  "logos/merchants/tp-link.svg": {
+    "kind": "merchant",
+    "id": "tp-link",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/tplink.svg"
+  },
+  "logos/merchants/netgear.svg": {
+    "kind": "merchant",
+    "id": "netgear",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/netgear.svg"
+  },
+  "logos/merchants/cisco.svg": {
+    "kind": "merchant",
+    "id": "cisco",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/cisco.svg"
+  },
+  "logos/merchants/audio-technica.svg": {
+    "kind": "merchant",
+    "id": "audio-technica",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/audiotechnica.svg"
+  },
+  "logos/merchants/yamaha-music.svg": {
+    "kind": "merchant",
+    "id": "yamaha-music",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/yamahacorporation.svg"
+  },
+  "logos/merchants/pioneer-dj.svg": {
+    "kind": "merchant",
+    "id": "pioneer-dj",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/pioneerdj.svg"
+  },
+  "logos/merchants/leica.svg": {
+    "kind": "merchant",
+    "id": "leica",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/leica.svg"
+  },
+  "logos/merchants/elgato.svg": {
+    "kind": "merchant",
+    "id": "elgato",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/elgato.svg"
+  },
+  "logos/merchants/msi-tech.svg": {
+    "kind": "merchant",
+    "id": "msi-tech",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/msi.svg"
+  },
+  "logos/merchants/sharp-jp.svg": {
+    "kind": "merchant",
+    "id": "sharp-jp",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/sharp.svg"
+  },
+  "logos/merchants/toshiba.svg": {
+    "kind": "merchant",
+    "id": "toshiba",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/toshiba.svg"
+  },
+  "logos/merchants/hitachi.svg": {
+    "kind": "merchant",
+    "id": "hitachi",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/hitachi.svg"
+  },
+  "logos/merchants/nec-jp.svg": {
+    "kind": "merchant",
+    "id": "nec-jp",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/nec.svg"
+  },
+  "logos/merchants/fujitsu.svg": {
+    "kind": "merchant",
+    "id": "fujitsu",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/fujitsu.svg"
+  },
+  "logos/merchants/epson.svg": {
+    "kind": "merchant",
+    "id": "epson",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/epson.svg"
+  },
+  "logos/merchants/tomtom.svg": {
+    "kind": "merchant",
+    "id": "tomtom",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/tomtom.svg"
+  },
+  "logos/merchants/fairphone.svg": {
+    "kind": "merchant",
+    "id": "fairphone",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/fairphone.svg"
+  },
+  "logos/merchants/framework-pc.svg": {
+    "kind": "merchant",
+    "id": "framework-pc",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/framework.svg"
+  },
+  "logos/merchants/formula-1.svg": {
+    "kind": "merchant",
+    "id": "formula-1",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/f1.svg"
+  },
+  "logos/merchants/nba.svg": {
+    "kind": "merchant",
+    "id": "nba",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/nba.svg"
+  },
+  "logos/merchants/mlb.svg": {
+    "kind": "merchant",
+    "id": "mlb",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/mlb.svg"
+  },
+  "logos/merchants/nhl.svg": {
+    "kind": "merchant",
+    "id": "nhl",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/nhl.svg"
+  },
+  "logos/merchants/ufc.svg": {
+    "kind": "merchant",
+    "id": "ufc",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/ufc.svg"
+  },
+  "logos/merchants/fifa.svg": {
+    "kind": "merchant",
+    "id": "fifa",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/fifa.svg"
+  },
+  "logos/merchants/premier-league.svg": {
+    "kind": "merchant",
+    "id": "premier-league",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/premierleague.svg"
+  },
+  "logos/merchants/hbo.svg": {
+    "kind": "merchant",
+    "id": "hbo",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/hbo.svg"
+  },
+  "logos/merchants/showtime.svg": {
+    "kind": "merchant",
+    "id": "showtime",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/showtime.svg"
+  },
+  "logos/merchants/starz.svg": {
+    "kind": "merchant",
+    "id": "starz",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/starz.svg"
+  },
+  "logos/merchants/warner-bros.svg": {
+    "kind": "merchant",
+    "id": "warner-bros",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/warnerbros.svg"
+  },
+  "logos/merchants/gameloft.svg": {
+    "kind": "merchant",
+    "id": "gameloft",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/gameloft.svg"
+  },
+  "logos/merchants/nexon.svg": {
+    "kind": "merchant",
+    "id": "nexon",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/nexon.svg"
+  },
+  "logos/merchants/atari.svg": {
+    "kind": "merchant",
+    "id": "atari",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/atari.svg"
+  },
+  "logos/merchants/shazam.svg": {
+    "kind": "merchant",
+    "id": "shazam",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/shazam.svg"
+  },
+  "logos/merchants/genius-lyrics.svg": {
+    "kind": "merchant",
+    "id": "genius-lyrics",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/genius.svg"
+  },
+  "logos/merchants/deviantart.svg": {
+    "kind": "merchant",
+    "id": "deviantart",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/deviantart.svg"
+  },
+  "logos/merchants/artstation.svg": {
+    "kind": "merchant",
+    "id": "artstation",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/artstation.svg"
+  },
+  "logos/merchants/behance.svg": {
+    "kind": "merchant",
+    "id": "behance",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/behance.svg"
+  },
+  "logos/merchants/dribbble.svg": {
+    "kind": "merchant",
+    "id": "dribbble",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/dribbble.svg"
+  },
+  "logos/merchants/unsplash.svg": {
+    "kind": "merchant",
+    "id": "unsplash",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/unsplash.svg"
+  },
+  "logos/merchants/shutterstock.svg": {
+    "kind": "merchant",
+    "id": "shutterstock",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/shutterstock.svg"
+  },
+  "logos/merchants/pexels.svg": {
+    "kind": "merchant",
+    "id": "pexels",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/pexels.svg"
+  },
+  "logos/merchants/flickr.svg": {
+    "kind": "merchant",
+    "id": "flickr",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/flickr.svg"
+  },
+  "logos/merchants/500px.svg": {
+    "kind": "merchant",
+    "id": "500px",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/500px.svg"
+  },
+  "logos/merchants/vsco.svg": {
+    "kind": "merchant",
+    "id": "vsco",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/vsco.svg"
+  },
+  "logos/merchants/pinterest.svg": {
+    "kind": "merchant",
+    "id": "pinterest",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/pinterest.svg"
+  },
+  "logos/merchants/reddit.svg": {
+    "kind": "merchant",
+    "id": "reddit",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/reddit.svg"
+  },
+  "logos/merchants/snapchat.svg": {
+    "kind": "merchant",
+    "id": "snapchat",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/snapchat.svg"
+  },
+  "logos/merchants/telegram.svg": {
+    "kind": "merchant",
+    "id": "telegram",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/telegram.svg"
+  },
+  "logos/merchants/whatsapp.svg": {
+    "kind": "merchant",
+    "id": "whatsapp",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/whatsapp.svg"
+  },
+  "logos/merchants/signal-app.svg": {
+    "kind": "merchant",
+    "id": "signal-app",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/signal.svg"
+  },
+  "logos/merchants/viber.svg": {
+    "kind": "merchant",
+    "id": "viber",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/viber.svg"
+  },
+  "logos/merchants/line-app.svg": {
+    "kind": "merchant",
+    "id": "line-app",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/line.svg"
+  },
+  "logos/merchants/kakaotalk.svg": {
+    "kind": "merchant",
+    "id": "kakaotalk",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/kakaotalk.svg"
+  },
+  "logos/merchants/wechat.svg": {
+    "kind": "merchant",
+    "id": "wechat",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/wechat.svg"
+  },
+  "logos/merchants/weibo.svg": {
+    "kind": "merchant",
+    "id": "weibo",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/sinaweibo.svg"
+  },
+  "logos/merchants/xiaohongshu.svg": {
+    "kind": "merchant",
+    "id": "xiaohongshu",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/xiaohongshu.svg"
+  },
+  "logos/merchants/zhihu.svg": {
+    "kind": "merchant",
+    "id": "zhihu",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/zhihu.svg"
+  },
+  "logos/merchants/douban.svg": {
+    "kind": "merchant",
+    "id": "douban",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/douban.svg"
+  },
+  "logos/merchants/indeed.svg": {
+    "kind": "merchant",
+    "id": "indeed",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/indeed.svg"
+  },
+  "logos/merchants/glassdoor.svg": {
+    "kind": "merchant",
+    "id": "glassdoor",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/glassdoor.svg"
+  },
+  "logos/merchants/upwork.svg": {
+    "kind": "merchant",
+    "id": "upwork",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/upwork.svg"
+  },
+  "logos/merchants/fiverr.svg": {
+    "kind": "merchant",
+    "id": "fiverr",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/fiverr.svg"
+  },
+  "logos/merchants/freelancer.svg": {
+    "kind": "merchant",
+    "id": "freelancer",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/freelancer.svg"
+  },
+  "logos/merchants/toptal.svg": {
+    "kind": "merchant",
+    "id": "toptal",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/toptal.svg"
+  },
+  "logos/merchants/wellfound.svg": {
+    "kind": "merchant",
+    "id": "wellfound",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/wellfound.svg"
+  },
+  "logos/merchants/product-hunt.svg": {
+    "kind": "merchant",
+    "id": "product-hunt",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/producthunt.svg"
+  },
+  "logos/merchants/y-combinator.svg": {
+    "kind": "merchant",
+    "id": "y-combinator",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/ycombinator.svg"
+  },
+  "logos/merchants/splunk.svg": {
+    "kind": "merchant",
+    "id": "splunk",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/splunk.svg"
+  },
+  "logos/merchants/palo-alto-networks.svg": {
+    "kind": "merchant",
+    "id": "palo-alto-networks",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/paloaltonetworks.svg"
+  },
+  "logos/merchants/fortinet.svg": {
+    "kind": "merchant",
+    "id": "fortinet",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/fortinet.svg"
+  },
+  "logos/merchants/snyk.svg": {
+    "kind": "merchant",
+    "id": "snyk",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/snyk.svg"
+  },
+  "logos/merchants/sonarqube.svg": {
+    "kind": "merchant",
+    "id": "sonarqube",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/sonarqube.svg"
+  },
+  "logos/merchants/hashicorp.svg": {
+    "kind": "merchant",
+    "id": "hashicorp",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/hashicorp.svg"
+  },
+  "logos/merchants/red-hat.svg": {
+    "kind": "merchant",
+    "id": "red-hat",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/redhat.svg"
+  },
+  "logos/merchants/canonical.svg": {
+    "kind": "merchant",
+    "id": "canonical",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/canonical.svg"
+  },
+  "logos/merchants/suse.svg": {
+    "kind": "merchant",
+    "id": "suse",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/suse.svg"
+  },
+  "logos/merchants/vmware.svg": {
+    "kind": "merchant",
+    "id": "vmware",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/vmware.svg"
+  },
+  "logos/merchants/citrix.svg": {
+    "kind": "merchant",
+    "id": "citrix",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/citrix.svg"
+  },
+  "logos/merchants/hostinger.svg": {
+    "kind": "merchant",
+    "id": "hostinger",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/hostinger.svg"
+  },
+  "logos/merchants/wp-engine.svg": {
+    "kind": "merchant",
+    "id": "wp-engine",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/wpengine.svg"
+  },
+  "logos/merchants/kinsta.svg": {
+    "kind": "merchant",
+    "id": "kinsta",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/kinsta.svg"
+  },
+  "logos/merchants/cpanel.svg": {
+    "kind": "merchant",
+    "id": "cpanel",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/cpanel.svg"
+  },
+  "logos/merchants/plesk.svg": {
+    "kind": "merchant",
+    "id": "plesk",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/plesk.svg"
+  },
+  "logos/merchants/circleci.svg": {
+    "kind": "merchant",
+    "id": "circleci",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/circleci.svg"
+  },
+  "logos/merchants/travis-ci.svg": {
+    "kind": "merchant",
+    "id": "travis-ci",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/travisci.svg"
+  },
+  "logos/merchants/sauce-labs.svg": {
+    "kind": "merchant",
+    "id": "sauce-labs",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/saucelabs.svg"
+  },
+  "logos/merchants/airbyte.svg": {
+    "kind": "merchant",
+    "id": "airbyte",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/airbyte.svg"
+  },
+  "logos/merchants/dbt-labs.svg": {
+    "kind": "merchant",
+    "id": "dbt-labs",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/dbt.svg"
+  },
+  "logos/merchants/looker.svg": {
+    "kind": "merchant",
+    "id": "looker",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/looker.svg"
+  },
+  "logos/merchants/metabase.svg": {
+    "kind": "merchant",
+    "id": "metabase",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/metabase.svg"
+  },
+  "logos/merchants/retool.svg": {
+    "kind": "merchant",
+    "id": "retool",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/retool.svg"
+  },
+  "logos/merchants/glide-apps.svg": {
+    "kind": "merchant",
+    "id": "glide-apps",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/glide.svg"
+  },
+  "logos/merchants/carrd.svg": {
+    "kind": "merchant",
+    "id": "carrd",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/carrd.svg"
+  },
+  "logos/merchants/tuta-mail.svg": {
+    "kind": "merchant",
+    "id": "tuta-mail",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/tuta.svg"
+  },
+  "logos/merchants/zoho.svg": {
+    "kind": "merchant",
+    "id": "zoho",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/zoho.svg"
+  },
+  "logos/merchants/livechat.svg": {
+    "kind": "merchant",
+    "id": "livechat",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/livechat.svg"
+  },
+  "logos/merchants/greenhouse-hr.svg": {
+    "kind": "merchant",
+    "id": "greenhouse-hr",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/greenhouse.svg"
+  },
+  "logos/merchants/dovetail.svg": {
+    "kind": "merchant",
+    "id": "dovetail",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/dovetail.svg"
+  },
+  "logos/merchants/excalidraw.svg": {
+    "kind": "merchant",
+    "id": "excalidraw",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/excalidraw.svg"
+  },
+  "logos/merchants/prezi.svg": {
+    "kind": "merchant",
+    "id": "prezi",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/prezi.svg"
+  },
+  "logos/merchants/autodesk.svg": {
+    "kind": "merchant",
+    "id": "autodesk",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/autodesk.svg"
+  },
+  "logos/merchants/gsk.svg": {
+    "kind": "merchant",
+    "id": "gsk",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/gsk.svg"
+  },
+  "logos/merchants/abbott.svg": {
+    "kind": "merchant",
+    "id": "abbott",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/abbott.svg"
+  },
+  "logos/merchants/ge-health.svg": {
+    "kind": "merchant",
+    "id": "ge-health",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/generalelectric.svg"
+  },
+  "logos/merchants/caterpillar.svg": {
+    "kind": "merchant",
+    "id": "caterpillar",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/caterpillar.svg"
+  },
+  "logos/merchants/john-deere.svg": {
+    "kind": "merchant",
+    "id": "john-deere",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/johndeere.svg"
+  },
+  "logos/merchants/schneider-electric.svg": {
+    "kind": "merchant",
+    "id": "schneider-electric",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/schneiderelectric.svg"
+  },
+  "logos/merchants/citroen.svg": {
+    "kind": "merchant",
+    "id": "citroen",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/citroen.svg"
+  },
+  "logos/merchants/skoda.svg": {
+    "kind": "merchant",
+    "id": "skoda",
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/skoda.svg"
   }
 }

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "atari",
+  "type": "registry:component",
+  "title": "Atari",
+  "description": "Atari (merchant, fr) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/atari.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0U0MjAyRSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0wIDIxLjY1M3MzLjE1NC0uMzU1IDUuNjEyLTIuMzg0YzIuMzM5LTEuOTMgMy4xODUtMy41OTIgMy43Ny01LjQ3Ni41ODQtMS44ODUuNjcxLTYuNDE5LjY3MS03Ljc2NFYyLjM0Nkg4LjU5OHYxLjM2NWMtLjAyNCAyLjA0MS0uMiA1LjkxOC0xLjEzNSA4LjQ0NEM1LjIwMyAxOC4yNDIgMCAxOC43NzUgMCAxOC43NzV6bTI0IDBzLTMuMTU0LS4zNTUtNS42MS0yLjM4NGMtMi4zNDItMS45My0zLjE4Ny0zLjU5Mi0zLjc3Mi01LjQ3Ni0uNTgzLTEuODg1LS42NzEtNi40MTktLjY3MS03Ljc2NFYyLjM0NkgxNS40bC4wMDEgMS4zNjVjLjAyNCAyLjA0MS4yMDIgNS45MTggMS4xMzggOC40NDQgMi4yNTggNi4wODcgNy40NiA2LjYyIDcuNDYgNi42MnpNMTAuNjU5IDIuMzQ4aDIuNjg1djE5LjMwNkgxMC42NloiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface AtariLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function AtariLogo({ size = 40, radius = 10, alt = \"Atari\", style, ...props }: AtariLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

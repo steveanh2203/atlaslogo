@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "framework-pc",
+  "type": "registry:component",
+  "title": "Framework",
+  "description": "Framework (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/framework-pc.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwMDAwMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0yMy4xODYgOS4wNyAyMS40MSA4LjAxOWEyLjc4IDIuNzggMCAwIDEtMS4zNDQtMi4zOTFWMy41MjNjMC0uNDMxLS4xOS0uODM3LS41MTYtMS4xMDhBMTEuOTY1IDExLjk2NSAwIDAgMCAxNi4zMTcuNDkzYTEuMzU2IDEuMzU2IDAgMCAwLTEuMTkzLjA5MUwxMy4zNDcgMS42NGEyLjYyMiAyLjYyMiAwIDAgMS0yLjY4OCAwTDguODgyLjU4NGExLjM0OCAxLjM0OCAwIDAgMC0xLjE5NC0uMDkgMTEuOTMgMTEuOTMgMCAwIDAtMy4yMzEgMS45MTggMS40NCAxLjQ0IDAgMCAwLS41MTYgMS4xMDh2Mi4xMDRjMCAuOTg2LS41MSAxLjg5Ny0xLjM0NCAyLjM5MkwuODIzIDkuMDY4Yy0uMzYzLjIxNS0uNjEuNTg4LS42NzUgMS4wMTNBMTIuMjQgMTIuMjQgMCAwIDAgMCAxMi4wMDFjMCAuNjUxLjA0OCAxLjI5Mi4xNDUgMS45MTYuMDY1LjQyNS4zMTIuODAxLjY3NSAxLjAxNmwxLjc3NCAxLjA1MmEyLjc4IDIuNzggMCAwIDEgMS4zNDQgMi4zOTJ2Mi4xMDRjMCAuNDMxLjE5MS44MzcuNTE2IDEuMTA4Ljk2NS44IDIuMDU0IDEuNDUyIDMuMjMxIDEuOTE5LjM5My4xNTUuODMxLjEyNCAxLjE5NC0uMDkxbDEuNzc3LTEuMDU1YTIuNjIyIDIuNjIyIDAgMCAxIDIuNjg4IDBsMS43NzcgMS4wNTVjLjM2My4yMTUuODA0LjI0NiAxLjE5My4wOTFhMTEuOTczIDExLjk3MyAwIDAgMCAzLjIzMi0xLjkyIDEuNDQgMS40NCAwIDAgMCAuNTE2LTEuMTA3di0yLjEwNGEyLjc4IDIuNzggMCAwIDEgMS4zNDQtMi4zOTJsMS43NzQtMS4wNTJjLjM2My0uMjE1LjYxLS41ODguNjc1LTEuMDE2LjA5NC0uNjI0LjE0NS0xLjI2NS4xNDUtMS45MTYgMC0uNjUyLS4wNDgtMS4yOTMtLjE0NS0xLjkxN2ExLjQxIDEuNDEgMCAwIDAtLjY3LTEuMDEzek0xMi4wMDMgMTkuNDFjLTMuOTgxIDAtNy4yMS0zLjMxNy03LjIxLTcuNDA3czMuMjI5LTcuNDA2IDcuMjEtNy40MDZjMy45OCAwIDcuMjEgMy4zMTYgNy4yMSA3LjQwNnMtMy4yMyA3LjQwNy03LjIxIDcuNDA3eiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface FrameworkPcLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function FrameworkPcLogo({ size = 40, radius = 10, alt = \"Framework\", style, ...props }: FrameworkPcLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

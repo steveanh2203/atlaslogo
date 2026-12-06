@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "intuit",
+  "type": "registry:component",
+  "title": "Intuit",
+  "description": "Intuit (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/intuit.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzIzNkNGRiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMi4zMiAxMi4zOGMwIDEuMTc0Ljk3NCAyLjAzMyAyLjIxMSAyLjAzMyAxLjIzNyAwIDIuMjEyLS44NTkgMi4yMTItMi4wMzN2LTIuN2gtMS4xOTh2Mi41NmMwIC42MzMtLjQ0IDEuMDYtMS4wMTcgMS4wNnMtMS4wMTctLjQyNC0xLjAxNy0xLjA2VjkuNjhoLTEuMTk4bC4wMDggMi42OTl6bTcuNjI0LTEuNjE5aDEuNDI5djMuNTYzaDEuMTk4VjEwLjc2SDI0VjkuNjhoLTQuMDU2djEuMDgyek0xOS4xNyA5LjY4aC0xLjE5OHY0LjY0NWgxLjE5OFY5LjY3OXpNNy40ODIgMTAuNzYxaDEuNDN2My41NjNoMS4xOTdWMTAuNzZoMS40MjhWOS42OEg3LjQ4MnYxLjA4MnpNMS4xOTggOS42OEgwdjQuNjQ1aDEuMTk4VjkuNjc5em01LjY1MyAxLjk0YzAtMS4xNzQtLjk3NC0yLjAzMi0yLjIxMi0yLjAzMi0xLjIzOCAwLTIuMjEyLjg1OC0yLjIxMiAyLjAzMnYyLjcwNWgxLjE5OHYtMi41NmMwLS42MzMuNDQtMS4wNiAxLjAxNy0xLjA2czEuMDE4LjQyNSAxLjAxOCAxLjA2djIuNTZoMS4xOTdMNi44NSAxMS42MmguMDAxeiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface IntuitLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function IntuitLogo({ size = 40, radius = 10, alt = \"Intuit\", style, ...props }: IntuitLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

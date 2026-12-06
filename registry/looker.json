@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "looker",
+  "type": "registry:component",
+  "title": "Looker",
+  "description": "Looker (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/looker.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzQyODVGNCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMS45NDc1IDBjLTEuMTU5OC4wMDIxLTIuMDk4Mi45NDQtMi4wOTYgMi4xMDM4YTIuMSAyLjEgMCAwMC4zNTYgMS4xNjZsLjg5NS0uODk1OWEuODg0Ljg4NCAwIDExLjU2NS41NjRsLS44OTUuODk1Yy45NTkzLjY0NzggMi4yNjIxLjM5NTMgMi45MS0uNTY0LjY0NzgtLjk1OTMuMzk1My0yLjI2Mi0uNTY0LTIuOTFBMi4wOTYgMi4wOTYgMCAwMDExLjk0NzUgMHptLS44MzUgNi4xMTI4YTMuMjYyOSAzLjI2MjkgMCAwMC0uNjUzLTEuOTY1bC0xLjE2NCAxLjE2MmExLjY2NyAxLjY2NyAwIDAxLS4zMTggMi4wMTJsLjYzMiAxLjU0NDlhMy4yODE5IDMuMjgxOSAwIDAwMS41MDMtMi43NTR6bS0zLjI0OTkgMS42NjZoLS4wM2MtLjkyMTcuMDAwOS0xLjY2OTctLjc0NTUtMS42NzA3LTEuNjY3My0uMDAxLS45MjE3Ljc0NTQtMS42Njk3IDEuNjY3Mi0xLjY3MDdhMS42NjkgMS42NjkgMCAwMS45MTk1LjI3NWwxLjE1Mi0xLjE1MmMtMS40MDY5LTEuMTQxLTMuNDcyNC0uOTI1Ny00LjYxMzUuNDgxMXMtLjkyNTcgMy40NzIzLjQ4MSA0LjYxMzVhMy4yNzk5IDMuMjc5OSAwIDAwMi43Mjc1LjY2NTJsLS42MzMtMS41NDM5di0uMDAxem00LjEyNzkgMS4zMzU5Yy0uNzI4IDAtMS40NTIuMTA2LTIuMTUuMzE1bC45MjIgMi4yNTE5YzIuNjg3Mi0uNjgxOSA1LjQxODQuOTQzOCA2LjEwMDIgMy42MzEuNjgxOCAyLjY4NzMtLjk0MzkgNS40MTg0LTMuNjMxMSA2LjEwMDJzLTUuNDE4NC0uOTQzOS02LjEwMDItMy42MzFjLS41NjgyLTIuMjM5NC40NjU1LTQuNTc3NCAyLjUwNDEtNS42NjQzbC0uOTEtMi4yNDQ5Yy0zLjY5MDggMS44MDgtNS4yMTczIDYuMjY1Ny0zLjQwOTMgOS45NTY3bC4wMDA1LjAwMWMxLjgwOCAzLjY5MDkgNi4yNjU3IDUuMjE3MyA5Ljk1NjcgMy40MDkzbC4wMDEtLjAwMDVjMy42OTEzLTEuODA3MSA1LjIxODctNi4yNjQ1IDMuNDExNi05Ljk1NThhNy40NDE3IDcuNDQxNyAwIDAwLTYuNjg2NS00LjE2OTZoLS4wMDhsLS4wMDEuMDAxeiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface LookerLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function LookerLogo({ size = 40, radius = 10, alt = \"Looker\", style, ...props }: LookerLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

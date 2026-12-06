@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "twilio",
+  "type": "registry:component",
+  "title": "Twilio",
+  "description": "Twilio (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/twilio.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0YyMkY0NiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMiAwQzUuMzgxLS4wMDguMDA4IDUuMzUyIDAgMTEuOTcxVjEyYzAgNi42NCA1LjM1OSAxMiAxMiAxMiA2LjY0IDAgMTItNS4zNiAxMi0xMiAwLTYuNjQxLTUuMzYtMTItMTItMTJ6bTAgMjAuODAxYy00Ljg0Ni4wMTUtOC43ODYtMy45MDQtOC44MDEtOC43NVYxMmMtLjAxNC00Ljg0NiAzLjkwNC04Ljc4NiA4Ljc1LTguODAxSDEyYzQuODQ3LS4wMTQgOC43ODYgMy45MDQgOC44MDEgOC43NVYxMmMuMDE1IDQuODQ3LTMuOTA0IDguNzg2LTguNzUgOC44MDFIMTJ6bTUuNDQtMTEuNzZjMCAxLjM1OS0xLjEyIDIuNDc5LTIuNDgxIDIuNDc5LTEuMzY2LS4wMDctMi40NzItMS4xMTMtMi40NzktMi40NzkgMC0xLjM2MSAxLjEyLTIuNDgxIDIuNDc5LTIuNDgxIDEuMzYxIDAgMi40ODEgMS4xMiAyLjQ4MSAyLjQ4MXptMCA1LjkxOWMwIDEuMzYtMS4xMiAyLjQ4LTIuNDgxIDIuNDgtMS4zNjctLjAwOC0yLjQ3My0xLjExNC0yLjQ3OS0yLjQ4IDAtMS4zNTkgMS4xMi0yLjQ3OSAyLjQ3OS0yLjQ3OSAxLjM2MS0uMDAxIDIuNDgxIDEuMTIgMi40ODEgMi40Nzl6bS01LjkxOSAwYzAgMS4zNi0xLjEyIDIuNDgtMi40NzkgMi40OC0xLjM2OC0uMDA3LTIuNDc1LTEuMTEzLTIuNDgxLTIuNDggMC0xLjM1OSAxLjEyLTIuNDc5IDIuNDgxLTIuNDc5IDEuMzU4LS4wMDEgMi40NzkgMS4xMiAyLjQ3OSAyLjQ3OXptMC01LjkxOWMwIDEuMzU5LTEuMTIgMi40NzktMi40NzkgMi40NzktMS4zNjctLjAwNy0yLjQ3NS0xLjExMi0yLjQ4MS0yLjQ3OSAwLTEuMzYxIDEuMTItMi40ODEgMi40ODEtMi40ODEgMS4zNTggMCAyLjQ3OSAxLjEyIDIuNDc5IDIuNDgxeiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface TwilioLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function TwilioLogo({ size = 40, radius = 10, alt = \"Twilio\", style, ...props }: TwilioLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

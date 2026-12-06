@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "todoist",
+  "type": "registry:component",
+  "title": "Todoist",
+  "description": "Todoist (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/todoist.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0U0NDMzMiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0yMSAwSDNDMS4zNSAwIDAgMS4zNSAwIDN2My44NThzMy44NTQgMi4yNCA0LjA5OCAyLjM4Yy4zMS4xOC42OTQuMTc3IDEuMDA0IDAgLjI2LS4xNDcgOC4wMi00LjYwOCA4LjEzNi00LjY3NS4yNzktLjE2MS41OC0uMTA3Ljc0OC0uMDEuMTY0LjA5Ny42MDYuMzQ4Ljg0LjQ4LjIzMi4xMzQuMjIxLjUwMi4wMTMuNjIybC05LjcxMiA1LjU5Yy0uMzQ2LjItLjY5LjIwNC0xLjA0OC4wMDJDMy40NzggMTAuOTA3Ljk5OCA5LjQ2MyAwIDguODgydjIuMDJsNC4wOTggMi4zOGMuMzEuMTguNjk0LjE3NyAxLjAwNCAwIC4yNi0uMTQ3IDguMDItNC42MDkgOC4xMzYtNC42NzYuMjc5LS4xNi41OC0uMTA2Ljc0OC0uMDA4LjE2NC4wOTYuNjA2LjM0Ny44NC40OC4yMzIuMTMzLjIyMS41LjAxMy42Mi0uMjA4LjEyMS05LjI4OCA1LjM0Ni05LjcxMiA1LjU5LS4zNDYuMi0uNjkuMjA1LTEuMDQ4LjAwMkMzLjQ3OCAxNC45NTEuOTk4IDEzLjUwNiAwIDEyLjkyNnYyLjAybDQuMDk4IDIuMzhjLjMxLjE4LjY5NC4xNzcgMS4wMDQgMCAuMjYtLjE0NyA4LjAyLTQuNjA5IDguMTM2LTQuNjc2LjI3OS0uMTYuNTgtLjEwNi43NDgtLjAwOS4xNjQuMDk3LjYwNi4zNDguODQuNDguMjMyLjEzMy4yMjEuNTAyLjAxMy42MjJsLTkuNzEyIDUuNTljLS4zNDYuMTk5LS42OS4yMDQtMS4wNDguMDAxQzMuNDc4IDE4Ljk5NC45OTggMTcuNTUgMCAxNi45N1YyMWMwIDEuNjUgMS4zNSAzIDMgM2gxOGMxLjY1IDAgMy0xLjM1IDMtM1YzYzAtMS42NS0xLjM1LTMtMy0zeiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface TodoistLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function TodoistLogo({ size = 40, radius = 10, alt = \"Todoist\", style, ...props }: TodoistLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

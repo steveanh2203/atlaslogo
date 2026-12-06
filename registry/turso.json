@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "turso",
+  "type": "registry:component",
+  "title": "Turso",
+  "description": "Turso (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/turso.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzRGRjhEMiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjMTExMTExIj4KICAgIDxwYXRoIGQ9Im0yMy4zMS44MDMtLjU2My0uNDItMS4xMSAxLjE4OS0uODkxLTEuMjg2LS41MTIuMjM1LjcwNCAxLjc5OC0uMzI2LjM1TDE4LjA4MiAwbC0uNTc0LjI4NCAyLjI1IDQuODM2LTIuMTA4Ljc0MWgtLjA1bC0xLjE0My0xLjM1OS0xLjE0NCAxLjM2SDguNjg3bC0xLjE0NC0xLjM2LTEuMTQ2IDEuMzYzSDYuMzZsLTIuMTItLjc0NUw2LjQ5MS4yODQgNS45MTkgMGwtMi41MyAyLjY2OC0uMzI3LS4zNDkuNzA1LTEuNzk4LS41MTItLjIzNi0uODkgMS4yODdMMS4yNTMuMzgyLjY5LjgwNCAyLjQyIDMuNjlsLS44OS45MzkuMzExIDIuMzc1IDIuMDYxLjc4N0wzLjkgOC44MTdIMS45NDd2LjQ0NGwuNzU1IDEuMDc4IDEuMTk3LjQzM3Y2Ljk3MWwzLjA1NyA0LjU1TDcuNjU3IDI0bDEuMTAxLTEuNjA2TDkuOSAyNGwuOTk5LTEuNjA2TDEyIDI0bDEuMTAyLTEuNjA2TDE0LjEgMjRsMS4xNDEtMS42MDZMMTYuMzQzIDI0bC43MDEtMS43MDYgMy4wNTgtNC41NXYtNi45NzJsMS4xOTYtLjQzMy43NTYtMS4wNzh2LS40NDRoLTEuOTUybC4wMDMtMS4wMyAyLjA1NC0uNzg0LjMxMS0yLjM3NS0uODktLjkzOXptLTguOTMgMTguNzE4SDguMDMzbC43OTMtMS42MTUuNzk0IDEuNjE1Ljc5My0xLjA4My43OTMgMS4wODMuNzk0LTEuMDgzLjc5MyAxLjA4My43OTQtMS4wODMuNzkzIDEuMDgzLjc5My0xLjYxNS43OTQgMS42MTV6bTMuODg2LTcuMzktMy4zIDEuMDg0LS4xNDMgMy4wNjEtMi44MjcuNjI3LTIuODI2LS42MjctLjE0Mi0zLjA2LTMuMy0xLjA4NXYtMS42MzVsNC4yNjYgMS4yMS0uMDUyIDQuMTI2aDQuMTA5bC0uMDUyLTQuMTI3IDQuMjY2LTEuMjA5eiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface TursoLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function TursoLogo({ size = 40, radius = 10, alt = \"Turso\", style, ...props }: TursoLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

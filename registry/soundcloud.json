@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "soundcloud",
+  "type": "registry:component",
+  "title": "SoundCloud",
+  "description": "SoundCloud (merchant, de) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/soundcloud.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZGNTUwMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0yMy45OTkgMTQuMTY1Yy0uMDUyIDEuNzk2LTEuNjEyIDMuMTY5LTMuNCAzLjE2OWgtOC4xOGEuNjguNjggMCAwIDEtLjY3NS0uNjgzVjcuODYyYS43NDcuNzQ3IDAgMCAxIC40NTItLjcyNHMuNzUtLjUxMyAyLjMzMy0uNTEzYTUuMzY0IDUuMzY0IDAgMCAxIDIuNzYzLjc1NSA1LjQzMyA1LjQzMyAwIDAgMSAyLjU3IDMuNTRjLjI4Mi0uMDguNTc0LS4xMjEuODY4LS4xMi44ODQgMCAxLjczLjM1OCAyLjM0Ny45OTJzLjk0OCAxLjQ5LjkyMiAyLjM3M1pNMTAuNzIxIDguNDIxYy4yNDcgMi45OC40MjcgNS42OTcgMCA4LjY3MmEuMjY0LjI2NCAwIDAgMS0uNTMgMGMtLjM5NS0yLjk0Ni0uMjItNS43MTggMC04LjY3MmEuMjY0LjI2NCAwIDAgMSAuNTMgMFpNOS4wNzIgOS40NDhjLjI4NSAyLjY1OS4zNyA0Ljk4Ni0uMDA2IDcuNjU1YS4yNzcuMjc3IDAgMCAxLS41NSAwYy0uMzMxLTIuNjMtLjI1Ni01LjAyIDAtNy42NTVhLjI3Ny4yNzcgMCAwIDEgLjU1NiAwWm0tMS42NjMtLjI1N2MuMjcgMi43MjYuMzkgNS4xNzEgMCA3LjkwNGEuMjY2LjI2NiAwIDAgMS0uNTMyIDBjLS4zOC0yLjY5LS4yNTctNS4yMSAwLTcuOTA0YS4yNjYuMjY2IDAgMCAxIC41MzIgMFptLTEuNjQ3Ljc3YTI2LjEwOCAyNi4xMDggMCAwIDEtLjAwOCA3LjE0Ny4yNzIuMjcyIDAgMCAxLS41NDIgMCAyNy45NTUgMjcuOTU1IDAgMCAxIDAtNy4xNDcuMjc1LjI3NSAwIDAgMSAuNTUgMFptLTEuNjcgMS43NjljLjQyMSAxLjg2NS4yMjggMy41LS4wMjkgNS4zODhhLjI1Ny4yNTcgMCAwIDEtLjUxNCAwYy0uMjEtMS44NTgtLjM5OC0zLjU0OSAwLTUuMzg5YS4yNzIuMjcyIDAgMCAxIC41NDMgMFptLTEuNjU1LS4yNzNjLjM4OCAxLjg5Ny4yNiAzLjUwOC0uMDEgNS40MTItLjAyNi4yOC0uNTE0LjI4My0uNTQgMC0uMjQ0LTEuODc4LS4zNDctMy41NC0uMDEtNS40MTJhLjI4My4yODMgMCAwIDEgLjU2IDBabS0xLjY2OC45MTFjLjQgMS4yNjguMjU3IDIuMjkyLS4wMjYgMy41NzJhLjI1Ny4yNTcgMCAwIDEtLjUxNCAwYy0uMjQxLTEuMjYyLS4zNTQtMi4zMTItLjAyMy0zLjU3MmEuMjgzLjI4MyAwIDAgMSAuNTYzIDBaIi8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface SoundcloudLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function SoundcloudLogo({ size = 40, radius = 10, alt = \"SoundCloud\", style, ...props }: SoundcloudLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "y-combinator",
+  "type": "registry:component",
+  "title": "Y Combinator",
+  "description": "Y Combinator (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/y-combinator.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0YwNjUyRiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0wIDI0VjBoMjR2MjRIMHpNNi45NTEgNS44OTZsNC4xMTIgNy43MDh2NS4wNjRoMS41ODN2LTQuOTcybDQuMTQ4LTcuNzk5aC0xLjc0OWwtMi40NTcgNC44NzVjLS4zNzIuNzQ1LS42ODggMS40MzQtLjY4OCAxLjQzNHMtLjI5Ny0uNzA4LS42NTEtMS40MzRMOC44MzEgNS44OTZoLTEuODh6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface YCombinatorLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function YCombinatorLogo({ size = 40, radius = 10, alt = \"Y Combinator\", style, ...props }: YCombinatorLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

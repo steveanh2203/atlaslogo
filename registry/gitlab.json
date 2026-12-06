@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "gitlab",
+  "type": "registry:component",
+  "title": "GitLab",
+  "description": "GitLab (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/gitlab.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZDNkQyNiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Im0yMy42MDA0IDkuNTkyNy0uMDMzNy0uMDg2MkwyMC4zLjk4MTRhLjg1MS44NTEgMCAwIDAtLjMzNjItLjQwNS44NzQ4Ljg3NDggMCAwIDAtLjk5OTcuMDUzOS44NzQ4Ljg3NDggMCAwIDAtLjI5LjQzOTlsLTIuMjA1NSA2Ljc0OEg3LjUzNzVsLTIuMjA1Ny02Ljc0OGEuODU3My44NTczIDAgMCAwLS4yOS0uNDQxMi44NzQ4Ljg3NDggMCAwIDAtLjk5OTctLjA1MzcuODU4NS44NTg1IDAgMCAwLS4zMzYyLjQwNDlMLjQzMzIgOS41MDE1bC0uMDMyNS4wODYyYTYuMDY1NyA2LjA2NTcgMCAwIDAgMi4wMTE5IDcuMDEwNWwuMDExMy4wMDg3LjAzLjAyMTMgNC45NzYgMy43MjY0IDIuNDYyIDEuODYzMyAxLjQ5OTUgMS4xMzIxYTEuMDA4NSAxLjAwODUgMCAwIDAgMS4yMTk3IDBsMS40OTk1LTEuMTMyMSAyLjQ2MTktMS44NjMzIDUuMDA2LTMuNzQ4OS4wMTI1LS4wMWE2LjA2ODIgNi4wNjgyIDAgMCAwIDIuMDA5NC03LjAwM3oiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface GitlabLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function GitlabLogo({ size = 40, radius = 10, alt = \"GitLab\", style, ...props }: GitlabLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

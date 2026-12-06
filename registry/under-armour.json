@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "under-armour",
+  "type": "registry:component",
+  "title": "Under Armour",
+  "description": "Under Armour (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/under-armour.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzFEMUQxRCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xNS45NTQgMTJjLS4wODkuMDY2LS4xOTUuMTQyLS4zMjQuMjMzLS44MjYuNTg1LTIuMDIzLjk4NS0zLjU4Ljk4NWgtLjEwNGMtMS41NTYgMC0yLjc1NS0uNC0zLjU4LS45ODVBMzYuNDMgMzYuNDMgMCAwMTguMDQyIDEyYy4wOS0uMDY3LjE5Ni0uMTQzLjMyNC0uMjM0LjgyNS0uNTg0IDIuMDI0LS45ODUgMy41OC0uOTg1aC4xMDRjMS41NTcgMCAyLjc1Ni40MDEgMy41OC45ODUuMTI5LjA5LjIzNS4xNjcuMzI1LjIzNE0yNCA3LjE4MXMtLjcwOS0uNTQxLTIuOTUtMS4zNjVjLTEuOTY4LS43MjEtMy40NTItLjg4My0zLjQ1Mi0uODgzbC4wMDYgNC4yNDNjMCAuNTk4LS4xNjIgMS4xNDMtLjYxOCAxLjc2NS0xLjY3Mi0uNjEtMy4yNTQtLjk4NS00Ljk4MS0uOTg1LTEuNzI4IDAtMy4zMDguMzc1LTQuOTguOTg1LS40NTctLjYxOS0uNjItMS4xNjgtLjYyLTEuNzY1bC4wMDctNC4yNDNzLTEuNDk0LjE2LTMuNDYzLjg4M0MuNzA5IDYuNjQyIDAgNy4xODEgMCA3LjE4MWMuMDkzIDEuOTI2IDEuNzggMy42MzggNC40MzUgNC44MkMxLjc3NyAxMy4xOC4wOSAxNC44ODcgMCAxNi44MThjMCAwIC43MDkuNTQgMi45NDkgMS4zNjUgMS45NjguNzIxIDMuNDUzLjg4MyAzLjQ1My44ODNsLS4wMDctNC4yNDRjMC0uNTk3LjE2NC0xLjE0My42MTktMS43NjQgMS42NzIuNjEgMy4yNTIuOTgzIDQuOTguOTgzIDEuNzI3IDAgMy4zMDktLjM3NCA0Ljk4LS45ODMuNDU3LjYyLjYyIDEuMTY3LjYyIDEuNzY0bC0uMDA2IDQuMjQ0czEuNDg0LS4xNiAzLjQ1Mi0uODgzYzIuMjQxLS44MjYgMi45NS0xLjM2NSAyLjk1LTEuMzY1LS4wOTMtMS45MjctMS43OC0zLjY0LTQuNDM1LTQuODE5IDIuNjU3LTEuMTgyIDQuMzQzLTIuODg4IDQuNDM1LTQuODIiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface UnderArmourLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function UnderArmourLogo({ size = 40, radius = 10, alt = \"Under Armour\", style, ...props }: UnderArmourLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

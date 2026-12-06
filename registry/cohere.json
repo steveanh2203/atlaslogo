@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "cohere",
+  "type": "registry:component",
+  "title": "Cohere",
+  "description": "Cohere (merchant, ca) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/cohere.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZGRkZGRiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIwLjAwIDIwLjAwKSBzY2FsZSgxLjE3MzMpIj4KICAgIDxwYXRoIGQ9Ik0yNC4zIDQ0LjdjMiAwIDYtLjEgMTEuNi0yLjQgNi41LTIuNyAxOS4zLTcuNSAyOC42LTEyLjUgNi41LTMuNSA5LjMtOC4xIDkuMy0xNC4zQzczLjggNyA2Ni45IDAgNTguMyAwaC0zNkMxMCAwIDAgMTAgMCAyMi4zczkuNCAyMi40IDI0LjMgMjIuNHoiIHN0eWxlPSJmaWxsLXJ1bGU6ZXZlbm9kZDtjbGlwLXJ1bGU6ZXZlbm9kZDtmaWxsOiMzOTU5NGQiLz48cGF0aCBkPSJNMzAuNCA2MGMwLTYgMy42LTExLjUgOS4yLTEzLjhsMTEuMy00LjdDNjIuNCAzNi44IDc1IDQ1LjIgNzUgNTcuNiA3NSA2Ny4yIDY3LjIgNzUgNTcuNiA3NUg0NS4zYy04LjIgMC0xNC45LTYuNy0xNC45LTE1eiIgc3R5bGU9ImZpbGwtcnVsZTpldmVub2RkO2NsaXAtcnVsZTpldmVub2RkO2ZpbGw6I2QxOGVlMiIvPjxwYXRoIGQ9Ik0xMi45IDQ3LjZDNS44IDQ3LjYgMCA1My40IDAgNjAuNXYxLjdDMCA2OS4yIDUuOCA3NSAxMi45IDc1YzcuMSAwIDEyLjktNS44IDEyLjktMTIuOXYtMS43Yy0uMS03LTUuOC0xMi44LTEyLjktMTIuOHoiIHN0eWxlPSJmaWxsOiNmZjc3NTkiLz4KICA8L2c+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjEyNiIgaGVpZ2h0PSIxMjYiIHJ4PSIyNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRTJFOEYwIiBzdHJva2Utd2lkdGg9IjIiLz4KPC9zdmc+Cg==\";\n\nexport interface CohereLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function CohereLogo({ size = 40, radius = 10, alt = \"Cohere\", style, ...props }: CohereLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

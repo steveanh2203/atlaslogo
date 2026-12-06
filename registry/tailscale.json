@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "tailscale",
+  "type": "registry:component",
+  "title": "Tailscale",
+  "description": "Tailscale (merchant, ca) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/tailscale.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzI0MjQyNCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0yNCAxMmEzIDMgMCAxIDEtNiAwIDMgMyAwIDAgMSA2IDB6bS05IDlhMyAzIDAgMSAxLTYgMCAzIDMgMCAwIDEgNiAwem0wLTlhMyAzIDAgMSAxLTYgMCAzIDMgMCAwIDEgNiAwem02LTZhMyAzIDAgMSAxIDAtNiAzIDMgMCAwIDEgMCA2em0wLS41YTIuNSAyLjUgMCAxIDAgMC01IDIuNSAyLjUgMCAwIDAgMCA1ek0zIDI0YTMgMyAwIDEgMSAwLTYgMyAzIDAgMCAxIDAgNnptMC0uNWEyLjUgMi41IDAgMSAwIDAtNSAyLjUgMi41IDAgMCAwIDAgNXptMTggLjVhMyAzIDAgMSAxIDAtNiAzIDMgMCAwIDEgMCA2em0wLS41YTIuNSAyLjUgMCAxIDAgMC01IDIuNSAyLjUgMCAwIDAgMCA1ek02IDEyYTMgMyAwIDEgMS02IDAgMyAzIDAgMCAxIDYgMHptOS05YTMgMyAwIDEgMS02IDAgMyAzIDAgMCAxIDYgMHptLTMgMi41YTIuNSAyLjUgMCAxIDAgMC01IDIuNSAyLjUgMCAwIDAgMCA1ek02IDNhMyAzIDAgMSAxLTYgMCAzIDMgMCAwIDEgNiAwek0zIDUuNWEyLjUgMi41IDAgMSAwIDAtNSAyLjUgMi41IDAgMCAwIDAgNXoiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface TailscaleLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function TailscaleLogo({ size = 40, radius = 10, alt = \"Tailscale\", style, ...props }: TailscaleLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

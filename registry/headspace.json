@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "headspace",
+  "type": "registry:component",
+  "title": "Headspace",
+  "description": "Headspace (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/headspace.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0Y0N0QzMSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0yMy45NzExIDExLjg2MTJjLjI3OSAzLjg4NzgtMS41MjcyIDYuMDkzMy0yLjYxNTUgNy42MzU3LTEuNjk0IDEuNzg1Ni0zLjgzOTcgNC4yMjAzLTkuMjkxIDQuMzU2NS00LjYyMzcuMTgyNy02Ljg5NTctMS44NTA4LTguODAzNC0zLjYxNy0yLjQ4Ny0yLjczMzYtMy4xMzY2LTQuMzUxMi0zLjI2MS04LjM3NTItLjAxMTgtMi40NjcuOTM5Ny00LjkyOTIgMi42MDI1LTcuMDk1NEM0LjkzNCAxLjQ3MzYgOC42NDA4LjM2OTkgMTIuMDY0Ni4xNDI2YzMuNTkyMy0uMTM5MiA2LjQ0OTMgMS42NzIzIDguMzk5MyAzLjYyNCAyLjQ5NjMgMi42MzIgMy4yNjI5IDQuODkyMyAzLjUwNTQgOC4wOTQ2WiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface HeadspaceLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function HeadspaceLogo({ size = 40, radius = 10, alt = \"Headspace\", style, ...props }: HeadspaceLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

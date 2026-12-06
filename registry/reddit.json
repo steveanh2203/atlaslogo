@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "reddit",
+  "type": "registry:component",
+  "title": "Reddit",
+  "description": "Reddit (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/reddit.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZGNDUwMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMiAwQzUuMzczIDAgMCA1LjM3MyAwIDEyYzAgMy4zMTQgMS4zNDMgNi4zMTQgMy41MTUgOC40ODVsLTIuMjg2IDIuMjg2Qy43NzUgMjMuMjI1IDEuMDk3IDI0IDEuNzM4IDI0SDEyYzYuNjI3IDAgMTItNS4zNzMgMTItMTJTMTguNjI3IDAgMTIgMFptNC4zODggMy4xOTljMS4xMDQgMCAxLjk5OS44OTUgMS45OTkgMS45OTkgMCAxLjEwNS0uODk1IDItMS45OTkgMi0uOTQ2IDAtMS43MzktLjY1Ny0xLjk0Ny0xLjUzOXYuMDAyYy0xLjE0Ny4xNjItMi4wMzIgMS4xNS0yLjAzMiAyLjM0MXYuMDA3YzEuNzc2LjA2NyAzLjQuNTY3IDQuNjg2IDEuMzYzLjQ3My0uMzYzIDEuMDY0LS41OCAxLjcwNy0uNTggMS41NDcgMCAyLjgwMiAxLjI1NCAyLjgwMiAyLjgwMiAwIDEuMTE3LS42NTUgMi4wODEtMS42MDEgMi41MzEtLjA4OCAzLjI1Ni0zLjYzNyA1Ljg3Ni03Ljk5NyA1Ljg3Ni00LjM2MSAwLTcuOTA1LTIuNjE3LTcuOTk4LTUuODctLjk1NC0uNDQ3LTEuNjE0LTEuNDE1LTEuNjE0LTIuNTM4IDAtMS41NDggMS4yNTUtMi44MDIgMi44MDMtMi44MDIuNjQ1IDAgMS4yMzkuMjE4IDEuNzEyLjU4NSAxLjI3NS0uNzkgMi44ODEtMS4yOTEgNC42NC0xLjM2NXYtLjAxYzAtMS42NjMgMS4yNjMtMy4wMzQgMi44OC0zLjIwNy4xODgtLjkxMS45OTMtMS41OTUgMS45NTktMS41OTVabS04LjA4NSA4LjM3NmMtLjc4NCAwLTEuNDU5Ljc4LTEuNTA2IDEuNzk3LS4wNDcgMS4wMTYuNjQgMS40MjkgMS40MjYgMS40MjkuNzg2IDAgMS4zNzEtLjM2OSAxLjQxOC0xLjM4NS4wNDctMS4wMTctLjU1My0xLjg0MS0xLjMzOC0xLjg0MVptNy40MDYgMGMtLjc4NiAwLTEuMzg1LjgyNC0xLjMzOCAxLjg0MS4wNDcgMS4wMTcuNjM0IDEuMzg1IDEuNDE4IDEuMzg1Ljc4NSAwIDEuNDczLS40MTMgMS40MjYtMS40MjktLjA0Ni0xLjAxNy0uNzIxLTEuNzk3LTEuNTA2LTEuNzk3Wm0tMy43MDMgNC4wMTNjLS45NzQgMC0xLjkwNy4wNDgtMi43Ny4xMzUtLjE0Ny4wMTUtLjI0MS4xNjgtLjE4My4zMDUuNDgzIDEuMTU0IDEuNjIyIDEuOTY0IDIuOTUzIDEuOTY0IDEuMzMgMCAyLjQ3LS44MSAyLjk1My0xLjk2NC4wNTctLjEzNy0uMDM3LS4yOS0uMTg0LS4zMDUtLjg2My0uMDg3LTEuNzk1LS4xMzUtMi43NjktLjEzNVoiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface RedditLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function RedditLogo({ size = 40, radius = 10, alt = \"Reddit\", style, ...props }: RedditLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

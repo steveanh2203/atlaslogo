@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "resend",
+  "type": "registry:component",
+  "title": "Resend",
+  "description": "Resend (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/resend.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwMDAwMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0yLjAyMyAwdjI0aDUuNTUzdi04LjQzNGgyLjk5OEwxNS4zMjYgMjRoNi42NWwtNS4zNzItOS4yNThhNy42NTIgNy42NTIgMCAwIDAgMy4zMTYtMy4wMTZjLjcwOS0xLjIxIDEuMDYyLTIuNTcgMS4wNjItNC4wOCAwLTEuNDYyLS4zNTMtMi43NjctMS4wNjItMy45MS0uNzA5LTEuMTY1LTEuNjkyLTIuMDc5LTIuOTUtMi43NDJDMTUuNzM3LjMzMSAxNC4zNTUgMCAxMi44MjMgMFptNS41NTMgNC44N2g0LjIxOWMuNzMxIDAgMS4zNDkuMTI1IDEuODUxLjM3Ni41MjYuMjUyLjkyNS42MTggMS4yIDEuMDk4LjI3NC40NTcuNDEyLjk5NC40MTIgMS42MTFTMTUuMTMyIDkuMTIgMTQuODggOS42Yy0uMjI5LjQ4LS41NzIuODU2LTEuMDMgMS4xMy0uNDM0LjI1Mi0uOTQ4LjM4LTEuNTQyLjM4SDcuNTc2WiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface ResendLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function ResendLogo({ size = 40, radius = 10, alt = \"Resend\", style, ...props }: ResendLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

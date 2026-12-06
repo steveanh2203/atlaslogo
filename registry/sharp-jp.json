@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "sharp-jp",
+  "type": "registry:component",
+  "title": "Sharp",
+  "description": "Sharp (merchant, jp) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/sharp-jp.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzk5Q0MwMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xNC4yMjA5LjA4NzV2NS45NjEzbC0zLjc0MzMuNTAxMnYzLjUyMzNsMy43NDMzLS41MDEydjMuNTczNWwzLjQ5Mi0uNDY3MlY5LjEwNDdMMjQgOC4yNjM0bC0uNDYzMS0zLjQ2MTMtNS44MjQuNzc5NFYuMDg3NXpNNi4yODcgMS4xNDV2NS45NjE4TDAgNy45NDgzbC40NjM0IDMuNDYxMyA1Ljg1MTQtLjc4MzQgMy40NjQ0LS40NjM3VjEuMTQ1em0zLjUxOTggOS43MTg1bC0zLjQ5Mi40Njc1djMuNTc4bC02LjE4My44Mjc2LjQ2MzMgMy40NjEzIDUuODIzOS0uNzc5NnY1LjQ5NDJoMy40OTJ2LTUuOTYybDMuNjExNC0uNDgzNFYxMy45NDRsLTMuNzE1Ni40OTczem0xMy43MyAxLjc0MDVsLTUuODI0Ljc3OS0zLjQ5Mi40NjczdjkuMDE3OWgzLjQ5MnYtNS45NjE4TDI0IDE2LjA2NTJaIi8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface SharpJpLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function SharpJpLogo({ size = 40, radius = 10, alt = \"Sharp\", style, ...props }: SharpJpLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

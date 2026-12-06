@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "nokia",
+  "type": "registry:component",
+  "title": "Nokia",
+  "description": "Nokia (merchant, se) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/nokia.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwNUFGRiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xNi41OSA5LjM0OHY1LjMwNGguNzk2VjkuMzQ4Wm0tOC40OTctLjA5Yy0xLjU1IDAtMi43NTIgMS4xMjctMi43NTIgMi43NDIgMCAxLjY4NyAxLjIwMiAyLjc0MiAyLjc1MiAyLjc0MiAxLjU1IDAgMi43NTQtMS4wNTUgMi43NTEtMi43NDJhMi43MiAyLjcyIDAgMCAwLTIuNzUxLTIuNzQyWk0xMC4wNSAxMmMwIDEuMTk1LS44NzYgMS45ODctMS45NTcgMS45ODctMS4wODIgMC0xLjk1OC0uNzkyLTEuOTU4LTEuOTg3IDAtMS4xNzQuODc2LTEuOTg3IDEuOTU4LTEuOTg3IDEuMDggMCAxLjk1Ny44MTMgMS45NTcgMS45ODd6TTAgOS4xNzZ2NS40NzZoLjgxMnYtMy42MTlsNC4yMTggMy43OXYtMS4xMzV6TTExLjQ0MiAxMmwyLjk1MiAyLjY1MmgxLjE4NEwxMi42MjIgMTJsMi45NTYtMi42NTJoLTEuMTg0Wk0yNCAxNC42NTJoLS44NzVsLS42NC0xLjE3NWgtMi44OThsLS42NCAxLjE3NWgtLjg3NWwxLjA2LTEuOTU4aDIuOTM3bC0xLjQ2NS0yLjcyLjQzMi0uNzk4WiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface NokiaLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function NokiaLogo({ size = 40, radius = 10, alt = \"Nokia\", style, ...props }: NokiaLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

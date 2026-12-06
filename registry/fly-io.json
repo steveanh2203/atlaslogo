@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "fly-io",
+  "type": "registry:component",
+  "title": "Fly.io",
+  "description": "Fly.io (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/fly-io.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzI0MTc1QiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMS45ODcgMGMtMi40NS0uMDEtNS4wMDIuOTI1LTYuNTQxIDIuODk3LTEuMTcgMS41MDItMS42NjQgMy40NzQtMS40OSA1LjM1Ni4yOSAyLjExMiAxLjQ3NiAzLjk2IDIuNjc2IDUuNjcyYTQxLjUgNDEuNSAwIDAgMCA0LjIxNiA0LjgzMWMtMS4wNjMuODMyLTEuOTQzIDIuMjg2LTEuMzU3IDMuNjQ0LjgyMSAyLjMyIDQuNjY1IDIuMDUgNS4xMjItLjM3Mi4zOS0xLjI4OC0uNjk0LTIuNTMzLTEuNDI4LTMuMzA5IDIuMzg4LTIuNDMxIDQuNzA2LTUuMDM2IDYuMTctOC4xNDUuNTk1LTEuMzIuOTAyLTIuODAyLjYxNC00LjI0LS4yOC0yLjM0MS0xLjgyMy00LjQ3My0zLjk2Ny01LjQ2QzE0Ljc2LjI2NiAxMy4zNjQuMDE2IDExLjk4NyAwbS0uMjM2IDEuNTc3djE1LjUzNEM5Ljg4MSAxMy40ODMgNy43MjQgOS4yNjYgOC43MyA1LjA2OWMuMzUtMS41MzkgMS4yNTMtMy4zMDkgMy4wMi0zLjQ5Mm0xLjk5Ni4wNGMxLjUzNC4zNTcgMy4wMzEgMS4wOTYgMy45MDYgMi40OCAxLjMgMS45MyAxLjMxOCA0LjU1LjEgNi41MjEtMS4yNjggMi4zOTUtMy4wNiA0LjQ2My00LjkxNiA2LjQxNSAxLjQ3Mi0yLjk3NCAzLjA3NC02LjEwNiAzLjE4Mi05LjUtLjA0My0yLjA4LS40MzgtNC42MTItMi4yNzItNS45MTZNMTEuOTcgMjAuMTAzYy44NDguMzQyIDEuNTk3IDEuOTgzLjE1MyAyLjE3My0uNjY0LjE1LTEuMzY3LS41OTktLjk5NS0xLjIyMi4yMTMtLjM1NS40ODgtLjczLjg0Mi0uOTUiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface FlyIoLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function FlyIoLogo({ size = 40, radius = 10, alt = \"Fly.io\", style, ...props }: FlyIoLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "hotjar",
+  "type": "registry:component",
+  "title": "Hotjar",
+  "description": "Hotjar (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/hotjar.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZGM0MwMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMC4xMTkgOS44MTRDMTIuODk5IDguMjcgMTYuNzA0IDYuMTU1IDE2LjcwNCAwaC00LjYwOWMwIDMuNDQ0LTEuNjc2IDQuMzc1LTQuMjE0IDUuNzg2QzUuMSA3LjMzIDEuMjk1IDkuNDQ0IDEuMjk1IDE1LjZoNC42MWMwLTMuNDQ0IDEuNjc2LTQuMzc2IDQuMjE0LTUuNzg2ek0xOC4wOTYgOC40YzAgMy40NDQtMS42NzcgNC4zNzYtNC4yMTUgNS43ODUtMi43NzggMS41NDQtNi41ODUgMy42Ni02LjU4NSA5LjgxNWg0LjYwOWMwLTMuNDQ0IDEuNjc2LTQuMzc2IDQuMjE0LTUuNzg2IDIuNzgtMS41NDQgNi41ODYtMy42NTggNi41ODYtOS44MTRoLTQuNjA5eiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface HotjarLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function HotjarLogo({ size = 40, radius = 10, alt = \"Hotjar\", style, ...props }: HotjarLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

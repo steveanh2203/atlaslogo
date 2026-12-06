@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "southwest-airlines",
+  "type": "registry:component",
+  "title": "Southwest Airlines",
+  "description": "Southwest Airlines (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/southwest-airlines.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzMwNENCMiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0yMi4xNjMgMi40MTlDMjEuMDM4IDEuMjE5IDE5LjM1LjU4IDE3LjQzNy41OGMtMi4wNjIgMC0zLjYzNy42NzUtNC43MjUgMS4yNzUgMi4wNjMgMS4xNjMgNi41MjYgMy43NSAxMS4xNzUgNy4xNjMuMDc1LS40NS4xMTMtLjkzOC4xMTMtMS4zODgtLjAzOC0yLjE3NS0uNjc1LTQuMDEyLTEuODM3LTUuMjEyem0xLjM1IDguMjEyQzE4LjE4NiA2LjI0NCAxNSA0LjAzMSAxMS41NSAxLjk3IDEwLjYxMiAxLjQwNiA4Ljc3NS41OCA2LjY3NS41OCA0LjY4OC41ODEgMyAxLjIyIDEuODM3IDIuNDIgMS4wODcgMy4yMDYuNTYzIDQuMTguMjYyIDUuMzggMyA3LjI5NCAxMC40NjIgMTIuNjU2IDE4IDE4LjU4MWMyLjUxMi0yLjM2MiA0LjYxMy01LjEgNS41MTItNy45NXpNMCA3Ljc4MWMwIDYuMTUgNi40ODcgMTEuODUgMTIgMTUuNjM4IDEuNTc1LTEuMDg4IDMuMjI1LTIuMzI1IDQuOC0zLjcxM0E3MzYuODcxIDczNi44NzEgMCAwIDAgLjE1IDYuMTMxQy4wMzggNi42MiAwIDcuMTgxIDAgNy43ODFaIi8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface SouthwestAirlinesLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function SouthwestAirlinesLogo({ size = 40, radius = 10, alt = \"Southwest Airlines\", style, ...props }: SouthwestAirlinesLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

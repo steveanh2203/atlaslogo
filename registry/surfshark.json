@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "surfshark",
+  "type": "registry:component",
+  "title": "Surfshark",
+  "description": "Surfshark (merchant, nl) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/surfshark.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzFFQkZCRiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMS40NyAwQzcuODE1LjIgNi4zIDIuMjkzIDUuODcyIDMuNDNjLTEuNjE1IDQuODY2LTMuMTI3IDE0LjMyNS0zLjMzIDE1LjY2Mi0uMjAxIDEuMzEtLjIyOCAyLjExOS0uMjI4IDIuMTE5IDAgLjMyOC4wMjYuNzA1LjEwMiAxLjA1OS40NTQgMS4yODYgMS43OTIgMi4zNyA0Ljc2OCAxLjI4N2ExOTIuMzUzIDE5Mi4zNTMgMCAwIDAgOS41MzMtNC40NGMxLjM4Ny0uODA3IDMuMjI3LTIuMzIgNC4yMzYtNC4zMTIuNDA0LS44MDcuNjgyLTEuNzE2LjczMy0yLjY1di0uNDUyYy0uMDI2LTIuMjk1LS4wNTItNC42OTItLjIwNC03LjAxMyAwIDAtLjEyNS0xLjQ4OC0uMi0yLjAxNy0uMDc2LS41My0uMTc3LS43MzMtLjE3Ny0uNzMzQzIwLjYyNi45MDYgMTkuNjkzLjM4IDE4LjcxLjEyNiAxOC4yMy4wMjYgMTcuNy4wMjQgMTcuMDk1IDBabTQuNjkyIDQuNDRoLjI1MmMuMjc3IDAgLjQ4LjIuNDguNDUyVjYuNTNjMCAuMjUyLS4yMDMuNDU1LS40OC40NTVoLS4yNTJjLTEuNTg5IDAtMi44NzUgMS4yNi0yLjg3NSAyLjh2Mi40OThjMCAyLjk3Ni0yLjQ3MiA1LjM3LTUuNDk4IDUuMzdoLS4yNTRjLS4yNzcgMC0uNDc4LS4yLS40NzgtLjQ1MnYtMS42NGMwLS4yNTMuMjI2LS40NTQuNDc4LS40NTRoLjI1NGMxLjU4OSAwIDIuODc1LTEuMjYyIDIuODc1LTIuOFY5LjgxYzAtMi45NzcgMi40NzItNS4zNzMgNS40OTgtNS4zNzN6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface SurfsharkLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function SurfsharkLogo({ size = 40, radius = 10, alt = \"Surfshark\", style, ...props }: SurfsharkLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

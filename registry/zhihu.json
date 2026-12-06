@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "zhihu",
+  "type": "registry:component",
+  "title": "Zhihu",
+  "description": "Zhihu (merchant, cn) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/zhihu.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwODRGRiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik01LjcyMSAwQzIuMjUxIDAgMCAyLjI1IDAgNS43MTlWMTguMjhDMCAyMS43NTEgMi4yNTIgMjQgNS43MjEgMjRoMTIuNTZDMjEuNzUxIDI0IDI0IDIxLjc1IDI0IDE4LjI4MVY1LjcyQzI0IDIuMjQ5IDIxLjc1IDAgMTguMjgxIDB6bTEuOTY0IDQuMDc4Yy0uMjcxLjczLS41IDEuNDM0LS42OCAyLjExaDQuNTg3Yy41NDUtLjAwNi40NDUgMS4xNjguNDQ1IDEuMTcxSDkuMzg0YTU4LjEwNCA1OC4xMDQgMCAwMS0uMTEyIDMuNzk3aDIuNzEyYy4zODguMDIzLjM5MyAxLjI1MS4zOTMgMS4yNjZIOS4xODNhOS4yMjMgOS4yMjMgMCAwMS0uNDA4IDIuMTAybC43NTctLjYwNGMuNDUyLjQ1NiAxLjUxMiAxLjcxMiAxLjkwNiAyLjE3Ny40NzMuNjgxLjA2MyAyLjA4MS4wNjMgMi4wODFsLTIuNzk0LTMuMzgyYy0uNjUzIDIuNTE4LTEuODQ1IDMuNjA3LTEuODQ1IDMuNjA3LS41MjMuNDY4LTEuNTguODItMi42NC41MTYgMi4yMTgtMS43MyAzLjQ0LTMuOTE3IDMuNjY3LTYuNDk3SDQuNDkxYzAtLjAxNS4xOTctMS4yNDMuODA2LTEuMjY2aDIuNzFjLjAyNC0uMzIuMDg2LTMuMjU0LjA4Ni0zLjc5N0g2LjU5OGMtLjEzNi40MDYtLjE1OC40NDctLjI2OC43NTMtLjU5NCAxLjA5NS0xLjYwMyAxLjEyMi0xLjkwNyAxLjE1NS45MDYtMS44MjEgMS40MTYtMy42IDEuNTkxLTQuMDY0LjQyNS0xLjEyNCAxLjY3MS0xLjEyNSAxLjY3MS0xLjEyNXpNMTMuMDc4IDZoNi4zNzd2MTEuMzNoLTIuNTczbC0yLjE4NCAxLjM3My0uNDAxLTEuMzczaC0xLjIxOXptMS4zMTMgMS4yMTl2OC44NmguNjIzbC4yNjMuOTM3IDEuNDU1LS45MzhoMS40NTZ2LTguODZ6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface ZhihuLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function ZhihuLogo({ size = 40, radius = 10, alt = \"Zhihu\", style, ...props }: ZhihuLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

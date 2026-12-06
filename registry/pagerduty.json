@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "pagerduty",
+  "type": "registry:component",
+  "title": "PagerDuty",
+  "description": "PagerDuty (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/pagerduty.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzA2QUMzOCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xNi45NjUgMS4xOEMxNS4wODUuMTY0IDEzLjc2OSAwIDEwLjY4MyAwSDMuNzN2MTQuNTVoNi45MjZjMi43NDMgMCA0LjgtLjE2NCA2LjYxLTEuMzcgMS45NzUtMS4zMDMgMy4wMDQtMy40ODQgMy4wMDQtNi4wMDcgMC0yLjcxNi0xLjI2Mi00Ljg5Ni0zLjMwNS01Ljk5NHptLTUuNSAxMC4zMjZoLTQuMjFWMy4xMTNsMy45NzctLjAyN2MzLjYyLS4wMjggNS40MyAxLjIzNCA1LjQzIDQuMTI4IDAgMy4xMTMtMi4yNDggNC4yOTItNS4xOTcgNC4yOTJ6TTMuNzMgMTcuNjFoMy41MjVWMjRIMy43M1oiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface PagerdutyLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function PagerdutyLogo({ size = 40, radius = 10, alt = \"PagerDuty\", style, ...props }: PagerdutyLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

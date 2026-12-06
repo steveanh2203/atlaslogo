@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "formula-1",
+  "type": "registry:component",
+  "title": "Formula 1",
+  "description": "Formula 1 (merchant, gb) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/formula-1.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0UxMDYwMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik05LjYgMTEuMjRoNy45MUwxOS43NSA5SDkuMzljLTIuODUgMC0zLjYyLjM0LTUuMTcgMS44MUMyLjcxIDEyLjMgMCAxNSAwIDE1aDMuMzhjLjc3LS43NSAyLjItMi4xMyAyLjg1LTIuNzUuOTItLjg3IDEuMzctMS4wMSAzLjM3LTEuMDF6TTIwLjM5IDlsLTYgNkgxOGw2LTZoLTMuNjF6bS0zLjI1IDIuNjFIOS44OGMtMi4yMiAwLTIuNi4xMi0zLjU1IDEuMDdDNS40NCAxMy41NyA0IDE1IDQgMTVoMy4xNWwuNzUtLjc1Yy40OS0uNDkuNzUtLjU1IDEuNzgtLjU1aDUuMzdsMi4wOS0yLjA5eiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface Formula1LogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function Formula1Logo({ size = 40, radius = 10, alt = \"Formula 1\", style, ...props }: Formula1LogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

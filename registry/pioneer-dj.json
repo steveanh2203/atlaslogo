@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "pioneer-dj",
+  "type": "registry:component",
+  "title": "Pioneer DJ",
+  "description": "Pioneer DJ (merchant, jp) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/pioneer-dj.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzFBMTkyOCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xNS40NiA1LjU2OWMxLjQ3NCAxLjE0NCAxLjcxNSAyLjY5NSAxLjEwNyA0LjMxOS0uNTY1IDEuNTAzLTEuODMzIDIuOTYtMy44MjcgNC4wODctMi4yMSAxLjIyNy00LjQ5OCAxLjU1NC02Ljk5MyAxLjU1NEgwTDQuMjEyIDQuMzA4aDUuMDUxYzIuNTQ4IDAgNC43LjEgNi4xOTcgMS4yNnptLTMuMTEyIDQuMjM1Yy4zMy0uODg0LjI0Ni0yLjIwMi0uMzQtMi45MDYtLjY1OC0uNzgyLTEuNjczLS44NzMtMy4xMzgtLjg3M2wtLjcxNi4wMTZzLS42MTYtLjA3LS44NjYuNDljLS4xNTMuMzUuMDY0LS4yNjMtMi40MTIgNi4zNDEtLjMyNi44NzYuNDUyLjkxOS40NTIuOTE5czIuNzk0LjE3IDUuMTMyLTEuNDQ4Yy45OTEtLjY4NSAxLjU3Ny0xLjcwNSAxLjg4OC0yLjUzOXptNS45MzgtMS40NjdMMjQgOC4zNjZsLTIuODkyIDcuNzMxYy0uOTQ0IDIuNTE4LTIuODk2IDMuNTk1LTYuODEyIDMuNTk1bC0zLjA1OC0uMDQuNzMxLTEuNzQ2YzQuNDI3LjIxIDUuMjI1LTEuNzYgNS4zNjUtMi4xMzlsMS44NDYtNC45NjZzLjMxNy0uODg0LS40MDItLjg4NGgtMS4xMzJaIi8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface PioneerDjLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function PioneerDjLogo({ size = 40, radius = 10, alt = \"Pioneer DJ\", style, ...props }: PioneerDjLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

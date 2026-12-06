@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "crunchbase",
+  "type": "registry:component",
+  "title": "Crunchbase",
+  "description": "Crunchbase (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/crunchbase.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAyODhEMSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0yMS42IDBIMi40QTIuNDEgMi40MSAwIDAgMCAwIDIuNHYxOS4yQTIuNDEgMi40MSAwIDAgMCAyLjQgMjRoMTkuMmEyLjQxIDIuNDEgMCAwIDAgMi40LTIuNFYyLjRBMi40MSAyLjQxIDAgMCAwIDIxLjYgMHpNNy4wNDUgMTQuNDY1QTIuMTEgMi4xMSAwIDAgMCA5Ljg0IDEzLjQyaDEuNjZhMy42OSAzLjY5IDAgMSAxIDAtMS43NUg5Ljg0YTIuMTEgMi4xMSAwIDEgMC0yLjc5NSAyLjc5NXptMTEuMzQ1Ljg0NWEzLjU1IDMuNTUgMCAwIDEtMS4wNi42MyAzLjY4IDMuNjggMCAwIDEtMy4zOS0uMzh2LjM4aC0xLjUxVjUuMzdoMS41djQuMTFhMy43NCAzLjc0IDAgMCAxIDEuOC0uNjNIMTZhMy42NyAzLjY3IDAgMCAxIDIuMzkgNi40NnptLS4yMjMtMi43NjZhMi4xMDQgMi4xMDQgMCAxIDEtNC4yMDcgMCAyLjEwNCAyLjEwNCAwIDAgMSA0LjIwNyAweiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface CrunchbaseLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function CrunchbaseLogo({ size = 40, radius = 10, alt = \"Crunchbase\", style, ...props }: CrunchbaseLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

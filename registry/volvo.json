@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "volvo",
+  "type": "registry:component",
+  "title": "Volvo",
+  "description": "Volvo (merchant, se) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/volvo.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwMzA1NyIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMC44NzMgMTIuNTg0aC40OWwtLjAwMS0xLjQ1MmgtLjQ4OXYtLjMyMmgxLjk0di4zMjJoLS40ODN2MS40NTFoLjQ0OWMuNDE1IDAgLjY4Ny0uMjc0LjY4Ny0uNjQ2aC4zMnYuOTcyaC0yLjkxM3YtLjMyNXptNC4zMTMuMzI3aDEuMTM0bC45NjItMS43NzloLjQ4MnYtLjMyMmgtMS40NXYuMzIyaC40MTlsLS43MDEgMS4yOTUtLjcxLTEuMjk1aC41MWwtLjAwMi0uMzIyaC0yLjEwNHYuMzIyaC40ODJsLjk3OCAxLjc3OXpNNS4wNzMgMTAuODFIMi45Njh2LjMyMmguNDgxbC45OCAxLjc3OWgxLjEzM2wuOTYyLTEuNzc5aC40ODJ2LS4zMjJoLTEuNDV2LjMyMmguNDE4bC0uNyAxLjI5NS0uNzEtMS4yOTVoLjUwOXYtLjMyMnptMy43MDctLjA0NGMuOTc1IDAgMS40OTguNDg2IDEuNDk4IDEuMDk2IDAgLjYxOC0uNDk0IDEuMTExLTEuNDkzIDEuMTExLS45OTkgMC0xLjQ5Ny0uNDkzLTEuNDk3LTEuMTExIDAtLjYxLjUxNy0xLjA5NiAxLjQ5Mi0xLjA5NnptLjAxNy4zM2MtLjMzMy0uMDA1LS41MjcuMzQ4LS41MzQuNzUzLS4wMDYuMzkuMTUuNzg0LjUwNi43OS4zNjYuMDA3LjUyNC0uMzkuNTMtLjc3Mi4wMDgtLjQwNS0uMTY4LS43NjQtLjUwMi0uNzd6bTEwLjczOC0uMzNjLjk3NCAwIDEuNDk3LjQ4NiAxLjQ5NyAxLjA5NiAwIC42MTgtLjQ5MyAxLjExMS0xLjQ5MiAxLjExMS0xIDAtMS40OTgtLjQ5My0xLjQ5OC0xLjExMSAwLS42MS41MTgtMS4wOTYgMS40OTMtMS4wOTZ6bS0uNTE3IDEuMDgzYy0uMDA3LjM5LjE1Ljc4NC41MDYuNzkuMzY2LjAwNy41MjQtLjM5LjUzLS43NzIuMDA4LS40MDUtLjE2OC0uNzY0LS41MDItLjc3LS4zMzMtLjAwNi0uNTI3LjM0Ny0uNTM0Ljc1MnptMi44NTctNi42NjdMMjAuNjU2IDYuNEExMC4yNiAxMC4yNiAwIDAgMSAyMi4zMDggMTJjMCA1LjY5My00LjYxNSAxMC4zMDgtMTAuMzA4IDEwLjMwOFMxLjY5MiAxNy42OTMgMS42OTIgMTIgNi4zMDcgMS42OTIgMTIgMS42OTJjMi4wNyAwIDMuOTk2LjYxIDUuNjExIDEuNjZsMS4yMTktMS4yMTlBMTEuOTQ0IDExLjk0NCAwIDAgMCAxMiAwQzUuMzczIDAgMCA1LjM3MyAwIDEyczUuMzczIDEyIDEyIDEyIDEyLTUuMzczIDEyLTEyYzAtMi41MzMtLjc4NS00Ljg4Mi0yLjEyNS02LjgxOHpNMTguMDM2LjQ3MnYuMzM3Yy43MjguMzk0IDEuNDEzLjg1OSAyLjA0NyAxLjM4MmwtMS43MSAxLjcxYTEwLjI5IDEwLjI5IDAgMCAxIDEuNzM1IDEuNzMybDEuNzA4LTEuNzA4Yy41MjQuNjM2Ljk4OSAxLjMyMiAxLjM4NCAyLjAzOGguMzI4Vi40NzNoLTUuNDkyeiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface VolvoLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function VolvoLogo({ size = 40, radius = 10, alt = \"Volvo\", style, ...props }: VolvoLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

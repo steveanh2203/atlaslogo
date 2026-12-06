@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "dribbble",
+  "type": "registry:component",
+  "title": "Dribbble",
+  "description": "Dribbble (merchant, ca) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/dribbble.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0VBNEM4OSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMiAyNEM1LjM4NSAyNCAwIDE4LjYxNSAwIDEyUzUuMzg1IDAgMTIgMHMxMiA1LjM4NSAxMiAxMi01LjM4NSAxMi0xMiAxMnptMTAuMTItMTAuMzU4Yy0uMzUtLjExLTMuMTctLjk1My02LjM4NC0uNDM4IDEuMzQgMy42ODQgMS44ODcgNi42ODQgMS45OTIgNy4zMDggMi4zLTEuNTU1IDMuOTM2LTQuMDIgNC4zOTUtNi44N3ptLTYuMTE1IDcuODA4Yy0uMTUzLS45LS43NS00LjAzMi0yLjE5LTcuNzdsLS4wNjYuMDJjLTUuNzkgMi4wMTUtNy44NiA2LjAyNS04LjA0IDYuNCAxLjczIDEuMzU4IDMuOTIgMi4xNjYgNi4yOSAyLjE2NiAxLjQyIDAgMi43Ny0uMjkgNC0uODE0em0tMTEuNjItMi41OGMuMjMyLS40IDMuMDQ1LTUuMDU1IDguMzMyLTYuNzY1LjEzNS0uMDQ1LjI3LS4wODQuNDA1LS4xMi0uMjYtLjU4NS0uNTQtMS4xNjctLjgzMi0xLjc0QzcuMTcgMTEuNzc1IDIuMjA2IDExLjcxIDEuNzU2IDExLjdsLS4wMDQuMzEyYzAgMi42MzMuOTk4IDUuMDM3IDIuNjM0IDYuODU1em0tMi40Mi04Ljk1NWMuNDYuMDA4IDQuNjgzLjAyNiA5LjQ3Ny0xLjI0OC0xLjY5OC0zLjAxOC0zLjUzLTUuNTU4LTMuOC01LjkyOC0yLjg2OCAxLjM1LTUuMDEgMy45OS01LjY3NiA3LjE3ek05LjYgMi4wNTJjLjI4Mi4zOCAyLjE0NSAyLjkxNCAzLjgyMiA2IDMuNjQ1LTEuMzY1IDUuMTktMy40NCA1LjM3My0zLjcwMi0xLjgxLTEuNjEtNC4xOS0yLjU4Ni02Ljc5NS0yLjU4Ni0uODI1IDAtMS42My4xLTIuNC4yODV6bTEwLjMzNSAzLjQ4M2MtLjIxOC4yOS0xLjkzNSAyLjQ5My01LjcyNCA0LjA0LjI0LjQ5LjQ3Ljk4NS42OCAxLjQ4Ni4wOC4xOC4xNS4zNi4yMi41MyAzLjQxLS40MyA2LjguMjYgNy4xNC4zMy0uMDItMi40Mi0uODgtNC42NC0yLjMxLTYuMzh6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface DribbbleLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function DribbbleLogo({ size = 40, radius = 10, alt = \"Dribbble\", style, ...props }: DribbbleLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

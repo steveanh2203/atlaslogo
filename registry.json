@@ -4024,6 +4024,1266 @@
       ]
     },
     {
+      "name": "coinbase",
+      "type": "registry:component",
+      "title": "Coinbase",
+      "description": "Coinbase (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/coinbase.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "binance",
+      "type": "registry:component",
+      "title": "Binance",
+      "description": "Binance (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/binance.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "tradingview",
+      "type": "registry:component",
+      "title": "TradingView",
+      "description": "TradingView (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/tradingview.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "quickbooks",
+      "type": "registry:component",
+      "title": "QuickBooks",
+      "description": "QuickBooks (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/quickbooks.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "khan-academy",
+      "type": "registry:component",
+      "title": "Khan Academy",
+      "description": "Khan Academy (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/khan-academy.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "skillshare",
+      "type": "registry:component",
+      "title": "Skillshare",
+      "description": "Skillshare (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/skillshare.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "codecademy",
+      "type": "registry:component",
+      "title": "Codecademy",
+      "description": "Codecademy (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/codecademy.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "edx",
+      "type": "registry:component",
+      "title": "edX",
+      "description": "edX (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/edx.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "quizlet",
+      "type": "registry:component",
+      "title": "Quizlet",
+      "description": "Quizlet (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/quizlet.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "pluralsight",
+      "type": "registry:component",
+      "title": "Pluralsight",
+      "description": "Pluralsight (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/pluralsight.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "datacamp",
+      "type": "registry:component",
+      "title": "DataCamp",
+      "description": "DataCamp (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/datacamp.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "kahoot",
+      "type": "registry:component",
+      "title": "Kahoot!",
+      "description": "Kahoot! (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/kahoot.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "udacity",
+      "type": "registry:component",
+      "title": "Udacity",
+      "description": "Udacity (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/udacity.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "leetcode",
+      "type": "registry:component",
+      "title": "LeetCode",
+      "description": "LeetCode (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/leetcode.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "anki",
+      "type": "registry:component",
+      "title": "Anki",
+      "description": "Anki (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/anki.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "moneygram",
+      "type": "registry:component",
+      "title": "MoneyGram",
+      "description": "MoneyGram (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/moneygram.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "payoneer",
+      "type": "registry:component",
+      "title": "Payoneer",
+      "description": "Payoneer (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/payoneer.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "strava",
+      "type": "registry:component",
+      "title": "Strava",
+      "description": "Strava (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/strava.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "headspace",
+      "type": "registry:component",
+      "title": "Headspace",
+      "description": "Headspace (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/headspace.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "fitbit",
+      "type": "registry:component",
+      "title": "Fitbit",
+      "description": "Fitbit (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/fitbit.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "garmin",
+      "type": "registry:component",
+      "title": "Garmin",
+      "description": "Garmin (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/garmin.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "alltrails",
+      "type": "registry:component",
+      "title": "AllTrails",
+      "description": "AllTrails (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/alltrails.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "eventbrite",
+      "type": "registry:component",
+      "title": "Eventbrite",
+      "description": "Eventbrite (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/eventbrite.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "humble-bundle",
+      "type": "registry:component",
+      "title": "Humble Bundle",
+      "description": "Humble Bundle (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/humble-bundle.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "itch-io",
+      "type": "registry:component",
+      "title": "itch.io",
+      "description": "itch.io (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/itch-io.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "chess-com",
+      "type": "registry:component",
+      "title": "Chess.com",
+      "description": "Chess.com (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/chess-com.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "tidal",
+      "type": "registry:component",
+      "title": "TIDAL",
+      "description": "TIDAL (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/tidal.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "substack",
+      "type": "registry:component",
+      "title": "Substack",
+      "description": "Substack (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/substack.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "medium",
+      "type": "registry:component",
+      "title": "Medium",
+      "description": "Medium (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/medium.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "nebula",
+      "type": "registry:component",
+      "title": "Nebula",
+      "description": "Nebula (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/nebula.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "plex",
+      "type": "registry:component",
+      "title": "Plex",
+      "description": "Plex (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/plex.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "supabase",
+      "type": "registry:component",
+      "title": "Supabase",
+      "description": "Supabase (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/supabase.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "render",
+      "type": "registry:component",
+      "title": "Render",
+      "description": "Render (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/render.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "railway",
+      "type": "registry:component",
+      "title": "Railway",
+      "description": "Railway (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/railway.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "fly-io",
+      "type": "registry:component",
+      "title": "Fly.io",
+      "description": "Fly.io (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/fly-io.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "mongodb",
+      "type": "registry:component",
+      "title": "MongoDB",
+      "description": "MongoDB (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/mongodb.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "datadog",
+      "type": "registry:component",
+      "title": "Datadog",
+      "description": "Datadog (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/datadog.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "sentry",
+      "type": "registry:component",
+      "title": "Sentry",
+      "description": "Sentry (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/sentry.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "fastly",
+      "type": "registry:component",
+      "title": "Fastly",
+      "description": "Fastly (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/fastly.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "akamai",
+      "type": "registry:component",
+      "title": "Akamai",
+      "description": "Akamai (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/akamai.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "vultr",
+      "type": "registry:component",
+      "title": "Vultr",
+      "description": "Vultr (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/vultr.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "netlify",
+      "type": "registry:component",
+      "title": "Netlify",
+      "description": "Netlify (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/netlify.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "heroku",
+      "type": "registry:component",
+      "title": "Heroku",
+      "description": "Heroku (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/heroku.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "perplexity",
+      "type": "registry:component",
+      "title": "Perplexity",
+      "description": "Perplexity (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/perplexity.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "jetbrains",
+      "type": "registry:component",
+      "title": "JetBrains",
+      "description": "JetBrains (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/jetbrains.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "gitlab",
+      "type": "registry:component",
+      "title": "GitLab",
+      "description": "GitLab (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/gitlab.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "postman",
+      "type": "registry:component",
+      "title": "Postman",
+      "description": "Postman (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/postman.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "loom",
+      "type": "registry:component",
+      "title": "Loom",
+      "description": "Loom (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/loom.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "airtable",
+      "type": "registry:component",
+      "title": "Airtable",
+      "description": "Airtable (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/airtable.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "clickup",
+      "type": "registry:component",
+      "title": "ClickUp",
+      "description": "ClickUp (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/clickup.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "asana",
+      "type": "registry:component",
+      "title": "Asana",
+      "description": "Asana (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/asana.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "hubspot",
+      "type": "registry:component",
+      "title": "HubSpot",
+      "description": "HubSpot (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/hubspot.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "salesforce",
+      "type": "registry:component",
+      "title": "Salesforce",
+      "description": "Salesforce (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/salesforce.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "zendesk",
+      "type": "registry:component",
+      "title": "Zendesk",
+      "description": "Zendesk (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/zendesk.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "intercom",
+      "type": "registry:component",
+      "title": "Intercom",
+      "description": "Intercom (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/intercom.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "mailchimp",
+      "type": "registry:component",
+      "title": "Mailchimp",
+      "description": "Mailchimp (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/mailchimp.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "webflow",
+      "type": "registry:component",
+      "title": "Webflow",
+      "description": "Webflow (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/webflow.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "bitwarden",
+      "type": "registry:component",
+      "title": "Bitwarden",
+      "description": "Bitwarden (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/bitwarden.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "replit",
+      "type": "registry:component",
+      "title": "Replit",
+      "description": "Replit (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/replit.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "airasia",
+      "type": "registry:component",
+      "title": "AirAsia",
+      "description": "AirAsia (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/airasia.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "tesla-supercharger",
+      "type": "registry:component",
+      "title": "Tesla Supercharger",
+      "description": "Tesla Supercharger (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/tesla-supercharger.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "okx",
+      "type": "registry:component",
+      "title": "OKX",
+      "description": "OKX (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/okx.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "kucoin",
+      "type": "registry:component",
+      "title": "KuCoin",
+      "description": "KuCoin (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/kucoin.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "uphold",
+      "type": "registry:component",
+      "title": "Uphold",
+      "description": "Uphold (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/uphold.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "kickstarter",
+      "type": "registry:component",
+      "title": "Kickstarter",
+      "description": "Kickstarter (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/kickstarter.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "gofundme",
+      "type": "registry:component",
+      "title": "GoFundMe",
+      "description": "GoFundMe (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/gofundme.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "buy-me-a-coffee",
+      "type": "registry:component",
+      "title": "Buy Me a Coffee",
+      "description": "Buy Me a Coffee (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/buy-me-a-coffee.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "ko-fi",
+      "type": "registry:component",
+      "title": "Ko-fi",
+      "description": "Ko-fi (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/ko-fi.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "opencollective",
+      "type": "registry:component",
+      "title": "Open Collective",
+      "description": "Open Collective (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/opencollective.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "gumroad",
+      "type": "registry:component",
+      "title": "Gumroad",
+      "description": "Gumroad (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/gumroad.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "lemon-squeezy",
+      "type": "registry:component",
+      "title": "Lemon Squeezy",
+      "description": "Lemon Squeezy (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/lemon-squeezy.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "coinmarketcap",
+      "type": "registry:component",
+      "title": "CoinMarketCap",
+      "description": "CoinMarketCap (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/coinmarketcap.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "zotero",
+      "type": "registry:component",
+      "title": "Zotero",
+      "description": "Zotero (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/zotero.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "hackerrank",
+      "type": "registry:component",
+      "title": "HackerRank",
+      "description": "HackerRank (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/hackerrank.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "codewars",
+      "type": "registry:component",
+      "title": "Codewars",
+      "description": "Codewars (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/codewars.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "exercism",
+      "type": "registry:component",
+      "title": "Exercism",
+      "description": "Exercism (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/exercism.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "sololearn",
+      "type": "registry:component",
+      "title": "Sololearn",
+      "description": "Sololearn (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/sololearn.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "kaggle",
+      "type": "registry:component",
+      "title": "Kaggle",
+      "description": "Kaggle (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/kaggle.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "scrimba",
+      "type": "registry:component",
+      "title": "Scrimba",
+      "description": "Scrimba (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/scrimba.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "bandcamp",
+      "type": "registry:component",
+      "title": "Bandcamp",
+      "description": "Bandcamp (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/bandcamp.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "discogs",
+      "type": "registry:component",
+      "title": "Discogs",
+      "description": "Discogs (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/discogs.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "letterboxd",
+      "type": "registry:component",
+      "title": "Letterboxd",
+      "description": "Letterboxd (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/letterboxd.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "curseforge",
+      "type": "registry:component",
+      "title": "CurseForge",
+      "description": "CurseForge (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/curseforge.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "steelseries",
+      "type": "registry:component",
+      "title": "SteelSeries",
+      "description": "SteelSeries (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/steelseries.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "upstash",
+      "type": "registry:component",
+      "title": "Upstash",
+      "description": "Upstash (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/upstash.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "turso",
+      "type": "registry:component",
+      "title": "Turso",
+      "description": "Turso (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/turso.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "resend",
+      "type": "registry:component",
+      "title": "Resend",
+      "description": "Resend (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/resend.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "grafana",
+      "type": "registry:component",
+      "title": "Grafana",
+      "description": "Grafana (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/grafana.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "cloudinary",
+      "type": "registry:component",
+      "title": "Cloudinary",
+      "description": "Cloudinary (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/cloudinary.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "todoist",
+      "type": "registry:component",
+      "title": "Todoist",
+      "description": "Todoist (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/todoist.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "cal-com",
+      "type": "registry:component",
+      "title": "Cal.com",
+      "description": "Cal.com (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/cal-com.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "mega-nz",
+      "type": "registry:component",
+      "title": "MEGA",
+      "description": "MEGA (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/mega-nz.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "ghost-cms",
+      "type": "registry:component",
+      "title": "Ghost",
+      "description": "Ghost (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/ghost-cms.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "wordpress",
+      "type": "registry:component",
+      "title": "WordPress.com",
+      "description": "WordPress.com (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/wordpress.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "sanity",
+      "type": "registry:component",
+      "title": "Sanity",
+      "description": "Sanity (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/sanity.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "plausible",
+      "type": "registry:component",
+      "title": "Plausible",
+      "description": "Plausible (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/plausible.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "hotjar",
+      "type": "registry:component",
+      "title": "Hotjar",
+      "description": "Hotjar (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/hotjar.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "jollibee",
+      "type": "registry:component",
+      "title": "Jollibee",
+      "description": "Jollibee (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/jollibee.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "waze",
+      "type": "registry:component",
+      "title": "Waze",
+      "description": "Waze (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/waze.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "air-serbia",
+      "type": "registry:component",
+      "title": "Air Serbia",
+      "description": "Air Serbia (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/air-serbia.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "fiverr",
+      "type": "registry:component",
+      "title": "Fiverr",
+      "description": "Fiverr (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/fiverr.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "hostinger",
+      "type": "registry:component",
+      "title": "Hostinger",
+      "description": "Hostinger (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/hostinger.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "excalidraw",
+      "type": "registry:component",
+      "title": "Excalidraw",
+      "description": "Excalidraw (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/excalidraw.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "prezi",
+      "type": "registry:component",
+      "title": "Prezi",
+      "description": "Prezi (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/prezi.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "zen-browser",
+      "type": "registry:component",
+      "title": "Zen Browser",
+      "description": "Zen Browser (merchant, global) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/zen-browser.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
       "name": "lulu-hypermarket",
       "type": "registry:component",
       "title": "LuLu Hypermarket",
@@ -4151,6 +5411,18 @@
       "files": [
         {
           "path": "components/logos/rta-dubai.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "telegram",
+      "type": "registry:component",
+      "title": "Telegram",
+      "description": "Telegram (merchant, ae) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/telegram.tsx",
           "type": "registry:component"
         }
       ]
@@ -4324,6 +5596,66 @@
       ]
     },
     {
+      "name": "xero",
+      "type": "registry:component",
+      "title": "Xero",
+      "description": "Xero (merchant, au) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/xero.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "afterpay",
+      "type": "registry:component",
+      "title": "Afterpay",
+      "description": "Afterpay (merchant, au) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/afterpay.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "pocket-casts",
+      "type": "registry:component",
+      "title": "Pocket Casts",
+      "description": "Pocket Casts (merchant, au) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/pocket-casts.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "freelancer",
+      "type": "registry:component",
+      "title": "Freelancer",
+      "description": "Freelancer (merchant, au) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/freelancer.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "dovetail",
+      "type": "registry:component",
+      "title": "Dovetail",
+      "description": "Dovetail (merchant, au) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/dovetail.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
       "name": "ifood",
       "type": "registry:component",
       "title": "iFood",
@@ -4451,6 +5783,30 @@
       "files": [
         {
           "path": "components/logos/azul.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "pix",
+      "type": "registry:component",
+      "title": "Pix",
+      "description": "Pix (merchant, br) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/pix.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "picpay",
+      "type": "registry:component",
+      "title": "PicPay",
+      "description": "PicPay (merchant, br) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/picpay.tsx",
           "type": "registry:component"
         }
       ]
@@ -4624,6 +5980,150 @@
       ]
     },
     {
+      "name": "tailscale",
+      "type": "registry:component",
+      "title": "Tailscale",
+      "description": "Tailscale (merchant, ca) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/tailscale.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "interac",
+      "type": "registry:component",
+      "title": "Interac",
+      "description": "Interac (merchant, ca) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/interac.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "rakuten-kobo",
+      "type": "registry:component",
+      "title": "Kobo",
+      "description": "Kobo (merchant, ca) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/rakuten-kobo.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "rumble",
+      "type": "registry:component",
+      "title": "Rumble",
+      "description": "Rumble (merchant, ca) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/rumble.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "obsidian",
+      "type": "registry:component",
+      "title": "Obsidian",
+      "description": "Obsidian (merchant, ca) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/obsidian.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "hootsuite",
+      "type": "registry:component",
+      "title": "Hootsuite",
+      "description": "Hootsuite (merchant, ca) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/hootsuite.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "manulife",
+      "type": "registry:component",
+      "title": "Manulife",
+      "description": "Manulife (merchant, ca) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/manulife.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "artstation",
+      "type": "registry:component",
+      "title": "ArtStation",
+      "description": "ArtStation (merchant, ca) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/artstation.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "dribbble",
+      "type": "registry:component",
+      "title": "Dribbble",
+      "description": "Dribbble (merchant, ca) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/dribbble.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "unsplash",
+      "type": "registry:component",
+      "title": "Unsplash",
+      "description": "Unsplash (merchant, ca) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/unsplash.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "500px",
+      "type": "registry:component",
+      "title": "500px",
+      "description": "500px (merchant, ca) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/500px.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "cohere",
+      "type": "registry:component",
+      "title": "Cohere",
+      "description": "Cohere (merchant, ca) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/cohere.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
       "name": "migros",
       "type": "registry:component",
       "title": "Migros",
@@ -4751,6 +6251,114 @@
       "files": [
         {
           "path": "components/logos/k-kiosk.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "proton",
+      "type": "registry:component",
+      "title": "Proton",
+      "description": "Proton (merchant, ch) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/proton.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "swiss-air",
+      "type": "registry:component",
+      "title": "SWISS",
+      "description": "SWISS (merchant, ch) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/swiss-air.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "logitech",
+      "type": "registry:component",
+      "title": "Logitech",
+      "description": "Logitech (merchant, ch) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/logitech.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "protonvpn",
+      "type": "registry:component",
+      "title": "Proton VPN",
+      "description": "Proton VPN (merchant, ch) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/protonvpn.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "nespresso",
+      "type": "registry:component",
+      "title": "Nespresso",
+      "description": "Nespresso (merchant, ch) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/nespresso.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "twint",
+      "type": "registry:component",
+      "title": "TWINT",
+      "description": "TWINT (merchant, ch) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/twint.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "fifa",
+      "type": "registry:component",
+      "title": "FIFA",
+      "description": "FIFA (merchant, ch) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/fifa.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "sonarqube",
+      "type": "registry:component",
+      "title": "SonarQube",
+      "description": "SonarQube (merchant, ch) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/sonarqube.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "plesk",
+      "type": "registry:component",
+      "title": "Plesk",
+      "description": "Plesk (merchant, ch) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/plesk.tsx",
           "type": "registry:component"
         }
       ]
@@ -4907,6 +6515,198 @@
       "files": [
         {
           "path": "components/logos/haidilao.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "bilibili",
+      "type": "registry:component",
+      "title": "Bilibili",
+      "description": "Bilibili (merchant, cn) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/bilibili.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "alibaba-cloud",
+      "type": "registry:component",
+      "title": "Alibaba Cloud",
+      "description": "Alibaba Cloud (merchant, cn) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/alibaba-cloud.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "netease-cloud-music",
+      "type": "registry:component",
+      "title": "NetEase Cloud Music",
+      "description": "NetEase Cloud Music (merchant, cn) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/netease-cloud-music.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "lenovo",
+      "type": "registry:component",
+      "title": "Lenovo",
+      "description": "Lenovo (merchant, cn) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/lenovo.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "xiaomi",
+      "type": "registry:component",
+      "title": "Xiaomi",
+      "description": "Xiaomi (merchant, cn) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/xiaomi.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "huawei",
+      "type": "registry:component",
+      "title": "Huawei",
+      "description": "Huawei (merchant, cn) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/huawei.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "oneplus",
+      "type": "registry:component",
+      "title": "OnePlus",
+      "description": "OnePlus (merchant, cn) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/oneplus.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "oppo",
+      "type": "registry:component",
+      "title": "OPPO",
+      "description": "OPPO (merchant, cn) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/oppo.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "vivo-tech",
+      "type": "registry:component",
+      "title": "vivo",
+      "description": "vivo (merchant, cn) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/vivo-tech.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "dji",
+      "type": "registry:component",
+      "title": "DJI",
+      "description": "DJI (merchant, cn) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/dji.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "tp-link",
+      "type": "registry:component",
+      "title": "TP-Link",
+      "description": "TP-Link (merchant, cn) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/tp-link.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "wechat",
+      "type": "registry:component",
+      "title": "WeChat",
+      "description": "WeChat (merchant, cn) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/wechat.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "weibo",
+      "type": "registry:component",
+      "title": "Weibo",
+      "description": "Weibo (merchant, cn) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/weibo.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "xiaohongshu",
+      "type": "registry:component",
+      "title": "Xiaohongshu",
+      "description": "Xiaohongshu (merchant, cn) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/xiaohongshu.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "zhihu",
+      "type": "registry:component",
+      "title": "Zhihu",
+      "description": "Zhihu (merchant, cn) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/zhihu.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "douban",
+      "type": "registry:component",
+      "title": "Douban",
+      "description": "Douban (merchant, cn) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/douban.tsx",
           "type": "registry:component"
         }
       ]
@@ -5116,6 +6916,402 @@
       ]
     },
     {
+      "name": "komoot",
+      "type": "registry:component",
+      "title": "komoot",
+      "description": "komoot (merchant, de) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/komoot.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "soundcloud",
+      "type": "registry:component",
+      "title": "SoundCloud",
+      "description": "SoundCloud (merchant, de) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/soundcloud.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "hetzner",
+      "type": "registry:component",
+      "title": "Hetzner",
+      "description": "Hetzner (merchant, de) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/hetzner.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "allianz",
+      "type": "registry:component",
+      "title": "Allianz",
+      "description": "Allianz (merchant, de) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/allianz.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "hornbach",
+      "type": "registry:component",
+      "title": "HORNBACH",
+      "description": "HORNBACH (merchant, de) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/hornbach.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "tchibo",
+      "type": "registry:component",
+      "title": "Tchibo",
+      "description": "Tchibo (merchant, de) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/tchibo.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "bosch",
+      "type": "registry:component",
+      "title": "Bosch",
+      "description": "Bosch (merchant, de) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/bosch.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "siemens",
+      "type": "registry:component",
+      "title": "Siemens",
+      "description": "Siemens (merchant, de) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/siemens.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "trivago",
+      "type": "registry:component",
+      "title": "trivago",
+      "description": "trivago (merchant, de) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/trivago.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "sennheiser",
+      "type": "registry:component",
+      "title": "Sennheiser",
+      "description": "Sennheiser (merchant, de) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/sennheiser.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "n8n",
+      "type": "registry:component",
+      "title": "n8n",
+      "description": "n8n (merchant, de) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/n8n.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "contentful",
+      "type": "registry:component",
+      "title": "Contentful",
+      "description": "Contentful (merchant, de) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/contentful.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "ionos",
+      "type": "registry:component",
+      "title": "IONOS",
+      "description": "IONOS (merchant, de) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/ionos.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "obi",
+      "type": "registry:component",
+      "title": "OBI",
+      "description": "OBI (merchant, de) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/obi.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "bmw",
+      "type": "registry:component",
+      "title": "BMW",
+      "description": "BMW (merchant, de) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/bmw.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "mercedes",
+      "type": "registry:component",
+      "title": "Mercedes-Benz",
+      "description": "Mercedes-Benz (merchant, de) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/mercedes.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "audi",
+      "type": "registry:component",
+      "title": "Audi",
+      "description": "Audi (merchant, de) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/audi.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "porsche",
+      "type": "registry:component",
+      "title": "Porsche",
+      "description": "Porsche (merchant, de) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/porsche.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "volkswagen",
+      "type": "registry:component",
+      "title": "Volkswagen",
+      "description": "Volkswagen (merchant, de) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/volkswagen.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "opel",
+      "type": "registry:component",
+      "title": "Opel",
+      "description": "Opel (merchant, de) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/opel.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "skoda",
+      "type": "registry:component",
+      "title": "Škoda",
+      "description": "Škoda (merchant, de) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/skoda.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "ktm",
+      "type": "registry:component",
+      "title": "KTM",
+      "description": "KTM (merchant, de) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/ktm.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "deutsche-post",
+      "type": "registry:component",
+      "title": "Deutsche Post",
+      "description": "Deutsche Post (merchant, de) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/deutsche-post.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "hermes-parcel",
+      "type": "registry:component",
+      "title": "Hermes",
+      "description": "Hermes (merchant, de) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/hermes-parcel.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "red-bull",
+      "type": "registry:component",
+      "title": "Red Bull",
+      "description": "Red Bull (merchant, de) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/red-bull.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "hellofresh",
+      "type": "registry:component",
+      "title": "HelloFresh",
+      "description": "HelloFresh (merchant, de) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/hellofresh.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "saturn-de",
+      "type": "registry:component",
+      "title": "Saturn",
+      "description": "Saturn (merchant, de) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/saturn-de.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "leica",
+      "type": "registry:component",
+      "title": "Leica",
+      "description": "Leica (merchant, de) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/leica.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "elgato",
+      "type": "registry:component",
+      "title": "Elgato",
+      "description": "Elgato (merchant, de) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/elgato.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "pexels",
+      "type": "registry:component",
+      "title": "Pexels",
+      "description": "Pexels (merchant, de) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/pexels.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "suse",
+      "type": "registry:component",
+      "title": "SUSE",
+      "description": "SUSE (merchant, de) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/suse.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "travis-ci",
+      "type": "registry:component",
+      "title": "Travis CI",
+      "description": "Travis CI (merchant, de) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/travis-ci.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "tuta-mail",
+      "type": "registry:component",
+      "title": "Tuta",
+      "description": "Tuta (merchant, de) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/tuta-mail.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
       "name": "mercadona",
       "type": "registry:component",
       "title": "Mercadona",
@@ -5243,6 +7439,42 @@
       "files": [
         {
           "path": "components/logos/cabify.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "bizum",
+      "type": "registry:component",
+      "title": "Bizum",
+      "description": "Bizum (merchant, es) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/bizum.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "typeform",
+      "type": "registry:component",
+      "title": "Typeform",
+      "description": "Typeform (merchant, es) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/typeform.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "telefonica",
+      "type": "registry:component",
+      "title": "Telefónica",
+      "description": "Telefónica (merchant, es) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/telefonica.tsx",
           "type": "registry:component"
         }
       ]
@@ -5471,6 +7703,318 @@
       "files": [
         {
           "path": "components/logos/canal-plus.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "castorama",
+      "type": "registry:component",
+      "title": "Castorama",
+      "description": "Castorama (merchant, fr) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/castorama.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "ovhcloud",
+      "type": "registry:component",
+      "title": "OVHcloud",
+      "description": "OVHcloud (merchant, fr) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/ovhcloud.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "scaleway",
+      "type": "registry:component",
+      "title": "Scaleway",
+      "description": "Scaleway (merchant, fr) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/scaleway.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "axa",
+      "type": "registry:component",
+      "title": "AXA",
+      "description": "AXA (merchant, fr) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/axa.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "europcar",
+      "type": "registry:component",
+      "title": "Europcar",
+      "description": "Europcar (merchant, fr) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/europcar.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "dailymotion",
+      "type": "registry:component",
+      "title": "Dailymotion",
+      "description": "Dailymotion (merchant, fr) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/dailymotion.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "dior",
+      "type": "registry:component",
+      "title": "Dior",
+      "description": "Dior (merchant, fr) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/dior.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "algolia",
+      "type": "registry:component",
+      "title": "Algolia",
+      "description": "Algolia (merchant, fr) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/algolia.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "huggingface",
+      "type": "registry:component",
+      "title": "Hugging Face",
+      "description": "Hugging Face (merchant, fr) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/huggingface.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "dashlane",
+      "type": "registry:component",
+      "title": "Dashlane",
+      "description": "Dashlane (merchant, fr) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/dashlane.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "brevo",
+      "type": "registry:component",
+      "title": "Brevo",
+      "description": "Brevo (merchant, fr) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/brevo.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "strapi",
+      "type": "registry:component",
+      "title": "Strapi",
+      "description": "Strapi (merchant, fr) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/strapi.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "gandi",
+      "type": "registry:component",
+      "title": "Gandi",
+      "description": "Gandi (merchant, fr) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/gandi.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "doctolib",
+      "type": "registry:component",
+      "title": "Doctolib",
+      "description": "Doctolib (merchant, fr) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/doctolib.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "bugatti",
+      "type": "registry:component",
+      "title": "Bugatti",
+      "description": "Bugatti (merchant, fr) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/bugatti.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "renault",
+      "type": "registry:component",
+      "title": "Renault",
+      "description": "Renault (merchant, fr) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/renault.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "peugeot",
+      "type": "registry:component",
+      "title": "Peugeot",
+      "description": "Peugeot (merchant, fr) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/peugeot.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "citroen",
+      "type": "registry:component",
+      "title": "Citroën",
+      "description": "Citroën (merchant, fr) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/citroen.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "dacia",
+      "type": "registry:component",
+      "title": "Dacia",
+      "description": "Dacia (merchant, fr) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/dacia.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "airbus",
+      "type": "registry:component",
+      "title": "Airbus",
+      "description": "Airbus (merchant, fr) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/airbus.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "intermarche",
+      "type": "registry:component",
+      "title": "Intermarché",
+      "description": "Intermarché (merchant, fr) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/intermarche.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "boulanger",
+      "type": "registry:component",
+      "title": "Boulanger",
+      "description": "Boulanger (merchant, fr) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/boulanger.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "darty",
+      "type": "registry:component",
+      "title": "Darty",
+      "description": "Darty (merchant, fr) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/darty.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "gameloft",
+      "type": "registry:component",
+      "title": "Gameloft",
+      "description": "Gameloft (merchant, fr) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/gameloft.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "atari",
+      "type": "registry:component",
+      "title": "Atari",
+      "description": "Atari (merchant, fr) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/atari.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "schneider-electric",
+      "type": "registry:component",
+      "title": "Schneider Electric",
+      "description": "Schneider Electric (merchant, fr) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/schneider-electric.tsx",
           "type": "registry:component"
         }
       ]
@@ -5728,6 +8272,510 @@
       ]
     },
     {
+      "name": "mubi",
+      "type": "registry:component",
+      "title": "MUBI",
+      "description": "MUBI (merchant, gb) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/mubi.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "sky",
+      "type": "registry:component",
+      "title": "Sky",
+      "description": "Sky (merchant, gb) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/sky.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "raycast",
+      "type": "registry:component",
+      "title": "Raycast",
+      "description": "Raycast (merchant, gb) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/raycast.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "bandq",
+      "type": "registry:component",
+      "title": "B&Q",
+      "description": "B&Q (merchant, gb) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/bandq.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "paddle",
+      "type": "registry:component",
+      "title": "Paddle",
+      "description": "Paddle (merchant, gb) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/paddle.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "sage",
+      "type": "registry:component",
+      "title": "Sage",
+      "description": "Sage (merchant, gb) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/sage.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "overleaf",
+      "type": "registry:component",
+      "title": "Overleaf",
+      "description": "Overleaf (merchant, gb) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/overleaf.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "packt",
+      "type": "registry:component",
+      "title": "Packt",
+      "description": "Packt (merchant, gb) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/packt.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "pearson",
+      "type": "registry:component",
+      "title": "Pearson",
+      "description": "Pearson (merchant, gb) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/pearson.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "mixcloud",
+      "type": "registry:component",
+      "title": "Mixcloud",
+      "description": "Mixcloud (merchant, gb) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/mixcloud.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "lastfm",
+      "type": "registry:component",
+      "title": "Last.fm",
+      "description": "Last.fm (merchant, gb) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/lastfm.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "onlyfans",
+      "type": "registry:component",
+      "title": "OnlyFans",
+      "description": "OnlyFans (merchant, gb) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/onlyfans.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "faceit",
+      "type": "registry:component",
+      "title": "FACEIT",
+      "description": "FACEIT (merchant, gb) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/faceit.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "nexus-mods",
+      "type": "registry:component",
+      "title": "Nexus Mods",
+      "description": "Nexus Mods (merchant, gb) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/nexus-mods.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "channel-4",
+      "type": "registry:component",
+      "title": "Channel 4",
+      "description": "Channel 4 (merchant, gb) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/channel-4.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "the-guardian",
+      "type": "registry:component",
+      "title": "The Guardian",
+      "description": "The Guardian (merchant, gb) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/the-guardian.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "virgin-atlantic",
+      "type": "registry:component",
+      "title": "Virgin Atlantic",
+      "description": "Virgin Atlantic (merchant, gb) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/virgin-atlantic.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "aer-lingus",
+      "type": "registry:component",
+      "title": "Aer Lingus",
+      "description": "Aer Lingus (merchant, gb) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/aer-lingus.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "affinity",
+      "type": "registry:component",
+      "title": "Affinity",
+      "description": "Affinity (merchant, gb) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/affinity.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "posthog",
+      "type": "registry:component",
+      "title": "PostHog",
+      "description": "PostHog (merchant, gb) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/posthog.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "virgin-media",
+      "type": "registry:component",
+      "title": "Virgin Media",
+      "description": "Virgin Media (merchant, gb) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/virgin-media.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "specsavers",
+      "type": "registry:component",
+      "title": "Specsavers",
+      "description": "Specsavers (merchant, gb) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/specsavers.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "superdrug",
+      "type": "registry:component",
+      "title": "Superdrug",
+      "description": "Superdrug (merchant, gb) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/superdrug.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "nandos",
+      "type": "registry:component",
+      "title": "Nando's",
+      "description": "Nando's (merchant, gb) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/nandos.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "caffe-nero",
+      "type": "registry:component",
+      "title": "Caffè Nero",
+      "description": "Caffè Nero (merchant, gb) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/caffe-nero.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "skrill",
+      "type": "registry:component",
+      "title": "Skrill",
+      "description": "Skrill (merchant, gb) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/skrill.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "bentley",
+      "type": "registry:component",
+      "title": "Bentley",
+      "description": "Bentley (merchant, gb) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/bentley.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "rolls-royce",
+      "type": "registry:component",
+      "title": "Rolls-Royce",
+      "description": "Rolls-Royce (merchant, gb) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/rolls-royce.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "aston-martin",
+      "type": "registry:component",
+      "title": "Aston Martin",
+      "description": "Aston Martin (merchant, gb) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/aston-martin.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "jaguar",
+      "type": "registry:component",
+      "title": "Jaguar",
+      "description": "Jaguar (merchant, gb) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/jaguar.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "land-rover",
+      "type": "registry:component",
+      "title": "Land Rover",
+      "description": "Land Rover (merchant, gb) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/land-rover.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "mclaren",
+      "type": "registry:component",
+      "title": "McLaren",
+      "description": "McLaren (merchant, gb) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/mclaren.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "unilever",
+      "type": "registry:component",
+      "title": "Unilever",
+      "description": "Unilever (merchant, gb) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/unilever.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "co-op-uk",
+      "type": "registry:component",
+      "title": "Co-op",
+      "description": "Co-op (merchant, gb) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/co-op-uk.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "iceland-foods",
+      "type": "registry:component",
+      "title": "Iceland",
+      "description": "Iceland (merchant, gb) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/iceland-foods.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "farfetch",
+      "type": "registry:component",
+      "title": "FARFETCH",
+      "description": "FARFETCH (merchant, gb) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/farfetch.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "formula-1",
+      "type": "registry:component",
+      "title": "Formula 1",
+      "description": "Formula 1 (merchant, gb) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/formula-1.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "premier-league",
+      "type": "registry:component",
+      "title": "Premier League",
+      "description": "Premier League (merchant, gb) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/premier-league.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "snyk",
+      "type": "registry:component",
+      "title": "Snyk",
+      "description": "Snyk (merchant, gb) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/snyk.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "canonical",
+      "type": "registry:component",
+      "title": "Canonical",
+      "description": "Canonical (merchant, gb) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/canonical.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "gsk",
+      "type": "registry:component",
+      "title": "GSK",
+      "description": "GSK (merchant, gb) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/gsk.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "axiom-cloud",
+      "type": "registry:component",
+      "title": "Axiom",
+      "description": "Axiom (merchant, gb) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/axiom-cloud.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
       "name": "wellcome",
       "type": "registry:component",
       "title": "Wellcome",
@@ -5872,6 +8920,30 @@
       ]
     },
     {
+      "name": "klook",
+      "type": "registry:component",
+      "title": "Klook",
+      "description": "Klook (merchant, hk) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/klook.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "aia",
+      "type": "registry:component",
+      "title": "AIA",
+      "description": "AIA (merchant, hk) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/aia.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
       "name": "indomaret",
       "type": "registry:component",
       "title": "Indomaret",
@@ -6011,6 +9083,42 @@
       "files": [
         {
           "path": "components/logos/pln.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "bukalapak",
+      "type": "registry:component",
+      "title": "Bukalapak",
+      "description": "Bukalapak (merchant, id) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/bukalapak.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "ovo",
+      "type": "registry:component",
+      "title": "OVO",
+      "description": "OVO (merchant, id) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/ovo.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "dana",
+      "type": "registry:component",
+      "title": "DANA",
+      "description": "DANA (merchant, id) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/dana.tsx",
           "type": "registry:component"
         }
       ]
@@ -6184,6 +9292,66 @@
       ]
     },
     {
+      "name": "zerodha",
+      "type": "registry:component",
+      "title": "Zerodha",
+      "description": "Zerodha (merchant, in) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/zerodha.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "phonepe",
+      "type": "registry:component",
+      "title": "PhonePe",
+      "description": "PhonePe (merchant, in) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/phonepe.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "razorpay",
+      "type": "registry:component",
+      "title": "Razorpay",
+      "description": "Razorpay (merchant, in) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/razorpay.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "tata-motors",
+      "type": "registry:component",
+      "title": "Tata",
+      "description": "Tata (merchant, in) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/tata-motors.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "zoho",
+      "type": "registry:component",
+      "title": "Zoho",
+      "description": "Zoho (merchant, in) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/zoho.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
       "name": "esselunga",
       "type": "registry:component",
       "title": "Esselunga",
@@ -6323,6 +9491,102 @@
       "files": [
         {
           "path": "components/logos/mediaworld.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "lavazza",
+      "type": "registry:component",
+      "title": "Lavazza",
+      "description": "Lavazza (merchant, it) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/lavazza.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "satispay",
+      "type": "registry:component",
+      "title": "Satispay",
+      "description": "Satispay (merchant, it) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/satispay.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "ferrari",
+      "type": "registry:component",
+      "title": "Ferrari",
+      "description": "Ferrari (merchant, it) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/ferrari.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "lamborghini",
+      "type": "registry:component",
+      "title": "Lamborghini",
+      "description": "Lamborghini (merchant, it) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/lamborghini.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "maserati",
+      "type": "registry:component",
+      "title": "Maserati",
+      "description": "Maserati (merchant, it) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/maserati.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "alfaromeo",
+      "type": "registry:component",
+      "title": "Alfa Romeo",
+      "description": "Alfa Romeo (merchant, it) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/alfaromeo.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "fiat",
+      "type": "registry:component",
+      "title": "Fiat",
+      "description": "Fiat (merchant, it) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/fiat.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "ducati",
+      "type": "registry:component",
+      "title": "Ducati",
+      "description": "Ducati (merchant, it) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/ducati.tsx",
           "type": "registry:component"
         }
       ]
@@ -6580,6 +9844,354 @@
       ]
     },
     {
+      "name": "square-enix",
+      "type": "registry:component",
+      "title": "Square Enix",
+      "description": "Square Enix (merchant, jp) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/square-enix.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "sega",
+      "type": "registry:component",
+      "title": "SEGA",
+      "description": "SEGA (merchant, jp) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/sega.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "capcom",
+      "type": "registry:component",
+      "title": "Capcom",
+      "description": "Capcom (merchant, jp) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/capcom.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "konami",
+      "type": "registry:component",
+      "title": "Konami",
+      "description": "Konami (merchant, jp) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/konami.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "niconico",
+      "type": "registry:component",
+      "title": "niconico",
+      "description": "niconico (merchant, jp) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/niconico.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "panasonic",
+      "type": "registry:component",
+      "title": "Panasonic",
+      "description": "Panasonic (merchant, jp) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/panasonic.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "nikon",
+      "type": "registry:component",
+      "title": "Nikon",
+      "description": "Nikon (merchant, jp) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/nikon.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "fujifilm",
+      "type": "registry:component",
+      "title": "FUJIFILM",
+      "description": "FUJIFILM (merchant, jp) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/fujifilm.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "nitori",
+      "type": "registry:component",
+      "title": "Nitori",
+      "description": "Nitori (merchant, jp) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/nitori.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "toyota",
+      "type": "registry:component",
+      "title": "Toyota",
+      "description": "Toyota (merchant, jp) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/toyota.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "honda",
+      "type": "registry:component",
+      "title": "Honda",
+      "description": "Honda (merchant, jp) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/honda.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "nissan",
+      "type": "registry:component",
+      "title": "Nissan",
+      "description": "Nissan (merchant, jp) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/nissan.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "mazda",
+      "type": "registry:component",
+      "title": "Mazda",
+      "description": "Mazda (merchant, jp) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/mazda.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "subaru",
+      "type": "registry:component",
+      "title": "Subaru",
+      "description": "Subaru (merchant, jp) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/subaru.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "suzuki",
+      "type": "registry:component",
+      "title": "Suzuki",
+      "description": "Suzuki (merchant, jp) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/suzuki.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "mitsubishi",
+      "type": "registry:component",
+      "title": "Mitsubishi Motors",
+      "description": "Mitsubishi Motors (merchant, jp) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/mitsubishi.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "yamaha-motor",
+      "type": "registry:component",
+      "title": "Yamaha Motor",
+      "description": "Yamaha Motor (merchant, jp) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/yamaha-motor.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "tokyo-metro",
+      "type": "registry:component",
+      "title": "Tokyo Metro",
+      "description": "Tokyo Metro (merchant, jp) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/tokyo-metro.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "audio-technica",
+      "type": "registry:component",
+      "title": "Audio-Technica",
+      "description": "Audio-Technica (merchant, jp) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/audio-technica.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "yamaha-music",
+      "type": "registry:component",
+      "title": "Yamaha",
+      "description": "Yamaha (merchant, jp) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/yamaha-music.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "pioneer-dj",
+      "type": "registry:component",
+      "title": "Pioneer DJ",
+      "description": "Pioneer DJ (merchant, jp) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/pioneer-dj.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "sharp-jp",
+      "type": "registry:component",
+      "title": "Sharp",
+      "description": "Sharp (merchant, jp) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/sharp-jp.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "toshiba",
+      "type": "registry:component",
+      "title": "Toshiba",
+      "description": "Toshiba (merchant, jp) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/toshiba.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "hitachi",
+      "type": "registry:component",
+      "title": "Hitachi",
+      "description": "Hitachi (merchant, jp) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/hitachi.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "nec-jp",
+      "type": "registry:component",
+      "title": "NEC",
+      "description": "NEC (merchant, jp) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/nec-jp.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "fujitsu",
+      "type": "registry:component",
+      "title": "Fujitsu",
+      "description": "Fujitsu (merchant, jp) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/fujitsu.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "epson",
+      "type": "registry:component",
+      "title": "Epson",
+      "description": "Epson (merchant, jp) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/epson.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "viber",
+      "type": "registry:component",
+      "title": "Viber",
+      "description": "Viber (merchant, jp) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/viber.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "line-app",
+      "type": "registry:component",
+      "title": "LINE",
+      "description": "LINE (merchant, jp) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/line-app.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
       "name": "coupang",
       "type": "registry:component",
       "title": "Coupang",
@@ -6736,6 +10348,66 @@
       ]
     },
     {
+      "name": "asiana-airlines",
+      "type": "registry:component",
+      "title": "Asiana Airlines",
+      "description": "Asiana Airlines (merchant, kr) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/asiana-airlines.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "hyundai",
+      "type": "registry:component",
+      "title": "Hyundai",
+      "description": "Hyundai (merchant, kr) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/hyundai.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "kia",
+      "type": "registry:component",
+      "title": "Kia",
+      "description": "Kia (merchant, kr) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/kia.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "nexon",
+      "type": "registry:component",
+      "title": "Nexon",
+      "description": "Nexon (merchant, kr) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/nexon.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "kakaotalk",
+      "type": "registry:component",
+      "title": "KakaoTalk",
+      "description": "KakaoTalk (merchant, kr) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/kakaotalk.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
       "name": "oxxo",
       "type": "registry:component",
       "title": "OXXO",
@@ -6875,6 +10547,54 @@
       "files": [
         {
           "path": "components/logos/rappi.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "cinepolis",
+      "type": "registry:component",
+      "title": "Cinépolis",
+      "description": "Cinépolis (merchant, mx) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/cinepolis.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "platzi",
+      "type": "registry:component",
+      "title": "Platzi",
+      "description": "Platzi (merchant, mx) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/platzi.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "avianca",
+      "type": "registry:component",
+      "title": "Avianca",
+      "description": "Avianca (merchant, mx) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/avianca.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "copa-airlines",
+      "type": "registry:component",
+      "title": "Copa Airlines",
+      "description": "Copa Airlines (merchant, mx) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/copa-airlines.tsx",
           "type": "registry:component"
         }
       ]
@@ -7036,6 +10756,162 @@
       ]
     },
     {
+      "name": "miro",
+      "type": "registry:component",
+      "title": "Miro",
+      "description": "Miro (merchant, nl) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/miro.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "framer",
+      "type": "registry:component",
+      "title": "Framer",
+      "description": "Framer (merchant, nl) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/framer.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "funda",
+      "type": "registry:component",
+      "title": "funda",
+      "description": "funda (merchant, nl) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/funda.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "adyen",
+      "type": "registry:component",
+      "title": "Adyen",
+      "description": "Adyen (merchant, nl) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/adyen.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "philips-hue",
+      "type": "registry:component",
+      "title": "Philips Hue",
+      "description": "Philips Hue (merchant, nl) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/philips-hue.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "elastic",
+      "type": "registry:component",
+      "title": "Elastic",
+      "description": "Elastic (merchant, nl) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/elastic.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "wetransfer",
+      "type": "registry:component",
+      "title": "WeTransfer",
+      "description": "WeTransfer (merchant, nl) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/wetransfer.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "surfshark",
+      "type": "registry:component",
+      "title": "Surfshark",
+      "description": "Surfshark (merchant, nl) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/surfshark.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "sketch",
+      "type": "registry:component",
+      "title": "Sketch",
+      "description": "Sketch (merchant, nl) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/sketch.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "blender",
+      "type": "registry:component",
+      "title": "Blender",
+      "description": "Blender (merchant, nl) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/blender.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "picnic-grocery",
+      "type": "registry:component",
+      "title": "Picnic",
+      "description": "Picnic (merchant, nl) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/picnic-grocery.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "tomtom",
+      "type": "registry:component",
+      "title": "TomTom",
+      "description": "TomTom (merchant, nl) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/tomtom.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "fairphone",
+      "type": "registry:component",
+      "title": "Fairphone",
+      "description": "Fairphone (merchant, nl) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/fairphone.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
       "name": "biedronka",
       "type": "registry:component",
       "title": "Biedronka",
@@ -7175,6 +11051,54 @@
       "files": [
         {
           "path": "components/logos/pepco.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "gog",
+      "type": "registry:component",
+      "title": "GOG.com",
+      "description": "GOG.com (merchant, pl) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/gog.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "elevenlabs",
+      "type": "registry:component",
+      "title": "ElevenLabs",
+      "description": "ElevenLabs (merchant, pl) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/elevenlabs.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "cd-projekt",
+      "type": "registry:component",
+      "title": "CD PROJEKT",
+      "description": "CD PROJEKT (merchant, pl) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/cd-projekt.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "livechat",
+      "type": "registry:component",
+      "title": "LiveChat",
+      "description": "LiveChat (merchant, pl) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/livechat.tsx",
           "type": "registry:component"
         }
       ]
@@ -7468,6 +11392,162 @@
       ]
     },
     {
+      "name": "viaplay",
+      "type": "registry:component",
+      "title": "Viaplay",
+      "description": "Viaplay (merchant, se) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/viaplay.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "mullvad",
+      "type": "registry:component",
+      "title": "Mullvad VPN",
+      "description": "Mullvad VPN (merchant, se) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/mullvad.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "swish",
+      "type": "registry:component",
+      "title": "Swish",
+      "description": "Swish (merchant, se) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/swish.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "husqvarna",
+      "type": "registry:component",
+      "title": "Husqvarna",
+      "description": "Husqvarna (merchant, se) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/husqvarna.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "norwegian",
+      "type": "registry:component",
+      "title": "Norwegian",
+      "description": "Norwegian (merchant, se) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/norwegian.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "jysk",
+      "type": "registry:component",
+      "title": "JYSK",
+      "description": "JYSK (merchant, se) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/jysk.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "volvo",
+      "type": "registry:component",
+      "title": "Volvo",
+      "description": "Volvo (merchant, se) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/volvo.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "polestar",
+      "type": "registry:component",
+      "title": "Polestar",
+      "description": "Polestar (merchant, se) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/polestar.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "scania",
+      "type": "registry:component",
+      "title": "Scania",
+      "description": "Scania (merchant, se) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/scania.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "nokia",
+      "type": "registry:component",
+      "title": "Nokia",
+      "description": "Nokia (merchant, se) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/nokia.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "ericsson",
+      "type": "registry:component",
+      "title": "Ericsson",
+      "description": "Ericsson (merchant, se) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/ericsson.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "lovable",
+      "type": "registry:component",
+      "title": "Lovable",
+      "description": "Lovable (merchant, se) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/lovable.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "opera-browser",
+      "type": "registry:component",
+      "title": "Opera",
+      "description": "Opera (merchant, se) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/opera-browser.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
       "name": "grab",
       "type": "registry:component",
       "title": "Grab",
@@ -7631,6 +11711,18 @@
       "files": [
         {
           "path": "components/logos/comfortdelgro.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "razer",
+      "type": "registry:component",
+      "title": "Razer",
+      "description": "Razer (merchant, sg) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/razer.tsx",
           "type": "registry:component"
         }
       ]
@@ -8068,6 +12160,66 @@
       ]
     },
     {
+      "name": "asus",
+      "type": "registry:component",
+      "title": "ASUS",
+      "description": "ASUS (merchant, tw) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/asus.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "acer",
+      "type": "registry:component",
+      "title": "Acer",
+      "description": "Acer (merchant, tw) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/acer.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "synology",
+      "type": "registry:component",
+      "title": "Synology",
+      "description": "Synology (merchant, tw) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/synology.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "qnap",
+      "type": "registry:component",
+      "title": "QNAP",
+      "description": "QNAP (merchant, tw) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/qnap.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "msi-tech",
+      "type": "registry:component",
+      "title": "MSI",
+      "description": "MSI (merchant, tw) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/msi-tech.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
       "name": "target",
       "type": "registry:component",
       "title": "Target",
@@ -8495,6 +12647,2142 @@
       "files": [
         {
           "path": "components/logos/chevron.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "robinhood",
+      "type": "registry:component",
+      "title": "Robinhood",
+      "description": "Robinhood (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/robinhood.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "intuit",
+      "type": "registry:component",
+      "title": "Intuit",
+      "description": "Intuit (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/intuit.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "trulia",
+      "type": "registry:component",
+      "title": "Trulia",
+      "description": "Trulia (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/trulia.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "stubhub",
+      "type": "registry:component",
+      "title": "StubHub",
+      "description": "StubHub (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/stubhub.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "seatgeek",
+      "type": "registry:component",
+      "title": "SeatGeek",
+      "description": "SeatGeek (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/seatgeek.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "fandango",
+      "type": "registry:component",
+      "title": "Fandango",
+      "description": "Fandango (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/fandango.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "nyt",
+      "type": "registry:component",
+      "title": "The New York Times",
+      "description": "The New York Times (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/nyt.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "lowes",
+      "type": "registry:component",
+      "title": "Lowe's",
+      "description": "Lowe's (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/lowes.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "krispy-kreme",
+      "type": "registry:component",
+      "title": "Krispy Kreme",
+      "description": "Krispy Kreme (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/krispy-kreme.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "panera-bread",
+      "type": "registry:component",
+      "title": "Panera Bread",
+      "description": "Panera Bread (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/panera-bread.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "gusto",
+      "type": "registry:component",
+      "title": "Gusto",
+      "description": "Gusto (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/gusto.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "expensify",
+      "type": "registry:component",
+      "title": "Expensify",
+      "description": "Expensify (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/expensify.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "crunchbase",
+      "type": "registry:component",
+      "title": "Crunchbase",
+      "description": "Crunchbase (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/crunchbase.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "sonos",
+      "type": "registry:component",
+      "title": "Sonos",
+      "description": "Sonos (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/sonos.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "irobot",
+      "type": "registry:component",
+      "title": "iRobot",
+      "description": "iRobot (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/irobot.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "scribd",
+      "type": "registry:component",
+      "title": "Scribd",
+      "description": "Scribd (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/scribd.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "oreilly",
+      "type": "registry:component",
+      "title": "O'Reilly",
+      "description": "O'Reilly (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/oreilly.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "wolfram",
+      "type": "registry:component",
+      "title": "Wolfram",
+      "description": "Wolfram (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/wolfram.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "treehouse",
+      "type": "registry:component",
+      "title": "Treehouse",
+      "description": "Treehouse (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/treehouse.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "under-armour",
+      "type": "registry:component",
+      "title": "Under Armour",
+      "description": "Under Armour (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/under-armour.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "yelp",
+      "type": "registry:component",
+      "title": "Yelp",
+      "description": "Yelp (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/yelp.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "goodreads",
+      "type": "registry:component",
+      "title": "Goodreads",
+      "description": "Goodreads (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/goodreads.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "imdb",
+      "type": "registry:component",
+      "title": "IMDb",
+      "description": "IMDb (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/imdb.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "rottentomatoes",
+      "type": "registry:component",
+      "title": "Rotten Tomatoes",
+      "description": "Rotten Tomatoes (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/rottentomatoes.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "vimeo",
+      "type": "registry:component",
+      "title": "Vimeo",
+      "description": "Vimeo (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/vimeo.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "valve",
+      "type": "registry:component",
+      "title": "Valve",
+      "description": "Valve (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/valve.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "unity",
+      "type": "registry:component",
+      "title": "Unity",
+      "description": "Unity (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/unity.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "unreal-engine",
+      "type": "registry:component",
+      "title": "Unreal Engine",
+      "description": "Unreal Engine (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/unreal-engine.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "rockstar-games",
+      "type": "registry:component",
+      "title": "Rockstar Games",
+      "description": "Rockstar Games (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/rockstar-games.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "activision",
+      "type": "registry:component",
+      "title": "Activision",
+      "description": "Activision (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/activision.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "pandora-music",
+      "type": "registry:component",
+      "title": "Pandora",
+      "description": "Pandora (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/pandora-music.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "iheartradio",
+      "type": "registry:component",
+      "title": "iHeartRadio",
+      "description": "iHeartRadio (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/iheartradio.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "overcast",
+      "type": "registry:component",
+      "title": "Overcast",
+      "description": "Overcast (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/overcast.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "tunein",
+      "type": "registry:component",
+      "title": "TuneIn",
+      "description": "TuneIn (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/tunein.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "washington-post",
+      "type": "registry:component",
+      "title": "The Washington Post",
+      "description": "The Washington Post (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/washington-post.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "techcrunch",
+      "type": "registry:component",
+      "title": "TechCrunch",
+      "description": "TechCrunch (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/techcrunch.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "southwest-airlines",
+      "type": "registry:component",
+      "title": "Southwest Airlines",
+      "description": "Southwest Airlines (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/southwest-airlines.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "jetblue",
+      "type": "registry:component",
+      "title": "JetBlue",
+      "description": "JetBlue (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/jetblue.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "fedex",
+      "type": "registry:component",
+      "title": "FedEx",
+      "description": "FedEx (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/fedex.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "usps",
+      "type": "registry:component",
+      "title": "USPS",
+      "description": "USPS (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/usps.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "dell",
+      "type": "registry:component",
+      "title": "Dell",
+      "description": "Dell (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/dell.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "bose",
+      "type": "registry:component",
+      "title": "Bose",
+      "description": "Bose (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/bose.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "jbl",
+      "type": "registry:component",
+      "title": "JBL",
+      "description": "JBL (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/jbl.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "corsair",
+      "type": "registry:component",
+      "title": "Corsair",
+      "description": "Corsair (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/corsair.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "nvidia",
+      "type": "registry:component",
+      "title": "NVIDIA",
+      "description": "NVIDIA (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/nvidia.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "intel",
+      "type": "registry:component",
+      "title": "Intel",
+      "description": "Intel (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/intel.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "amd",
+      "type": "registry:component",
+      "title": "AMD",
+      "description": "AMD (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/amd.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "new-balance",
+      "type": "registry:component",
+      "title": "New Balance",
+      "description": "New Balance (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/new-balance.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "reebok",
+      "type": "registry:component",
+      "title": "Reebok",
+      "description": "Reebok (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/reebok.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "north-face",
+      "type": "registry:component",
+      "title": "The North Face",
+      "description": "The North Face (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/north-face.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "newegg",
+      "type": "registry:component",
+      "title": "Newegg",
+      "description": "Newegg (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/newegg.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "planetscale",
+      "type": "registry:component",
+      "title": "PlanetScale",
+      "description": "PlanetScale (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/planetscale.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "twilio",
+      "type": "registry:component",
+      "title": "Twilio",
+      "description": "Twilio (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/twilio.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "sendgrid",
+      "type": "registry:component",
+      "title": "SendGrid",
+      "description": "SendGrid (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/sendgrid.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "auth0",
+      "type": "registry:component",
+      "title": "Auth0",
+      "description": "Auth0 (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/auth0.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "clerk",
+      "type": "registry:component",
+      "title": "Clerk",
+      "description": "Clerk (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/clerk.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "okta",
+      "type": "registry:component",
+      "title": "Okta",
+      "description": "Okta (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/okta.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "snowflake",
+      "type": "registry:component",
+      "title": "Snowflake",
+      "description": "Snowflake (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/snowflake.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "databricks",
+      "type": "registry:component",
+      "title": "Databricks",
+      "description": "Databricks (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/databricks.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "new-relic",
+      "type": "registry:component",
+      "title": "New Relic",
+      "description": "New Relic (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/new-relic.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "pagerduty",
+      "type": "registry:component",
+      "title": "PagerDuty",
+      "description": "PagerDuty (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/pagerduty.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "backblaze",
+      "type": "registry:component",
+      "title": "Backblaze",
+      "description": "Backblaze (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/backblaze.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "wasabi-cloud",
+      "type": "registry:component",
+      "title": "Wasabi",
+      "description": "Wasabi (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/wasabi-cloud.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "docker",
+      "type": "registry:component",
+      "title": "Docker",
+      "description": "Docker (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/docker.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "replicate",
+      "type": "registry:component",
+      "title": "Replicate",
+      "description": "Replicate (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/replicate.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "zapier",
+      "type": "registry:component",
+      "title": "Zapier",
+      "description": "Zapier (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/zapier.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "trello",
+      "type": "registry:component",
+      "title": "Trello",
+      "description": "Trello (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/trello.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "basecamp",
+      "type": "registry:component",
+      "title": "Basecamp",
+      "description": "Basecamp (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/basecamp.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "coda",
+      "type": "registry:component",
+      "title": "Coda",
+      "description": "Coda (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/coda.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "evernote",
+      "type": "registry:component",
+      "title": "Evernote",
+      "description": "Evernote (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/evernote.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "calendly",
+      "type": "registry:component",
+      "title": "Calendly",
+      "description": "Calendly (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/calendly.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "surveymonkey",
+      "type": "registry:component",
+      "title": "SurveyMonkey",
+      "description": "SurveyMonkey (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/surveymonkey.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "lastpass",
+      "type": "registry:component",
+      "title": "LastPass",
+      "description": "LastPass (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/lastpass.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "invision",
+      "type": "registry:component",
+      "title": "InVision",
+      "description": "InVision (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/invision.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "convertkit",
+      "type": "registry:component",
+      "title": "Kit",
+      "description": "Kit (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/convertkit.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "mixpanel",
+      "type": "registry:component",
+      "title": "Mixpanel",
+      "description": "Mixpanel (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/mixpanel.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "semrush",
+      "type": "registry:component",
+      "title": "Semrush",
+      "description": "Semrush (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/semrush.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "buffer",
+      "type": "registry:component",
+      "title": "Buffer",
+      "description": "Buffer (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/buffer.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "porkbun",
+      "type": "registry:component",
+      "title": "Porkbun",
+      "description": "Porkbun (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/porkbun.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "spectrum",
+      "type": "registry:component",
+      "title": "Spectrum",
+      "description": "Spectrum (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/spectrum.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "shake-shack",
+      "type": "registry:component",
+      "title": "Shake Shack",
+      "description": "Shake Shack (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/shake-shack.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "popeyes",
+      "type": "registry:component",
+      "title": "Popeyes",
+      "description": "Popeyes (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/popeyes.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "baskin-robbins",
+      "type": "registry:component",
+      "title": "Baskin-Robbins",
+      "description": "Baskin-Robbins (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/baskin-robbins.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "dairy-queen",
+      "type": "registry:component",
+      "title": "Dairy Queen",
+      "description": "Dairy Queen (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/dairy-queen.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "peets-coffee",
+      "type": "registry:component",
+      "title": "Peet's Coffee",
+      "description": "Peet's Coffee (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/peets-coffee.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "fidelity",
+      "type": "registry:component",
+      "title": "Fidelity",
+      "description": "Fidelity (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/fidelity.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "ace-hardware",
+      "type": "registry:component",
+      "title": "Ace Hardware",
+      "description": "Ace Hardware (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/ace-hardware.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "avis",
+      "type": "registry:component",
+      "title": "Avis",
+      "description": "Avis (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/avis.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "ford",
+      "type": "registry:component",
+      "title": "Ford",
+      "description": "Ford (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/ford.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "chevrolet",
+      "type": "registry:component",
+      "title": "Chevrolet",
+      "description": "Chevrolet (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/chevrolet.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "cadillac",
+      "type": "registry:component",
+      "title": "Cadillac",
+      "description": "Cadillac (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/cadillac.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "jeep",
+      "type": "registry:component",
+      "title": "Jeep",
+      "description": "Jeep (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/jeep.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "chrysler",
+      "type": "registry:component",
+      "title": "Chrysler",
+      "description": "Chrysler (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/chrysler.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "lucid-motors",
+      "type": "registry:component",
+      "title": "Lucid Motors",
+      "description": "Lucid Motors (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/lucid-motors.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "boeing",
+      "type": "registry:component",
+      "title": "Boeing",
+      "description": "Boeing (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/boeing.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "spacex",
+      "type": "registry:component",
+      "title": "SpaceX",
+      "description": "SpaceX (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/spacex.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "flightaware",
+      "type": "registry:component",
+      "title": "FlightAware",
+      "description": "FlightAware (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/flightaware.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "foursquare",
+      "type": "registry:component",
+      "title": "Foursquare",
+      "description": "Foursquare (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/foursquare.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "coca-cola",
+      "type": "registry:component",
+      "title": "Coca-Cola",
+      "description": "Coca-Cola (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/coca-cola.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "monster-energy",
+      "type": "registry:component",
+      "title": "Monster Energy",
+      "description": "Monster Energy (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/monster-energy.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "stockx",
+      "type": "registry:component",
+      "title": "StockX",
+      "description": "StockX (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/stockx.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "macys",
+      "type": "registry:component",
+      "title": "Macy's",
+      "description": "Macy's (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/macys.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "motorola",
+      "type": "registry:component",
+      "title": "Motorola",
+      "description": "Motorola (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/motorola.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "qualcomm",
+      "type": "registry:component",
+      "title": "Qualcomm",
+      "description": "Qualcomm (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/qualcomm.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "broadcom",
+      "type": "registry:component",
+      "title": "Broadcom",
+      "description": "Broadcom (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/broadcom.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "western-digital",
+      "type": "registry:component",
+      "title": "Western Digital",
+      "description": "Western Digital (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/western-digital.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "seagate",
+      "type": "registry:component",
+      "title": "Seagate",
+      "description": "Seagate (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/seagate.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "sandisk",
+      "type": "registry:component",
+      "title": "SanDisk",
+      "description": "SanDisk (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/sandisk.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "kingston",
+      "type": "registry:component",
+      "title": "Kingston",
+      "description": "Kingston (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/kingston.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "ubiquiti",
+      "type": "registry:component",
+      "title": "Ubiquiti",
+      "description": "Ubiquiti (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/ubiquiti.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "netgear",
+      "type": "registry:component",
+      "title": "NETGEAR",
+      "description": "NETGEAR (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/netgear.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "cisco",
+      "type": "registry:component",
+      "title": "Cisco",
+      "description": "Cisco (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/cisco.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "framework-pc",
+      "type": "registry:component",
+      "title": "Framework",
+      "description": "Framework (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/framework-pc.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "nba",
+      "type": "registry:component",
+      "title": "NBA",
+      "description": "NBA (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/nba.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "mlb",
+      "type": "registry:component",
+      "title": "MLB",
+      "description": "MLB (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/mlb.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "nhl",
+      "type": "registry:component",
+      "title": "NHL",
+      "description": "NHL (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/nhl.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "ufc",
+      "type": "registry:component",
+      "title": "UFC",
+      "description": "UFC (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/ufc.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "hbo",
+      "type": "registry:component",
+      "title": "HBO",
+      "description": "HBO (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/hbo.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "showtime",
+      "type": "registry:component",
+      "title": "Showtime",
+      "description": "Showtime (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/showtime.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "starz",
+      "type": "registry:component",
+      "title": "STARZ",
+      "description": "STARZ (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/starz.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "warner-bros",
+      "type": "registry:component",
+      "title": "Warner Bros.",
+      "description": "Warner Bros. (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/warner-bros.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "shazam",
+      "type": "registry:component",
+      "title": "Shazam",
+      "description": "Shazam (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/shazam.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "genius-lyrics",
+      "type": "registry:component",
+      "title": "Genius",
+      "description": "Genius (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/genius-lyrics.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "deviantart",
+      "type": "registry:component",
+      "title": "DeviantArt",
+      "description": "DeviantArt (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/deviantart.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "behance",
+      "type": "registry:component",
+      "title": "Behance",
+      "description": "Behance (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/behance.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "shutterstock",
+      "type": "registry:component",
+      "title": "Shutterstock",
+      "description": "Shutterstock (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/shutterstock.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "flickr",
+      "type": "registry:component",
+      "title": "Flickr",
+      "description": "Flickr (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/flickr.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "vsco",
+      "type": "registry:component",
+      "title": "VSCO",
+      "description": "VSCO (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/vsco.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "pinterest",
+      "type": "registry:component",
+      "title": "Pinterest",
+      "description": "Pinterest (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/pinterest.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "reddit",
+      "type": "registry:component",
+      "title": "Reddit",
+      "description": "Reddit (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/reddit.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "snapchat",
+      "type": "registry:component",
+      "title": "Snapchat",
+      "description": "Snapchat (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/snapchat.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "whatsapp",
+      "type": "registry:component",
+      "title": "WhatsApp",
+      "description": "WhatsApp (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/whatsapp.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "signal-app",
+      "type": "registry:component",
+      "title": "Signal",
+      "description": "Signal (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/signal-app.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "indeed",
+      "type": "registry:component",
+      "title": "Indeed",
+      "description": "Indeed (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/indeed.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "glassdoor",
+      "type": "registry:component",
+      "title": "Glassdoor",
+      "description": "Glassdoor (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/glassdoor.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "upwork",
+      "type": "registry:component",
+      "title": "Upwork",
+      "description": "Upwork (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/upwork.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "toptal",
+      "type": "registry:component",
+      "title": "Toptal",
+      "description": "Toptal (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/toptal.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "wellfound",
+      "type": "registry:component",
+      "title": "Wellfound",
+      "description": "Wellfound (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/wellfound.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "product-hunt",
+      "type": "registry:component",
+      "title": "Product Hunt",
+      "description": "Product Hunt (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/product-hunt.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "y-combinator",
+      "type": "registry:component",
+      "title": "Y Combinator",
+      "description": "Y Combinator (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/y-combinator.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "splunk",
+      "type": "registry:component",
+      "title": "Splunk",
+      "description": "Splunk (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/splunk.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "palo-alto-networks",
+      "type": "registry:component",
+      "title": "Palo Alto Networks",
+      "description": "Palo Alto Networks (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/palo-alto-networks.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "fortinet",
+      "type": "registry:component",
+      "title": "Fortinet",
+      "description": "Fortinet (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/fortinet.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "hashicorp",
+      "type": "registry:component",
+      "title": "HashiCorp",
+      "description": "HashiCorp (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/hashicorp.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "red-hat",
+      "type": "registry:component",
+      "title": "Red Hat",
+      "description": "Red Hat (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/red-hat.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "vmware",
+      "type": "registry:component",
+      "title": "VMware",
+      "description": "VMware (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/vmware.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "citrix",
+      "type": "registry:component",
+      "title": "Citrix",
+      "description": "Citrix (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/citrix.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "wp-engine",
+      "type": "registry:component",
+      "title": "WP Engine",
+      "description": "WP Engine (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/wp-engine.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "kinsta",
+      "type": "registry:component",
+      "title": "Kinsta",
+      "description": "Kinsta (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/kinsta.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "cpanel",
+      "type": "registry:component",
+      "title": "cPanel",
+      "description": "cPanel (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/cpanel.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "circleci",
+      "type": "registry:component",
+      "title": "CircleCI",
+      "description": "CircleCI (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/circleci.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "sauce-labs",
+      "type": "registry:component",
+      "title": "Sauce Labs",
+      "description": "Sauce Labs (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/sauce-labs.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "airbyte",
+      "type": "registry:component",
+      "title": "Airbyte",
+      "description": "Airbyte (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/airbyte.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "dbt-labs",
+      "type": "registry:component",
+      "title": "dbt Labs",
+      "description": "dbt Labs (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/dbt-labs.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "looker",
+      "type": "registry:component",
+      "title": "Looker",
+      "description": "Looker (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/looker.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "metabase",
+      "type": "registry:component",
+      "title": "Metabase",
+      "description": "Metabase (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/metabase.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "retool",
+      "type": "registry:component",
+      "title": "Retool",
+      "description": "Retool (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/retool.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "glide-apps",
+      "type": "registry:component",
+      "title": "Glide",
+      "description": "Glide (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/glide-apps.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "carrd",
+      "type": "registry:component",
+      "title": "Carrd",
+      "description": "Carrd (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/carrd.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "greenhouse-hr",
+      "type": "registry:component",
+      "title": "Greenhouse",
+      "description": "Greenhouse (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/greenhouse-hr.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "autodesk",
+      "type": "registry:component",
+      "title": "Autodesk",
+      "description": "Autodesk (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/autodesk.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "abbott",
+      "type": "registry:component",
+      "title": "Abbott",
+      "description": "Abbott (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/abbott.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "ge-health",
+      "type": "registry:component",
+      "title": "General Electric",
+      "description": "General Electric (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/ge-health.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "caterpillar",
+      "type": "registry:component",
+      "title": "Caterpillar",
+      "description": "Caterpillar (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/caterpillar.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "john-deere",
+      "type": "registry:component",
+      "title": "John Deere",
+      "description": "John Deere (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/john-deere.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "grok",
+      "type": "registry:component",
+      "title": "Grok",
+      "description": "Grok (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/grok.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "windsurf",
+      "type": "registry:component",
+      "title": "Windsurf",
+      "description": "Windsurf (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/windsurf.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "suno",
+      "type": "registry:component",
+      "title": "Suno",
+      "description": "Suno (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/suno.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "runway",
+      "type": "registry:component",
+      "title": "Runway",
+      "description": "Runway (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/runway.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "groq",
+      "type": "registry:component",
+      "title": "Groq",
+      "description": "Groq (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/groq.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "together-ai",
+      "type": "registry:component",
+      "title": "Together AI",
+      "description": "Together AI (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/together-ai.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "openrouter",
+      "type": "registry:component",
+      "title": "OpenRouter",
+      "description": "OpenRouter (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/openrouter.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "midjourney",
+      "type": "registry:component",
+      "title": "Midjourney",
+      "description": "Midjourney (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/midjourney.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "metamask",
+      "type": "registry:component",
+      "title": "MetaMask",
+      "description": "MetaMask (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/metamask.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "workos",
+      "type": "registry:component",
+      "title": "WorkOS",
+      "description": "WorkOS (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/workos.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "mintlify",
+      "type": "registry:component",
+      "title": "Mintlify",
+      "description": "Mintlify (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/mintlify.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "inngest",
+      "type": "registry:component",
+      "title": "Inngest",
+      "description": "Inngest (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/inngest.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "whop",
+      "type": "registry:component",
+      "title": "Whop",
+      "description": "Whop (merchant, us) component from AtlasLogo.",
+      "files": [
+        {
+          "path": "components/logos/whop.tsx",
           "type": "registry:component"
         }
       ]
