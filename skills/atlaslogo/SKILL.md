@@ -47,6 +47,7 @@ Pick the best integration path for the user's stack:
    Always pass the cardholder's `country` when known: a local brand's 1–3 letter code (`au`, `DM`, `BT`) only matches with it.
 4. **Python fintech / AI pipelines (100% offline)**:
    ```bash
+   python3 -m venv .venv && source .venv/bin/activate   # a global pip install is blocked on macOS / recent Linux
    pip install atlaslogo
    ```
    ```python
