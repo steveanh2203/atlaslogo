@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "ea",
+  "type": "registry:component",
+  "title": "Electronic Arts",
+  "description": "Electronic Arts (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/ea.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwMDAwMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xNi42MzUgNi4xNjJsLTUuOTI4IDkuMzc3SDQuMjRsMS41MDgtMi4zaDQuMDI0bDEuNDc0LTIuMzM1SDIuMjY0TC43OSAxMy4yMzloMi4xNTZMMCAxNy44NGgxMi4wNzJsNC41NjMtNy4yNTkgMS42NTIgMi42NmgtMS40MDFsLTEuNDczIDIuMjk5aDQuMzQ3bDEuNDczIDIuM0gyNHptLTExLjQ2MS4xMDdMMy43IDguNjA0bDkuNTItLjAzNSAxLjQ3NC0yLjN6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface EaLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function EaLogo({ size = 40, radius = 10, alt = \"Electronic Arts\", style, ...props }: EaLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

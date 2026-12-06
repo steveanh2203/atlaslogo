@@ -11,7 +11,7 @@ Use the `atlaslogo` CLI (`npx atlaslogo ...`) to inspect IDs, test statement enr
 
 ```bash
 npx atlaslogo list <query> --json                 # search across banks, merchants, networks, categories, city atlas
-npx atlaslogo list --country us --banks --json    # filter by country pack (us, gb, fr, de, jp; global items always included) and kind
+npx atlaslogo list --country us --banks --json    # filter by country pack (any pack code, e.g. us, gb, jp, cn, in, br; `npx atlaslogo help` lists all; global items always included) and kind
 npx atlaslogo info chase amazon --json            # metadata, colors, MCCs, aliases, files, and CDN URLs
 npx atlaslogo match "SQ *BLUE BOTTLE COFFEE SF" --country us --json
 ```

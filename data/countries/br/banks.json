@@ -1,0 +1,9 @@
+[
+  { "id": "itau", "name": "Itaú", "mark": "ITAU", "color": "#EC7000", "accent": "#FFFFFF", "website": "https://www.itau.com.br/" },
+  { "id": "bradesco", "name": "Bradesco", "mark": "BRAD", "color": "#CC092F", "accent": "#FFFFFF", "website": "https://banco.bradesco/" },
+  { "id": "banco-do-brasil", "name": "Banco do Brasil", "mark": "BB", "color": "#FCFC30", "accent": "#465EFF", "website": "https://www.bb.com.br/" },
+  { "id": "caixa-economica-federal", "name": "Caixa", "mark": "CAIXA", "color": "#0030FC", "accent": "#FC8814", "website": "https://www.caixa.gov.br/" },
+  { "id": "nubank", "name": "Nubank", "mark": "NU", "color": "#820AD1", "accent": "#FFFFFF", "website": "https://nubank.com.br/" },
+  { "id": "banco-inter", "name": "Inter", "mark": "INTER", "color": "#EC7000", "accent": "#FFFFFF", "website": "https://inter.co/" },
+  { "id": "c6-bank", "name": "C6 Bank", "mark": "C6", "color": "#242424", "accent": "#FFFFFF", "website": "https://www.c6bank.com.br/" }
+]

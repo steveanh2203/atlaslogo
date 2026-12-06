@@ -1,0 +1,9 @@
+[
+  { "id": "dbs", "name": "DBS Bank", "mark": "DBS", "color": "#E31837", "accent": "#000000", "website": "https://www.dbs.com.sg/" },
+  { "id": "posb", "name": "POSB", "mark": "POSB", "color": "#003C8F", "accent": "#E31837", "website": "https://www.posb.com.sg/" },
+  { "id": "ocbc", "name": "OCBC", "mark": "OCBC", "color": "#ED1C24", "accent": "#000000", "website": "https://www.ocbc.com/" },
+  { "id": "uob", "name": "UOB", "mark": "UOB", "color": "#005CB9", "accent": "#F5333F", "website": "https://www.uob.com.sg/" },
+  { "id": "standard-chartered", "name": "Standard Chartered", "mark": "SC", "color": "#0473EA", "accent": "#38D200", "website": "https://www.sc.com/sg/" },
+  { "id": "maybank", "name": "Maybank", "mark": "MBB", "color": "#FFC83D", "accent": "#000000", "website": "https://www.maybank2u.com.sg/" },
+  { "id": "trust-bank", "name": "Trust Bank", "mark": "TRUST", "color": "#00C7B1", "accent": "#1F1F1F", "website": "https://trustbank.sg/" }
+]

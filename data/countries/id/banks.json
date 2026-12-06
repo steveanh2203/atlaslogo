@@ -1,0 +1,10 @@
+[
+  { "id": "bca", "name": "Bank Central Asia", "mark": "BCA", "color": "#0060AF", "accent": "#003D79", "website": "https://www.bca.co.id/" },
+  { "id": "bank-mandiri", "name": "Bank Mandiri", "mark": "BMRI", "color": "#003A70", "accent": "#FFB700", "website": "https://www.bankmandiri.co.id/" },
+  { "id": "bri", "name": "Bank Rakyat Indonesia", "mark": "BRI", "color": "#00529C", "accent": "#F37021", "website": "https://bri.co.id/" },
+  { "id": "bni", "name": "Bank Negara Indonesia", "mark": "BNI", "color": "#006885", "accent": "#F15A22", "website": "https://www.bni.co.id/" },
+  { "id": "cimb-niaga", "name": "CIMB Niaga", "mark": "CIMB", "color": "#790008", "accent": "#ED3024", "website": "https://www.cimbniaga.co.id/" },
+  { "id": "bsi", "name": "Bank Syariah Indonesia", "mark": "BSI", "color": "#00A39D", "accent": "#F8AD3C", "website": "https://www.bankbsi.co.id/" },
+  { "id": "bank-jago", "name": "Bank Jago", "mark": "JAGO", "color": "#FDAF27", "accent": "#1C1C1C", "website": "https://www.jago.com/" },
+  { "id": "seabank-id", "name": "SeaBank Indonesia", "mark": "SEAB", "color": "#EA5F00", "accent": "#2673DD", "website": "https://www.seabank.co.id/" }
+]

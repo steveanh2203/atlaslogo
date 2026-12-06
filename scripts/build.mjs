@@ -227,7 +227,7 @@ const cjsExports = `module.exports = {
 writeFileSync(join(dist, "index.cjs"), cjsBody + "\n" + cjsExports);
 
 const dts = `export interface AssetFile { file: string; format: "svg" | "png"; }
-export interface Country { code: string; name: string; nativeName: string; flag: string; currency: string; accent: string; capital: string; flagshipCity: string; }
+export interface Country { code: string; name: string; nativeName: string; flag: string; currency: string; accent: string; capital: string; flagshipCity: string | null; }
 export interface Aggregator { id: string; name: string; prefixes: string[]; }
 export interface Category { id: string; name: string; color: string; mccs: string[]; description: string; logo: AssetFile; }
 export interface Network { id: string; name: string; mark: string; color: string; accent: string; website: string; logo: AssetFile; }

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "battle-net",
+  "type": "registry:component",
+  "title": "Battle.net",
+  "description": "Battle.net (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/battle-net.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzBFMTAxNSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI1LjYwIDI1LjYwKSBzY2FsZSgzLjIwMDApIiBmaWxsPSIjMTQ4RUZGIj4KICAgIDxwYXRoIGQ9Ik0xOC45NCA4LjI5NkMxNS45IDYuODkyIDExLjUzNCA2IDcuNDI2IDYuMzMyYy4yMDYtMS4zNi43MTQtMi4zMDggMS41NDgtMi41MDggMS4xNDgtLjI3NSAyLjQuNDggMy41OTQgMS44NTQuNzgyLjEwMiAxLjcxLjI4IDIuMzU1LjQyOUMxMi43NDcgMi4wMTMgOS44MjgtLjI4MiA3LjYwNy41NjVjLTEuNjg4LjY0NC0yLjU1MyAyLjk3LTIuNDQ4IDYuMDk0LTIuMi40NjgtMy45MTUgMS4zLTUuMDEzIDIuNDk1LS4wNTYuMDY1LS4xODEuMjI3LS4xMzcuMzA1LjAzNC4wNTguMTQ2LS4wMDguMTk0LS4wNCAxLjI3NC0uODkgMi45MDQtMS4zNzMgNS4wMjctMS42NzYuMzAzIDMuMzMzIDEuNzEzIDcuNTYgNC4wNTUgMTAuOTUyLTEuMjguNTAyLTIuMzU2LjUzNi0yLjk0Ni0uMDg3LS44MTItLjg1Ni0uNzg0LTIuMzE4LS4xOS00LjA0YTI2Ljc2NCAyNi43NjQgMCAwIDEtLjgwNy0yLjI1NGMtMi40NTkgMy45MzQtMi45ODYgNy42MS0xLjE0MyA5LjExIDEuNDAyIDEuMTQgMy44NDcuNzI1IDYuNTAyLS45MjYgMS41MDUgMS42NzIgMy4wODMgMi43NCA0LjY2NyAzLjA5NC4wODQuMDE1LjI4Ny4wNDMuMzMyLS4wMzQuMDM0LS4wNi0uMDgtLjEyNC0uMTMxLS4xNDktMS40MDgtLjY1Ny0yLjY0LTEuODI4LTMuOTY0LTMuNTE1IDIuNzM1LTEuOTI5IDUuNjkxLTUuMjYzIDcuNDU3LTguOTg4IDEuMDc2Ljg2IDEuNjQgMS43NzMgMS4zOTggMi41OTUtLjMzNiAxLjEzMS0xLjYxNSAxLjg0LTMuNDAzIDIuMTg1YTI3LjY5NyAyNy42OTcgMCAwIDEtMS41NDggMS44MjZjNC42MzQuMTYgOC4wOC0xLjIyIDguNDU4LTMuNTY1LjI4Ni0xLjc4Ni0xLjI5NS0zLjY5Ni00LjA1My01LjE3LjY5Ni0yLjEzOS44MzItNC4wNC4zNDYtNS41ODgtLjAyOS0uMDgtLjEwNi0uMjctLjE5Ni0uMjctLjA2OCAwLS4wNjcuMTMtLjA2My4xODcuMTM1IDEuNTQ3LS4yNjMgMy4yLTEuMDYyIDUuMTl6bS04LjUzMyA5Ljg2OWMtMS45Ni0zLjE0NS0zLjA5LTYuODQ5LTMuMDgyLTEwLjU5NCAzLjcwMi0uMTI0IDcuNDc0Ljc0OCAxMC43MTQgMi42MjctMS43NDMgMy4yNjktNC4zODUgNi4xLTcuNjMzIDcuOTY2aC4wMDF6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface BattleNetLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function BattleNetLogo({ size = 40, radius = 10, alt = \"Battle.net\", style, ...props }: BattleNetLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

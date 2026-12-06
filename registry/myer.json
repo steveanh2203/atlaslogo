@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "myer",
+  "type": "registry:component",
+  "title": "Myer",
+  "description": "Myer (merchant, au) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/myer.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZGRkZGRiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE4LjAwIDU2LjY0KSBzY2FsZSgwLjYxMzMpIj4KICAgIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKC0yMi4yMjMgLTM3OS40NykiPg0KICA8cGF0aCBkPSJtMTY0LjcxIDM3OS40N2MzLjY5NjctMC4wMSA3LjUxODcgMi43NzMyIDcuMjc2MSA2LjcxNjR2MS4xOTk0bC0wLjIzOTg3IDAuOTU5NDktMC40Nzk3NCAwLjcxOTYyLTAuNDc5NzUgMC45NTk0OC0xLjE5OTQgMS4xOTk0LTEuNjc5MSAwLjcxOTYyLTIuNzE4NiAxLjQzOTItMC45NTk0OSAwLjIzOTg4IDcuOTk1NyA5LjgzNDhoLTE1LjI3MmwtNi43MTY0LTguNjM1NHY4LjYzNTRoLTEyLjYzM3YtMjMuOTg3aDI3LjEwNnptLTE0Ljk1MiA1LjAzNzN2NC4wNzc4aDcuMTk2MmwwLjcxOTYyLTAuMjM5ODcgMC43OTk1Ny0wLjQ3OTc0IDAuMjM5ODctMC40Nzk3NXYtMS40MzkybC0wLjIzOTg3LTAuNDc5NzQtMC43OTk1Ny0wLjcxOTYyLTAuNzE5NjItMC4yMzk4N2gtNy4xOTYybS0xNy4xOTEtNS4wMzczdjUuMjc3MmgtMTguODd2NC4zMTc3aDE2Ljk1MXY0Ljc5NzRoLTE2LjcxMXY0LjMxNzdoMTguNjN2NS4yNzcyaC0zMS41MDN2LTIzLjk4N2gzMS41MDNtLTU2LjEzIDAgNy4yNzYxIDkuNTk0OSA3LjE5NjItOS41OTQ5aDguNzE1NGwtMTIuMzEzIDE3LjAzMXY2Ljk1NjNoLTE0LjA3MnYtOC4zOTU1bC0xMi43OTMtMTUuNTkyaDE1Ljk5MW0tNTQuMjExIDIzLjk4N2gzLjM1ODJ2LTE1LjgzMmw3Ljc1NTkgMTUuODMyaDcuMjc2MWw2LjU1NjUtMTUuNTkydjE1LjU5MmgxMS44MzR2LTIzLjk4N2gtMTMuMjczbC00Ljg3NzQgMTEuMjc0LTUuMzU3MS0xMS4yNzRoLTEzLjI3M3YyMy45ODciLz4NCiA8L2c+CiAgPC9nPgogIDxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSIxMjYiIGhlaWdodD0iMTI2IiByeD0iMjciIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0UyRThGMCIgc3Ryb2tlLXdpZHRoPSIyIi8+Cjwvc3ZnPgo=\";\n\nexport interface MyerLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function MyerLogo({ size = 40, radius = 10, alt = \"Myer\", style, ...props }: MyerLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

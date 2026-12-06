@@ -1,0 +1,10 @@
+[
+  { "id": "kasikornbank", "name": "Kasikornbank", "mark": "KBK", "color": "#00A94F", "accent": "#138F2D", "website": "https://www.kasikornbank.com/" },
+  { "id": "scb", "name": "Siam Commercial Bank", "mark": "SCB", "color": "#462279", "accent": "#FEAC00", "website": "https://www.scb.co.th/" },
+  { "id": "bangkok-bank", "name": "Bangkok Bank", "mark": "BBL", "color": "#1E4598", "accent": "#0064FF", "website": "https://www.bangkokbank.com/" },
+  { "id": "krungthai-bank", "name": "Krungthai Bank", "mark": "KTB", "color": "#1BA5E0", "accent": "#003B71", "website": "https://krungthai.com/" },
+  { "id": "krungsri", "name": "Krungsri", "mark": "BAY", "color": "#FFD400", "accent": "#6F5F5E", "website": "https://www.krungsri.com/" },
+  { "id": "ttb", "name": "TMBThanachart Bank", "mark": "TTB", "color": "#0050F0", "accent": "#F68B1F", "website": "https://www.ttbbank.com/" },
+  { "id": "gsb-thailand", "name": "Government Savings Bank", "mark": "GSB", "color": "#EB198D", "accent": "#F68B1F", "website": "https://www.gsb.or.th/" },
+  { "id": "line-bk", "name": "LINE BK", "mark": "LNBK", "color": "#00B900", "accent": "#111111", "website": "https://www.linebk.com/" }
+]

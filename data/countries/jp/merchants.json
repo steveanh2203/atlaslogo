@@ -5,7 +5,7 @@
   { "id": "uniqlo", "name": "UNIQLO", "mark": "UNQ", "background": "#FF0000", "foreground": "#FFFFFF", "domain": "uniqlo.com", "category": "shopping", "mccs": ["5651"], "aliases": ["uniqlo ginza", "uniqlo online", "fast retailing"] },
   { "id": "muji", "name": "MUJI", "mark": "MUJI", "background": "#7F0019", "foreground": "#FFFFFF", "domain": "muji.com", "category": "shopping", "mccs": ["5311", "5712"], "aliases": ["mujirushi", "ryohin keikaku", "muji store"] },
   { "id": "rakuten", "name": "Rakuten", "mark": "RKT", "background": "#BF0000", "foreground": "#FFFFFF", "domain": "rakuten.co.jp", "category": "shopping", "mccs": ["5999", "5399"], "aliases": ["rakuten ichiba", "rakuten pay", "rakuten travel"] },
-  { "id": "ana", "name": "ANA", "mark": "ANA", "background": "#13448F", "foreground": "#00A0E9", "domain": "ana.co.jp", "category": "travel", "mccs": ["3050", "4511"], "aliases": ["all nippon airways", "ana.co.jp"] },
+  { "id": "ana", "name": "ANA", "mark": "ANA", "background": "#13448F", "foreground": "#00A0E9", "domain": "ana.co.jp", "category": "travel", "mccs": ["3161", "4511"], "aliases": ["all nippon airways", "ana.co.jp"] },
   { "id": "aeon", "name": "AEON", "mark": "AEON", "background": "#940B52", "foreground": "#FFFFFF", "domain": "aeon.com", "category": "groceries", "mccs": ["5411"], "aliases": ["aeon.com"] },
   { "id": "don-quijote", "name": "Don Quijote", "mark": "DQ", "background": "#111111", "foreground": "#FFFFFF", "domain": "donki.com", "category": "shopping", "mccs": ["5200"], "aliases": ["don quijote", "donki.com"] },
   { "id": "daiso", "name": "Daiso", "mark": "DAIS", "background": "#E4007F", "foreground": "#FFFFFF", "domain": "daiso-sangyo.co.jp", "category": "shopping", "mccs": ["5200"], "aliases": ["daiso-sangyo.co.jp"] },

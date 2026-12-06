@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "shopee",
+  "type": "registry:component",
+  "title": "Shopee",
+  "description": "Shopee (merchant, sg) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/shopee.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0VFNEQyRCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xNS45NDE0IDE3Ljk2MzNjLjIyOS0xLjg3OS0uOTgxLTMuMDc3LTQuMTc1OC00LjA5NjktMS41NDgtLjUyOC0yLjI3Ny0xLjIyLTIuMjYtMi4xNzE5LjA2NS0xLjA1NiAxLjA0OC0xLjgyNSAyLjM1Mi0xLjg1YTUuMjg5OCA1LjI4OTggMCAwIDEgMi44ODM4Ljg5Yy4xMTYuMDcyLjE5Ny4wNi4yNjMtLjAzOS4wOS0uMTQ1LjMxNS0uNDk0LjM5LS42Mi4wNTEtLjA4MS4wNjEtLjE4Ny0uMDY4LS4yODEtLjE4NS0uMTM2OS0uNzA0LS40MTQ5LS45ODMtLjUzMTlhNi40Njk3IDYuNDY5NyAwIDAgMC0yLjUxMTgtLjUxNGMtMS45MDkuMDA4LTMuNDEyOSAxLjIxNS0zLjUzODkgMi44MjYtLjA4MiAxLjE2MjkuNDk0IDIuMTA3OCAxLjczIDIuODI3OC4yNjIuMTUyIDEuNjc5OS43MTYgMi4yNDM4Ljg5MiAxLjc3NC41NTIgMi42OTUgMS41NDE5IDIuNDc4IDIuNjk2OS0uMTk3IDEuMDQ3LTEuMjk5IDEuNzIzOS0yLjgxOCAxLjc0MzktMS4yMDM5LS4wNDYtMi4yODc4LS41MzctMy4xMjc4LTEuMTlsLS4xNDEtLjExYy0uMTA0LS4wOC0uMjE4LS4wNzUtLjI4Ny4wMy0uMDUuMDc3LS4zNzYuNTQ3LS40NTguNjctLjA3Ny4xMDgtLjAzNS4xNjguMDQ1LjIzNC4zNS4yOTMuODE3LjYxMyAxLjEzNC43NzVhNi43MDk3IDYuNzA5NyAwIDAgMCAyLjgyODkuNzI3IDQuOTA0OCA0LjkwNDggMCAwIDAgMi4wNzU5LS4zNTRjMS4wOTUtLjQ2NSAxLjgwMjktMS4zOTQgMS45NDQ5LTIuNTU0ek0xMS45OTg2IDEuNDAwOWMtMi4wNjggMC0zLjc1MzkgMS45NS0zLjgzMjkgNC4zODk5aDcuNjY1N2MtLjA4LTIuNDQtMS43NjUtNC4zODk5LTMuODMyOC00LjM4OTl6bTcuODUxNiAyMi41OTgxLS4wOC4wMDEtMTUuNzg0My0uMDAyYy0xLjA3NC0uMDQtMS44NjMtLjkxLTEuOTcxLTEuOTkxbC0uMDEtLjE5NUwxLjI5OCA2LjI4NThhLjQ1OS40NTkgMCAwIDEgLjQ1LS40OTRoNC45NzQ4QzYuODQ0OCAyLjU2OCA5LjE2MDcgMCAxMS45OTk2IDBjMi44Mzg4IDAgNS4xNTM3IDIuNTY4OSA1LjI3NTcgNS43ODk4aDQuOTY3OGEuNDU5LjQ1OSAwIDAgMSAuNDU4LjQ4M2wtLjc3MyAxNS41ODgzLS4wMDcuMTMxYy0uMDk0IDEuMDk0LS45NzkgMS45NzY5LTIuMDcwOSAyLjAwNTl6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface ShopeeLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function ShopeeLogo({ size = 40, radius = 10, alt = \"Shopee\", style, ...props }: ShopeeLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

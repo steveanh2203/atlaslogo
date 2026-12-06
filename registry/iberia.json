@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "iberia",
+  "type": "registry:component",
+  "title": "Iberia",
+  "description": "Iberia (merchant, es) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/iberia.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0Q3MTkyRCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI0LjMyIDI0LjMyKSBzY2FsZSgzLjMwNjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik05LjM1NiAxMS41NjNjNC41My0zLjI1NCA5LjA0Ny01LjIxNyAxMy41NDctNS43MjNMMjQgMi45NzhjLTYuNjYyIDAtNy41NyAxLjQ1Ny05Ljg3MyAzLjc1Mk0wIDIxLjAyMWMxNC43MTkgMCAxOC4xODktMy40NiAyMC4yMTMtOC4xN2wxLjctNC40MzRjLTQuOTU4LjE0My0xMi40NDEgMy4wNjYtMTcuNjczIDguMzI0Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface IberiaLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function IberiaLogo({ size = 40, radius = 10, alt = \"Iberia\", style, ...props }: IberiaLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "ttb",
+  "type": "registry:component",
+  "title": "TMBThanachart Bank",
+  "description": "TMBThanachart Bank (bank, th) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/ttb.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst COLOR_SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4OCIgaGVpZ2h0PSI0NCIgdmlld0JveD0iMCAwIDI0MCAxMjAiPgo8ZGVmcz48c3R5bGU+LmR7ZmlsbDojZjY4YjFmO30uZXtmaWxsOiMwMDUwZjA7fS5me2ZpbGw6IzAwMmQ2Mzt9PC9zdHlsZT48L2RlZnM+PGcgaWQ9ImJhbmstdHRiLWMiPjxwYXRoIGNsYXNzPSJlIiBkPSJtNzIsNzJjMCwxMy4yNS0xMC43NSwyNC0yNCwyNHMtMjQtMTAuNzUtMjQtMjR2LTI0aDI0di0yNGgtMjRWMEgwdjcyYzAsMjYuNTEsMjEuNDksNDgsNDgsNDhzNDgtMjEuNDksNDgtNDhoLTI0WiIvPjxwYXRoIGNsYXNzPSJkIiBkPSJtMTQ0LDcyYzAsMTMuMjUtMTAuNzUsMjQtMjQsMjRzLTI0LTEwLjc1LTI0LTI0di0yNGgyNHYtMjRoLTI0VjBoLTI0djcyYzAsMjYuNTEsMjEuNDksNDgsNDgsNDhzNDgtMjEuNDksNDgtNDhoLTI0WiIvPjxwYXRoIGNsYXNzPSJmIiBkPSJtMTkyLDk2Yy0xMy4yNSwwLTI0LTEwLjc1LTI0LTI0czEwLjc0LTI0LDI0LTI0LDI0LDEwLjc1LDI0LDI0LTEwLjc0LDI0LTI0LDI0bTAtNzJjLTguNzQsMC0xNi45NCwyLjM0LTI0LDYuNDJWMGgtMjR2NzJjMCwyNi41MSwyMS40OSw0OCw0OCw0OHM0OC0yMS40OSw0OC00OC0yMS40OS00OC00OC00OCIvPjwvZz4KPC9zdmc+Cg==\";\nconst MONO_SRC = \"data:image/svg+xml;base64,PHN2ZyBmaWxsPSJjdXJyZW50Q29sb3IiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgd2lkdGg9Ijg4IiBoZWlnaHQ9IjQ0IiB2aWV3Qm94PSIwIDAgMjQwIDEyMCI+CjxkZWZzPjxzdHlsZT4uZC1tb25ve2ZpbGw6Y3VycmVudENvbG9yO30uZS1tb25ve2ZpbGw6Y3VycmVudENvbG9yO30uZi1tb25ve2ZpbGw6Y3VycmVudENvbG9yO308L3N0eWxlPjwvZGVmcz48ZyBpZD0iYmFuay10dGItYy1tb25vIj48cGF0aCBjbGFzcz0iZS1tb25vIiBkPSJtNzIsNzJjMCwxMy4yNS0xMC43NSwyNC0yNCwyNHMtMjQtMTAuNzUtMjQtMjR2LTI0aDI0di0yNGgtMjRWMEgwdjcyYzAsMjYuNTEsMjEuNDksNDgsNDgsNDhzNDgtMjEuNDksNDgtNDhoLTI0WiIvPjxwYXRoIGNsYXNzPSJkLW1vbm8iIGQ9Im0xNDQsNzJjMCwxMy4yNS0xMC43NSwyNC0yNCwyNHMtMjQtMTAuNzUtMjQtMjR2LTI0aDI0di0yNGgtMjRWMGgtMjR2NzJjMCwyNi41MSwyMS40OSw0OCw0OCw0OHM0OC0yMS40OSw0OC00OGgtMjRaIi8+PHBhdGggY2xhc3M9ImYtbW9ubyIgZD0ibTE5Miw5NmMtMTMuMjUsMC0yNC0xMC43NS0yNC0yNHMxMC43NC0yNCwyNC0yNCwyNCwxMC43NSwyNCwyNC0xMC43NCwyNC0yNCwyNG0wLTcyYy04Ljc0LDAtMTYuOTQsMi4zNC0yNCw2LjQyVjBoLTI0djcyYzAsMjYuNTEsMjEuNDksNDgsNDgsNDhzNDgtMjEuNDksNDgtNDgtMjEuNDktNDgtNDgtNDgiLz48L2c+Cjwvc3ZnPgo=\";\n\nexport interface TtbLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  height?: number;\n  variant?: \"color\" | \"mono\";\n}\n\nexport function TtbLogo({ height = 28, variant = \"color\", alt = \"TMBThanachart Bank\", style, ...props }: TtbLogoProps) {\n  const src = variant === \"mono\" ? MONO_SRC : COLOR_SRC;\n  return (\n    <img\n      src={src}\n      alt={alt}\n      height={height}\n      style={{ height, width: \"auto\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

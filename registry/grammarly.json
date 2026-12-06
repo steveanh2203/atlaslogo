@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "grammarly",
+  "type": "registry:component",
+  "title": "Grammarly",
+  "description": "Grammarly (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/grammarly.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAyN0U2RiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI1LjYwIDI1LjYwKSBzY2FsZSgzLjIwMDApIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMiAyNEguMDMyVjEyYzAtMy4zMTQgMS4zNDEtNi4zMTQgMy41MDQtOC40ODZDNS43MDMgMS4zNDQgOC42OTQgMCAxMiAwYzMuMzA1IDAgNi4yOTcgMS4zNDQgOC40NjMgMy41MTQgMi4xNjQgMi4xNzIgMy41MDUgNS4xNzIgMy41MDUgOC40ODZzLTEuMzM4IDYuMzE0LTMuNTA1IDguNDg2QzE4LjI5NyAyMi42NTYgMTUuMzA1IDI0IDEyIDI0bTIuODg5LTEzLjEzNy0xLjI3MSAyLjIwNWg0LjQxOGMtLjUwNSAyLjg4Mi0zLjAxOCA1LjA3OC02LjAzNiA1LjA3OC0zLjM4IDAtNi4xMzItMi43NTctNi4xMzItNi4xNDZTOC42MTggNS44NTQgMTIgNS44NTRjMS44MjEgMCAzLjQ1OC44MDEgNC41ODQgMi4wNjlsMS4xNDMtMS45ODhjLTEuNDkzLTEuNDE4LTMuNTA2LTIuMjktNS43MjUtMi4yOS00LjYgMC04LjMzMiAzLjc0LTguMzMyIDguMzU1czMuNzMgOC4zNTQgOC4zMzIgOC4zNTRjNC42MDMgMCA4LjMzMi0zLjczOSA4LjMzMi04LjM1NCAwLS4zODctLjAyOS0uNzY1LS4wNzktMS4xMzd6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface GrammarlyLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function GrammarlyLogo({ size = 40, radius = 10, alt = \"Grammarly\", style, ...props }: GrammarlyLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

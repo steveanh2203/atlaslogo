@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "bank-sinopac",
+  "type": "registry:component",
+  "title": "Bank SinoPac",
+  "description": "Bank SinoPac (bank, tw) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/bank-sinopac.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst COLOR_SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0NCIgaGVpZ2h0PSI0NCIgdmlld0JveD0iMCAwIDE1NSAxNTUiPgo8Y2lyY2xlIGN4PSI3Ny41IiBjeT0iNzcuNSIgcj0iNzUuNSIgZmlsbD0icmdiKDIwOSwxNSwzNikiLz4KICA8cGF0aCBkPSJNODUsMjkgdjE5IGgtNjIgdjE5IGg0NSB2NDkgaDE3IHYtNjggaDE5IHYtMTkgTTE5LDgxIHYxNiBoMTcgdjE5IGgxNyB2LTM1IE0xMDIsNjggdjQ4IGgxNyB2LTMxIGgyMSB2LTE3IiBmaWxsPSJ3aGl0ZSIvPgo8L3N2Zz4K\";\nconst MONO_SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0NCIgaGVpZ2h0PSI0NCIgdmlld0JveD0iMCAwIDE1NSAxNTUiPgo8bWFzayBpZD0ibW9uby1iYW5rLXNpbm9wYWMiIG1hc2tVbml0cz0idXNlclNwYWNlT25Vc2UiIHg9IjAiIHk9IjAiIHdpZHRoPSIxNTUiIGhlaWdodD0iMTU1Ij48ZyBmaWxsPSIjZmZmIj4KPGNpcmNsZSBjeD0iNzcuNSIgY3k9Ijc3LjUiIHI9Ijc1LjUiIGZpbGw9IiNmZmYiLz4KICA8cGF0aCBkPSJNODUsMjkgdjE5IGgtNjIgdjE5IGg0NSB2NDkgaDE3IHYtNjggaDE5IHYtMTkgTTE5LDgxIHYxNiBoMTcgdjE5IGgxNyB2LTM1IE0xMDIsNjggdjQ4IGgxNyB2LTMxIGgyMSB2LTE3IiBmaWxsPSIjMDAwIi8+CjwvZz48L21hc2s+CjxyZWN0IHg9IjAiIHk9IjAiIHdpZHRoPSIxNTUiIGhlaWdodD0iMTU1IiBmaWxsPSJjdXJyZW50Q29sb3IiIG1hc2s9InVybCgjbW9uby1iYW5rLXNpbm9wYWMpIi8+Cjwvc3ZnPgo=\";\n\nexport interface BankSinopacLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  height?: number;\n  variant?: \"color\" | \"mono\";\n}\n\nexport function BankSinopacLogo({ height = 28, variant = \"color\", alt = \"Bank SinoPac\", style, ...props }: BankSinopacLogoProps) {\n  const src = variant === \"mono\" ? MONO_SRC : COLOR_SRC;\n  return (\n    <img\n      src={src}\n      alt={alt}\n      height={height}\n      style={{ height, width: \"auto\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

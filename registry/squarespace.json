@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "squarespace",
+  "type": "registry:component",
+  "title": "Squarespace",
+  "description": "Squarespace (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/squarespace.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwMDAwMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI1LjYwIDI1LjYwKSBzY2FsZSgzLjIwMDApIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0yMi42NTUgOC43MTljLTEuODAyLTEuODAxLTQuNzI2LTEuODAxLTYuNTY0IDBsLTcuMzUxIDcuMzVjLS40NS40NS0uNDUgMS4yIDAgMS42NS40NS40NDkgMS4yLjQ0OSAxLjY1IDBsNy4zNTEtNy4zNTFjLjg5OS0uODk5IDIuMzYyLS44OTkgMy4yNjQgMCAuOS45LjkgMi4zNjQgMCAzLjI2NGwtNy4yMzkgNy4yMzljLjkuODk5IDIuMzYyLjg5OSAzLjI2MyAwbDUuNTg5LTUuNTg5YzEuODM2LTEuODM4IDEuODM2LTQuNzYzLjAzNy02LjU2M3ptLTIuNDc1IDIuNDM3Yy0uNDUxLS40NS0xLjIwMS0uNDUtMS42NSAwbC03LjM1NCA3LjM4OWMtLjkuODk5LTIuMzYxLjg5OS0zLjI2MiAwLS40NS0uNDUtMS4yLS40NS0xLjY1IDBzLS40NSAxLjIgMCAxLjY0OWMxLjgwMSAxLjgwMSA0LjcyNiAxLjgwMSA2LjU2NCAwbDcuMzUxLTcuMzVjLjQ0OS0uNDg3LjQ0OS0xLjIzOS4wMDEtMS42ODh6bS0yLjQzOS03LjM1Yy0xLjgwMS0xLjgwMS00LjcyNi0xLjgwMS02LjU2NCAwbC03LjM1MSA3LjM1MWMtLjQ1LjQ0OS0uNDUgMS4xOTkgMCAxLjY0OXMxLjIuNDUgMS42NSAwbDcuMzk1LTcuMzUxYy45LS44OTkgMi4zNzEtLjg5OSAzLjI3IDAgLjQ1MS40NSAxLjIwMS40NSAxLjY1IDAgLjQyMS0uNDg3LjQyMS0xLjE5OS0uMDI5LTEuNjQ5aC0uMDIxem0tMi40NzUgMi40MzdjLS40NS0uNDUtMS4yLS40NS0xLjY1IDBsLTcuMzUxIDcuMzg5Yy0uODk5LjktMi4zNjMuOS0zLjI2NSAwLS45LS44OTktLjktMi4zNjMgMC0zLjI2NGw3LjIzOS03LjIzOWMtLjktLjktMi4zNjItLjktMy4yNjMgMEwxLjM1IDguNzE5Yy0xLjggMS44LTEuOCA0LjcyNSAwIDYuNTYzIDEuODAxIDEuODAxIDQuNzI1IDEuODAxIDYuNTY0IDBsNy4zNS03LjM1MWMuNDUxLS40ODguNDUxLTEuMjM4IDAtMS42ODhoLjAwMnoiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface SquarespaceLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function SquarespaceLogo({ size = 40, radius = 10, alt = \"Squarespace\", style, ...props }: SquarespaceLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

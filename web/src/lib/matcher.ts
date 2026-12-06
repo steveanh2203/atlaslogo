@@ -9,7 +9,7 @@ export interface CatalogCountry {
   currency: string;
   accent: string;
   capital: string;
-  flagshipCity: string;
+  flagshipCity: string | null;
 }
 
 export interface CatalogBank {

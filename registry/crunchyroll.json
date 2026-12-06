@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "crunchyroll",
+  "type": "registry:component",
+  "title": "Crunchyroll",
+  "description": "Crunchyroll (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/crunchyroll.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZGNUUwMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI1LjYwIDI1LjYwKSBzY2FsZSgzLjIwMDApIiBmaWxsPSIjMDAwMDAwIj4KICAgIDxwYXRoIGQ9Ik0yLjkwOSAxMy40MzZDMi45MTQgNy42MSA3LjY0MiAyLjg5MyAxMy40NjggMi44OThjNS41NzYuMDA1IDEwLjEzNyA0LjMzOSAxMC41MSA5LjgxOXEuMDIxLS4zNTEuMDIyLS43MDZDMjQuMDA3IDUuMzg1IDE4LjY0LjAwNiAxMi4wMTIgMFMuMDA3IDUuMzYgMCAxMS45ODggNS4zNiAyMy45OTQgMTEuOTg4IDI0cS40MTIgMCAuODE1LS4wMjdjLTUuNTI2LS4zMzgtOS45LTQuOTI4LTkuODk0LTEwLjUzOFptMTYuMjg0LjE1NWE0LjEgNC4xIDAgMCAxLTQuMDk1LTQuMTAzIDQuMSA0LjEgMCAwIDEgMi43MTItMy44NTUgOC45NSA4Ljk1IDAgMCAwLTQuMTg3LTEuMDM3IDkuMDA3IDkuMDA3IDAgMSAwIDguOTk3IDkuMDE2cS0uMDAxLS44NDctLjE1LTEuNjUxYTQuMSA0LjEgMCAwIDEtMy4yNzggMS42M1oiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface CrunchyrollLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function CrunchyrollLogo({ size = 40, radius = 10, alt = \"Crunchyroll\", style, ...props }: CrunchyrollLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

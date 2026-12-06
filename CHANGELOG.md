@@ -2,6 +2,23 @@
 
 All notable changes to the `atlaslogo` npm and PyPI packages. Versions follow [Semantic Versioning](https://semver.org/).
 
+## 0.1.4 — 2026-12-06
+
+### Added
+- **22 new Country Packs** (27 in all): `ae`, `au`, `br`, `ca`, `ch`, `cn`, `es`, `hk`, `id`, `in`, `it`, `kr`, `mx`, `nl`,
+  `pl`, `sa`, `se`, `sg`, `th`, `tr`, `tw`, `vn` — the top retail banks and the merchants that show up on local card
+  statements, with matching statement fixtures.
+- **More global coverage:** UnionPay, Diners Club, Maestro, girocard, Samsung Pay, Cartes Bancaires, Alipay and
+  WeChat Pay networks, plus ~70 global and US/UK merchants (streaming, software, travel, fuel, retail).
+- Logos come only from official sources (Wikimedia Commons, Simple Icons, vectorlogo.zone, the brand's own site);
+  brands without one get a labelled monogram placeholder, recorded as `placeholder` in `extra/sources.json`.
+
+### Fixed
+- Derived bank mono logos now read `rgb()` colours, so lettering knocked out of a box stays visible.
+- Logo sync accepts a `viewBox` override for Commons files whose artwork spills past their own viewBox.
+- Logo sync inlines DOCTYPE entities from Illustrator exports instead of leaving the SVG broken.
+- `atlaslogo help` lists every pack code instead of a fixed five.
+
 ## 0.1.3 — 2026-12-06
 
 ### Fixed

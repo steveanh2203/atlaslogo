@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="350" height="48" viewBox="0 0 350 48" fill="none">
+  <rect x="2" y="6" width="36" height="36" rx="10" fill="#009882" />
+  <circle cx="32" cy="12" r="4" fill="#C69C6D" />
+  <text x="20" y="29" text-anchor="middle" fill="#FFFFFF" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="12" font-weight="800">ABC</text>
+  <text x="48" y="30" fill="#0F172A" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.02em">Agricultural Bank of China</text>
+</svg>

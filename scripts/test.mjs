@@ -1,4 +1,4 @@
-// Comprehensive verification suite: ESM/CJS parity, 5 Country Packs, Open City Atlas, shared statement fixtures, CLI E2E.
+// Comprehensive verification suite: ESM/CJS parity, every Country Pack, Open City Atlas, shared statement fixtures, CLI E2E.
 import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
 import { existsSync, mkdtempSync, readFileSync, rmSync } from "node:fs";
@@ -14,7 +14,7 @@ const cjs = require(join(root, "dist/index.cjs"));
 
 // 1. ESM & CJS parity
 assert.equal(esm.version, cjs.version);
-assert.equal(esm.countries.length, 5);
+assert.ok(esm.countries.length >= 5);
 assert.equal(esm.banks.length, cjs.banks.length);
 assert.equal(esm.merchants.length, cjs.merchants.length);
 assert.equal(esm.atlas.length, 5);
@@ -130,4 +130,4 @@ for (const [rel, src] of Object.entries(JSON.parse(readFileSync(join(root, "extr
   assert.equal((await go("https://atlaslogo.com/api/health")).status, 200);
 }
 
-console.log(`All JS core, 5 Country Packs, 5 City Atlas sets, ${fixtures.length} statement fixtures, worker routing, and CLI tests passed.`);
+console.log(`All JS core, ${esm.countries.length} Country Packs, 5 City Atlas sets, ${fixtures.length} statement fixtures, worker routing, and CLI tests passed.`);

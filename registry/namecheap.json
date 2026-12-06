@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "namecheap",
+  "type": "registry:component",
+  "title": "Namecheap",
+  "description": "Namecheap (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/namecheap.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0RFMzcyMyIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI1LjYwIDI1LjYwKSBzY2FsZSgzLjIwMDApIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xNy4yOTUgMTcuNDg0Yy4yMjcuNDAzLjU3LjcyOC45ODUuOTMxLS4zMDkuMTUtLjY0Ny4yMjktLjk5LjIzMmgtMy4wNjhhMi4yNiAyLjI2IDAgMCAxLTEuOTU3LTEuMTQzTDYuNzA1IDYuNTExYTIuMjcgMi4yNyAwIDAgMC0uOTc0LS45MjJjLjMwOS0uMTUzLjY1Mi0uMjMzLjk5Ny0uMjMyaDMuMDVjLjgxLjAwMyAxLjU1OC40MzggMS45NTkgMS4xNDNsNS41NTggMTAuOTg0em0tOS4zMjktNy4zOTJMNi4yNjkgNi43NTVjLS4yMDktLjM5Mi0uNTgyLS42NTctLjk4NC0uODI5LS4yMDQuMTY1LS4zOTEuMzUtLjUyMi41ODEtLjE4NC4zNDktNC4zOTEgOC42NDgtNC41NjkgOC45ODdhMi4yNDUgMi4yNDUgMCAwIDAgNC4wMTYgMS45OTlsMy43NTYtNy40MDF6bTE1Ljg0Ni0xLjU5M2EyLjI0NSAyLjI0NSAwIDAgMC0xLjE2Mi0yLjk1NXYtLjAwMWEyLjI0MyAyLjI0MyAwIDAgMC0uODkyLS4xODdsLS4wMDMtLjAxMWMtLjgxNiAwLTEuNTY5LjQ0My0xLjk2NSAxLjE1N2wtMy43NDkgNy40MTQgMS42ODkgMy4zMjNjLjIxMy4zOTkuNTkuNjY0Ljk5OC44MzkuMjUyLS4yLjQ3My0uNDQ0LjYwNS0uNzQybDQuNDc5LTguODM3eiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface NamecheapLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function NamecheapLogo({ size = 40, radius = 10, alt = \"Namecheap\", style, ...props }: NamecheapLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "exxon",
+  "type": "registry:component",
+  "title": "Exxon",
+  "description": "Exxon (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/exxon.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZGRkZGRiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE2LjAwIDQ1LjQwKSBzY2FsZSgwLjc4ODYpIj4KICAgIDxkZWZzCiAgICAgaWQ9Im0tZXh4b24tZGVmczQ0OTAiIC8+PHBhdGgKICAgICBzdHlsZT0iZmlsbDojZWQxYjJkIgogICAgIGlkPSJtLWV4eG9uLXBhdGg0NDg1IgogICAgIGQ9Im0gOTcuOTEsOS4xMiBoIDYuOTExIHYgMi4zNjEgYyAwLjc0MiwtMC42NDYgMy4xMzgsLTIuOTQgNy41NjMsLTIuOTQgNS4yMDcsMCA5LjM0NCwzLjg0NCA5LjM0NCw5Ljg4IHYgMTUuNjY4IGggLTcuMyBWIDIwLjM2MyBjIDAsLTMuMzY1IC0xLjY0MSwtNS4zNjEgLTQuNjExLC01LjM2MSAtMi44NzcsMCAtNC42MDgsMS44ODIgLTQuNjA4LDUuMzYxIFYgMzQuMDg5IEggOTcuOTEgViA5LjEyIE0gNjcuMTg4LDIxLjYwOSBjIDAsLTcuMjA2IDUuNzcxLC0xMy4wNjYgMTMuMzE4LC0xMy4wNjYgNy41NTYsMCAxMy4zMjUsNS44NiAxMy4zMjUsMTMuMDY2IDAsNy4xOTkgLTUuNzY5LDEzLjA1IC0xMy4zMjUsMTMuMDUgLTcuNTQ4LDEwZS00IC0xMy4zMTgsLTUuODUxIC0xMy4zMTgsLTEzLjA1IG0gNy4yMDYsLTAuMDAyIGMgMCwzLjQ1MSAyLjU3Nyw2LjI4OSA2LjE2Myw2LjI4OSAzLjU4OCwwIDYuMTY1LC0yLjgzOCA2LjE2NSwtNi4yODkgMCwtMy40NTQgLTIuNTc3LC02LjI4NyAtNi4xNjUsLTYuMjg3IC0zLjU4NiwwIC02LjE2MywyLjgzMyAtNi4xNjMsNi4yODcgTSAyNC4xNSwzNC4wODkgaCA4LjU1OSBMIDQwLjQwMywyNC4yMDEgNDUuMiwyOS4wNiAzNC4yMjMsNDIuODA0IGggOC41ODkgbCA3LjAyOSwtOS4xMDkgMTMuMjMsMTMuNDY1IEggNzMuNDQgTCA1NC40MjUsMjguMDM5IDY5LjQsOS4xMiBIIDYwLjgwNiBMIDQ5LjczOSwyMy4zMyA0NC45NSwxOC41MTYgNTcuMjYxLDMuMDEyIEggNDguNjkgTCA0MC4yODIsMTMuODMgMzUuNzE2LDkuMTIgSCAyNS40OSBsIDEwLjMsMTAuMzk5IC0xMS42NCwxNC41NyBNIDAsMCBWIDM0LjA4OSBIIDIyLjQ1MSBWIDI3LjcyOCBIIDcuNjM4IFYgMTkuNTgzIEggMjEuNzg2IFYgMTMuNDE3IEggNy42MzggViA2LjM1MSBIIDIyLjQ1MSBWIDAgSCAwIiAvPgogIDwvZz4KICA8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMTI2IiBoZWlnaHQ9IjEyNiIgcng9IjI3IiBmaWxsPSJub25lIiBzdHJva2U9IiNGRUUyRTIiIHN0cm9rZS13aWR0aD0iMiIvPgo8L3N2Zz4K\";\n\nexport interface ExxonLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function ExxonLogo({ size = 40, radius = 10, alt = \"Exxon\", style, ...props }: ExxonLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

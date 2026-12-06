@@ -1,0 +1,10 @@
+{
+  "code": "tw",
+  "name": "Taiwan",
+  "nativeName": "台灣",
+  "flag": "🇹🇼",
+  "currency": "TWD",
+  "accent": "#FE0000",
+  "capital": "Taipei",
+  "flagshipCity": null
+}

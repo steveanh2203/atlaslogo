@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "lansforsakringar",
+  "type": "registry:component",
+  "title": "Länsförsäkringar Bank",
+  "description": "Länsförsäkringar Bank (bank, se) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/lansforsakringar.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst COLOR_SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0NCIgaGVpZ2h0PSI0NCIgdmlld0JveD0iMCAwIDE1NCAxNTQiPgo8cGF0aCBmaWxsPSIjMDA1YmE1IiBkPSIKICBNIDAuMDAgMC4wMAogIEwgNDIuMDIgMC4wMAogIEwgNDIuMDIgMTExLjQ4CiAgUSA0Mi4wMiAxMTIuMDAgNDIuNTQgMTEyLjAwCiAgTCA5OC40NiAxMTEuOTkKICBRIDk4Ljk1IDExMS45OSA5OC45NSAxMTIuNDgKICBMIDk4Ljk3IDE1NC4wMAogIEwgMC4wMCAxNTQuMDAKICBMIDAuMDAgMC4wMAogIFoiCi8+CjxwYXRoIGZpbGw9IiMwMDViYTUiIGQ9IgogIE0gNTQuNDggMC4wMAogIEwgMTU0LjAwIDAuMDAKICBMIDE1NC4wMCAxNTQuMDAKICBMIDExMS4yMyAxNTQuMDAKICBMIDExMS4yMyA0My4zNQogIFEgMTExLjIzIDQyLjY2IDExMC41MyA0Mi42NgogIEwgNTUuMDAgNDIuNjMKICBRIDU0LjUyIDQyLjYyIDU0LjUyIDQyLjE0CiAgTCA1NC40OCAwLjAwCiAgWiIKLz4KPHJlY3QgZmlsbD0iI2ZmMDIwYyIgeD0iNTQuNTIiIHk9IjU1LjAwIiB3aWR0aD0iNDQuNDgiIGhlaWdodD0iNDQuNDYiIHJ4PSIwLjQ4Ii8+Cjwvc3ZnPgo=\";\nconst MONO_SRC = \"data:image/svg+xml;base64,PHN2ZyBmaWxsPSJjdXJyZW50Q29sb3IiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgd2lkdGg9IjQ0IiBoZWlnaHQ9IjQ0IiB2aWV3Qm94PSIwIDAgMTU0IDE1NCI+CjxwYXRoIGZpbGw9ImN1cnJlbnRDb2xvciIgZD0iCiAgTSAwLjAwIDAuMDAKICBMIDQyLjAyIDAuMDAKICBMIDQyLjAyIDExMS40OAogIFEgNDIuMDIgMTEyLjAwIDQyLjU0IDExMi4wMAogIEwgOTguNDYgMTExLjk5CiAgUSA5OC45NSAxMTEuOTkgOTguOTUgMTEyLjQ4CiAgTCA5OC45NyAxNTQuMDAKICBMIDAuMDAgMTU0LjAwCiAgTCAwLjAwIDAuMDAKICBaIgovPgo8cGF0aCBmaWxsPSJjdXJyZW50Q29sb3IiIGQ9IgogIE0gNTQuNDggMC4wMAogIEwgMTU0LjAwIDAuMDAKICBMIDE1NC4wMCAxNTQuMDAKICBMIDExMS4yMyAxNTQuMDAKICBMIDExMS4yMyA0My4zNQogIFEgMTExLjIzIDQyLjY2IDExMC41MyA0Mi42NgogIEwgNTUuMDAgNDIuNjMKICBRIDU0LjUyIDQyLjYyIDU0LjUyIDQyLjE0CiAgTCA1NC40OCAwLjAwCiAgWiIKLz4KPHJlY3QgZmlsbD0iY3VycmVudENvbG9yIiB4PSI1NC41MiIgeT0iNTUuMDAiIHdpZHRoPSI0NC40OCIgaGVpZ2h0PSI0NC40NiIgcng9IjAuNDgiLz4KPC9zdmc+Cg==\";\n\nexport interface LansforsakringarLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  height?: number;\n  variant?: \"color\" | \"mono\";\n}\n\nexport function LansforsakringarLogo({ height = 28, variant = \"color\", alt = \"Länsförsäkringar Bank\", style, ...props }: LansforsakringarLogoProps) {\n  const src = variant === \"mono\" ? MONO_SRC : COLOR_SRC;\n  return (\n    <img\n      src={src}\n      alt={alt}\n      height={height}\n      style={{ height, width: \"auto\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

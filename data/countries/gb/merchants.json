@@ -17,5 +17,7 @@
   { "id": "octopus-energy", "name": "Octopus Energy", "mark": "OE", "background": "#111111", "foreground": "#FFFFFF", "domain": "octopus.energy", "category": "utilities", "mccs": ["4900"], "aliases": ["octopus energy", "octopus.energy"] },
   { "id": "british-airways", "name": "British Airways", "mark": "BA", "background": "#2E5C99", "foreground": "#FFFFFF", "domain": "britishairways.com", "category": "travel", "mccs": ["4511"], "aliases": ["british airways", "britishairways.com"] },
   { "id": "easyjet", "name": "easyJet", "mark": "EJ", "background": "#FF6600", "foreground": "#FFFFFF", "domain": "easyjet.com", "category": "travel", "mccs": ["4511"], "aliases": ["easyjet.com"] },
-  { "id": "trainline", "name": "Trainline", "mark": "TRAI", "background": "#01C3A7", "foreground": "#FFFFFF", "domain": "thetrainline.com", "category": "transport", "mccs": ["4112"], "aliases": ["thetrainline.com"] }
+  { "id": "trainline", "name": "Trainline", "mark": "TRAI", "background": "#01C3A7", "foreground": "#FFFFFF", "domain": "thetrainline.com", "category": "transport", "mccs": ["4112"], "aliases": ["thetrainline.com"] },
+  { "id": "asos", "name": "ASOS", "mark": "ASOS", "background": "#000000", "foreground": "#FFFFFF", "domain": "asos.com", "category": "shopping", "mccs": ["5651", "5691"], "aliases": ["asos.com", "asos com", "www.asos.com", "asos.com ltd", "asos plc"] },
+  { "id": "primark", "name": "Primark", "mark": "PRI", "background": "#00A6D0", "foreground": "#231F20", "domain": "primark.com", "category": "shopping", "mccs": ["5651", "5311"], "aliases": ["primark stores", "primark ltd", "primark store", "penneys"] }
 ]

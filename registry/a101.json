@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "a101",
+  "type": "registry:component",
+  "title": "A101",
+  "description": "A101 (merchant, tr) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/a101.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZGRkZGRiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE0LjAwIDQ5LjExKSBzY2FsZSgwLjEzNjApIj4KICAgIDxkZWZzPjxzdHlsZT4uY2xzLTEsLmNscy0ye2ZpbGw6IzAwYWJjODt9LmNscy0ye2ZpbGwtcnVsZTpldmVub2RkO308L3N0eWxlPjwvZGVmcz48ZyBpZD0ibS1hMTAxLUxheWVyXzIiIGRhdGEtbmFtZT0iTGF5ZXIgMiI+PGcgaWQ9Im0tYTEwMS1MYXllcl8xLTIiIGRhdGEtbmFtZT0iTGF5ZXIgMSI+PHBhdGggY2xhc3M9ImNscy0xIiBkPSJNNDY5LjMxLDEwOS40NkEzOC4wNiwzOC4wNiwwLDEsMCw1MDcuMzcsNzEuNGEzOC4wNiwzOC4wNiwwLDAsMC0zOC4wNiwzOC4wNm0tNzEuNDEsMEExMDkuNDcsMTA5LjQ3LDAsMSwxLDUwNy4zNywyMTguOTMsMTA5LjQ2LDEwOS40NiwwLDAsMSwzOTcuOSwxMDkuNDZaIi8+PHBhdGggY2xhc3M9ImNscy0xIiBkPSJNNzM1LjA3LDIxNC4xOEg2NjYuMzNWNzcuNDZINjI1LjY5VjMxYzI0LjY4LTEuMjEsNDMuNTUtMTAuMzMsNDcuNTUtMjcuMzhoNjEuODN2MjEwLjYiLz48cGF0aCBjbGFzcz0iY2xzLTEiIGQ9Ik0zNzAuMzcsMjE0LjE4SDMwMS42NFY3Ny40NkgyNjFWMzFjMjQuNjgtMS4yMSw0My41NC0xMC4zMyw0Ny41NS0yNy4zOGg2MS44MnYyMTAuNiIvPjxwYXRoIGNsYXNzPSJjbHMtMiIgZD0iTTE1MC4wNywyMTQuMzZsLTE1LjQ2LTQzLjgySDcyLjM0TDU2Ljg4LDIxNC4zNkgwTDgwLjUzLDRoNDcuNmw3OS45MiwyMTAuMzJoLTU4TTEwNi44OSw5M2wtMy40MS05LjY2TDEwMC4wNiw5Myw4OC44NywxMjUuNzVoMzBaIi8+PHBhdGggY2xhc3M9ImNscy0xIiBkPSJNMjAxLjcxLDEzMi40M2EzOC4wNiwzOC4wNiwwLDEsMCwzOC4wNi0zOC4wNiwzOC4wNiwzOC4wNiwwLDAsMC0zOC4wNiwzOC4wNiIvPjwvZz48L2c+CiAgPC9nPgogIDxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSIxMjYiIGhlaWdodD0iMTI2IiByeD0iMjciIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0NGRkFGRSIgc3Ryb2tlLXdpZHRoPSIyIi8+Cjwvc3ZnPgo=\";\n\nexport interface A101LogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function A101Logo({ size = 40, radius = 10, alt = \"A101\", style, ...props }: A101LogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

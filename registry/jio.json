@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "jio",
+  "type": "registry:component",
+  "title": "Jio",
+  "description": "Jio (merchant, in) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/jio.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzBBMjg4NSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI0LjMyIDI0LjMyKSBzY2FsZSgzLjMwNjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMiAwQTEyIDEyIDAgMSAxIDAgMTIgMTIgMTIgMCAwIDEgMTIgMG01LjU4NyAxNC41NTljLS44ODMgMC0xLjQ5LS42NDgtMS40OS0xLjU3NCAwLS45MTIuNjItMS41NiAxLjQ5LTEuNTZzMS40OTEuNjQ4IDEuNDkxIDEuNTczYzAgLjg5Ny0uNjM0IDEuNTYtMS40OSAxLjU2em0uMDMtNS4xNTJjLTIuMjY1IDAtMy43NzIgMS40MzctMy43NzIgMy41NzYgMCAyLjE5NSAxLjQ1MSAzLjYwNCAzLjcyOSAzLjYwNCAyLjI2NCAwIDMuNzU1LTEuNDA5IDMuNzU1LTMuNTkgMC0yLjE1My0xLjQ3NS0zLjU5LTMuNzEzLTMuNTl6TTExLjc4IDYuMjcyYy0uODU2IDAtMS4zOTUuNDgzLTEuMzk1IDEuMjQzIDAgLjc3NC41NTIgMS4yNTcgMS40MzUgMS4yNTcuODU3IDAgMS4zOTUtLjQ4MyAxLjM5NS0xLjI1N3MtLjU1Mi0xLjI0My0xLjQzNS0xLjI0M20uMTUyIDMuMjA0aC0uMjc3Yy0uNjc1IDAtMS4xODcuMzE3LTEuMTg3IDEuMjg1djQuNDJjMCAuOTguNDk2IDEuMjg0IDEuMjE2IDEuMjg0aC4yNzVjLjY3NyAwIDEuMTYtLjMzIDEuMTYtMS4yODV2LTQuNDE5YzAtLjk5NS0uNDctMS4yODUtMS4xODctMS4yODVNOC4zMTYgNy4zOTJoLS40Yy0uNzYgMC0xLjE3NC40My0xLjE3NCAxLjI4NXY0LjEzYzAgMS4wNjMtLjM2IDEuNDM2LTEuMiAxLjQzNi0uNjYyIDAtMS4yMDEtLjI5LTEuNjMtLjgxNkMzLjg3IDEzLjM3MyAzIDEzLjc4NiAzIDE0LjgxYzAgMS4xMDQgMS4wMzUgMS43ODEgMi45NTUgMS43ODEgMi4zMzQgMCAzLjU2My0xLjE3MyAzLjU2My0zLjc0MlY4LjY3NWMwLS44NTYtLjQxMy0xLjI4My0xLjIwMi0xLjI4MyIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface JioLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function JioLogo({ size = 40, radius = 10, alt = \"Jio\", style, ...props }: JioLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

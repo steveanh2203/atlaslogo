@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "movistar",
+  "type": "registry:component",
+  "title": "Movistar",
+  "description": "Movistar (merchant, es) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/movistar.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzBCMjczOSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI1LjYwIDI1LjYwKSBzY2FsZSgzLjIwMDApIiBmaWxsPSIjMDE5REY0Ij4KICAgIDxwYXRoIGQ9Ik00LjUxMiA1LjE4N2MtMS4xMTMuMDE4LTMuMTY1LjU2Ny00LjEwMiA0LjQwMS0uNDA5IDEuNjctLjU2NyAzLjQxMy0uMjE3IDUuNDg1LjMyMiAxLjkxMi44OTMgMy41NjIgMS4yNzggNC40NzEuMTMyLjMxNC4zMzkuNjQuNDk4Ljg0Mi40NTYuNTc5IDEuMjE3LjU0MiAxLjUzNi4zODQuMzQ4LS4xNzIuNzQ4LS41ODYuNjA1LTEuNTM0LS4wNy0uNDU4LS4yNzItMS4xMjctLjM4Ni0xLjQ5OS0uMzQ5LTEuMTQxLS44MTQtMi41MTgtLjg1NC0zLjUtLjA1NC0xLjMxMS40NjMtMS40ODMuODA2LTEuNTYuNTc2LS4xMjYgMS4wNi41MDggMS41MiAxLjMwMy41NDguOTQ5IDEuNDg4IDIuNjMgMi4yNTUgMy45MTUuNjkyIDEuMTYgMS45NyAyLjQwMSA0LjAyIDIuMzE2IDIuMDkxLS4wODcgMy42MzMtLjg4NiA0LjQyNy0zLjQwMi41OTQtMS44ODIuOTk5LTMuMjg5IDEuNjUxLTQuNzI5Ljc1LTEuNjU3IDEuNzUtMi41NDMgMi41OTItMi4yNzIuNzgyLjI1Ljk3NyAxLjAxNi45ODYgMi4xNC4wMDkuOTk2LS4xMDcgMi4wOTMtLjE5NiAyLjg5OC0uMDMyLjI5My0uMDkuODgxLS4wNjYgMS4yMDcuMDQ3LjY0My4zMjUgMS4yODQgMS4wNDYgMS4zODYuNzcuMTA5IDEuMzg3LS41MDYgMS42MzMtMS4yNS4wOTgtLjI5My4xOC0uNzQyLjIyNS0xLjA2LjIyNi0xLjYwOC4yODQtMi42ODkuMTgzLTQuMzMzLS4xMi0xLjkyNC0uNDk1LTMuNjc4LTEuMTUyLTUuMTk2LS42MjctMS40NTItMS42MzUtMi4zODItMi45MjctMi40NjQtMS40My0uMDkxLTMuMDcyLjg2LTMuOTM0IDIuNzA0LS43OTMgMS43LTEuNDI4IDMuNDQ0LTEuODE0IDQuMzM2LS4zOS45MDMtLjk2NSAxLjQ1OS0xLjg0NyAxLjU1Mi0xLjA4LjExNC0yLjAxLS42Ny0yLjY5Mi0xLjc5LS41OTMtLjk3NS0xLjc3LTIuODMyLTIuNC0zLjQ1Ni0uNTkyLS41ODQtMS4yNjctMS4zMTctMi42NzQtMS4yOTV6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface MovistarLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function MovistarLogo({ size = 40, radius = 10, alt = \"Movistar\", style, ...props }: MovistarLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "lot-polish-airlines",
+  "type": "registry:component",
+  "title": "LOT Polish Airlines",
+  "description": "LOT Polish Airlines (merchant, pl) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/lot-polish-airlines.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzExMzk3RSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMiAwQzUuMzc1NCAwIDAgNS4zNzU0IDAgMTJzNS4zNzU0IDEyIDEyIDEyIDEyLTUuMzc1NCAxMi0xMlMxOC42MjQ2IDAgMTIgMHpNLjc0NDUgMTJDLjc0NDUgNS43NzkyIDUuNzc5Mi43NDQ1IDEyIC43NDQ1YzEuMjg3MSAwIDIuNTExLjIyNzEgMy42NTkzLjYxODNMOS4zODggMTMuOTMwNiAxLjI3NDUgMTUuNDA3QTExLjI1NiAxMS4yNTYgMCAwIDEgLjc0NDUgMTJ6TTEyIDIzLjI1NTVjLTQuOTk2OCAwLTkuMjM2Ni0zLjI2ODItMTAuNzAwMy03Ljc3MjhoNy44MzZsNy4wNzg4IDYuOTUyNmMtMS4yOTk3LjUxNzQtMi43MjU2LjgyMDItNC4yMTQ1LjgyMDJ6bTQuMjI3MS0uODMyOGEyLjI0NiAyLjI0NiAwIDAgMCAuNjMwOS0xLjU2NDdjMC0uNzA2Ni0uMzI4LTEuMzUwMS0uODQ1NC0xLjc1MzlsLTQuNzMxOS0zLjYyMTRoMTEuNDE5NWMtMS4wMzQ2IDMuMTU0NS0zLjQxOTQgNS43MDM0LTYuNDczMSA2Ljk0em01LjE2MDktOC4wODgzaC0yLjcwMDNsLjIwMTkuMjkwMmguOTIxMWwuNDY2OS41Njc4aC01LjA4NTFjMC0xLjAwOTQtLjgyMDItMS44NDIyLTEuODQyMy0xLjg0MjItLjEwMSAwLS4yMDE5LjAxMjYtLjI5MDIuMDI1MmwtMS44Mjk3LjI3NzYgNS40MDA2LTguOTg0MmMuMjE0Ni0uMzUzMy4zMjgxLS43NTcxLjMyODEtMS4xODYxIDAtLjkwODUtLjUwNDctMS43MTYxLTEuMjQ5Mi0yLjA5NDZDMjAuMTAwOSAyLjkxNDggMjMuMjU1NSA3LjA3ODggMjMuMjU1NSAxMmMwIDEuMTEwNC0uMTY0IDIuMTgyOS0uNDY2OSAzLjE5MjRhMS43NTA1IDEuNzUwNSAwIDAgMS0xLjQwMDYtLjg1OHoiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface LotPolishAirlinesLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function LotPolishAirlinesLogo({ size = 40, radius = 10, alt = \"LOT Polish Airlines\", style, ...props }: LotPolishAirlinesLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

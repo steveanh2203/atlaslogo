@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "swiggy",
+  "type": "registry:component",
+  "title": "Swiggy",
+  "description": "Swiggy (merchant, in) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/swiggy.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZDODAxOSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjMUExQTFBIj4KICAgIDxwYXRoIGQ9Ik0xMi4wMzQgMjRjLS4zNzYtLjQxMS0yLjA3NS0yLjU4NC0zLjk1LTUuNTEzLS41NDctLjkxNi0uOTAxLTEuNjMtLjgzMy0xLjgxNC4xNzgtLjQ4IDMuMzU1LS43NDMgNC4zMzMtLjMwOC4yOTguMTMyLjI5LjMwNy4yOS40MDkgMCAuNDQtLjAyMiAxLjYxOS0uMDIyIDEuNjE5YS40NDEuNDQxIDAgMSAwIC44ODMtLjAwMmwtLjAwNS0yLjkzOWMwLS4yNTUtLjI3OC0uMzE5LS4zMzEtLjMyOS0uNTExLS4wMDItMS41NDgtLjAwNi0yLjY2MS0uMDA2LTIuNDU3IDAtMy4wMDYuMTAxLTMuNDIzLS4xNzItLjkwNC0uNTkxLTIuMzgzLTQuNTc3LTIuNDE3LTYuODE5QzMuODQ5IDQuOTY0IDUuNzIzIDIuMjI1IDguMzYyLjg2OEE4LjEzIDguMTMgMCAwIDEgMTIuMDI2IDBjNC4xNzcgMCA3LjYxNyAzLjE1MyA4LjA3NSA3LjIwOWwuMDAxLjAxMWMuMDg0Ljk4MS01LjMyMSAxLjE4OS02LjM5LjkwNC0uMTY0LS4wNDQtLjIwNi0uMjEyLS4yMDYtLjI4NEwxMy41IDQuOTk2YS40NDIuNDQyIDAgMCAwLS44ODQuMDAybC4wMDkgMy44NjZhLjMzLjMzIDAgMCAwIC4yNjguMzJsMy4zNTQtLjAwMWMxLjc5IDAgMi41NDIuMjA3IDMuMDQyLjU4OC4zMzMuMjU0LjQ2MS43MzkuMzQ5IDEuMzdDMTguNjMzIDE2Ljc1NSAxMi4yNzMgMjMuNzEgMTIuMDM0IDI0eiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface SwiggyLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function SwiggyLogo({ size = 40, radius = 10, alt = \"Swiggy\", style, ...props }: SwiggyLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "china-merchants-bank",
+  "type": "registry:component",
+  "title": "China Merchants Bank",
+  "description": "China Merchants Bank (bank, cn) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/china-merchants-bank.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst COLOR_SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyODQiIGhlaWdodD0iNDgiIHZpZXdCb3g9IjAgMCAyODQgNDgiIGZpbGw9Im5vbmUiPgogIDxyZWN0IHg9IjIiIHk9IjYiIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgcng9IjEwIiBmaWxsPSIjQzgxNTJEIiAvPgogIDxjaXJjbGUgY3g9IjMyIiBjeT0iMTIiIHI9IjQiIGZpbGw9IiMxQjFCMUIiIC8+CiAgPHRleHQgeD0iMjAiIHk9IjI5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjRkZGRkZGIiBmb250LWZhbWlseT0idWktc2Fucy1zZXJpZiwgc3lzdGVtLXVpLCAtYXBwbGUtc3lzdGVtLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iODAwIj5DTUI8L3RleHQ+CiAgPHRleHQgeD0iNDgiIHk9IjMwIiBmaWxsPSIjMEYxNzJBIiBmb250LWZhbWlseT0idWktc2Fucy1zZXJpZiwgc3lzdGVtLXVpLCAtYXBwbGUtc3lzdGVtLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNzAwIiBsZXR0ZXItc3BhY2luZz0iLTAuMDJlbSI+Q2hpbmEgTWVyY2hhbnRzIEJhbms8L3RleHQ+Cjwvc3ZnPgo=\";\nconst MONO_SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyODQiIGhlaWdodD0iNDgiIHZpZXdCb3g9IjAgMCAyODQgNDgiIGZpbGw9Im5vbmUiPgogIDxyZWN0IHg9IjIiIHk9IjYiIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgcng9IjEwIiBmaWxsPSJjdXJyZW50Q29sb3IiIGZpbGwtb3BhY2l0eT0iMC4xNCIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMiIvPgogIDxjaXJjbGUgY3g9IjMyIiBjeT0iMTIiIHI9IjQiIGZpbGw9ImN1cnJlbnRDb2xvciIgZmlsbC1vcGFjaXR5PSIwLjYiLz4KICA8dGV4dCB4PSIyMCIgeT0iMjkiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9ImN1cnJlbnRDb2xvciIgZm9udC1mYW1pbHk9InVpLXNhbnMtc2VyaWYsIHN5c3RlbS11aSwgLWFwcGxlLXN5c3RlbSwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjgwMCI+Q01CPC90ZXh0PgogIDx0ZXh0IHg9IjQ4IiB5PSIzMCIgZmlsbD0iY3VycmVudENvbG9yIiBmb250LWZhbWlseT0idWktc2Fucy1zZXJpZiwgc3lzdGVtLXVpLCAtYXBwbGUtc3lzdGVtLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNzAwIiBsZXR0ZXItc3BhY2luZz0iLTAuMDJlbSI+Q2hpbmEgTWVyY2hhbnRzIEJhbms8L3RleHQ+Cjwvc3ZnPgo=\";\n\nexport interface ChinaMerchantsBankLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  height?: number;\n  variant?: \"color\" | \"mono\";\n}\n\nexport function ChinaMerchantsBankLogo({ height = 28, variant = \"color\", alt = \"China Merchants Bank\", style, ...props }: ChinaMerchantsBankLogoProps) {\n  const src = variant === \"mono\" ? MONO_SRC : COLOR_SRC;\n  return (\n    <img\n      src={src}\n      alt={alt}\n      height={height}\n      style={{ height, width: \"auto\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

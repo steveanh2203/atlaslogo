@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "china-eastern",
+  "type": "registry:component",
+  "title": "China Eastern Airlines",
+  "description": "China Eastern Airlines (merchant, cn) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/china-eastern.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzFBMjQ3NyIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI1LjYwIDI1LjYwKSBzY2FsZSgzLjIwMDApIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMS41NzIgMi4zODNjLTEuODQ2IDAtMi4yNDUuMjM4LTIuOTYyIDEuMjA1LS4zOC41MTYtMy41NjggNC45MTUtNS4wMDkgNi44OTgtLjE4LjIzNi0uNDQ2LjQ4Ni0xLjAzLjQ4Nkgwdi4wMDRjMy4wNSA4LjYxIDYuMzI0IDEwLjY0IDkuNjAyIDEwLjY0aDUuMTc4Yy4wNyAwIC4xNDYtLjA4LS4wNDEtLjEyNC0zLjgwNS0uOTUzLTcuNTctMy45ODQtNy41ODktNi45NjIuMDY2IDIuNDY0IDUuMjU1IDMuMzE1IDEwLjg3NiA0LjAxNi4wOTguMDExLjA5My0uMDY1LjA2My0uMTJsLS4xNy0uMjkzYy0uMDItLjAzOS0uMDQzLS4wNjgtLjEyNC0uMDg4LTMuMDk0LS43ODctNi4yNDItMS45MzgtNi4yNDItMy4wMSAwLTIuMDMyIDUuMjcyLTQuMDQyIDExLjI3LTQuOTYuMTk1LS4wNC4yOS0uMDc2LjQyLS4xOC4xNy0uMTM2LjUzNi0uNDMzLjY5NS0uNTU0LjA5Ni0uMDg1LjA2MS0uMTEuMDI1LS4xMS0uMTYgMC0uMzI2LjAwNC0uNDg1LjAxLTcuODk4LjIxOS0xNS41NDQgMi4wMDgtMTYuMjUzIDQuNTUtLjAwMi4wMTQtLjAxLjAyNy0uMDE0LjA0LjkzNy00LjY1MiA3LjE5OC05LjE2MiAxNS4wMDgtMTEuMjguMTgtLjA1Mi4yMzktLjE2OC4wMTQtLjE2OFoiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface ChinaEasternLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function ChinaEasternLogo({ size = 40, radius = 10, alt = \"China Eastern Airlines\", style, ...props }: ChinaEasternLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

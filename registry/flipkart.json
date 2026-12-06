@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "flipkart",
+  "type": "registry:component",
+  "title": "Flipkart",
+  "description": "Flipkart (merchant, in) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/flipkart.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzI4NzRGMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZFNTAwIj4KICAgIDxwYXRoIGQ9Ik0zLjgzMyAxLjMzM2EuOTkzLjk5MyAwIDAgMC0uMzMzLjA2MVYxYzAtLjU1MS40NDktMSAxLTFoMTQuNjY3Yy41NTEgMCAxIC40NDkgMSAxdi4zMzNIMy44MzN6bTE3LjMzNCAyLjMzNEgyLjgzM2MtLjU1MSAwLTEgLjQ0OS0xIDFWMjNjMCAuNTUxLjQ0OSAxIDEgMWg3LjNsMS4wOTgtNS42NDVoLTIuMjRjLS4wNTEgMC01LjE1OC0uMjQxLTUuMTU4LS4yNDFsNC42MzktLjMyNy0uMDc4LS4zNjYtMS45NzgtLjI4NSAxLjg4Mi0uMTU4LS4xMjQtLjQ0OS0zLjA3NS0uNDY3czMuMzQxLS4zNzMgMy4zOTItLjM3M2gzLjIzMmwuMjQ3LTEuMzMxYy4yODktMS42MTYuOTQ1LTIuODA3IDEuOTczLTMuNjkzIDEuMDMzLS44OTIgMi4zNDQtMS4zMzIgMy45MzctMS4zMzIuNjQzIDAgMS4wNTMuMTUxIDEuMjMxLjQ2My4xMTguMTg2LjIwMS41MTYuMjc5Ljg1OS4wNzQuMzUyLjE0LjY3MS4wOTUuOTAzLS4wNTcuMzQ1LS40NjEuNDY1LTEuMTk3LjQ2NWgtLjI1M2MtMS4zMjcgMC0yLjEzNC43NjMtMi40MDUgMi4zMWwtLjI0MyAxLjM1NWgxLjU0Yy41NzQgMCAuNzgxLjQwMi42MjIgMS4zMDYtLjE3Ljk0MS0uNTM5IDEuMzYtMS4xMTEgMS4zNkgxNC45TDEzLjgwNCAyNGg3LjM2MmMuNTUxIDAgMS0uNDQ5IDEtMVY0LjY2N2ExIDEgMCAwIDAtLjk5OS0xek0yMC41IDIuMzMzQS4zMzQuMzM0IDAgMCAwIDIwLjE2NyAySDMuODMzYS4zMzQuMzM0IDAgMCAwLS4zMzMuMzMzVjNoMTd2LS42Njd6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface FlipkartLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function FlipkartLogo({ size = 40, radius = 10, alt = \"Flipkart\", style, ...props }: FlipkartLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

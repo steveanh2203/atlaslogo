@@ -5,7 +5,7 @@
 <h1 align="center">AtlasLogo</h1>
 
 <p align="center">
-  <strong>Open-source global bank, payment network &amp; merchant logos, offline card statement enrichment (<code>matchMerchant</code>), 16 MIT fintech category icons, and hand-drawn City Atlas seals — organized in Country Packs (<code>us</code>, <code>gb</code>, <code>fr</code>, <code>de</code>, <code>jp</code> + <code>global</code>).</strong>
+  <strong>Open-source global bank, payment network &amp; merchant logos, offline card statement enrichment (<code>matchMerchant</code>), 16 MIT fintech category icons, and hand-drawn City Atlas seals — organized in Country Packs for the world's largest economies (<code>us</code>, <code>cn</code>, <code>jp</code>, <code>de</code>, <code>in</code>, <code>gb</code>, <code>fr</code>, <code>br</code>, … + <code>global</code>).</strong>
 </p>
 
 <p align="center">
@@ -30,7 +30,7 @@ Zero runtime dependencies. One source of truth compiled for **Node/TS (ESM & CJS
 
 - **Free MIT Core, Forever (Open Core)**: Logos, statement matching, SDKs, the CLI, category icons, and hand-drawn City Atlas artwork are never paywalled. Funded today by community and fintech sponsors ([Polar.sh](https://polar.sh/atlaslogo)); a hosted Match API and Pro packs of original icons are planned on top of the free core. See [How AtlasLogo is funded](#how-atlaslogo-is-funded).
 - **Offline Card Statement Enrichment**: Turns raw bank descriptors like `SQ *BLUE BOTTLE COFFEE SAN FRANCISCO CA`, `PAYPAL *SPOTIFY 4029357733`, or `CRV*PRET A MANGER` into clean merchant identities, payment aggregators (`square`, `toast`, `paypal`, `curve`, `doordash`, ...), ISO 18245 MCC codes, spend categories, and brand hex colors — **0ms latency, 0 API keys**.
-- **Modular Country Packs**: Ship only what you need (`us`, `gb`, `fr`, `de`, `jp`, plus `global` networks/merchants/icons).
+- **Modular Country Packs**: Ship only what you need: one pack per country (`us`, `gb`, `fr`, `de`, `jp`, `cn`, `in`, `kr`, `br`, `mx`, `ca`, `au`, …; `npx atlaslogo help` lists every code), plus `global` networks/merchants/icons.
 - **Hand-Drawn Original MIT City Atlas**: 5 flagship cities (`new-york`, `london`, `paris`, `berlin`, `tokyo`) in 3 styles (`line`, `duotone`, and `200×200` `seal`) — MIT licensed for commercial projects.
 - **Zero-Install Copy-Paste CLI & shadcn Registry**: `npx atlaslogo add chase amazon visa groceries` or `npx shadcn@latest add https://atlaslogo.com/r/chase.json`.
 - **AI Agent-Native**: Ships with `AGENTS.md`, `CLAUDE.md`, `skills/atlaslogo/SKILL.md`, `.claude-plugin/`, and deterministic `--json` CLI output so coding agents never hallucinate IDs or SVGs.
@@ -94,7 +94,7 @@ npx atlaslogo skill   # writes .claude/skills/atlaslogo/SKILL.md (--global for ~
 
 ### CLI reference
 ```bash
-npx atlaslogo list [query] [--country us|gb|fr|de|jp] [--banks|--merchants|--networks|--categories|--atlas] [--json]
+npx atlaslogo list [query] [--country <code>] [--banks|--merchants|--networks|--categories|--atlas] [--json]
 npx atlaslogo info <id...> [--json]
 npx atlaslogo match "<statement>" [--country <code>] [--mcc <code>] [--json]
 npx atlaslogo add <id...> [--react|--vue|--svelte] [--ts|--js] [--dir <path>] [--overwrite]

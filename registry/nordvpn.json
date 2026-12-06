@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "nordvpn",
+  "type": "registry:component",
+  "title": "NordVPN",
+  "description": "NordVPN (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/nordvpn.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzQ2ODdGRiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI1LjYwIDI1LjYwKSBzY2FsZSgzLjIwMDApIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0yLjI4MzggMjEuNTQxNEExMS45ODY2IDExLjk4NjYgMCAwMTAgMTQuNDgzMkMwIDcuODQxOCA1LjM3MjcgMi40NTg2IDEyIDIuNDU4NmM2LjYyNzkgMCAxMiA1LjM4MzIgMTIgMTIuMDI0NmExMS45ODUzIDExLjk4NTMgMCAwMS0yLjI4MzggNy4wNTgybC01Ljc2MzYtOS4zNzgzLS41NTY1Ljk0MTkuNTY0NSAyLjYxODZMMTIgOC45MzM4bC0yLjQ1IDQuMTQ0Ny41NzA3IDIuNjQ1MS0yLjA3NjQtMy41NTU1LTUuNzYwNSA5LjM3MzN6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface NordvpnLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function NordvpnLogo({ size = 40, radius = 10, alt = \"NordVPN\", style, ...props }: NordvpnLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

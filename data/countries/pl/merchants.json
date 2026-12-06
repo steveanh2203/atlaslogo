@@ -1,0 +1,14 @@
+[
+  { "id": "biedronka", "name": "Biedronka", "mark": "BDRK", "background": "#D6001C", "foreground": "#FFFFFF", "domain": "biedronka.pl", "category": "groceries", "mccs": ["5411"], "aliases": ["biedronka", "jeronimo martins biedronka", "sklep biedronka"] },
+  { "id": "zabka", "name": "Żabka", "mark": "ZABK", "background": "#006420", "foreground": "#FFFFFF", "domain": "zabka.pl", "category": "groceries", "mccs": ["5499", "5411"], "aliases": ["zabka", "zabka polska", "zabka nano", "sklep zabka"] },
+  { "id": "allegro", "name": "Allegro", "mark": "ALGR", "background": "#FF5A00", "foreground": "#111111", "domain": "allegro.pl", "category": "shopping", "mccs": ["5399"], "aliases": ["allegro.pl", "allegro pay", "allegro smart", "payu allegro"] },
+  { "id": "orlen", "name": "ORLEN", "mark": "ORLN", "background": "#D60024", "foreground": "#FFFFFF", "domain": "orlen.pl", "category": "transport", "mccs": ["5541", "5542"], "aliases": ["pkn orlen", "stacja orlen", "orlen pay", "orlen paczka"] },
+  { "id": "inpost", "name": "InPost", "mark": "INPS", "background": "#FFCB04", "foreground": "#111111", "domain": "inpost.pl", "category": "utilities", "mccs": ["4215"], "aliases": ["inpost", "inpost paczkomat", "inpost sp z o o", "inpost pay"] },
+  { "id": "play-pl", "name": "Play", "mark": "PLAY", "background": "#654079", "foreground": "#FFFFFF", "domain": "play.pl", "category": "utilities", "mccs": ["4814"], "aliases": ["play24", "p4 sp z o o play", "play.pl"] },
+  { "id": "plus-pl", "name": "Plus", "mark": "PLUS", "background": "#008245", "foreground": "#FFFFFF", "domain": "plus.pl", "category": "utilities", "mccs": ["4814"], "aliases": ["polkomtel plus", "plus.pl", "iplus"] },
+  { "id": "lot-polish-airlines", "name": "LOT Polish Airlines", "mark": "LOT", "background": "#11397E", "foreground": "#FFFFFF", "domain": "lot.com", "category": "travel", "mccs": ["4511"], "aliases": ["lot polish airlines", "pll lot", "lot.com"] },
+  { "id": "pkp-intercity", "name": "PKP Intercity", "mark": "PKP", "background": "#002B5B", "foreground": "#FFFFFF", "domain": "intercity.pl", "category": "transport", "mccs": ["4112"], "aliases": ["pkp intercity", "intercity.pl", "bilety pkp"] },
+  { "id": "pyszne-pl", "name": "Pyszne.pl", "mark": "PYSZ", "background": "#FF8000", "foreground": "#111111", "domain": "pyszne.pl", "category": "dining", "mccs": ["5814", "5812"], "aliases": ["pyszne.pl", "pyszne pl", "takeaway pyszne"] },
+  { "id": "empik", "name": "Empik", "mark": "EMPK", "background": "#111111", "foreground": "#FFFFFF", "domain": "empik.com", "category": "shopping", "mccs": ["5942", "5735"], "aliases": ["empik.com", "empik salon", "empik foto"] },
+  { "id": "pepco", "name": "Pepco", "mark": "PEPC", "background": "#0066CC", "foreground": "#FFFFFF", "domain": "pepco.pl", "category": "shopping", "mccs": ["5310", "5651"], "aliases": ["pepco poland", "pepco sklep", "pepco.pl"] }
+]

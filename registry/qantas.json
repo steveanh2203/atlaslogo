@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "qantas",
+  "type": "registry:component",
+  "title": "Qantas",
+  "description": "Qantas (merchant, au) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/qantas.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0U0MDAwMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI2Ljg4IDI2Ljg4KSBzY2FsZSgzLjA5MzMpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0wIDMuNDdsLjIxOC41NzJjMS45MjUgNS4wMDYgNS41NjYgMi42ODkgMTAuNDE1IDcuMTM5bC4wNTYuMDVjLjY1Mi41OTkgMS4xLjA0NC44ODgtLjMwNmEuNzYuNzYgMCAwIDEtLjE2NS0uNTMyIDYuNyA2LjcgMCAwIDEgMi42MDYgMS4zNjlsLS4wNi4xMjZjLS4zNjYuNzMtMy45NTkuNDIxLTQgMS45NDNhLjk2OS45NjkgMCAwIDAgLjYwNy45MjNsLjcxLjI4N2ExNy4zNCAxNy4zNCAwIDAgMSA2LjA4NiA0LjE0Ni4wODYuMDg2IDAgMCAxLS4wNjMuMTQ3LjA3OS4wNzkgMCAwIDEtLjA1NC0uMDE4IDE3LjMyIDE3LjMyIDAgMCAwLTguMTczLTMuNjEuNDY3LjQ2NyAwIDAgMS0uMzktLjQxYy0uNTQ4LTUuMDg5LTUuNTc1LTUuNDM0LTcuNDkyLTguNzA1bDUuMzEzIDEzLjk0SDI0TDkuOTc5IDYuNDQ5YTEwLjAyMiAxMC4wMjIgMCAwIDAtNy4wNDUtMi45OFoiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface QantasLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function QantasLogo({ size = 40, radius = 10, alt = \"Qantas\", style, ...props }: QantasLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

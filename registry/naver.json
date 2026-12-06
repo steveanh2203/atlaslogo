@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "naver",
+  "type": "registry:component",
+  "title": "Naver",
+  "description": "Naver (merchant, kr) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/naver.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAzQzc1QSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDMyLjAwIDMyLjAwKSBzY2FsZSgyLjY2NjcpIiBmaWxsPSIjMDAwMDAwIj4KICAgIDxwYXRoIGQ9Ik0xNi4yNzMgMTIuODQ1IDcuMzc2IDBIMHYyNGg3LjcyNlYxMS4xNTZMMTYuNjI0IDI0SDI0VjBoLTcuNzI3djEyLjg0NVoiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface NaverLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function NaverLogo({ size = 40, radius = 10, alt = \"Naver\", style, ...props }: NaverLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

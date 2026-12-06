@@ -1,0 +1,9 @@
+[
+  { "id": "caixabank", "name": "CaixaBank", "mark": "CXB", "color": "#007EAE", "accent": "#E00410", "website": "https://www.caixabank.es/" },
+  { "id": "bbva", "name": "BBVA", "mark": "BBVA", "color": "#001090", "accent": "#FFFFFF", "website": "https://www.bbva.es/" },
+  { "id": "banco-sabadell", "name": "Banco Sabadell", "mark": "SAB", "color": "#0078AC", "accent": "#FFFFFF", "website": "https://www.bancsabadell.com/" },
+  { "id": "bankinter", "name": "Bankinter", "mark": "BKT", "color": "#F46800", "accent": "#FFFFFF", "website": "https://www.bankinter.com/" },
+  { "id": "openbank", "name": "Openbank", "mark": "OPEN", "color": "#EC0000", "accent": "#FFFFFF", "website": "https://www.openbank.es/" },
+  { "id": "unicaja", "name": "Unicaja", "mark": "UNI", "color": "#28D024", "accent": "#005064", "website": "https://www.unicajabanco.es/" },
+  { "id": "abanca", "name": "Abanca", "mark": "ABC", "color": "#5884D4", "accent": "#FFFFFF", "website": "https://www.abanca.com/" }
+]

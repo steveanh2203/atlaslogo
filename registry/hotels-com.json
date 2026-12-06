@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "hotels-com",
+  "type": "registry:component",
+  "title": "Hotels.com",
+  "description": "Hotels.com (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/hotels-com.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0VGMzM0NiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI2Ljg4IDI2Ljg4KSBzY2FsZSgzLjA5MzMpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xOS4wNjQgMEg0LjkzNmE0LjkzNyA0LjkzNyAwIDAgMC00LjkzIDQuOTNWMTkuMDZBNC45NCA0Ljk0IDAgMCAwIDQuOTM1IDI0aDE0LjEyOGE0LjkyNiA0LjkyNiAwIDAgMCA0LjkzLTQuOTQxVjQuOTNBNC45MyA0LjkzIDAgMCAwIDE5LjA2NSAwek04LjU1IDEwLjYzdjIuMzI5YS4zMi4zMiAwIDAgMS0uMzM3LjMzN0g1Ljg4NGEuMzIuMzIgMCAwIDEtLjMzNy0uMzM3VjEwLjYzYzAtLjIuMTM3LS4zMzcuMzM3LS4zMzdoMi4zNGMuMiAwIC4zMzYuMTM3LjMzNi4zMzdoLS4wMXptNS4xNjIgNy40OTFhLjMyLjMyIDAgMCAxLS4zMzcuMzM3aC0yLjMyOGEuMzIuMzIgMCAwIDEtLjMzNy0uMzM3di0yLjMyOGMwLS4yLjEzNi0uMzM3LjMzNy0uMzM3aDIuMzI4Yy4xOSAwIC4zMzcuMTM2LjMzNy4zMzd2Mi4zMjh6bTAtNS4xNjJhLjMyLjMyIDAgMCAxLS4zMzcuMzM3aC0yLjMyOGEuMzIuMzIgMCAwIDEtLjMzNy0uMzM3VjEwLjYzYzAtLjIuMTM2LS4zMzcuMzM3LS4zMzdoMi4zMjhjLjIgMCAuMzM3LjEzNy4zMzcuMzM3djIuMzI5em01Ljk3NCA0LjM3MmEuNjU0LjY1NCAwIDAgMS0uMjIuNTE2bC0yLjMwOCAyLjI5N2MtLjE4LjE2OC0uNDMyLjA1Mi0uNDMyLS4yVjcuMjhINC4wNjJjLS4yNTMgMC0uMzY5LS4yNjQtLjItLjQzMkw2LjE2OSA0LjU1Yy4xMzctLjE0Ny4yNzQtLjIzMi41MDYtLjIzMmgxMS40NzNjLjg1NCAwIDEuNTM4LjY4NSAxLjUzOCAxLjUzOVYxNy4zM3oiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface HotelsComLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function HotelsComLogo({ size = 40, radius = 10, alt = \"Hotels.com\", style, ...props }: HotelsComLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

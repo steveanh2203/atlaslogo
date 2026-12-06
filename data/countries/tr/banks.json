@@ -1,0 +1,10 @@
+[
+  { "id": "ziraat-bankasi", "name": "Ziraat Bankası", "mark": "ZRT", "color": "#E30A17", "accent": "#1D1D1B", "website": "https://www.ziraatbank.com.tr/" },
+  { "id": "is-bankasi", "name": "Türkiye İş Bankası", "mark": "ISBK", "color": "#00559F", "accent": "#002F87", "website": "https://www.isbank.com.tr/" },
+  { "id": "garanti-bbva", "name": "Garanti BBVA", "mark": "GRNT", "color": "#008744", "accent": "#004481", "website": "https://www.garantibbva.com.tr/" },
+  { "id": "akbank", "name": "Akbank", "mark": "AKBN", "color": "#E1000F", "accent": "#111111", "website": "https://www.akbank.com/" },
+  { "id": "yapi-kredi", "name": "Yapı Kredi", "mark": "YKBN", "color": "#004990", "accent": "#00A0DF", "website": "https://www.yapikredi.com.tr/" },
+  { "id": "vakifbank", "name": "VakıfBank", "mark": "VKFB", "color": "#FDB913", "accent": "#111111", "website": "https://www.vakifbank.com.tr/" },
+  { "id": "halkbank", "name": "Halkbank", "mark": "HALK", "color": "#0054A6", "accent": "#00AEEF", "website": "https://www.halkbank.com.tr/" },
+  { "id": "enpara", "name": "Enpara.com", "mark": "ENPR", "color": "#9E1F63", "accent": "#111111", "website": "https://www.enpara.com/" }
+]

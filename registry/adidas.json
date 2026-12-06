@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "adidas",
+  "type": "registry:component",
+  "title": "adidas",
+  "description": "adidas (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/adidas.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwMDAwMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI1LjYwIDI1LjYwKSBzY2FsZSgzLjIwMDApIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Im0yNCAxOS41MzUtOC42OTctMTUuMDctNC42NTkgMi42ODcgNy4xNDUgMTIuMzgzWm0tOC4yODcgMEw5Ljk2OSA5LjU5IDUuMzEgMTIuMjc3bDQuMTkyIDcuMjU4Wk00LjY1OCAxNC43MjNsMi43NzYgNC44MTJIMS4yMjNMMCAxNy40MVoiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface AdidasLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function AdidasLogo({ size = 40, radius = 10, alt = \"adidas\", style, ...props }: AdidasLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

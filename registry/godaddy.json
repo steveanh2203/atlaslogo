@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "godaddy",
+  "type": "registry:component",
+  "title": "GoDaddy",
+  "description": "GoDaddy (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/godaddy.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzExMTExMSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI1LjYwIDI1LjYwKSBzY2FsZSgzLjIwMDApIiBmaWxsPSIjMUJEQkRCIj4KICAgIDxwYXRoIGQ9Ik0yMC43MDIgMi4yOWMtMi40OTQtMS41NTQtNS43NzgtMS4xODctOC43MDYuNjU0QzkuMDc2IDEuMTA0IDUuNzkuNzM2IDMuMyAyLjI5Yy0zLjk0MSAyLjQ2My00LjQyIDguODA2LTEuMDcgMTQuMTY3IDIuNDcgMy45NTQgNi4zMzMgNi4yNjkgOS43NyA2LjIyNiAzLjQzOS4wNDMgNy4zMDEtMi4yNzMgOS43NzEtNi4yMjYgMy4zNDctNS4zNjEgMi44NzItMTEuNzA0LTEuMDY5LTE0LjE2N3pNNC4wNDIgMTUuMzI4YTEyLjgzOCAxMi44MzggMCAwMS0xLjU0Ni0zLjU0MSAxMC4xMiAxMC4xMiAwIDAxLS4zMzYtMy4zMzhjLjE1LTEuOTguOTU2LTMuNTI0IDIuMjctNC4zNDUgMS4zMTUtLjgyMiAzLjA1Mi0uODcgNC45MDMtLjEzNy4yODEuMTEzLjU1Ni4yNC44MjUuMzgyQTE1LjExIDE1LjExIDAgMDA3LjUgNy41NGMtMi4wMzUgMy4yNTUtMi42NTUgNi44NzgtMS45NDUgOS43NjVhMTMuMjQ3IDEzLjI0NyAwIDAxLTEuNTE0LTEuOTh6bTE3LjQ2NS0zLjU0MWExMi44NjYgMTIuODY2IDAgMDEtMS41NDcgMy41NCAxMy4yNSAxMy4yNSAwIDAxLTEuNTEzIDEuOTg0Yy42MzUtMi41ODkuMjAzLTUuNzYtMS4zNTMtOC43MzRhLjM5LjM5IDAgMDAtLjU2My0uMTUzbC00Ljg1MiAzLjAzMmEuMzk3LjM5NyAwIDAwLS4xMjYuNTQ2bC43MTIgMS4xMzlhLjM5NS4zOTUgMCAwMC41NDcuMTI2bDMuMTQ1LTEuOTY1Yy4xMDEuMzA2LjIwMy42MDYuMjguOTE2LjI5NiAxLjA4Ni40MSAyLjIxNC4zMzUgMy4zMzctLjE1IDEuOTgyLS45NTYgMy41MjUtMi4yNyA0LjM0N2E0LjQzNyA0LjQzNyAwIDAxLTIuMjUuNjVoLS4xMDFhNC40MzIgNC40MzIgMCAwMS0yLjI1LS42NWMtMS4zMTQtLjgyMi0yLjEyMS0yLjM2NS0yLjI3LTQuMzQ3LS4wNzQtMS4xMjMuMDM5LTIuMjUxLjMzNS0zLjMzN2ExMy4yMTIgMTMuMjEyIDAgMDE0LjA1LTYuNDgyIDEwLjE0OCAxMC4xNDggMCAwMTIuODQ5LTEuNzY1YzEuODQ1LS43MzMgMy41ODYtLjY4NSA0LjkuMTM3IDEuMzE2LjgyMiAyLjEyMiAyLjM2NSAyLjI3MSA0LjM0NWExMC4xNDYgMTAuMTQ2IDAgMDEtLjMzIDMuMzM0eiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface GodaddyLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function GodaddyLogo({ size = 40, radius = 10, alt = \"GoDaddy\", style, ...props }: GodaddyLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

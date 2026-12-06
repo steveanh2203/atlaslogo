@@ -1,0 +1,15 @@
+[
+  { "id": "albert-heijn", "name": "Albert Heijn", "mark": "AH", "background": "#00A0E2", "foreground": "#0A1F44", "domain": "ah.nl", "category": "groceries", "mccs": ["5411"], "aliases": ["albert heijn", "ah to go", "ah togo", "ah xl", "albertheijn", "ah.nl"] },
+  { "id": "jumbo", "name": "Jumbo Supermarkten", "mark": "JMBO", "background": "#F5B300", "foreground": "#000000", "domain": "jumbo.com", "category": "groceries", "mccs": ["5411"], "aliases": ["jumbo supermarkten", "jumbo.com", "jumbo foodmarkt"] },
+  { "id": "ns", "name": "NS", "mark": "NS", "background": "#FFC917", "foreground": "#003082", "domain": "ns.nl", "category": "transport", "mccs": ["4112"], "aliases": ["ns groep", "ns reizigers", "ns international", "nederlandse spoorwegen"] },
+  { "id": "gvb", "name": "GVB", "mark": "GVB", "background": "#2569B3", "foreground": "#FFFFFF", "domain": "gvb.nl", "category": "transport", "mccs": ["4111"], "aliases": ["gvb amsterdam", "gvb.nl"] },
+  { "id": "kruidvat", "name": "Kruidvat", "mark": "KVT", "background": "#E30613", "foreground": "#FFFFFF", "domain": "kruidvat.nl", "category": "health", "mccs": ["5912"], "aliases": ["kruidvat.nl", "kruidvat bv"] },
+  { "id": "etos", "name": "Etos", "mark": "ETOS", "background": "#000000", "foreground": "#FFFFFF", "domain": "etos.nl", "category": "health", "mccs": ["5912"], "aliases": ["etos bv", "etos.nl"] },
+  { "id": "hema", "name": "HEMA", "mark": "HEMA", "background": "#E3191C", "foreground": "#FFFFFF", "domain": "hema.nl", "category": "shopping", "mccs": ["5311"], "aliases": ["hema bv", "hema.nl"] },
+  { "id": "bol", "name": "bol", "mark": "BOL", "background": "#0000A4", "foreground": "#FFFFFF", "domain": "bol.com", "category": "shopping", "mccs": ["5399", "5999"], "aliases": ["bol.com", "bol.com bv", "bolcom"] },
+  { "id": "coolblue", "name": "Coolblue", "mark": "CBL", "background": "#0090E3", "foreground": "#FFFFFF", "domain": "coolblue.nl", "category": "shopping", "mccs": ["5732"], "aliases": ["coolblue bv", "coolblue.nl"] },
+  { "id": "kpn", "name": "KPN", "mark": "KPN", "background": "#00C300", "foreground": "#000000", "domain": "kpn.com", "category": "utilities", "mccs": ["4814"], "aliases": ["kpn bv", "kpn mobile", "kpn.com"] },
+  { "id": "odido", "name": "Odido", "mark": "ODI", "background": "#000000", "foreground": "#FFFFFF", "domain": "odido.nl", "category": "utilities", "mccs": ["4814"], "aliases": ["odido netherlands", "odido.nl"] },
+  { "id": "thuisbezorgd", "name": "Thuisbezorgd.nl", "mark": "THB", "background": "#FF8000", "foreground": "#1A1A1A", "domain": "thuisbezorgd.nl", "category": "dining", "mccs": ["5812", "5814"], "aliases": ["thuisbezorgd.nl", "thuisbezorgd nl"] },
+  { "id": "transavia", "name": "Transavia", "mark": "TRA", "background": "#05CE78", "foreground": "#000000", "domain": "transavia.com", "category": "travel", "mccs": ["4511"], "aliases": ["transavia.com", "transavia airlines"] }
+]

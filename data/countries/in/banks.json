@@ -1,0 +1,10 @@
+[
+  { "id": "hdfc-bank", "name": "HDFC Bank", "mark": "HDFC", "color": "#004C8F", "accent": "#ED232A", "website": "https://www.hdfcbank.com/" },
+  { "id": "icici-bank", "name": "ICICI Bank", "mark": "ICICI", "color": "#AE282E", "accent": "#F37E20", "website": "https://www.icicibank.com/" },
+  { "id": "sbi", "name": "State Bank of India", "mark": "SBI", "color": "#22409A", "accent": "#00B5EF", "website": "https://sbi.co.in/" },
+  { "id": "axis-bank", "name": "Axis Bank", "mark": "AXIS", "color": "#97144D", "accent": "#AE275F", "website": "https://www.axisbank.com/" },
+  { "id": "kotak", "name": "Kotak Mahindra Bank", "mark": "KOTAK", "color": "#ED1C24", "accent": "#003874", "website": "https://www.kotak.com/" },
+  { "id": "idfc-first-bank", "name": "IDFC FIRST Bank", "mark": "IDFC", "color": "#9C1D26", "accent": "#9C1D26", "website": "https://www.idfcfirstbank.com/" },
+  { "id": "pnb", "name": "Punjab National Bank", "mark": "PNB", "color": "#A2185B", "accent": "#FBB900", "website": "https://www.pnbindia.in/" },
+  { "id": "bank-of-baroda", "name": "Bank of Baroda", "mark": "BOB", "color": "#F15A29", "accent": "#162B75", "website": "https://www.bankofbaroda.in/" }
+]

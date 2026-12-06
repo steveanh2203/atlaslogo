@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "ica",
+  "type": "registry:component",
+  "title": "ICA",
+  "description": "ICA (merchant, se) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/ica.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZGRkZGRiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE0LjAwIDM5LjAwKSBzY2FsZSgxLjg1MTkpIj4KICAgIDxwYXRoIGQ9Im0zOC45IDAgMTUuMSAyNi41aC03LjY1bC0xLjY2LTIuODhoLTcuNjFsMi42Ni00LjY3aDIuMjlsLTMuMTQtNS41NC0zLjI5IDUuNzVjLTAuNTE3IDAuOS0xLjA0IDEuNjktMS41NSAyLjM3LTIuNTEgMy4zMS02LjU4IDUuNDMtMTEuMSA1LjQzLTcuNTggMC0xMy44LTYtMTMuOC0xMy40czYuMTctMTMuNCAxMy44LTEzLjRjMi41OSAwIDQuOTIgMC42ODQgNi45NSAxLjgzbC0zLjI1IDUuNzJhNy4zNCA3LjM0IDAgMCAwLTMuNy0xLjAxYy0zLjg4IDAtNy4wMiAzLjA2LTcuMDIgNi44MyAwIDMuNzggMy4xNCA2LjgzIDcuMDIgNi44MyAyLjExIDAgMy44NC0wLjg2MyA1LjEtMi4xMiAwLjU1NS0wLjUzOSAxLjE4LTEuNDQgMS4zNy0xLjc2bDkuNDYtMTYuNnptLTM4LjkgMjYuNXYtMjUuOGg2LjczdjI1LjhoLTYuNzN6IiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIHN0eWxlPSJmaWxsOiNlMzAwMGIiIGZpbGw9IiNFMzAwMEIiLz4KICA8L2c+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjEyNiIgaGVpZ2h0PSIxMjYiIHJ4PSIyNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRkVFMkUyIiBzdHJva2Utd2lkdGg9IjIiLz4KPC9zdmc+Cg==\";\n\nexport interface IcaLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function IcaLogo({ size = 40, radius = 10, alt = \"ICA\", style, ...props }: IcaLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

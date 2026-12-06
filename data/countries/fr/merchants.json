@@ -4,7 +4,7 @@
   { "id": "fnac", "name": "Fnac", "mark": "FNAC", "background": "#E1A925", "foreground": "#111111", "domain": "fnac.com", "category": "shopping", "mccs": ["5732", "5942"], "aliases": ["fnac.com", "fnac darty", "fnac paris"] },
   { "id": "sncf", "name": "SNCF Connect", "mark": "SNCF", "background": "#82005E", "foreground": "#FFFFFF", "domain": "sncf-connect.com", "category": "transport", "mccs": ["4112"], "aliases": ["sncf connect", "sncf voyageurs", "oui.sncf", "tgv inoui"] },
   { "id": "orange-fr", "name": "Orange", "mark": "ORG", "background": "#FF7900", "foreground": "#FFFFFF", "domain": "orange.fr", "category": "utilities", "mccs": ["4814"], "aliases": ["orange sa", "orange france", "sosh"] },
-  { "id": "air-france", "name": "Air France", "mark": "AF", "background": "#002157", "foreground": "#FF0000", "domain": "airfrance.fr", "category": "travel", "mccs": ["3004", "4511"], "aliases": ["airfrance", "air france klm"] },
+  { "id": "air-france", "name": "Air France", "mark": "AF", "background": "#002157", "foreground": "#FF0000", "domain": "airfrance.fr", "category": "travel", "mccs": ["3007", "4511"], "aliases": ["airfrance", "air france klm"] },
   { "id": "leclerc", "name": "E.Leclerc", "mark": "EL", "background": "#0B70B5", "foreground": "#FFFFFF", "domain": "e.leclerc", "category": "groceries", "mccs": ["5411"], "aliases": ["e.leclerc"] },
   { "id": "auchan", "name": "Auchan", "mark": "AUCH", "background": "#D6180B", "foreground": "#FFFFFF", "domain": "auchan.fr", "category": "groceries", "mccs": ["5411"], "aliases": ["auchan.fr"] },
   { "id": "monoprix", "name": "Monoprix", "mark": "MONO", "background": "#FB1911", "foreground": "#FFFFFF", "domain": "monoprix.fr", "category": "groceries", "mccs": ["5411"], "aliases": ["monoprix.fr"] },

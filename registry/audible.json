@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "audible",
+  "type": "registry:component",
+  "title": "Audible",
+  "description": "Audible (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/audible.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0Y4OTkxQyIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI0LjMyIDI0LjMyKSBzY2FsZSgzLjMwNjcpIiBmaWxsPSIjMDAwMDAwIj4KICAgIDxwYXRoIGQ9Ik0xMi4wMDggMTcuMzYyTDI0IDkuODg1djIuMDI4bC0xMS45OTIgNy41MDlMMCAxMS45MTJWOS44ODZsMTIuMDA4IDcuNDc3em0wLTkuMzc4Yy0yLjcwOSAwLTUuMDg1IDEuMzYzLTYuNDQ4IDMuNDcuMTExLS4xMTEuMTc1LS4xNzUuMjg2LS4yNTQgMy4zNzQtMi44MDQgOC4yMzctMi4xNyAxMC44ODMgMS4zNjJsMS43NTgtMS4xMjRjLTEuMzk0LTIuMDQ0LTMuNzg2LTMuNDU0LTYuNDgtMy40NTRtMCAzLjQ3YTQuMzkyIDQuMzkyIDAgMCAwLTMuNTQ4IDEuODIxIDMuNTk3IDMuNTk3IDAgMCAxIDIuMTM5LS42OTdjMS4yOTkgMCAyLjQ1NS42NjYgMy4yMzIgMS43OWwxLjY3OS0xLjA0NWMtLjcyOS0xLjE1Ny0yLjAyOC0xLjg3LTMuNTAxLTEuODdNMy44OTcgOC40MTJjNC45NDMtMy44OTcgMTEuOTI5LTIuODM2IDE1LjY1MiAyLjM0NGwuMDMxLjAzMiAxLjgyMi0xLjEyNWExMS4yMTQgMTEuMjE0IDAgMCAwLTkuMzk0LTUuMDg1Yy0zLjg5NyAwLTcuMzY2IDEuOTk2LTkuMzk0IDUuMDg1LjM2NC0uNDEyLjgyNC0uOTAzIDEuMjgzLTEuMjUxIi8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface AudibleLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function AudibleLogo({ size = 40, radius = 10, alt = \"Audible\", style, ...props }: AudibleLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}
