@@ -48,16 +48,28 @@ npx atlaslogo add chase amazon visa groceries
 ### 2. Install the zero-dependency package (JS / TS)
 ```bash
 npm install atlaslogo
+npx atlaslogo copy public/logos   # the SVG files the components load, served from /logos
 ```
-```ts
+```tsx
 import { matchMerchant, getBank, getCountryPack } from "atlaslogo";
-import { BankLogo, MerchantTile, CategoryIcon } from "atlaslogo/react";
+import { AtlasLogoProvider, BankLogo, MerchantTile, CategoryIcon } from "atlaslogo/react";
 
 const hit = matchMerchant("SQ *BLUE BOTTLE COFFEE SAN FRANCISCO CA", { country: "us" });
 // => { merchant: { id: "blue-bottle", ... }, aggregator: "square", category: { id: "coffee", ... }, confidence: 0.99 }
+
+<BankLogo bank="chase" height={24} />
+<MerchantTile merchant={hit.merchant.id} size={40} />
+```
+The components render `<img>` tags pointing at `/logos/...`, so copy the files once into the folder your app serves
+statically (`public/` in Vite, Next.js, and Create React App). Prefer not to copy files? Point them at the CDN instead:
+```tsx
+<AtlasLogoProvider baseUrl="https://cdn.jsdelivr.net/npm/atlaslogo@0.1/logos">
+  <BankLogo bank="chase" height={24} />
+</AtlasLogoProvider>
 ```
 Pass the cardholder's `country` whenever you know it. It ranks local brands first, and a local brand's 1–3 letter
 code (`au`, `DM`, `BT`, `ANA`) only matches when that country is given, so `AU BON PAIN` is never read as Japan's au.
+Country codes are `us`, `gb`, `fr`, `de`, `jp` (`uk` is accepted for `gb`).
 
 ### 3. Install Python SDK (100% offline parity)
 ```bash
@@ -68,12 +80,27 @@ from atlaslogo import match_merchant, get_bank
 
 hit = match_merchant("PAYPAL *SPOTIFY 4029357733", country="us")
 print(hit["merchant"]["id"], hit["aggregator"])  # spotify paypal
+
+# The SVG ships inside the package: embed it in HTML emails, PDFs, or notebooks.
+from atlaslogo import data_uri
+src = data_uri(get_bank("chase"))  # "data:image/svg+xml;base64,..."
 ```
 
 ### 4. Install AI Agent Skill
 ```bash
-npx atlaslogo skill
+npx atlaslogo skill   # writes .claude/skills/atlaslogo/SKILL.md (--global for ~/.claude, --dir <path> elsewhere)
 ```
+
+### CLI reference
+```bash
+npx atlaslogo list [query] [--country us|gb|fr|de|jp] [--banks|--merchants|--networks|--categories|--atlas] [--json]
+npx atlaslogo info <id...> [--json]
+npx atlaslogo match "<statement>" [--country <code>] [--mcc <code>] [--json]
+npx atlaslogo add <id...> [--react|--vue|--svelte] [--ts|--js] [--dir <path>] [--overwrite]
+npx atlaslogo copy <dir> [--banks|--merchants|--networks|--categories] [--overwrite]
+npx atlaslogo skill [--dir <path>] [--global] [--overwrite]
+```
+Full guide, Vue/Svelte setup, data schema, and the HTTP API: [atlaslogo.com/docs](https://atlaslogo.com/docs).
 
 ---
 
@@ -83,7 +110,7 @@ npx atlaslogo skill
 data/
   global/       aggregators.json, networks.json, categories.json, merchants.json, atlas.json
   countries/    us/, gb/, fr/, de/, jp/ (each with country.json, banks.json, merchants.json)
-  fixtures/     statements.json (30 shared JS + Python accuracy fixtures)
+  fixtures/     statements.json (shared JS + Python accuracy fixtures)
   removed.json  trademark takedown blocklist enforced by CI
 logos/          brand/, categories/ (MIT), atlas/ (MIT), banks/, merchants/, networks/
 extra/          sources.json (provenance ledger) & sponsor/tiers.json (sponsor options) & pricing.json (Pro packs, hosted Match API)

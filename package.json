@@ -1,6 +1,6 @@
 {
   "name": "atlaslogo",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Open-source, offline-first global bank, payment network & merchant logos, statement enrichment matcher (MCCs, aggregators, aliases), and MIT fintech category icons across multi-region packs.",
   "keywords": [
     "fintech",
@@ -82,6 +82,7 @@
     "bin",
     "skills",
     "TRADEMARKS.md",
+    "CHANGELOG.md",
     "README.md",
     "LICENSE"
   ],

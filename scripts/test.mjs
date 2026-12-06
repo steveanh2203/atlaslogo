@@ -1,4 +1,4 @@
-// Comprehensive verification suite: ESM/CJS parity, 5 Country Packs, Open City Atlas, 30 fixtures, CLI E2E.
+// Comprehensive verification suite: ESM/CJS parity, 5 Country Packs, Open City Atlas, shared statement fixtures, CLI E2E.
 import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
 import { existsSync, mkdtempSync, readFileSync, rmSync } from "node:fs";
@@ -67,6 +67,12 @@ try {
   execFileSync("node", [bin, "add", "bnp-paribas", "paris", "--vue", "--ts", "--dir", join(scratch, "vue")]);
   assert.ok(existsSync(join(scratch, "vue/BnpParibasLogo.vue")));
   assert.ok(existsSync(join(scratch, "vue/ParisAtlas.vue")));
+
+  // `copy` must bring every file the components and logoUrl() point at, city artwork included.
+  execFileSync("node", [bin, "copy", join(scratch, "public/logos")]);
+  for (const rel of ["banks/chase.svg", "banks/chase-mono.svg", "merchants/lawson.svg", "networks/visa.svg", "categories/groceries.svg", "atlas/tokyo-seal.svg"]) {
+    assert.ok(existsSync(join(scratch, "public/logos", rel)), `copy missed ${rel}`);
+  }
 } finally {
   rmSync(scratch, { recursive: true, force: true });
 }

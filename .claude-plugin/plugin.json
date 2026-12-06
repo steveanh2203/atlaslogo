@@ -1,6 +1,6 @@
 {
   "name": "atlaslogo",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Find and install international bank, merchant, payment network logos, MIT fintech category icons, and offline statement enrichment.",
   "skills": ["./skills/atlaslogo"]
 }
