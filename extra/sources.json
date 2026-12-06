@@ -1959,9 +1959,9 @@
   "logos/merchants/lieferando.svg": {
     "kind": "merchant",
     "id": "lieferando",
-    "country": "de",
-    "status": "placeholder",
-    "domain": "lieferando.de"
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/justeat.svg"
   },
   "logos/banks/credit-mutuel-mono.svg": {
     "kind": "bank-mono",
@@ -2684,9 +2684,9 @@
   "logos/merchants/totalenergies.svg": {
     "kind": "merchant",
     "id": "totalenergies",
-    "region": "global",
-    "status": "placeholder",
-    "domain": "totalenergies.com"
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d1/TotalEnergies_wordmark_%282021-present%29.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
   },
   "logos/merchants/exxon.svg": {
     "kind": "merchant",
@@ -3409,16 +3409,19 @@
   "logos/banks/nab.svg": {
     "kind": "bank",
     "id": "nab",
-    "country": "au",
-    "status": "placeholder",
-    "website": "https://www.nab.com.au/"
+    "status": "official",
+    "provider": "vectorlogo.zone",
+    "sourceUrl": "https://www.vectorlogo.zone/logos/nabcomau/nabcomau-ar21.svg"
   },
   "logos/banks/nab-mono.svg": {
     "kind": "bank-mono",
     "id": "nab",
     "country": "au",
-    "status": "placeholder",
-    "website": "https://www.nab.com.au/"
+    "status": "official",
+    "website": "https://www.nab.com.au/",
+    "provider": "vectorlogo.zone",
+    "derivedFrom": "logos/banks/nab.svg",
+    "sourceUrl": "https://www.vectorlogo.zone/logos/nabcomau/nabcomau-ar21.svg"
   },
   "logos/banks/macquarie.svg": {
     "kind": "bank",
@@ -3566,16 +3569,19 @@
   "logos/banks/rbc.svg": {
     "kind": "bank",
     "id": "rbc",
-    "country": "ca",
-    "status": "placeholder",
-    "website": "https://www.rbcroyalbank.com/"
+    "status": "official",
+    "provider": "vectorlogo.zone",
+    "sourceUrl": "https://www.vectorlogo.zone/logos/rbcroyalbank/rbcroyalbank-ar21.svg"
   },
   "logos/banks/rbc-mono.svg": {
     "kind": "bank-mono",
     "id": "rbc",
     "country": "ca",
-    "status": "placeholder",
-    "website": "https://www.rbcroyalbank.com/"
+    "status": "official",
+    "website": "https://www.rbcroyalbank.com/",
+    "provider": "vectorlogo.zone",
+    "derivedFrom": "logos/banks/rbc.svg",
+    "sourceUrl": "https://www.vectorlogo.zone/logos/rbcroyalbank/rbcroyalbank-ar21.svg"
   },
   "logos/banks/td.svg": {
     "kind": "bank",
@@ -3631,16 +3637,19 @@
   "logos/banks/cibc.svg": {
     "kind": "bank",
     "id": "cibc",
-    "country": "ca",
-    "status": "placeholder",
-    "website": "https://www.cibc.com/"
+    "status": "official",
+    "provider": "vectorlogo.zone",
+    "sourceUrl": "https://www.vectorlogo.zone/logos/cibc/cibc-official.svg"
   },
   "logos/banks/cibc-mono.svg": {
     "kind": "bank-mono",
     "id": "cibc",
     "country": "ca",
-    "status": "placeholder",
-    "website": "https://www.cibc.com/"
+    "status": "official",
+    "website": "https://www.cibc.com/",
+    "provider": "vectorlogo.zone",
+    "derivedFrom": "logos/banks/cibc.svg",
+    "sourceUrl": "https://www.vectorlogo.zone/logos/cibc/cibc-official.svg"
   },
   "logos/banks/desjardins.svg": {
     "kind": "bank",
@@ -3679,16 +3688,19 @@
   "logos/banks/eq-bank.svg": {
     "kind": "bank",
     "id": "eq-bank",
-    "country": "ca",
-    "status": "placeholder",
-    "website": "https://www.eqbank.ca/"
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Logo_of_EQ_Bank.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
   },
   "logos/banks/eq-bank-mono.svg": {
     "kind": "bank-mono",
     "id": "eq-bank",
     "country": "ca",
-    "status": "placeholder",
-    "website": "https://www.eqbank.ca/"
+    "status": "official",
+    "website": "https://www.eqbank.ca/",
+    "provider": "wikimedia",
+    "derivedFrom": "logos/banks/eq-bank.svg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Logo_of_EQ_Bank.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
   },
   "logos/merchants/tim-hortons.svg": {
     "kind": "merchant",
@@ -3791,16 +3803,19 @@
   "logos/banks/dbs.svg": {
     "kind": "bank",
     "id": "dbs",
-    "country": "sg",
-    "status": "placeholder",
-    "website": "https://www.dbs.com.sg/"
+    "status": "official",
+    "provider": "vectorlogo.zone",
+    "sourceUrl": "https://www.vectorlogo.zone/logos/dbscomsg/dbscomsg-ar21.svg"
   },
   "logos/banks/dbs-mono.svg": {
     "kind": "bank-mono",
     "id": "dbs",
     "country": "sg",
-    "status": "placeholder",
-    "website": "https://www.dbs.com.sg/"
+    "status": "official",
+    "website": "https://www.dbs.com.sg/",
+    "provider": "vectorlogo.zone",
+    "derivedFrom": "logos/banks/dbs.svg",
+    "sourceUrl": "https://www.vectorlogo.zone/logos/dbscomsg/dbscomsg-ar21.svg"
   },
   "logos/banks/posb.svg": {
     "kind": "bank",
@@ -4403,9 +4418,9 @@
   "logos/banks/bunq.svg": {
     "kind": "bank",
     "id": "bunq",
-    "country": "nl",
-    "status": "placeholder",
-    "website": "https://www.bunq.com/"
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/5/58/Bunq_%28bank%29_company_logo_2017.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
   },
   "logos/banks/bunq-mono.svg": {
     "kind": "bank-mono",
@@ -4542,9 +4557,9 @@
   "logos/merchants/thuisbezorgd.svg": {
     "kind": "merchant",
     "id": "thuisbezorgd",
-    "country": "nl",
-    "status": "placeholder",
-    "domain": "thuisbezorgd.nl"
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/justeat.svg"
   },
   "logos/merchants/transavia.svg": {
     "kind": "merchant",
@@ -4624,9 +4639,9 @@
   "logos/banks/nubank.svg": {
     "kind": "bank",
     "id": "nubank",
-    "country": "br",
-    "status": "placeholder",
-    "website": "https://nubank.com.br/"
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Nubank_logo_2021.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
   },
   "logos/banks/nubank-mono.svg": {
     "kind": "bank-mono",
@@ -4686,9 +4701,9 @@
   "logos/merchants/99app.svg": {
     "kind": "merchant",
     "id": "99app",
-    "country": "br",
-    "status": "placeholder",
-    "domain": "99app.com"
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Logotipo_da_99.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
   },
   "logos/merchants/pao-de-acucar.svg": {
     "kind": "merchant",
@@ -5543,16 +5558,16 @@
   "logos/merchants/pyszne-pl.svg": {
     "kind": "merchant",
     "id": "pyszne-pl",
-    "country": "pl",
-    "status": "placeholder",
-    "domain": "pyszne.pl"
+    "status": "official",
+    "provider": "simple-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/justeat.svg"
   },
   "logos/merchants/empik.svg": {
     "kind": "merchant",
     "id": "empik",
-    "country": "pl",
-    "status": "placeholder",
-    "domain": "empik.com"
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Empik.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
   },
   "logos/merchants/pepco.svg": {
     "kind": "merchant",
@@ -6579,9 +6594,9 @@
   "logos/merchants/blibli.svg": {
     "kind": "merchant",
     "id": "blibli",
-    "country": "id",
-    "status": "placeholder",
-    "domain": "blibli.com"
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Blibli_%282023%29.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
   },
   "logos/merchants/traveloka.svg": {
     "kind": "merchant",

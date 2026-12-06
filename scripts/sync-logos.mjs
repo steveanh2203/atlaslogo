@@ -222,7 +222,11 @@ async function fetchText(url) {
     res = await fetch(url, { headers: { "User-Agent": UA } });
   }
   if (!res.ok) throw new Error(`HTTP ${res.status} for ${url}`);
-  return await res.text();
+  // Some Commons uploads are UTF-16 XML; res.text() would read them as UTF-8 garbage.
+  const bytes = new Uint8Array(await res.arrayBuffer());
+  const utf16 = (bytes[0] === 0xff && bytes[1] === 0xfe) || (bytes[0] === 0x3c && bytes[1] === 0x00) ? "utf-16le"
+    : (bytes[0] === 0xfe && bytes[1] === 0xff) || (bytes[0] === 0x00 && bytes[1] === 0x3c) ? "utf-16be" : null;
+  return new TextDecoder(utf16 ?? "utf-8").decode(bytes).replace(/^﻿/, "");
 }
 
 // -----------------------------------------------------------------------------
@@ -403,6 +407,8 @@ const WIKI_BANKS = {
   bea: "Bank of East Asia Logo.svg",
   "za-bank": "ZA Bank logo.svg",
   "mox-bank": "Mox logo.svg",
+  bunq: "Bunq (bank) company logo 2017.svg",
+  nubank: "Nubank logo 2021.svg",
 };
 
 const VLZ_BANKS = {
@@ -420,6 +426,10 @@ const VLZ_BANKS = {
   "bnp-paribas": "https://www.vectorlogo.zone/logos/bnpparibas/bnpparibas-ar21.svg",
   klarna: "https://www.vectorlogo.zone/logos/klarna/klarna-ar21.svg",
   ubs: "https://www.vectorlogo.zone/logos/ubs/ubs-ar21.svg",
+  nab: "https://www.vectorlogo.zone/logos/nabcomau/nabcomau-ar21.svg",
+  rbc: "https://www.vectorlogo.zone/logos/rbcroyalbank/rbcroyalbank-ar21.svg",
+  cibc: "https://www.vectorlogo.zone/logos/cibc/cibc-official.svg",
+  dbs: "https://www.vectorlogo.zone/logos/dbscomsg/dbscomsg-ar21.svg",
 };
 
 const SIMPLE_ICON_BANKS = {
@@ -716,6 +726,9 @@ const WIKI_MERCHANTS = {
   smartone: { file: "SmarTone logo.svg", bg: "#FFFFFF", border: "#FEE2E2", pad: 14 },
   hkt: { file: "HKT Logo.svg", bg: "#FFFFFF", border: "#DBEAFE", pad: 14 },
   "clp-power": { file: "CLP logo.svg", bg: "#FFFFFF", border: "#DBEAFE", pad: 14 },
+  totalenergies: { file: "TotalEnergies wordmark (2021-present).svg", bg: "#FFFFFF", border: "#FEE2E2", pad: 14 },
+  "99app": { file: "Logotipo da 99.svg", bg: "#FFFFFF", border: "#FEF08A", pad: 14 },
+  blibli: { file: "Blibli (2023).svg", bg: "#FFFFFF", border: "#DBEAFE", pad: 14 },
 };
 
 // Bold iconic single-color Simple Icons glyphs framed on authentic brand color tiles
@@ -885,8 +898,10 @@ const SIMPLE_ICON_MERCHANTS = {
   allegro: { slug: "allegro", bg: "#FF5A00", fg: "#FFFFFF", scale: 0.56 },
   "lot-polish-airlines": { slug: "lotpolishairlines", bg: "#11397E", fg: "#FFFFFF", scale: 0.56 },
   gojek: { slug: "gojek", bg: "#00AA13", fg: "#FFFFFF", scale: 0.56 },
-  blibli: { slug: "blibli", bg: "#0072FF", fg: "#FFFFFF", scale: 0.56 },
   mtr: { slug: "mtr", bg: "#AC2E45", fg: "#FFFFFF", scale: 0.56 },
+  lieferando: { slug: "justeat", bg: "#FF8000", fg: "#FFFFFF", scale: 0.56 },
+  thuisbezorgd: { slug: "justeat", bg: "#FF8000", fg: "#FFFFFF", scale: 0.56 },
+  "pyszne-pl": { slug: "justeat", bg: "#FF8000", fg: "#FFFFFF", scale: 0.56 },
 };
 
 // The brand's own website, for logos no free source carries in their current form.

@@ -2,6 +2,15 @@
 
 All notable changes to the `atlaslogo` npm and PyPI packages. Versions follow [Semantic Versioning](https://semver.org/).
 
+## Unreleased
+
+### Added
+- Official logos replace 14 monogram placeholders: RBC, CIBC, NAB, DBS, EQ Bank, bunq, Nubank, Lieferando,
+  Thuisbezorgd, Pyszne.pl, 99, Empik, Blibli and TotalEnergies.
+
+### Fixed
+- Logo sync reads UTF-16 SVGs from Wikimedia Commons instead of rejecting them as invalid.
+
 ## 0.1.4 — 2026-12-06
 
 ### Added
