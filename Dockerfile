@@ -4,7 +4,7 @@
 # Stage 1: AI Agentic Cloud Sandbox (Node 22 + pnpm + Python 3.12 + Git)
 # Used by Docker Cloud Sandbox, GitHub Codespaces (.devcontainer), and local CI
 # ==============================================================================
-FROM node:22-bookworm-slim AS sandbox
+FROM node:26-bookworm-slim AS sandbox
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
     python3 python3-pip python3-venv git curl ca-certificates \
@@ -39,7 +39,7 @@ RUN npm run verify
 # Stage 3: Production Runtime Container (Storefront + /api/match Edge Server)
 # Minimal, non-root, zero external runtime dependencies
 # ==============================================================================
-FROM node:22-alpine AS production
+FROM node:25-alpine AS production
 
 WORKDIR /app
 ENV NODE_ENV=production
