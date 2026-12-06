@@ -12,8 +12,13 @@ All notable changes to the `atlaslogo` npm and PyPI packages. Versions follow [S
   - **Merchants:** Lieferando, Thuisbezorgd, Pyszne.pl, 99, Empik, Blibli, TotalEnergies, Loblaws, Accor, bp,
     Luckin Coffee, Ampol, StarHub, Conad, Al-Othaim, PX Mart, THSR, migrolino, k kiosk, Transport for NSW, Cold Storage.
 
+### Changed
+- Upgraded 15 logos to their latest official rebrands, full emblems, or pure-vector files (eliminating raster-embedded SVGs):
+  - **2021–2024 rebrands:** PayPal (2024), Decathlon (2024 Orbit), Wise (2023), Lloyds Bank (2024), HK Express (2023), Viettel (2021).
+  - **Full emblem + wordmark upgrades:** Vietnam Airlines (Golden Lotus from `vietnamairlines.com`), FamilyMart (full striped mark), Deutsche Bank, NatWest, Swedbank.
+  - **Pure vector replacing raster-embedded SVGs:** Google Pay, KT (746 KB → 1.1 KB), Garanti BBVA, IDFC First Bank.
+
 ### Fixed
-- Vietnam Airlines now uses the full official Golden Lotus emblem + wordmark SVG from `vietnamairlines.com` instead of the text-only wordmark.
 - Logo sync reads UTF-16 SVGs from Wikimedia Commons instead of rejecting them as invalid.
 - Logo sync applies `recolor` to root `<svg fill="...">` attributes and inlines `<style>` fill classes on Wikimedia merchant tiles so inlined SVGs never clash.
 

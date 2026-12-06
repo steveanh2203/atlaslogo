@@ -158,14 +158,14 @@
     "id": "google-pay",
     "status": "official",
     "provider": "wikimedia",
-    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Google_Pay_Logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Google_Pay_Logo_%282020%29.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
   },
   "logos/networks/paypal.svg": {
     "kind": "network",
     "id": "paypal",
     "status": "official",
-    "provider": "vectorlogo.zone",
-    "sourceUrl": "https://www.vectorlogo.zone/logos/paypal/paypal-ar21.svg"
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c6/PayPal_2024.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
   },
   "logos/networks/stripe.svg": {
     "kind": "network",
@@ -374,7 +374,7 @@
     "id": "deutsche-bank",
     "status": "official",
     "provider": "wikimedia",
-    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Deutsche_Bank_logo_without_wordmark.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/4/48/Deutsche_Bank-Logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
   },
   "logos/banks/deutsche-bank-mono.svg": {
     "kind": "bank-mono",
@@ -504,8 +504,8 @@
     "kind": "bank",
     "id": "lloyds",
     "status": "official",
-    "provider": "vectorlogo.zone",
-    "sourceUrl": "https://www.vectorlogo.zone/logos/lloydsbank/lloydsbank-ar21.svg"
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Lloyds_Bank_2024_wordmark.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
   },
   "logos/banks/lloyds-mono.svg": {
     "kind": "bank-mono",
@@ -513,9 +513,9 @@
     "region": "uk",
     "status": "official",
     "website": "https://www.lloydsbank.com/",
-    "provider": "vectorlogo.zone",
+    "provider": "wikimedia",
     "derivedFrom": "logos/banks/lloyds.svg",
-    "sourceUrl": "https://www.vectorlogo.zone/logos/lloydsbank/lloydsbank-ar21.svg"
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Lloyds_Bank_2024_wordmark.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
   },
   "logos/banks/revolut.svg": {
     "kind": "bank",
@@ -535,8 +535,8 @@
     "kind": "bank",
     "id": "wise",
     "status": "official",
-    "provider": "wikimedia",
-    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Wise_Logo_512x124.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    "provider": "official-site",
+    "sourceUrl": "https://wise.com/"
   },
   "logos/banks/wise-mono.svg": {
     "kind": "bank-mono",
@@ -866,7 +866,7 @@
     "id": "decathlon",
     "status": "official",
     "provider": "wikimedia",
-    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/Decathlon_-_logo_%281990-2024%29.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Decathlon_-_logo_%28France%2C_2024%29.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
   },
   "logos/merchants/fnac.svg": {
     "kind": "merchant",
@@ -997,7 +997,7 @@
     "id": "familymart",
     "status": "official",
     "provider": "wikimedia",
-    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a6/FamilyMart_text_logo_2007.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/31/FamilyMart_Logo_%282016-%29.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
   },
   "logos/merchants/uniqlo.svg": {
     "kind": "merchant",
@@ -1074,7 +1074,7 @@
     "id": "natwest",
     "status": "official",
     "provider": "wikimedia",
-    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/99/NatWest_wordmark.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Natwest_2014_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
   },
   "logos/banks/santander.svg": {
     "kind": "bank",
@@ -2011,7 +2011,7 @@
     "website": "https://www.natwest.com/",
     "provider": "wikimedia",
     "derivedFrom": "logos/banks/natwest.svg",
-    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/99/NatWest_wordmark.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Natwest_2014_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
   },
   "logos/banks/santander-mono.svg": {
     "kind": "bank-mono",
@@ -2998,8 +2998,8 @@
     "kind": "bank",
     "id": "idfc-first-bank",
     "status": "official",
-    "provider": "wikimedia",
-    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Logo_of_IDFC_First_Bank.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    "provider": "official-site",
+    "sourceUrl": "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/images/n1/idfc-first-bank-new-logo.svg"
   },
   "logos/banks/idfc-first-bank-mono.svg": {
     "kind": "bank-mono",
@@ -3007,9 +3007,9 @@
     "country": "in",
     "status": "official",
     "website": "https://www.idfcfirstbank.com/",
-    "provider": "wikimedia",
+    "provider": "official-site",
     "derivedFrom": "logos/banks/idfc-first-bank.svg",
-    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Logo_of_IDFC_First_Bank.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    "sourceUrl": "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/images/n1/idfc-first-bank-new-logo.svg"
   },
   "logos/banks/pnb.svg": {
     "kind": "bank",
@@ -3358,7 +3358,7 @@
     "id": "kt",
     "status": "official",
     "provider": "wikimedia",
-    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f6/KT_Logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/22/KT_Corp_2D_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
   },
   "logos/merchants/paris-baguette.svg": {
     "kind": "merchant",
@@ -5848,8 +5848,8 @@
     "kind": "bank",
     "id": "swedbank",
     "status": "official",
-    "provider": "wikimedia",
-    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Swedbank_wordmark.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    "provider": "official-site",
+    "sourceUrl": "https://www.swedbank.se/content/dam/global/brand/logotypes/8999-swedbank-logo-default.svg"
   },
   "logos/banks/swedbank-mono.svg": {
     "kind": "bank-mono",
@@ -5857,9 +5857,9 @@
     "country": "se",
     "status": "official",
     "website": "https://www.swedbank.se/",
-    "provider": "wikimedia",
+    "provider": "official-site",
     "derivedFrom": "logos/banks/swedbank.svg",
-    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Swedbank_wordmark.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    "sourceUrl": "https://www.swedbank.se/content/dam/global/brand/logotypes/8999-swedbank-logo-default.svg"
   },
   "logos/banks/seb.svg": {
     "kind": "bank",
@@ -6085,8 +6085,8 @@
     "kind": "bank",
     "id": "garanti-bbva",
     "status": "official",
-    "provider": "wikimedia",
-    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Garanti_BBVA_2019.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    "provider": "official-site",
+    "sourceUrl": "https://www.garantibbva.com.tr/content/experience-fragments/public-website/en/site/header/master1/_jcr_content/root/header/headerdesktop/image.coreimg.svg/1699885849081/logo.svg"
   },
   "logos/banks/garanti-bbva-mono.svg": {
     "kind": "bank-mono",
@@ -6094,9 +6094,9 @@
     "country": "tr",
     "status": "official",
     "website": "https://www.garantibbva.com.tr/",
-    "provider": "wikimedia",
+    "provider": "official-site",
     "derivedFrom": "logos/banks/garanti-bbva.svg",
-    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Garanti_BBVA_2019.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    "sourceUrl": "https://www.garantibbva.com.tr/content/experience-fragments/public-website/en/site/header/master1/_jcr_content/root/header/headerdesktop/image.coreimg.svg/1699885849081/logo.svg"
   },
   "logos/banks/akbank.svg": {
     "kind": "bank",
@@ -6438,8 +6438,8 @@
     "kind": "merchant",
     "id": "hk-express",
     "status": "official",
-    "provider": "wikimedia",
-    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/33/HK_express_logo_2013.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    "provider": "official-site",
+    "sourceUrl": "https://www.hkexpress.com/edge/media/Homepage/HKE---Logo.svg"
   },
   "logos/merchants/cafe-de-coral.svg": {
     "kind": "merchant",
@@ -7306,7 +7306,7 @@
     "id": "viettel",
     "status": "official",
     "provider": "wikimedia",
-    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Viettel_Group_en_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Viettel_logo_2021.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
   },
   "logos/merchants/mobifone.svg": {
     "kind": "merchant",
