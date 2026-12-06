@@ -715,7 +715,6 @@ const WIKI_MERCHANTS = {
   viettel: { file: "Viettel Group en logo.svg", bg: "#FFFFFF", border: "#FEE2E2", pad: 14 },
   mobifone: { file: "MobiFone logo.svg", bg: "#FFFFFF", border: "#DBEAFE", pad: 14 },
   petrolimex: { file: "Logo of Petrolimex.svg", bg: "#FFFFFF", border: "#DBEAFE", pad: 14 },
-  "vietnam-airlines": { file: "Vietnam Airlines 2015 wordmark.svg", bg: "#FFFFFF", border: "#E0F2FE", pad: 14 },
   "vietjet-air": { file: "VietJet Air logo.svg", bg: "#FFFFFF", border: "#FEE2E2", pad: 14 },
   "highlands-coffee": { file: "Highlands Coffee 5G.svg", bg: "#FFFFFF", border: "#FEE2E2", pad: 14 },
   evn: { file: "Vietnam Electricity full textlogo.svg", bg: "#FFFFFF", border: "#DBEAFE", pad: 14 },
@@ -956,6 +955,7 @@ const OFFICIAL_SITE = {
   "k-kiosk": { kind: "merchant", page: "https://kkiosk.ch/de", find: 'viewBox="0 0 381.7 83.01"', recolor: { currentColor: "#111111" }, bg: "#FFFFFF", border: "#E2E8F0", pad: 12 },
   "transport-nsw": { kind: "merchant", page: "https://transportnsw.info/", find: 'viewBox="0 0 117 56"', bg: "#FFFFFF", border: "#E2E8F0", pad: 14 },
   "cold-storage": { kind: "merchant", file: "https://csp.coldstorage.com.sg//media/uploads/files/d8d74c6d1bd6be291de9a51b402668de.svg", bg: "#006B3F", border: null, pad: 14 },
+  "vietnam-airlines": { kind: "merchant", file: "https://www.vietnamairlines.com/content/dam/vna/logos/vna-logo.svg", bg: "#005E80", border: null, pad: 12 },
 };
 
 // ONLY=id1,id2 syncs just those ids (any kind) and leaves every other logo file untouched.

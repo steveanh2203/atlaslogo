@@ -13,6 +13,7 @@ All notable changes to the `atlaslogo` npm and PyPI packages. Versions follow [S
     Luckin Coffee, Ampol, StarHub, Conad, Al-Othaim, PX Mart, THSR, migrolino, k kiosk, Transport for NSW, Cold Storage.
 
 ### Fixed
+- Vietnam Airlines now uses the full official Golden Lotus emblem + wordmark SVG from `vietnamairlines.com` instead of the text-only wordmark.
 - Logo sync reads UTF-16 SVGs from Wikimedia Commons instead of rejecting them as invalid.
 - Logo sync applies `recolor` to root `<svg fill="...">` attributes and inlines `<style>` fill classes on Wikimedia merchant tiles so inlined SVGs never clash.
 

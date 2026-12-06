@@ -7326,8 +7326,8 @@
     "kind": "merchant",
     "id": "vietnam-airlines",
     "status": "official",
-    "provider": "wikimedia",
-    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Vietnam_Airlines_2015_wordmark.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    "provider": "official-site",
+    "sourceUrl": "https://www.vietnamairlines.com/content/dam/vna/logos/vna-logo.svg"
   },
   "logos/merchants/vietjet-air.svg": {
     "kind": "merchant",
