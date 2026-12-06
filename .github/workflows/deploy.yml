@@ -65,6 +65,8 @@ jobs:
         if: steps.creds.outputs.ok == 'true'
         uses: cloudflare/wrangler-action@v3
         with:
+          # The action's default wrangler (3.90) can't read wrangler.jsonc; match the version used locally.
+          wranglerVersion: "4.171.0"
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
       - name: Check the live site
