@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "castorama",
+  "type": "registry:component",
+  "title": "Castorama",
+  "description": "Castorama (merchant, fr) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/castorama.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwNzhENyIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik04LjkxIDE2LjEwNmMtMi4xMjkgMC0zLjY1OS0xLjc5NC0zLjY1OS00LjI2NiAwLTIuMTQ4IDEuNDY4LTQuMDk1IDMuNDg4LTQuMDk1IDIuMjc1IDAgMy41NDUgMS44NTcgMy41NDUgMS44NTdsMi45MzktMy4yOThjLS45MS0xLjA2Mi0yLjU5OC0yLjg4Mi02LjUwMy0yLjg4Mi00LjM4OCAwLTguMjA5IDMuNDg5LTguMjA5IDguNDU2IDAgNC43NjYgMy40NzUgOC41MzIgOC4yNjYgOC41MzIgMy44NTUgMCA1LjU3Mi0yLjAxNyA2LjU0LTMuMTI5bC0yLjgzMS0yLjk2OWMwIC4wMDEtMS40MTUgMS43OTQtMy41NzYgMS43OTR6TTE4LjI4MyAwdjkuOTg4aC0yLjA2NGExLjkyIDEuOTIgMCAxIDAgMCAzLjg0aDIuMDY0VjI0aDUuMjA1VjBoLTUuMjA1eiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface CastoramaLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function CastoramaLogo({ size = 40, radius = 10, alt = \"Castorama\", style, ...props }: CastoramaLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

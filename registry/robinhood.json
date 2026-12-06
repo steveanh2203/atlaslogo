@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "robinhood",
+  "type": "registry:component",
+  "title": "Robinhood",
+  "description": "Robinhood (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/robinhood.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0NDRkYwMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjMTExMTExIj4KICAgIDxwYXRoIGQ9Ik0yLjg0IDI0aC41M2MuMDk2IDAgLjE5Mi0uMDQ4LjIyNC0uMTI4QzcuNTkxIDEzLjY5NiAxMS45NCA4LjY1NiAxNC42NyA1LjYzOGMuMTEyLS4xMjguMDY0LS4yMjUtLjA5Ni0uMjI1aC00Ljg4YS41NS41NSAwIDAgMC0uNDUuMjI1TDUuNzQ2IDkuOTcyYy0uNTE0LjY0Mi0uNjQyIDEuMjM2LS42NDIgMi4wODZ2NC40M2MtMS4xNCAzLjE5NC0xLjg2MiA1LjM2MS0yLjM5MiA3LjMyLS4wMzIuMTI1LjAxNi4xOTIuMTI5LjE5Mk0yMC40NDcuNjQ2Yy0uNzU0LS44MDItNC4xNTctLjgzNC01LjczLS4yMjRhMyAzIDAgMCAwLS43ODYuNDY1IDQxIDQxIDAgMCAwLTMuMzIzIDMuMTc4Yy0uMTEyLjExMy0uMDY0LjIyNS4wOTcuMjI1aDUuNDA5Yy40OTcgMCAuNzg2LjI4OS43ODYuNzg2djYuMWMwIC4xNi4xMjguMjA4LjIyNS4wNjRsMy4yNTgtNC4yNTRjLjUzLS42OS42OS0uODk4LjgzNS0xLjg2MS4xOTItMS40MTMuMDgtMy41OC0uNzctNC40NzltLTYuOTgyIDE2LjE4IDIuMjMxLTMuNjc2YS43LjcgMCAwIDAgLjA2NC0uMjlWNi43M2MwLS4xNi0uMTEyLS4yMjUtLjIyNC0uMDk3LTMuMzU1IDMuNzQtNS45NzEgNy42NzItOC4zOTUgMTIuNDA3LS4wNi4xMi4wMTYuMjI1LjE2LjE3N2w1LjAwOS0xLjU0Yy41NjUtLjE3NC44ODItLjQwMiAxLjE1NS0uODUyIi8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface RobinhoodLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function RobinhoodLogo({ size = 40, radius = 10, alt = \"Robinhood\", style, ...props }: RobinhoodLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

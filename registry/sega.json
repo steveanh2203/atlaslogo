@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "sega",
+  "type": "registry:component",
+  "title": "SEGA",
+  "description": "SEGA (merchant, jp) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/sega.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwODlDRiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0yMS4yMjkgNC4xNGwtLjAwNiAzLjMzaC0xMC42Yy0uMjE5IDAtLjM5Ny4xODEtLjM5Ny4zOTkgMCAuMjIxLjE4LjM5OS4zOTcuMzk5bDIuNzYtLjAxNmM0LjM0NiAwIDcuODY4IDMuNTI1IDcuODY4IDcuODY5IDAgNC4zNDgtMy41MjIgNy44NjktNy44NjkgNy44NjlMMi43NDggMjRsLjAwNS0zLjM3NWgxMC42MzVjMi40ODcgMCA0LjUwNC0yLjAxNiA0LjUwNC00LjUwNCAwLTIuNDktMi4wMTctNC41MDYtNC41MDYtNC41MDZsLTIuNzcxLS4wM2MtMi4wNiAwLTMuNzI3LTEuNjY2LTMuNzI3LTMuNzIgMC0yLjA2MSAxLjY2Ni0zLjcyNiAzLjcyMy0zLjcyNmgxMC42MTh6TTIuNzYzIDE5Ljg0M2wtLjAwNC0zLjMzMWgxMC42MDljLjIxIDAgLjM4My0uMTc1LjM4My0uMzg3IDAtLjIxMy0uMTczLS4zODUtLjM4NC0uMzg1aC0yLjc0NGMtNC4zNDUgMC03Ljg2Ny0zLjUyNS03Ljg2Ny03Ljg3MVM2LjI3OCAwIDEwLjYyMyAwbDEwLjYuMDAzLjAwNiAzLjM1LTEwLjYwNC4wMDNjLTIuNDkgMC00LjUgMi4wMTktNC41IDQuNTA3IDAgMi40ODkgMi4wMjQgNC41MDQgNC41MTUgNC41MDRsMi43NzUuMDNjMi4wNTUgMCAzLjcyIDEuNjY4IDMuNzIgMy43MjQgMCAyLjA1NS0xLjY2NSAzLjcxOS0zLjcyIDMuNzE5SDIuNzY1bC0uMDAyLjAwM3oiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface SegaLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function SegaLogo({ size = 40, radius = 10, alt = \"SEGA\", style, ...props }: SegaLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

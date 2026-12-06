@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "salesforce",
+  "type": "registry:component",
+  "title": "Salesforce",
+  "description": "Salesforce (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/salesforce.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwQTFFMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMC4wMDYgNS40MTVhNC4xOTUgNC4xOTUgMCAwMTMuMDQ1LTEuMzA2YzEuNTYgMCAyLjk1NC45IDMuNjkgMi4yMDUuNjMtLjMgMS4zNS0uNDUgMi4xLS40NSAyLjg1IDAgNS4xNTkgMi4zNCA1LjE1OSA1LjIycy0yLjMxIDUuMjItNS4xNzYgNS4yMmMtLjM0NSAwLS42OS0uMDQ0LTEuMDItLjEwNGEzLjc1IDMuNzUgMCAwMS0zLjMgMS45NWMtLjYgMC0xLjE1NS0uMTUtMS42NS0uMzc1QTQuMzE0IDQuMzE0IDAgMDE4Ljg4IDIwLjRhNC4zMDIgNC4zMDIgMCAwMS00LjA1LTIuODJjLS4yNy4wNjItLjU0LjA3Ni0uODI1LjA3Ni0yLjIwNCAwLTQuMDA1LTEuOC00LjAwNS00LjA1IDAtMS41LjgxMS0yLjgwNSAyLjAxLTMuNTEtLjI1NS0uNTctLjM5LTEuMi0uMzktMS44NDYgMC0yLjU4IDIuMS00LjY1IDQuNjUtNC42NSAxLjUzIDAgMi44NS43MDUgMy43MiAxLjgiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface SalesforceLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function SalesforceLogo({ size = 40, radius = 10, alt = \"Salesforce\", style, ...props }: SalesforceLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

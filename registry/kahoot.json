@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "kahoot",
+  "type": "registry:component",
+  "title": "Kahoot!",
+  "description": "Kahoot! (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/kahoot.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzQ2MTc4RiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0yMC41NTcgMTguODdsMi43NDctMTcuNTEzTDE2LjE3NCAwek0uNjk2IDIuMzQ4djE5LjA3OGw0LjAzNS4xNC0uMDM1LTYuNjc5IDIuNDg3LTIuNCAyLjYyNiA5LjA3OGgzLjU2NUwxMC4wODcgOS43MjJsNC45NTctNS40NDQtMy40OTYtMS4zMzlMNC43MyA5LjQ0M1YxLjMyMnptMTguMjk1IDE3Ljg2bC0uOTkgMi4zMzFMMjAuMTIgMjRsMi4wODgtMS4yMzUtLjg4Ny0yLjU1NloiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface KahootLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function KahootLogo({ size = 40, radius = 10, alt = \"Kahoot!\", style, ...props }: KahootLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

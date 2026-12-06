@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "pluralsight",
+  "type": "registry:component",
+  "title": "Pluralsight",
+  "description": "Pluralsight (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/pluralsight.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0YxNUIyQSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xNS43MiAxLjc1NUMxMC4wOC0uMzAxIDMuODExIDIuNjI1IDEuNzcxIDguMjVjLTIuMDcxIDUuNjk5Ljg1NCAxMS45NTYgNi40OTQgMTQuMDEgNS42NTUgMi4wNTUgMTEuOTU2LS44NyAxNC4wMS02LjUxIDIuMDU3LTUuNjctLjg3LTExLjkzOS02LjUyNC0xMy45OTVoLS4wMzF6TTEyIDI0QzUuNCAyNCAwIDE4LjYgMCAxMlM1LjQgMCAxMiAwczEyIDUuNCAxMiAxMi01LjQgMTItMTIgMTJNOC45MjYgNS44MDV2MTIuMzkxTDE5LjY4IDEyIDguOTI2IDUuODA1em0xLjA0OSAxLjc2OUwxNy42MjUgMTJsLTcuNjUgNC40MjZWNy41NzRNNi40NDkgNy4xNTV2OS42ODlMMTQuODUgMTIgNi40NDkgNy4xNTV6bTEuMDUxIDEuOEwxMi44MTEgMTIgNy41IDE1LjA2MVY4LjkzOSIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface PluralsightLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function PluralsightLogo({ size = 40, radius = 10, alt = \"Pluralsight\", style, ...props }: PluralsightLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

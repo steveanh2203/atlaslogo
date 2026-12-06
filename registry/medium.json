@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "medium",
+  "type": "registry:component",
+  "title": "Medium",
+  "description": "Medium (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/medium.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwMDAwMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik00LjIxIDBBNC4yMDEgNC4yMDEgMCAwIDAgMCA0LjIxdjE1LjU4QTQuMjAxIDQuMjAxIDAgMCAwIDQuMjEgMjRoMTUuNThBNC4yMDEgNC4yMDEgMCAwIDAgMjQgMTkuNzl2LTEuMDkzYy0uMTM3LjAxMy0uMjc4LjAyLS40MjIuMDItMi41NzcgMC00LjAyNy0yLjE0Ni00LjA5LTQuODMyYTcuNTkyIDcuNTkyIDAgMCAxIC4wMjItLjcwOGMuMDkzLTEuMTg2LjQ3NS0yLjI0MSAxLjEwNS0zLjAyMmEzLjg4NSAzLjg4NSAwIDAgMSAxLjM5NS0xLjFjLjQ2OC0uMjM3IDEuMTI3LS4zNjcgMS42NjQtLjM2N2guMDIzYy4xMDEgMCAuMjAyLjAwNC4zMDMuMDFWNC4yMTFBNC4yMDEgNC4yMDEgMCAwIDAgMTkuNzkgMFptLjE5OCA1LjU4M2g0LjE2NWwzLjU4OCA4LjQzNSAzLjU5LTguNDM1aDMuODY0di4xNDZsLS4wMTkuMDA0Yy0uNzA1LjE2LTEuMDYzLjM5Ny0xLjA2MyAxLjI1NGgtLjAwM2wuMDAzIDEwLjI3NGMuMDYuNjc2LjQyNC44ODUgMS4wNjMgMS4wM2wuMDIuMDA0di4xNDVoLTQuOTIzdi0uMTQ1bC4wMTktLjAwNWMuNjM5LS4xNDQuOTk0LS4zNTMgMS4wNTQtMS4wM1Y3LjI2N2wtNC43NDUgMTEuMTVoLS4yNjFMNi4xNSA3LjU2OXY5LjQ0NWMwIC44NTcuMzU4IDEuMDk0IDEuMDYzIDEuMjUzbC4wMi4wMDR2LjE0N0g0LjQwNXYtLjE0N2wuMDE5LS4wMDRjLjcwNS0uMTYgMS4wNjUtLjM5NyAxLjA2NS0xLjI1M1Y2Ljk4N2MwLS44NTctLjM1OC0xLjA5NC0xLjA2NC0xLjI1NGwtLjAxOC0uMDA0em0xOS4yNSAzLjY2OGMtMS4wODYuMDIzLTEuNzMzIDEuMzIzLTEuODEzIDMuMTI0SDI0VjkuMjk4YTEuMzc4IDEuMzc4IDAgMCAwLS4zNDItLjA0N1ptLTEuODYyIDMuNjMyYy0uMSAxLjc1Ni44NiAzLjIzOSAyLjIwNCAzLjYzNHYtMy42MzR6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface MediumLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function MediumLogo({ size = 40, radius = 10, alt = \"Medium\", style, ...props }: MediumLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

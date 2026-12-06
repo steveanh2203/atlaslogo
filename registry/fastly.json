@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "fastly",
+  "type": "registry:component",
+  "title": "Fastly",
+  "description": "Fastly (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/fastly.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZGMjgyRCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMy45MTkgMy4wMzZWMS4zaC42MzJWMEg5LjM3N3YxLjNoLjYzMXYxLjc0OWExMC41NzIgMTAuNTcyIDAgMDAtOC41NzUgMTAuMzg0QzEuNDMzIDE5LjI3NSA2LjE3IDI0IDEyIDI0YzUuODQyIDAgMTAuNTY3LTQuNzM3IDEwLjU2Ny0xMC41NjcgMC01LjE4Ni0zLjcyOS05LjQ4Ni04LjY0OC0xMC4zOTd6bS0xLjYyOCAxNS44MjZ2LS42MDdoLS42MTl2LjYwN2MtMi43NTctLjE1OC00Ljk1NS0yLjM4LTUuMTAxLTUuMTM3aC42MDd2LS42MmgtLjYwN2E1LjQzNiA1LjQzNiAwIDAxNS4xMDEtNS4wODl2LjYwN2guNjJ2LS42MDdhNS40MzUgNS40MzUgMCAwMTUuMTM3IDUuMTE0aC0uNjA3di42MTloLjYwN2E1LjQ0NCA1LjQ0NCAwIDAxLTUuMTM4IDUuMTEzem0yLjI2LTcuNzEybC0uMzktLjM4OS0xLjk3OSAxLjcyNWEuOTEyLjkxMiAwIDAwLS4zMTYtLjA2Yy0uNTM0IDAtLjk3MS40NDgtLjk3MS45OTUgMCAuNTQ3LjQzNy45OTYuOTcxLjk5Ni41MzUgMCAuOTcyLS40NS45NzItLjk5NmEuODM5LjgzOSAwIDAwLS4wNDktLjMwNFoiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface FastlyLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function FastlyLogo({ size = 40, radius = 10, alt = \"Fastly\", style, ...props }: FastlyLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

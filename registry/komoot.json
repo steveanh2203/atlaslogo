@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "komoot",
+  "type": "registry:component",
+  "title": "komoot",
+  "description": "komoot (merchant, de) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/komoot.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzZBQTEyNyIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik05LjggMTQuODI5bDIuMi0zLjQzIDIuMiAzLjQzIDUuOTYyIDUuOTYyQTExLjk0NiAxMS45NDYgMCAwIDEgMTIgMjRjLTMuMDQzIDAtNS45MzUtMS4xNC04LjE2Mi0zLjIwOXpNMCAxMkMwIDUuMzg1IDUuMzg1IDAgMTIgMGM2LjYyIDAgMTIgNS4zODUgMTIgMTIgMCAyLjY2My0uODU1IDUuMTc1LTIuNDY5IDcuMjg0bC02LjAxOC02LjAxOGMuMTUtLjQxMi4yMjYtLjgzOS4yMjYtMS4yN0EzLjc0MyAzLjc0MyAwIDAgMCAxMiA4LjI1N2EzLjc0MyAzLjc0MyAwIDAgMC0zLjczOSAzLjczOWMwIC40MzEuMDc1Ljg1OC4yMjYgMS4yN2wtNi4wMTggNi4wMThBMTEuODY1IDExLjg2NSAwIDAgMSAwIDEyWiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface KomootLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function KomootLogo({ size = 40, radius = 10, alt = \"komoot\", style, ...props }: KomootLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

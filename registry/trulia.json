@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "trulia",
+  "type": "registry:component",
+  "title": "Trulia",
+  "description": "Trulia (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/trulia.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzBBMEIwOSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xNy42OTU4IDguOTM2OGEuNjY3OC42Njc4IDAgMCAwIC4wOTUgMS4zMjkuNjY3OC42Njc4IDAgMCAwIC42Njc4LS42NjguNjY3OC42Njc4IDAgMCAwLS43NjI4LS42NjF6bS00LjM5NTYuMjgxMnYxLjEyMWguNzUxM3YzLjQ3MjZoLS43NTEzdjEuMTIxaDIuNjI2MnYtMS4xMjFoLS43NTEzVjkuMjE4Wm0tMTIuNTQ5LjEyMXYxLjM4MTRILjAwMDF2MS4xMjgxaC43NTEzdjEuMDg1MmMwIDEuMTc5OS45NTAyIDIuMTM2MiAyLjEyMjYgMi4xMzYyYTIuMTEyNiAyLjExMjYgMCAwIDAgLjQ2MDgtLjA1MDd2LTEuMTE1YTEuMTAyNSAxLjEwMjUgMCAwIDEtLjM4MzcuMDY4NWMtLjU5NTggMC0xLjA3ODktLjQ2ODktMS4wNzg5LTEuMDQ3di0xLjA3NzJIMy4zMzV2LTEuMTI4MUgxLjg3MlY5LjMzOVptMjAuOTIgMS4yNjA5Yy0xLjExNDctLjAwNS0yLjAxOTYuOTgwNi0yLjAxOSAyLjE5MDUuMDAwNSAxLjIxLjkwNDMgMi4xOTUyIDIuMDE5IDIuMTkwNS4wMjkyIDAgLjA1OTgtLjAwMDkuMDg3Ny0uMDAyLjQyMjEtLjAxMTEuODc1Ny0uMjA5OCAxLjExMy0uNDg4di40MjE4SDI0di00LjI0NThoLTEuMTI3NWwtLjAwMDUuNDIzNmMtLjIzODUtLjI3OTEtLjY5Mi0uNDc3LTEuMTEzLS40ODc5LS4wMjkyLS4wMDItLjA1ODUtLjAwMi0uMDg3OC0uMDAyem0tMTQuODI0NS4wNDczYy0uNTE3My4wMDMtLjkyNzUuMTUzLTEuMjk2NC42NTRsLS4yMjc3LS42NGgtMS4wOTh2MS4xMjcxaC41MTk1djMuMTQ0NGgxLjExOHYtMi4xOTgzYS45ODg3Ljk4ODcgMCAwIDEgLjk4NTEtLjk5MDZoLjMzOXYtMS4wOTY2Wm05LjY1NDkuMDQ3djEuMTE3MmguNzUxM3YzLjEyMWgxLjg3MzZ2LTEuMTE3aC0uNzUxNGwuMDAxLTMuMTIxMnptLTguMjYwNS4wMjk4djIuMjEyNWMwIDEuMTc3My45NDk0IDIuMTMxNSAyLjExOTUgMi4xMzE1czIuMTE5My0uOTUyNSAyLjExOTMtMi4xMjk4di0yLjIxNGgtMS4xMTg2djIuMjUzOWExLjAwMTggMS4wMDE4IDAgMSAxLTIuMDAxIDB2LTIuMjU0em0xMy41ODU3Ljk3MTdjLjU5MzIgMCAxLjA3NC41MDA4IDEuMDc0NiAxLjExOTEuMDAwNS42MTg0LS40ODE0IDEuMTE5Mi0xLjA3NDYgMS4xMTkyLS41OTMzIDAtMS4wNzQyLS41MDA4LTEuMDc1LTEuMTE5Mi0uMDAwOC0uNjE4My40ODE3LTEuMTE5MSAxLjA3NS0xLjExOTF6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface TruliaLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function TruliaLogo({ size = 40, radius = 10, alt = \"Trulia\", style, ...props }: TruliaLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "bukalapak",
+  "type": "registry:component",
+  "title": "Bukalapak",
+  "description": "Bukalapak (merchant, id) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/bukalapak.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0UzMUU1MiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMC45NzYgMjMuODQ1YTMuMTU4IDMuMTU4IDAgMSAxLTEuOTUtNi4wMDggMy4xNTggMy4xNTggMCAwIDEgMS45NSA2LjAwOFptNi41NTQtMi44ODNjNC4wNDctMS4zMTUgNy4zMTUtNS45ODEgNS42ODktMTAuOTg0LTEuNjI2LTUuMDAzLTcuMDEyLTYuODU2LTExLjA1OC01LjU0MWExLjg5IDEuODkgMCAwIDAtMS4yNTIgMi4yNDlsLjQxNCAxLjY4MmExLjg5MiAxLjg5MiAwIDAgMCAyLjQyIDEuMzQ4bC4xNjItLjA1M2MxLjg2MS0uNjA2IDMuNTkyLjUwNCA0LjA3MSAyLjAxOS41MDUgMS41MDctLjI0NCAzLjQyMi0yLjEwNiA0LjAyN2wtLjE2Mi4wNTRhMS44OTEgMS44OTEgMCAwIDAtMS4xNjYgMi41MTJsLjY1MyAxLjYwNGExLjg5IDEuODkgMCAwIDAgMi4zMzUgMS4wODNabS02Ljk2Mi03Ljk4Mkw3Ljg0MSAxLjc1MkEyLjMgMi4zIDAgMCAwIDQuODk3LjExM2wtMi45NTIuOTU5QTIuMyAyLjMgMCAwIDAgLjUyNiA0LjEyOEw0LjkyIDE0LjgxNWEyLjMgMi4zIDAgMCAwIDIuODQxIDEuMzE4bDEuMjg1LS40MTdhMi4yOTggMi4yOTggMCAwIDAgMS41MjItMi43MzZaIi8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface BukalapakLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function BukalapakLogo({ size = 40, radius = 10, alt = \"Bukalapak\", style, ...props }: BukalapakLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

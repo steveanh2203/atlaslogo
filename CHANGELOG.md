@@ -5,6 +5,18 @@ All notable changes to the `atlaslogo` npm and PyPI packages. Versions follow [S
 ## Unreleased
 
 ### Added
+- **117 new verified multi-industry brands** (100% pure-vector official SVGs + 117 matching card statement fixtures)
+  filling out sparse categories across 20+ countries:
+  - **Finance (`1 → 12`):** Robinhood, Coinbase, Binance, Zerodha, TradingView, Intuit, QuickBooks, Xero, Afterpay, AXA, Allianz.
+  - **Housing (`1 → 7`):** The Home Depot, Lowe's, B&Q, HORNBACH, Castorama, funda, Trulia.
+  - **Education (`3 → 14`):** Khan Academy, Skillshare, Codecademy, edX, Quizlet, Pluralsight, DataCamp, Kahoot!, Udacity, LeetCode, Anki.
+  - **Transfers & Wallets (`5 → 16`):** MoneyGram, Payoneer, PhonePe, Razorpay, Pix, PicPay, Bizum, Interac, Swish, OVO, DANA.
+  - **Health (`16 → 22`):** CVS Pharmacy, Strava, Headspace, Fitbit, Garmin, AllTrails, komoot.
+  - **Coffee (`14 → 18`):** Tim Hortons, Krispy Kreme, Panera Bread, Lavazza, Tchibo.
+  - **Entertainment (`12 → 24`):** Eventbrite, StubHub, SeatGeek, Fandango, Square Enix, SEGA, Capcom, GOG.com, Cinépolis, Humble Bundle, itch.io, Chess.com.
+  - **Streaming (`16 → 27`):** TIDAL, Deezer (2023), SoundCloud, Bilibili, MUBI, Substack, Medium, Nebula, Plex, Sky, Viaplay, The New York Times.
+  - **Cloud (`9 → 25`) & Software (`23 → 46`):** Hetzner, OVHcloud, Scaleway, Supabase, Render, Railway, Fly.io, MongoDB, Datadog, Sentry, Fastly, Akamai, Vultr, Alibaba Cloud, Netlify, Heroku, Perplexity, JetBrains, GitLab, Postman, Miro, Loom, Airtable, ClickUp, Asana, HubSpot, Salesforce, Zendesk, Intercom, Mailchimp, Webflow, Framer, Raycast, Bitwarden, Proton, Mullvad VPN, Tailscale, Replit, ElevenLabs.
+  - **Retail, Dining, Travel & Transport:** Domino's, Subway, Sephora, Fnac, Best Buy, Tokopedia, Bukalapak, Klook, Air France, SAS, SWISS, AirAsia, Europcar, Tesla Supercharger.
 - Official logos replace 38 monogram placeholders across banks, networks and merchants:
   - **Banks:** RBC, CIBC, NAB, DBS, EQ Bank, bunq, Nubank, stc bank, Kotak Mahindra Bank, Techcombank, ASN Bank,
     LINE BK, Emirates NBD, Yapı Kredi, Yuh, Wio Bank (plus derived mono variants).

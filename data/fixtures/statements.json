@@ -1,581 +1,4178 @@
 [
-  { "statement": "SQ *BLUE BOTTLE COFFEE SAN FRANCISCO CA", "country": "us", "expectedId": "blue-bottle", "expectedAggregator": "square" },
-  { "statement": "TST* SWEETGREEN NYC 0412", "country": "us", "expectedId": "sweetgreen", "expectedAggregator": "toast" },
-  { "statement": "PAYPAL *SPOTIFY 4029357733", "country": "us", "expectedId": "spotify", "expectedAggregator": "paypal" },
-  { "statement": "AMZN MKTP US*2K9X81AB", "country": "us", "expectedId": "amazon", "expectedAggregator": null },
-  { "statement": "AWS EMEA CLOUD SERVICES LUXEMBOURG", "country": "de", "expectedId": "aws", "expectedAggregator": null },
-  { "statement": "AMAZON WEB SERVICES SEATTLE WA", "country": "us", "expectedId": "aws", "expectedAggregator": null },
-  { "statement": "UBER *EATS PENDING 800-592-8996", "country": "us", "expectedId": "uber-eats", "expectedAggregator": null },
-  { "statement": "UBER *TRIP HELP.UBER.COM", "country": "us", "expectedId": "uber", "expectedAggregator": null },
-  { "statement": "APPLE.COM/BILL CUPERTINO CA", "country": "us", "expectedId": "apple", "expectedAggregator": null },
-  { "statement": "OPENAI *CHATGPT SUBSCR SAN FRANCISCO", "country": "us", "expectedId": "openai", "expectedAggregator": null },
-  { "statement": "CLAUDE.AI SUBSCRIPTION ANTHROPIC", "country": "us", "expectedId": "anthropic", "expectedAggregator": null },
-  { "statement": "WM SUPERCENTER #2140 AUSTIN TX", "country": "us", "expectedId": "walmart", "expectedAggregator": null },
-  { "statement": "WHOLEFDS WFM 10293 BROOKLYN NY", "country": "us", "expectedId": "whole-foods", "expectedAggregator": null },
-  { "statement": "DD *DOORDASH DASHPASS", "country": "us", "expectedId": "doordash", "expectedAggregator": "doordash" },
-  { "statement": "TFL TRAVEL CH TFL.GOV.UK/CP LONDON", "country": "gb", "expectedId": "tfl", "expectedAggregator": null },
-  { "statement": "TESCO EXPRESS 2841 LONDON GB", "country": "gb", "expectedId": "tesco", "expectedAggregator": null },
-  { "statement": "CRV*PRET A MANGER CANARY WHARF", "country": "gb", "expectedId": "pret", "expectedAggregator": "curve" },
-  { "statement": "CARREFOUR CITY PARIS FR", "country": "fr", "expectedId": "carrefour", "expectedAggregator": null },
-  { "statement": "SNCF CONNECT PARIS GARE DE LYON", "country": "fr", "expectedId": "sncf", "expectedAggregator": null },
-  { "statement": "DECATHLON FRANCE MADELEINE", "country": "fr", "expectedId": "decathlon", "expectedAggregator": null },
-  { "statement": "FNAC.COM PARIS 75001", "country": "fr", "expectedId": "fnac", "expectedAggregator": null },
-  { "statement": "LIDL SAGT DANKE BERLIN DE", "country": "de", "expectedId": "lidl", "expectedAggregator": null },
-  { "statement": "REWE SAGT DANKE MUNICH DE", "country": "de", "expectedId": "rewe", "expectedAggregator": null },
-  { "statement": "DB VERTRIEB GMBH FRANKFURT DE", "country": "de", "expectedId": "deutsche-bahn", "expectedAggregator": null },
-  { "statement": "ZALANDO PAYMENTS GMBH BERLIN", "country": "de", "expectedId": "zalando", "expectedAggregator": null },
-  { "statement": "LAWSON SHIBUYA TOKYO JP", "country": "jp", "expectedId": "lawson", "expectedAggregator": null },
-  { "statement": "7-ELEVEN SHINJUKU TOKYO JP", "country": "jp", "expectedId": "seven-eleven", "expectedAggregator": null },
-  { "statement": "UNIQLO GINZA FLAGSHIP TOKYO", "country": "jp", "expectedId": "uniqlo", "expectedAggregator": null },
-  { "statement": "RAKUTEN ICHIBA TOKYO JP", "country": "jp", "expectedId": "rakuten", "expectedAggregator": null },
-  { "statement": "LOCAL CORNER BAKERY #42", "country": "us", "expectedId": null, "expectedAggregator": null },
-  { "statement": "TARGET #8919 CHICAGO IL", "country": "us", "expectedId": "target", "expectedAggregator": null },
-  { "statement": "COSTCO 7839 SEATTLE WA", "country": "us", "expectedId": "costco", "expectedAggregator": null },
-  { "statement": "TRADERJOES.COM AUSTIN TX", "country": "us", "expectedId": "trader-joes", "expectedAggregator": null },
-  { "statement": "CVS PHARMACY #5679 CHICAGO IL", "country": "us", "expectedId": "cvs", "expectedAggregator": null },
-  { "statement": "DELTA AIR LINES 4599 SEATTLE WA", "country": "us", "expectedId": "delta", "expectedAggregator": null },
-  { "statement": "CASH.APP AUSTIN TX", "country": "us", "expectedId": "cash-app", "expectedAggregator": null },
-  { "statement": "VENMO #2439 CHICAGO IL", "country": "us", "expectedId": "venmo", "expectedAggregator": null },
-  { "statement": "ZELLE 1359 SEATTLE WA", "country": "us", "expectedId": "zelle", "expectedAggregator": null },
-  { "statement": "KROGER.COM AUSTIN TX", "country": "us", "expectedId": "kroger", "expectedAggregator": null },
-  { "statement": "THE HOME DEPOT #8198 CHICAGO IL", "country": "us", "expectedId": "home-depot", "expectedAggregator": null },
-  { "statement": "BEST BUY 7118 SEATTLE WA", "country": "us", "expectedId": "best-buy", "expectedAggregator": null },
-  { "statement": "WALGREENS.COM AUSTIN TX", "country": "us", "expectedId": "walgreens", "expectedAggregator": null },
-  { "statement": "SQ *CHIPOTLE CHICAGO IL", "country": "us", "expectedId": "chipotle", "expectedAggregator": "square" },
-  { "statement": "DUNKIN 3878 SEATTLE WA", "country": "us", "expectedId": "dunkin", "expectedAggregator": null },
-  { "statement": "LYFT.COM AUSTIN TX", "country": "us", "expectedId": "lyft", "expectedAggregator": null },
-  { "statement": "GRUBHUB #1718 CHICAGO IL", "country": "us", "expectedId": "grubhub", "expectedAggregator": null },
-  { "statement": "INSTACART 9637 SEATTLE WA", "country": "us", "expectedId": "instacart", "expectedAggregator": null },
-  { "statement": "VERIZON.COM AUSTIN TX", "country": "us", "expectedId": "verizon", "expectedAggregator": null },
-  { "statement": "T-MOBILE 6397 SEATTLE WA", "country": "us", "expectedId": "t-mobile", "expectedAggregator": null },
-  { "statement": "UNITED.COM AUSTIN TX", "country": "us", "expectedId": "united", "expectedAggregator": null },
-  { "statement": "AMERICAN AIRLINES #4237 CHICAGO IL", "country": "us", "expectedId": "american-airlines", "expectedAggregator": null },
-  { "statement": "MARRIOTT 3157 SEATTLE WA", "country": "us", "expectedId": "marriott", "expectedAggregator": null },
-  { "statement": "HILTON.COM AUSTIN TX", "country": "us", "expectedId": "hilton", "expectedAggregator": null },
-  { "statement": "TICKETMASTER #9996 CHICAGO IL", "country": "us", "expectedId": "ticketmaster", "expectedAggregator": null },
-  { "statement": "ZILLOW 8916 SEATTLE WA", "country": "us", "expectedId": "zillow", "expectedAggregator": null },
-  { "statement": "SAINSBURYS.CO.UK MANCHESTER", "country": "gb", "expectedId": "sainsburys", "expectedAggregator": null },
-  { "statement": "DELIVEROO #6756 LONDON", "country": "gb", "expectedId": "deliveroo", "expectedAggregator": null },
-  { "statement": "BOOTS 5676 LEEDS", "country": "gb", "expectedId": "boots", "expectedAggregator": null },
-  { "statement": "ASDA.COM MANCHESTER", "country": "gb", "expectedId": "asda", "expectedAggregator": null },
-  { "statement": "WAITROSE #3516 LONDON", "country": "gb", "expectedId": "waitrose", "expectedAggregator": null },
-  { "statement": "MORRISONS 2436 LEEDS", "country": "gb", "expectedId": "morrisons", "expectedAggregator": null },
-  { "statement": "MARKSANDSPENCER.COM MANCHESTER", "country": "gb", "expectedId": "marks-and-spencer", "expectedAggregator": null },
-  { "statement": "ARGOS #9275 LONDON", "country": "gb", "expectedId": "argos", "expectedAggregator": null },
-  { "statement": "SUMUP *COSTA COFFEE LEEDS", "country": "gb", "expectedId": "costa", "expectedAggregator": "sumup" },
-  { "statement": "GREGGS.CO.UK MANCHESTER", "country": "gb", "expectedId": "greggs", "expectedAggregator": null },
-  { "statement": "SUMUP *JUST EAT LONDON", "country": "gb", "expectedId": "just-eat", "expectedAggregator": "sumup" },
-  { "statement": "OCTOPUS.ENERGY MANCHESTER", "country": "gb", "expectedId": "octopus-energy", "expectedAggregator": null },
-  { "statement": "BRITISH AIRWAYS #2795 LONDON", "country": "gb", "expectedId": "british-airways", "expectedAggregator": null },
-  { "statement": "EASYJET 1715 LEEDS", "country": "gb", "expectedId": "easyjet", "expectedAggregator": null },
-  { "statement": "THETRAINLINE.COM MANCHESTER", "country": "gb", "expectedId": "trainline", "expectedAggregator": null },
-  { "statement": "ORANGE #8554 PARIS", "country": "fr", "expectedId": "orange-fr", "expectedAggregator": null },
-  { "statement": "AIR FRANCE 7474 LILLE", "country": "fr", "expectedId": "air-france", "expectedAggregator": null },
-  { "statement": "E.LECLERC LYON", "country": "fr", "expectedId": "leclerc", "expectedAggregator": null },
-  { "statement": "AUCHAN #5314 PARIS", "country": "fr", "expectedId": "auchan", "expectedAggregator": null },
-  { "statement": "MONOPRIX 4234 LILLE", "country": "fr", "expectedId": "monoprix", "expectedAggregator": null },
-  { "statement": "FREE.FR LYON", "country": "fr", "expectedId": "free", "expectedAggregator": null },
-  { "statement": "SFR #2074 PARIS", "country": "fr", "expectedId": "sfr", "expectedAggregator": null },
-  { "statement": "BOUYGUES TELECOM 9993 LILLE", "country": "fr", "expectedId": "bouygues-telecom", "expectedAggregator": null },
-  { "statement": "EDF.FR LYON", "country": "fr", "expectedId": "edf", "expectedAggregator": null },
-  { "statement": "RATP #7833 PARIS", "country": "fr", "expectedId": "ratp", "expectedAggregator": null },
-  { "statement": "BLABLACAR 6753 LILLE", "country": "fr", "expectedId": "blablacar", "expectedAggregator": null },
-  { "statement": "SEPHORA.FR LYON", "country": "fr", "expectedId": "sephora", "expectedAggregator": null },
-  { "statement": "LEROY MERLIN #4593 PARIS", "country": "fr", "expectedId": "leroy-merlin", "expectedAggregator": null },
-  { "statement": "DEEZER 3513 LILLE", "country": "fr", "expectedId": "deezer", "expectedAggregator": null },
-  { "statement": "CANALPLUS.COM LYON", "country": "fr", "expectedId": "canal-plus", "expectedAggregator": null },
-  { "statement": "ALDI #1353 BERLIN", "country": "de", "expectedId": "aldi", "expectedAggregator": null },
-  { "statement": "LUFTHANSA 9272 HAMBURG", "country": "de", "expectedId": "lufthansa", "expectedAggregator": null },
-  { "statement": "EDEKA.DE MUENCHEN", "country": "de", "expectedId": "edeka", "expectedAggregator": null },
-  { "statement": "KAUFLAND #7112 BERLIN", "country": "de", "expectedId": "kaufland", "expectedAggregator": null },
-  { "statement": "PENNY 6032 HAMBURG", "country": "de", "expectedId": "penny", "expectedAggregator": null },
-  { "statement": "NETTO-ONLINE.DE MUENCHEN", "country": "de", "expectedId": "netto", "expectedAggregator": null },
-  { "statement": "ROSSMANN 2792 HAMBURG", "country": "de", "expectedId": "rossmann", "expectedAggregator": null },
-  { "statement": "MEDIAMARKT.DE MUENCHEN", "country": "de", "expectedId": "mediamarkt", "expectedAggregator": null },
-  { "statement": "OTTO #9631 BERLIN", "country": "de", "expectedId": "otto", "expectedAggregator": null },
-  { "statement": "LIEFERANDO 8551 HAMBURG", "country": "de", "expectedId": "lieferando", "expectedAggregator": null },
-  { "statement": "TELEKOM.DE MUENCHEN", "country": "de", "expectedId": "telekom", "expectedAggregator": null },
-  { "statement": "VODAFONE #6391 BERLIN", "country": "de", "expectedId": "vodafone", "expectedAggregator": null },
-  { "statement": "FAMILYMART 5311 YOKOHAMA", "country": "jp", "expectedId": "familymart", "expectedAggregator": null },
-  { "statement": "MUJI.COM SHIBUYA-KU TOKYO", "country": "jp", "expectedId": "muji", "expectedAggregator": null },
-  { "statement": "ANA #3151 OSAKA", "country": "jp", "expectedId": "ana", "expectedAggregator": null },
-  { "statement": "AEON 2071 YOKOHAMA", "country": "jp", "expectedId": "aeon", "expectedAggregator": null },
-  { "statement": "DONKI.COM SHIBUYA-KU TOKYO", "country": "jp", "expectedId": "don-quijote", "expectedAggregator": null },
-  { "statement": "DAISO #8910 OSAKA", "country": "jp", "expectedId": "daiso", "expectedAggregator": null },
-  { "statement": "YODOBASHI CAMERA 7830 YOKOHAMA", "country": "jp", "expectedId": "yodobashi", "expectedAggregator": null },
-  { "statement": "BICCAMERA.COM SHIBUYA-KU TOKYO", "country": "jp", "expectedId": "bic-camera", "expectedAggregator": null },
-  { "statement": "MERCARI #5670 OSAKA", "country": "jp", "expectedId": "mercari", "expectedAggregator": null },
-  { "statement": "YOSHINOYA 4590 YOKOHAMA", "country": "jp", "expectedId": "yoshinoya", "expectedAggregator": null },
-  { "statement": "MOS.JP SHIBUYA-KU TOKYO", "country": "jp", "expectedId": "mos-burger", "expectedAggregator": null },
-  { "statement": "DOUTOR #2430 OSAKA", "country": "jp", "expectedId": "doutor", "expectedAggregator": null },
-  { "statement": "JR EAST 1350 YOKOHAMA", "country": "jp", "expectedId": "jr-east", "expectedAggregator": null },
-  { "statement": "DOCOMO.NE.JP SHIBUYA-KU TOKYO", "country": "jp", "expectedId": "docomo", "expectedAggregator": null },
-  { "statement": "SOFTBANK #8189 OSAKA", "country": "jp", "expectedId": "softbank", "expectedAggregator": null },
-  { "statement": "JAL.CO.JP SHIBUYA-KU TOKYO", "country": "jp", "expectedId": "jal", "expectedAggregator": null },
-  { "statement": "NETFLIX #4949 BERLIN", "country": "de", "expectedId": "netflix", "expectedAggregator": null },
-  { "statement": "STARBUCKS 3869 YOKOHAMA", "country": "jp", "expectedId": "starbucks", "expectedAggregator": null },
-  { "statement": "GITHUB.COM AUSTIN TX", "country": "us", "expectedId": "github", "expectedAggregator": null },
-  { "statement": "VERCEL #1709 LONDON", "country": "gb", "expectedId": "vercel", "expectedAggregator": null },
-  { "statement": "CLOUDFLARE 9628 LILLE", "country": "fr", "expectedId": "cloudflare", "expectedAggregator": null },
-  { "statement": "PAYPAL *FIGMA 85488548", "country": "de", "expectedId": "figma", "expectedAggregator": "paypal" },
-  { "statement": "NOTION #7468 OSAKA", "country": "jp", "expectedId": "notion", "expectedAggregator": null },
-  { "statement": "PAYPAL *LINEAR 63886388", "country": "us", "expectedId": "linear", "expectedAggregator": "paypal" },
-  { "statement": "AIRBNB.COM MANCHESTER", "country": "gb", "expectedId": "airbnb", "expectedAggregator": null },
-  { "statement": "IKEA 3148 HAMBURG", "country": "de", "expectedId": "ikea", "expectedAggregator": null },
-  { "statement": "MCDONALDS.COM SHIBUYA-KU TOKYO", "country": "jp", "expectedId": "mcdonalds", "expectedAggregator": null },
-  { "statement": "GOOGLE #9987 CHICAGO IL", "country": "us", "expectedId": "google", "expectedAggregator": null },
-  { "statement": "PAYPAL *MICROSOFT 89078907", "country": "gb", "expectedId": "microsoft", "expectedAggregator": "paypal" },
-  { "statement": "ADOBE.COM LYON", "country": "fr", "expectedId": "adobe", "expectedAggregator": null },
-  { "statement": "PAYPAL *DROPBOX 67476747", "country": "de", "expectedId": "dropbox", "expectedAggregator": "paypal" },
-  { "statement": "SLACK 5667 YOKOHAMA", "country": "jp", "expectedId": "slack", "expectedAggregator": null },
-  { "statement": "PAYPAL *ZOOM 45874587", "country": "us", "expectedId": "zoom", "expectedAggregator": "paypal" },
-  { "statement": "GOOGLE CLOUD #3507 LONDON", "country": "gb", "expectedId": "google-cloud", "expectedAggregator": null },
-  { "statement": "DIGITALOCEAN 2427 LILLE", "country": "fr", "expectedId": "digitalocean", "expectedAggregator": null },
-  { "statement": "YOUTUBE.COM MUENCHEN", "country": "de", "expectedId": "youtube", "expectedAggregator": null },
-  { "statement": "DISNEY+ #9266 OSAKA", "country": "jp", "expectedId": "disney-plus", "expectedAggregator": null },
-  { "statement": "APPLE MUSIC 8186 SEATTLE WA", "country": "us", "expectedId": "apple-music", "expectedAggregator": null },
-  { "statement": "TWITCH.TV MANCHESTER", "country": "gb", "expectedId": "twitch", "expectedAggregator": null },
-  { "statement": "STEAM #6026 PARIS", "country": "fr", "expectedId": "steam", "expectedAggregator": null },
-  { "statement": "PAYPAL *PLAYSTATION 49464946", "country": "de", "expectedId": "playstation", "expectedAggregator": "paypal" },
-  { "statement": "XBOX.COM SHIBUYA-KU TOKYO", "country": "jp", "expectedId": "xbox", "expectedAggregator": null },
-  { "statement": "PAYPAL *NINTENDO 27862786", "country": "us", "expectedId": "nintendo", "expectedAggregator": "paypal" },
-  { "statement": "EBAY 1706 LEEDS", "country": "gb", "expectedId": "ebay", "expectedAggregator": null },
-  { "statement": "ETSY.COM LYON", "country": "fr", "expectedId": "etsy", "expectedAggregator": null },
-  { "statement": "SHOPIFY #8545 BERLIN", "country": "de", "expectedId": "shopify", "expectedAggregator": null },
-  { "statement": "ALIEXPRESS 7465 YOKOHAMA", "country": "jp", "expectedId": "aliexpress", "expectedAggregator": null },
-  { "statement": "TEMU.COM AUSTIN TX", "country": "us", "expectedId": "temu", "expectedAggregator": null },
-  { "statement": "SHEIN #5305 LONDON", "country": "gb", "expectedId": "shein", "expectedAggregator": null },
-  { "statement": "ZARA.COM MUENCHEN", "country": "de", "expectedId": "zara", "expectedAggregator": null },
-  { "statement": "NIKE #2065 OSAKA", "country": "jp", "expectedId": "nike", "expectedAggregator": null },
-  { "statement": "SQ *BURGER KING SEATTLE WA", "country": "us", "expectedId": "burger-king", "expectedAggregator": "square" },
-  { "statement": "KFC.COM MANCHESTER", "country": "gb", "expectedId": "kfc", "expectedAggregator": null },
-  { "statement": "SUMUP *SUBWAY PARIS", "country": "fr", "expectedId": "subway", "expectedAggregator": "sumup" },
-  { "statement": "DOMINOS 6744 HAMBURG", "country": "de", "expectedId": "dominos", "expectedAggregator": null },
-  { "statement": "EXPEDIA.COM SHIBUYA-KU TOKYO", "country": "jp", "expectedId": "expedia", "expectedAggregator": null },
-  { "statement": "TRIPADVISOR #4584 CHICAGO IL", "country": "us", "expectedId": "tripadvisor", "expectedAggregator": null },
-  { "statement": "RYANAIR 3504 LEEDS", "country": "gb", "expectedId": "ryanair", "expectedAggregator": null },
-  { "statement": "EMIRATES.COM LYON", "country": "fr", "expectedId": "emirates", "expectedAggregator": null },
-  { "statement": "BOLT #1344 BERLIN", "country": "de", "expectedId": "bolt", "expectedAggregator": null },
-  { "statement": "DUOLINGO 9263 YOKOHAMA", "country": "jp", "expectedId": "duolingo", "expectedAggregator": null },
-  { "statement": "PAYPAL *COURSERA 81838183", "country": "us", "expectedId": "coursera", "expectedAggregator": "paypal" },
-  { "statement": "UDEMY #7103 LONDON", "country": "gb", "expectedId": "udemy", "expectedAggregator": null },
-  { "statement": "PATREON 6023 LILLE", "country": "fr", "expectedId": "patreon", "expectedAggregator": null },
-  { "statement": "WESTERNUNION.COM MUENCHEN", "country": "de", "expectedId": "western-union", "expectedAggregator": null },
-  { "statement": "PELOTON #3863 OSAKA", "country": "jp", "expectedId": "peloton", "expectedAggregator": null },
-  { "statement": "AT&T *PAYMENT 800-288-2020 TX", "country": "us", "expectedId": "att", "expectedAggregator": null },
-  { "statement": "BT GROUP PLC DD 4955 LEEDS", "country": "gb", "expectedId": "bt", "expectedAggregator": null },
-  { "statement": "DM DROGERIE MARKT 3872 BERLIN", "country": "de", "expectedId": "dm", "expectedAggregator": null },
-  { "statement": "KDDI AU PAY YOKOHAMA", "country": "jp", "expectedId": "au", "expectedAggregator": null },
-  { "statement": "BOOKING.COM HOTEL AMSTERDAM", "country": "fr", "expectedId": "booking", "expectedAggregator": null },
-  { "statement": "H&M 4225 LILLE", "country": "fr", "expectedId": "hm", "expectedAggregator": null },
-  { "statement": "AU BON PAIN BOSTON MA", "country": null, "expectedId": null, "expectedAggregator": null },
-  { "statement": "ANA SUSHI BAR SEATTLE WA", "country": null, "expectedId": null, "expectedAggregator": null },
-  { "statement": "DM AUTO REPAIR LLC", "country": null, "expectedId": null, "expectedAggregator": null },
-  { "statement": "DM DROGERIE MARKT 3872 BERLIN", "country": null, "expectedId": "dm", "expectedAggregator": null },
-  { "statement": "BT GROUP PLC DD 4955 LEEDS", "country": null, "expectedId": "bt", "expectedAggregator": null },
-  { "statement": "KDDI AU PAY YOKOHAMA", "country": null, "expectedId": "au", "expectedAggregator": null },
-  { "statement": "AT&T *PAYMENT 800-288-2020 TX", "country": null, "expectedId": "att", "expectedAggregator": null },
-  { "statement": "H&M 4225 LILLE", "country": null, "expectedId": "hm", "expectedAggregator": null },
-  { "statement": "ADIDAS.COM 800-982-9337 OR", "country": "us", "expectedId": "adidas", "expectedAggregator": null },
-  { "statement": "ADIDAS OUTLET STORE PARIS", "country": "fr", "expectedId": "adidas", "expectedAggregator": null },
-  { "statement": "SAMSUNG ELECTRONICS AMERICA 800-726-7864 NJ", "country": "us", "expectedId": "samsung", "expectedAggregator": null },
-  { "statement": "SAMSUNG.COM/UK CHERTSEY", "country": "gb", "expectedId": "samsung", "expectedAggregator": null },
-  { "statement": "SONY ELECTRONICS INC SAN DIEGO CA", "country": "us", "expectedId": "sony", "expectedAggregator": null },
-  { "statement": "SONY CENTRE LONDON", "country": "gb", "expectedId": "sony", "expectedAggregator": null },
-  { "statement": "LEGO.COM ENFIELD CT", "country": "us", "expectedId": "lego", "expectedAggregator": null },
-  { "statement": "LEGO STORE LEICESTER SQUARE LONDON", "country": "gb", "expectedId": "lego", "expectedAggregator": null },
-  { "statement": "PUMA.COM BOSTON MA", "country": "us", "expectedId": "puma", "expectedAggregator": null },
-  { "statement": "PUMA OUTLET ZWEIBRUECKEN", "country": "de", "expectedId": "puma", "expectedAggregator": null },
-  { "statement": "VINTED.CO.UK LUXEMBOURG LUX", "country": "gb", "expectedId": "vinted", "expectedAggregator": null },
-  { "statement": "PAYPAL *VINTED 35314369001", "country": "fr", "expectedId": "vinted", "expectedAggregator": "paypal" },
-  { "statement": "ASOS.COM LTD LONDON GBR", "country": "gb", "expectedId": "asos", "expectedAggregator": null },
-  { "statement": "WWW.ASOS.COM 0203 0000 LONDON", "country": "gb", "expectedId": "asos", "expectedAggregator": null },
-  { "statement": "PRIMARK STORES LTD MANCHESTER", "country": "gb", "expectedId": "primark", "expectedAggregator": null },
-  { "statement": "PRIMARK OXFORD STREET LONDON", "country": "gb", "expectedId": "primark", "expectedAggregator": null },
-  { "statement": "TACO BELL #031234 AUSTIN TX", "country": "us", "expectedId": "taco-bell", "expectedAggregator": null },
-  { "statement": "DD *TACO BELL 855-973-1040", "country": "us", "expectedId": "taco-bell", "expectedAggregator": "doordash" },
-  { "statement": "PIZZA HUT 034512 DALLAS TX", "country": "us", "expectedId": "pizza-hut", "expectedAggregator": null },
-  { "statement": "PIZZAHUT.CO.UK DELIVERY", "country": "gb", "expectedId": "pizza-hut", "expectedAggregator": null },
-  { "statement": "WENDYS #3412 COLUMBUS OH", "country": "us", "expectedId": "wendys", "expectedAggregator": null },
-  { "statement": "WENDY'S 10234 ORLANDO FL", "country": "us", "expectedId": "wendys", "expectedAggregator": null },
-  { "statement": "FIVE GUYS 1234 ARLINGTON VA", "country": "us", "expectedId": "five-guys", "expectedAggregator": null },
-  { "statement": "FIVE GUYS BURGERS AND FRIES LONDON", "country": "gb", "expectedId": "five-guys", "expectedAggregator": null },
-  { "statement": "GLOVO BARCELONA ESP", "country": null, "expectedId": "glovo", "expectedAggregator": null },
-  { "statement": "GLOVOAPP.COM 28SEP MADRID", "country": null, "expectedId": "glovo", "expectedAggregator": null },
-  { "statement": "WOLT HELSINKI FIN", "country": null, "expectedId": "wolt", "expectedAggregator": null },
-  { "statement": "WOLT.COM BERLIN", "country": "de", "expectedId": "wolt", "expectedAggregator": null },
-  { "statement": "FRN* HOLD.FREE-NOW.COM HAMBURG", "country": "de", "expectedId": "free-now", "expectedAggregator": null },
-  { "statement": "FREENOW LONDON GBR", "country": "gb", "expectedId": "free-now", "expectedAggregator": null },
-  { "statement": "LIM*RIDE COST SAN FRANCISCO CA", "country": "us", "expectedId": "lime", "expectedAggregator": null },
-  { "statement": "LIMEBIKE 888-546-3345", "country": "us", "expectedId": "lime", "expectedAggregator": null },
-  { "statement": "FLIXBUS.COM MUENCHEN DEU", "country": "de", "expectedId": "flixbus", "expectedAggregator": null },
-  { "statement": "FLIXBUS DACH GMBH BERLIN", "country": "de", "expectedId": "flixbus", "expectedAggregator": null },
-  { "statement": "PRIME VIDEO*2K4LM81X3 888-802-3080 WA", "country": "us", "expectedId": "prime-video", "expectedAggregator": null },
-  { "statement": "AMAZON PRIME VIDEO LUXEMBOURG", "country": "de", "expectedId": "prime-video", "expectedAggregator": null },
-  { "statement": "Audible*2R8XK19Q3 Amzn.com/bill NJ", "country": "us", "expectedId": "audible", "expectedAggregator": null },
-  { "statement": "AUDIBLE UK*7H3KD20P1 LONDON", "country": "gb", "expectedId": "audible", "expectedAggregator": null },
-  { "statement": "HELP.MAX.COM NEW YORK NY", "country": "us", "expectedId": "hbo-max", "expectedAggregator": null },
-  { "statement": "HBO MAX HBOMAX.COM NY", "country": "us", "expectedId": "hbo-max", "expectedAggregator": null },
-  { "statement": "PARAMOUNT+ 888-274-5343 CA", "country": "us", "expectedId": "paramount-plus", "expectedAggregator": null },
-  { "statement": "PARAMOUNTPLUS.COM LONDON", "country": "gb", "expectedId": "paramount-plus", "expectedAggregator": null },
-  { "statement": "CRUNCHYROLL*MEMBERSHIP SAN FRANCISCO CA", "country": "us", "expectedId": "crunchyroll", "expectedAggregator": null },
-  { "statement": "DAZN LIMITED LONDON GB", "country": "gb", "expectedId": "dazn", "expectedAggregator": null },
-  { "statement": "DAZN.COM 0800 PAYMENT", "country": "de", "expectedId": "dazn", "expectedAggregator": null },
-  { "statement": "HULU 877-8244858 CA", "country": "us", "expectedId": "hulu", "expectedAggregator": null },
-  { "statement": "Hulu.com/bill Santa Monica CA", "country": "us", "expectedId": "hulu", "expectedAggregator": null },
-  { "statement": "FACEBK *MMT93T8LN2 fb.me/ads IE", "country": "gb", "expectedId": "meta", "expectedAggregator": null },
-  { "statement": "META VERIFIED MENLO PARK CA", "country": "us", "expectedId": "meta", "expectedAggregator": null },
-  { "statement": "LINKEDIN PRE*030912474 LNKD.IN/BILL CA", "country": "us", "expectedId": "linkedin", "expectedAggregator": null },
-  { "statement": "LinkedIn SN *026645004 Dublin", "country": "gb", "expectedId": "linkedin", "expectedAggregator": null },
-  { "statement": "X CORP. PAID FEATURES SAN FRANCISCO CA", "country": "us", "expectedId": "x", "expectedAggregator": null },
-  { "statement": "TWITTER PAID FEATURES 4153222034", "country": "us", "expectedId": "x", "expectedAggregator": null },
-  { "statement": "TIKTOK ADS SINGAPORE", "country": null, "expectedId": "tiktok", "expectedAggregator": null },
-  { "statement": "TIKTOK*ADS DUBLIN IE", "country": "gb", "expectedId": "tiktok", "expectedAggregator": null },
-  { "statement": "DISCORD* NITROMONTHLY SAN FRANCISCO USA", "country": "us", "expectedId": "discord", "expectedAggregator": null },
-  { "statement": "PAYPAL *DISCORD 4029357733", "country": "us", "expectedId": "discord", "expectedAggregator": "paypal" },
-  { "statement": "CANVA* I04281-1234567 SURRY HILLS AU", "country": null, "expectedId": "canva", "expectedAggregator": null },
-  { "statement": "CANVA.COM 8558254005 CA", "country": "us", "expectedId": "canva", "expectedAggregator": null },
-  { "statement": "ATLASSIAN PTY LTD SYDNEY AU", "country": null, "expectedId": "atlassian", "expectedAggregator": null },
-  { "statement": "ATLASSIAN 415-701-1110 CA", "country": "us", "expectedId": "atlassian", "expectedAggregator": null },
-  { "statement": "DNH*GODADDY#3412345678 480-505-8855 AZ", "country": "us", "expectedId": "godaddy", "expectedAggregator": null },
-  { "statement": "DNH*GODADDY.COM EUR", "country": "de", "expectedId": "godaddy", "expectedAggregator": null },
-  { "statement": "SQSP* INV123456789 SQUARESPACE.COM NY", "country": "us", "expectedId": "squarespace", "expectedAggregator": null },
-  { "statement": "SQSP* DOMAIN#81234567 DUBLIN", "country": "gb", "expectedId": "squarespace", "expectedAggregator": null },
-  { "statement": "WIX.COM*1012345678 TEL AVIV IL", "country": null, "expectedId": "wix", "expectedAggregator": null },
-  { "statement": "WIX.COM LTD 877-3923334", "country": "us", "expectedId": "wix", "expectedAggregator": null },
-  { "statement": "NAME-CHEAP.COM* 4A7K2Q PHOENIX AZ", "country": "us", "expectedId": "namecheap", "expectedAggregator": null },
-  { "statement": "NAMECHEAP.COM 323-375-2822", "country": null, "expectedId": "namecheap", "expectedAggregator": null },
-  { "statement": "TINDER*GOLD 6175000000 TX", "country": "us", "expectedId": "tinder", "expectedAggregator": null },
-  { "statement": "GOOGLE *Tinder g.co/helppay#", "country": "us", "expectedId": "tinder", "expectedAggregator": "google-pay" },
-  { "statement": "GRAMMARLY INC SAN FRANCISCO CA", "country": "us", "expectedId": "grammarly", "expectedAggregator": null },
-  { "statement": "GRAMMARLY*PREMIUM 8889887210", "country": null, "expectedId": "grammarly", "expectedAggregator": null },
-  { "statement": "NORDVPN.COM CHEYENNE WY", "country": "us", "expectedId": "nordvpn", "expectedAggregator": null },
-  { "statement": "NORD SECURITY AMSTERDAM", "country": "de", "expectedId": "nordvpn", "expectedAggregator": null },
-  { "statement": "EXPRESSVPN.COM 1-800-000-0000", "country": null, "expectedId": "expressvpn", "expectedAggregator": null },
-  { "statement": "1PASSWORD 1PASSWORD.COM ON", "country": null, "expectedId": "1password", "expectedAggregator": null },
-  { "statement": "AGILEBITS INC TORONTO", "country": null, "expectedId": "1password", "expectedAggregator": null },
-  { "statement": "GOOGLE *Google Play g.co/helppay#", "country": "us", "expectedId": "google-play", "expectedAggregator": "google-pay" },
-  { "statement": "GOOGLE PLAY APP MOUNTAIN VIEW", "country": null, "expectedId": "google-play", "expectedAggregator": null },
-  { "statement": "EPIC GAMES STORE CARY NC", "country": "us", "expectedId": "epic-games", "expectedAggregator": null },
-  { "statement": "EPICGAMES.COM FORTNITE", "country": null, "expectedId": "epic-games", "expectedAggregator": null },
-  { "statement": "ROBLOX CORPORATION 888-858-2569 CA", "country": "us", "expectedId": "roblox", "expectedAggregator": null },
-  { "statement": "ROBLOX.COM SAN MATEO", "country": null, "expectedId": "roblox", "expectedAggregator": null },
-  { "statement": "RIOTGAM*LOL LW7MGPWPM6FE IRL", "country": "gb", "expectedId": "riot-games", "expectedAggregator": null },
-  { "statement": "RIOT GAMES, INC LOS ANGELES CA", "country": "us", "expectedId": "riot-games", "expectedAggregator": null },
-  { "statement": "EA *ORIGIN.COM help.ea.com CHE", "country": "gb", "expectedId": "ea", "expectedAggregator": null },
-  { "statement": "ELECTRONIC ARTS REDWOOD CITY CA", "country": "us", "expectedId": "ea", "expectedAggregator": null },
-  { "statement": "UBISOFT EMEA MONTREUIL FR", "country": "fr", "expectedId": "ubisoft", "expectedAggregator": null },
-  { "statement": "PAYPAL *UBISOFT 4029357733", "country": null, "expectedId": "ubisoft", "expectedAggregator": "paypal" },
-  { "statement": "BLIZZARD ENT*BLIZZ ENT IRVINE CA", "country": "us", "expectedId": "battle-net", "expectedAggregator": null },
-  { "statement": "BLIZZARD ENTERTAIN EU.BATTLE.NET", "country": "fr", "expectedId": "battle-net", "expectedAggregator": null },
-  { "statement": "AGODA.COM BANGKOK TH", "country": null, "expectedId": "agoda", "expectedAggregator": null },
-  { "statement": "AGODA COMPANY PTE LTD SINGAPORE", "country": null, "expectedId": "agoda", "expectedAggregator": null },
-  { "statement": "HOTELS.COM 7212345678 BELLEVUE WA", "country": "us", "expectedId": "hotels-com", "expectedAggregator": null },
-  { "statement": "HOTELS.COM LONDON", "country": "gb", "expectedId": "hotels-com", "expectedAggregator": null },
-  { "statement": "TRIP.COM SINGAPORE SG", "country": null, "expectedId": "trip-com", "expectedAggregator": null },
-  { "statement": "CTRIP.COM SHANGHAI CN", "country": null, "expectedId": "trip-com", "expectedAggregator": null },
-  { "statement": "SKYSCANNER LTD EDINBURGH", "country": "gb", "expectedId": "skyscanner", "expectedAggregator": null },
-  { "statement": "KAYAK.COM STAMFORD CT", "country": "us", "expectedId": "kayak", "expectedAggregator": null },
-  { "statement": "HERTZ RENT-A-CAR ORLANDO FL", "country": "us", "expectedId": "hertz", "expectedAggregator": null },
-  { "statement": "HERTZ UK LTD HEATHROW", "country": "gb", "expectedId": "hertz", "expectedAggregator": null },
-  { "statement": "SIXT GMBH PULLACH", "country": "de", "expectedId": "sixt", "expectedAggregator": null },
-  { "statement": "SIXT RENT A CAR LLC MIAMI FL", "country": "us", "expectedId": "sixt", "expectedAggregator": null },
-  { "statement": "ACCOR HOTELS PARIS", "country": "fr", "expectedId": "accor", "expectedAggregator": null },
-  { "statement": "NOVOTEL LONDON WEST", "country": "gb", "expectedId": "accor", "expectedAggregator": null },
-  { "statement": "HOLIDAY INN EXPRESS LONDON", "country": "gb", "expectedId": "ihg", "expectedAggregator": null },
-  { "statement": "IHG HOTELS ATLANTA GA", "country": "us", "expectedId": "ihg", "expectedAggregator": null },
-  { "statement": "HYATT REGENCY CHICAGO IL", "country": "us", "expectedId": "hyatt", "expectedAggregator": null },
-  { "statement": "GRAND HYATT TOKYO", "country": "jp", "expectedId": "hyatt", "expectedAggregator": null },
-  { "statement": "QATAR AIRWAYS 1572345678901 DOHA", "country": null, "expectedId": "qatar-airways", "expectedAggregator": null },
-  { "statement": "QATAR AIR 1571234567890", "country": null, "expectedId": "qatar-airways", "expectedAggregator": null },
-  { "statement": "TURKISH AIRLINES 2351234567890 ISTANBUL", "country": null, "expectedId": "turkish-airlines", "expectedAggregator": null },
-  { "statement": "THY TURK HAVA YOLLARI ISTANBUL", "country": null, "expectedId": "turkish-airlines", "expectedAggregator": null },
-  { "statement": "KLM ROYAL DUTCH AIRLINES 0741234567890", "country": null, "expectedId": "klm", "expectedAggregator": null },
-  { "statement": "KLM.COM AMSTELVEEN NL", "country": null, "expectedId": "klm", "expectedAggregator": null },
-  { "statement": "WIZZ AIR HUNGARY BUDAPEST", "country": null, "expectedId": "wizz-air", "expectedAggregator": null },
-  { "statement": "WIZZAIR.COM BUDAPEST HU", "country": null, "expectedId": "wizz-air", "expectedAggregator": null },
-  { "statement": "SHELL OIL 57442627106 HOUSTON TX", "country": "us", "expectedId": "shell", "expectedAggregator": null },
-  { "statement": "SHELL HARROW", "country": "gb", "expectedId": "shell", "expectedAggregator": null },
-  { "statement": "BP CONNECT LEEDS", "country": "gb", "expectedId": "bp", "expectedAggregator": null },
-  { "statement": "BP OIL UK LTD 0123 READING", "country": "gb", "expectedId": "bp", "expectedAggregator": null },
-  { "statement": "ESSO SOUTHAMPTON SO15", "country": "gb", "expectedId": "esso", "expectedAggregator": null },
-  { "statement": "ESSO STATION 1234 PARIS", "country": "fr", "expectedId": "esso", "expectedAggregator": null },
-  { "statement": "EXXON MOBIL 47712345 DALLAS TX", "country": "us", "expectedId": "exxon", "expectedAggregator": null },
-  { "statement": "EXXONMOBIL 9876 HOUSTON TX", "country": "us", "expectedId": "exxon", "expectedAggregator": null },
-  { "statement": "TOTALENERGIES MARKETING FRANCE NANTERRE", "country": "fr", "expectedId": "totalenergies", "expectedAggregator": null },
-  { "statement": "STATION TOTAL ACCESS LYON", "country": "fr", "expectedId": "totalenergies", "expectedAggregator": null },
-  { "statement": "CHEVRON 0204567 SAN JOSE CA", "country": "us", "expectedId": "chevron", "expectedAggregator": null },
-  { "statement": "CHEVRON/EXTRAMILE 0301234 LOS ANGELES CA", "country": "us", "expectedId": "chevron", "expectedAggregator": null },
-  { "statement": "TAOBAO.COM HANGZHOU CN", "country": "cn", "expectedId": "taobao", "expectedAggregator": null },
-  { "statement": "JD.COM BEIJING CN", "country": "cn", "expectedId": "jd-com", "expectedAggregator": null },
-  { "statement": "MEITUAN DIANPING BEIJING CN", "country": "cn", "expectedId": "meituan", "expectedAggregator": null },
-  { "statement": "DIDI CHUXING BEIJING CN", "country": "cn", "expectedId": "didi", "expectedAggregator": null },
-  { "statement": "PINDUODUO SHANGHAI CN", "country": "cn", "expectedId": "pinduoduo", "expectedAggregator": null },
-  { "statement": "CHINA EASTERN AIRLINES SHANGHAI", "country": "cn", "expectedId": "china-eastern", "expectedAggregator": null },
-  { "statement": "AIR CHINA LTD BEIJING", "country": "cn", "expectedId": "air-china", "expectedAggregator": null },
-  { "statement": "CHINA SOUTHERN AIRLINES GUANGZHOU", "country": "cn", "expectedId": "china-southern", "expectedAggregator": null },
-  { "statement": "LUCKIN COFFEE 1024 SHANGHAI", "country": "cn", "expectedId": "luckin-coffee", "expectedAggregator": null },
-  { "statement": "MIXUE BINGCHENG ZHENGZHOU", "country": "cn", "expectedId": "mixue", "expectedAggregator": null },
-  { "statement": "CHINA RAILWAY 12306 BEIJING", "country": "cn", "expectedId": "china-railway", "expectedAggregator": null },
-  { "statement": "CHINA MOBILE GUANGDONG", "country": "cn", "expectedId": "china-mobile", "expectedAggregator": null },
-  { "statement": "HAIDILAO HOT POT BEIJING", "country": "cn", "expectedId": "haidilao", "expectedAggregator": null },
-  { "statement": "COUPANG SEOUL KR", "country": "kr", "expectedId": "coupang", "expectedAggregator": null },
-  { "statement": "NAVER FINANCIAL SEONGNAM KR", "country": "kr", "expectedId": "naver", "expectedAggregator": null },
-  { "statement": "WOOWA BROTHERS BAEMIN SEOUL", "country": "kr", "expectedId": "baemin", "expectedAggregator": null },
-  { "statement": "KAKAO MOBILITY SEONGNAM KR", "country": "kr", "expectedId": "kakao-t", "expectedAggregator": null },
-  { "statement": "CU MYEONGDONG STAR SEOUL", "country": "kr", "expectedId": "cu", "expectedAggregator": null },
-  { "statement": "GS25 HONGDAE SEOUL KR", "country": "kr", "expectedId": "gs25", "expectedAggregator": null },
-  { "statement": "CJ OLIVE YOUNG MYEONGDONG", "country": "kr", "expectedId": "olive-young", "expectedAggregator": null },
-  { "statement": "EMART SEONGSU SEOUL", "country": "kr", "expectedId": "emart", "expectedAggregator": null },
-  { "statement": "KOREAN AIR LINES CO SEOUL", "country": "kr", "expectedId": "korean-air", "expectedAggregator": null },
-  { "statement": "KORAIL TALK DAEJEON KR", "country": "kr", "expectedId": "korail", "expectedAggregator": null },
-  { "statement": "SK TELECOM SEOUL KR", "country": "kr", "expectedId": "sk-telecom", "expectedAggregator": null },
-  { "statement": "KT CORPORATION SEONGNAM", "country": "kr", "expectedId": "kt", "expectedAggregator": null },
-  { "statement": "PARIS BAGUETTE GANGNAM SEOUL", "country": "kr", "expectedId": "paris-baguette", "expectedAggregator": null },
-  { "statement": "FLIPKART INTERNET PVT LTD BANGALORE", "country": "in", "expectedId": "flipkart", "expectedAggregator": null },
-  { "statement": "BUNDL TECHNOLOGIES BANGALORE", "country": "in", "expectedId": "swiggy", "expectedAggregator": null },
-  { "statement": "ZOMATO LTD GURGAON IN", "country": "in", "expectedId": "zomato", "expectedAggregator": null },
-  { "statement": "OLA CABS BANGALORE", "country": "in", "expectedId": "ola", "expectedAggregator": null },
-  { "statement": "ONE97 COMMUNICATIONS NOIDA", "country": "in", "expectedId": "paytm", "expectedAggregator": null },
-  { "statement": "IRCTC E-TICKETING NEW DELHI", "country": "in", "expectedId": "irctc", "expectedAggregator": null },
-  { "statement": "INTERGLOBE AVIATION GURGAON", "country": "in", "expectedId": "indigo", "expectedAggregator": null },
-  { "statement": "AIR INDIA LTD NEW DELHI", "country": "in", "expectedId": "air-india", "expectedAggregator": null },
-  { "statement": "RELIANCE JIO INFOCOMM MUMBAI", "country": "in", "expectedId": "jio", "expectedAggregator": null },
-  { "statement": "BHARTI AIRTEL LTD GURGAON", "country": "in", "expectedId": "airtel", "expectedAggregator": null },
-  { "statement": "MYNTRA DESIGNS BANGALORE", "country": "in", "expectedId": "myntra", "expectedAggregator": null },
-  { "statement": "BLINKIT GURGAON IN", "country": "in", "expectedId": "blinkit", "expectedAggregator": null },
-  { "statement": "MAKEMYTRIP INDIA GURGAON", "country": "in", "expectedId": "makemytrip", "expectedAggregator": null },
-  { "statement": "RELIANCE SMART BAZAAR MUMBAI", "country": "in", "expectedId": "reliance-retail", "expectedAggregator": null },
-  { "statement": "TIM HORTONS #2216 TORONTO ON", "country": "ca", "expectedId": "tim-hortons", "expectedAggregator": null },
-  { "statement": "LOBLAWS #1012 TORONTO ON", "country": "ca", "expectedId": "loblaws", "expectedAggregator": null },
-  { "statement": "SHOPPERS DRUG MART #0809 VANCOUVER BC", "country": "ca", "expectedId": "shoppers-drug-mart", "expectedAggregator": null },
-  { "statement": "CANADIAN TIRE #145 CALGARY AB", "country": "ca", "expectedId": "canadian-tire", "expectedAggregator": null },
-  { "statement": "SOBEYS #872 HALIFAX NS", "country": "ca", "expectedId": "sobeys", "expectedAggregator": null },
-  { "statement": "DOLLARAMA # 1093 MONTREAL QC", "country": "ca", "expectedId": "dollarama", "expectedAggregator": null },
-  { "statement": "PETRO-CANADA 12345 OTTAWA ON", "country": "ca", "expectedId": "petro-canada", "expectedAggregator": null },
-  { "statement": "ROGERS ******4821 TORONTO ON", "country": "ca", "expectedId": "rogers", "expectedAggregator": null },
-  { "statement": "BELL CANADA (OB) MONTREAL QC", "country": "ca", "expectedId": "bell-canada", "expectedAggregator": null },
-  { "statement": "TELUS MOBILITY PREAUTH BURNABY BC", "country": "ca", "expectedId": "telus", "expectedAggregator": null },
-  { "statement": "AIR CANADA 0142112345678 WINNIPEG MB", "country": "ca", "expectedId": "air-canada", "expectedAggregator": null },
-  { "statement": "WESTJET 8381234567890 CALGARY AB", "country": "ca", "expectedId": "westjet", "expectedAggregator": null },
-  { "statement": "SKIPTHEDISHES WINNIPEG MB", "country": "ca", "expectedId": "skipthedishes", "expectedAggregator": null },
-  { "statement": "LCBO/RAO #0217 TORONTO ON", "country": "ca", "expectedId": "lcbo", "expectedAggregator": null },
-  { "statement": "WOOLWORTHS 3254 BONDI JUNCTI AU", "country": "au", "expectedId": "woolworths", "expectedAggregator": null },
-  { "statement": "COLES 0745 SURRY HILLS AU", "country": "au", "expectedId": "coles", "expectedAggregator": null },
-  { "statement": "BUNNINGS 382000 ALEXANDRIA AU", "country": "au", "expectedId": "bunnings", "expectedAggregator": null },
-  { "statement": "KMART 1067 CHADSTONE AU", "country": "au", "expectedId": "kmart-au", "expectedAggregator": null },
-  { "statement": "BIG W 0312 PARRAMATTA AU", "country": "au", "expectedId": "big-w", "expectedAggregator": null },
-  { "statement": "CHEMIST WAREHOUSE RICHMOND AU", "country": "au", "expectedId": "chemist-warehouse", "expectedAggregator": null },
-  { "statement": "JB HI FI CHATSWOOD AU", "country": "au", "expectedId": "jb-hi-fi", "expectedAggregator": null },
-  { "statement": "TELSTRA CORP LTD MELBOURNE AU", "country": "au", "expectedId": "telstra", "expectedAggregator": null },
-  { "statement": "OPTUS BILLING SERVICES MACQUARIE PA AU", "country": "au", "expectedId": "optus", "expectedAggregator": null },
-  { "statement": "QANTAS AIRWAYS 0812345678 MASCOT AU", "country": "au", "expectedId": "qantas", "expectedAggregator": null },
-  { "statement": "TRANSPORTFORNSW OPAL CHIPPENDALE AU", "country": "au", "expectedId": "transport-nsw", "expectedAggregator": null },
-  { "statement": "HUNGRY JACKS PTY LTD BLACKTOWN AU", "country": "au", "expectedId": "hungry-jacks", "expectedAggregator": null },
-  { "statement": "AMPOL FOODARY ALEXANDRIA AU", "country": "au", "expectedId": "ampol", "expectedAggregator": null },
-  { "statement": "MYER BOURKE ST MELBOURNE AU", "country": "au", "expectedId": "myer", "expectedAggregator": null },
-  { "statement": "GRAB* A-7KQ2XWZGWKZ3AV SINGAPORE SG", "country": "sg", "expectedId": "grab", "expectedAggregator": null },
-  { "statement": "NTUC FP-TAMPINES MALL SINGAPORE SG", "country": "sg", "expectedId": "fairprice", "expectedAggregator": null },
-  { "statement": "COLD STORAGE-GREAT WORLD SINGAPORE SG", "country": "sg", "expectedId": "cold-storage", "expectedAggregator": null },
-  { "statement": "SHENG SIONG SUPERMARKET SINGAPORE SG", "country": "sg", "expectedId": "sheng-siong", "expectedAggregator": null },
-  { "statement": "GUARDIAN HEALTH & BEAUTY SINGAPORE SG", "country": "sg", "expectedId": "guardian-sg", "expectedAggregator": null },
-  { "statement": "WATSONS PERSONAL CARE ST SINGAPORE SG", "country": "sg", "expectedId": "watsons", "expectedAggregator": null },
-  { "statement": "SINGTEL-MOBILE BILL SINGAPORE SG", "country": "sg", "expectedId": "singtel", "expectedAggregator": null },
-  { "statement": "STARHUB LTD SINGAPORE SG", "country": "sg", "expectedId": "starhub", "expectedAggregator": null },
-  { "statement": "SINGAPORE AIRLINES 6181234567890 SINGAPORE SG", "country": "sg", "expectedId": "singapore-airlines", "expectedAggregator": null },
-  { "statement": "BUS/MRT 512345678 SINGAPORE SG", "country": "sg", "expectedId": "simplygo", "expectedAggregator": null },
-  { "statement": "FOODPANDA SINGAPORE SINGAPORE SG", "country": "sg", "expectedId": "foodpanda", "expectedAggregator": null },
-  { "statement": "SHOPEE SINGAPORE MP SINGAPORE SG", "country": "sg", "expectedId": "shopee", "expectedAggregator": null },
-  { "statement": "LAZADA SINGAPORE SINGAPORE SG", "country": "sg", "expectedId": "lazada", "expectedAggregator": null },
-  { "statement": "COMFORTDELGRO TAXI SINGAPORE SG", "country": "sg", "expectedId": "comfortdelgro", "expectedAggregator": null },
-  { "statement": "ESSELUNGA SPA MILANO VIALE PIAVE", "country": "it", "expectedId": "esselunga", "expectedAggregator": null },
-  { "statement": "CONAD CITY ROMA VIA NAZIONALE", "country": "it", "expectedId": "conad", "expectedAggregator": null },
-  { "statement": "COOP ALLEANZA 3.0 BOLOGNA", "country": "it", "expectedId": "coop-italia", "expectedAggregator": null },
-  { "statement": "EUROSPIN ITALIA SPA VERONA", "country": "it", "expectedId": "eurospin", "expectedAggregator": null },
-  { "statement": "TRENITALIA SPA ROMA", "country": "it", "expectedId": "trenitalia", "expectedAggregator": null },
-  { "statement": "ITALOTRENO.IT ROMA", "country": "it", "expectedId": "italo", "expectedAggregator": null },
-  { "statement": "ITA AIRWAYS 0551234567890", "country": "it", "expectedId": "ita-airways", "expectedAggregator": null },
-  { "statement": "AUTOSTRADE PER L'ITALIA BARRIERA MILANO SUD", "country": "it", "expectedId": "autostrade", "expectedAggregator": null },
-  { "statement": "TIM SPA RICARICA ONLINE", "country": "it", "expectedId": "tim", "expectedAggregator": null },
-  { "statement": "WINDTRE SPA RICARICA", "country": "it", "expectedId": "windtre", "expectedAggregator": null },
-  { "statement": "ENILIVE STATION 51234 TORINO", "country": "it", "expectedId": "enilive", "expectedAggregator": null },
-  { "statement": "MEDIAWORLD ITALIA ARESE", "country": "it", "expectedId": "mediaworld", "expectedAggregator": null },
-  { "statement": "ALBERT HEIJN 1428 AMSTERDAM", "country": "nl", "expectedId": "albert-heijn", "expectedAggregator": null },
-  { "statement": "JUMBO SUPERMARKTEN UTRECHT", "country": "nl", "expectedId": "jumbo", "expectedAggregator": null },
-  { "statement": "NS GROEP IZ NS REIZIGERS UTRECHT", "country": "nl", "expectedId": "ns", "expectedAggregator": null },
-  { "statement": "GVB AMSTERDAM OV CHIPKAART", "country": "nl", "expectedId": "gvb", "expectedAggregator": null },
-  { "statement": "KRUIDVAT 7812 ROTTERDAM", "country": "nl", "expectedId": "kruidvat", "expectedAggregator": null },
-  { "statement": "ETOS 1234 HAARLEM", "country": "nl", "expectedId": "etos", "expectedAggregator": null },
-  { "statement": "HEMA AMSTERDAM KALVERSTRAAT", "country": "nl", "expectedId": "hema", "expectedAggregator": null },
-  { "statement": "BOL.COM BV UTRECHT", "country": "nl", "expectedId": "bol", "expectedAggregator": null },
-  { "statement": "COOLBLUE BV ROTTERDAM", "country": "nl", "expectedId": "coolblue", "expectedAggregator": null },
-  { "statement": "KPN BV DEN HAAG", "country": "nl", "expectedId": "kpn", "expectedAggregator": null },
-  { "statement": "ODIDO NETHERLANDS BV", "country": "nl", "expectedId": "odido", "expectedAggregator": null },
-  { "statement": "THUISBEZORGD.NL AMSTERDAM", "country": "nl", "expectedId": "thuisbezorgd", "expectedAggregator": null },
-  { "statement": "TRANSAVIA AIRLINES SCHIPHOL", "country": "nl", "expectedId": "transavia", "expectedAggregator": null },
-  { "statement": "MIGROS MM ZUERICH LIMMATPLATZ", "country": "ch", "expectedId": "migros", "expectedAggregator": null },
-  { "statement": "MIGROLINO BERN BAHNHOF", "country": "ch", "expectedId": "migrolino", "expectedAggregator": null },
-  { "statement": "COOP PRONTO 4321 BERN", "country": "ch", "expectedId": "coop-ch", "expectedAggregator": null },
-  { "statement": "DENNER AG LUZERN", "country": "ch", "expectedId": "denner", "expectedAggregator": null },
-  { "statement": "VOLG LADEN GRINDELWALD", "country": "ch", "expectedId": "volg", "expectedAggregator": null },
-  { "statement": "SBB CFF FFS ZUERICH HB", "country": "ch", "expectedId": "sbb", "expectedAggregator": null },
-  { "statement": "POSTAUTO AG BERN", "country": "ch", "expectedId": "postauto", "expectedAggregator": null },
-  { "statement": "SWISS INTL AIR LINES 7241234567890", "country": "ch", "expectedId": "swiss", "expectedAggregator": null },
-  { "statement": "SWISSCOM SCHWEIZ AG WORBLAUFEN", "country": "ch", "expectedId": "swisscom", "expectedAggregator": null },
-  { "statement": "DIGITEC GALAXUS AG ZUERICH", "country": "ch", "expectedId": "galaxus", "expectedAggregator": null },
-  { "statement": "K KIOSK ZUERICH HB", "country": "ch", "expectedId": "k-kiosk", "expectedAggregator": null },
-  { "statement": "IFD*RESTAURANTE SABOR CASEIRO SAO PAULO BR", "country": "br", "expectedId": "ifood", "expectedAggregator": null },
-  { "statement": "MERCADOLIVRE*3PRODUTOS OSASCO BR", "country": "br", "expectedId": "mercado-livre", "expectedAggregator": null },
-  { "statement": "99APP *99POP SAO PAULO BR", "country": "br", "expectedId": "99app", "expectedAggregator": null },
-  { "statement": "PAO DE ACUCAR-1234 SAO PAULO BR", "country": "br", "expectedId": "pao-de-acucar", "expectedAggregator": null },
-  { "statement": "ASSAI ATACADISTA LJ 045 SAO PAULO BR", "country": "br", "expectedId": "assai", "expectedAggregator": null },
-  { "statement": "MAGAZINE LUIZA S/A FRANCA BR", "country": "br", "expectedId": "magalu", "expectedAggregator": null },
-  { "statement": "CASAS BAHIA 1023 SAO CAETANO DO SUL", "country": "br", "expectedId": "casas-bahia", "expectedAggregator": null },
-  { "statement": "DROGASIL 2345 SAO PAULO BR", "country": "br", "expectedId": "drogasil", "expectedAggregator": null },
-  { "statement": "AUTO POSTO PETROBRAS CENTRO CURITIBA BR", "country": "br", "expectedId": "petrobras", "expectedAggregator": null },
-  { "statement": "TAM LINHAS AEREAS S/A SAO PAULO BR", "country": "br", "expectedId": "latam", "expectedAggregator": null },
-  { "statement": "GOL LINHAS AEREAS SA SAO PAULO BR", "country": "br", "expectedId": "gol", "expectedAggregator": null },
-  { "statement": "AZUL LINHAS AEREAS BARUERI BR", "country": "br", "expectedId": "azul", "expectedAggregator": null },
-  { "statement": "OXXO CUAUHTEMOC CDMX MX", "country": "mx", "expectedId": "oxxo", "expectedAggregator": null },
-  { "statement": "BODEGA AURRERA IZTAPALAPA CDMX", "country": "mx", "expectedId": "bodega-aurrera", "expectedAggregator": null },
-  { "statement": "TIENDAS SORIANA SA DE CV MONTERREY", "country": "mx", "expectedId": "soriana", "expectedAggregator": null },
-  { "statement": "CHEDRAUI SELECTO XALAPA VER MX", "country": "mx", "expectedId": "chedraui", "expectedAggregator": null },
-  { "statement": "DISTRIBUIDORA LIVERPOOL INSURGENTES CDMX", "country": "mx", "expectedId": "liverpool", "expectedAggregator": null },
-  { "statement": "COPPEL SA DE CV CULIACAN SIN", "country": "mx", "expectedId": "coppel", "expectedAggregator": null },
-  { "statement": "FARMACIAS GUADALAJARA SUC 123 ZAPOPAN", "country": "mx", "expectedId": "farmacias-guadalajara", "expectedAggregator": null },
-  { "statement": "GASOLINERA PEMEX 5678 QUERETARO", "country": "mx", "expectedId": "pemex", "expectedAggregator": null },
-  { "statement": "RADIOMOVIL DIPSA TELCEL CDMX", "country": "mx", "expectedId": "telcel", "expectedAggregator": null },
-  { "statement": "AEROVIAS DE MEXICO SA DE CV CDMX", "country": "mx", "expectedId": "aeromexico", "expectedAggregator": null },
-  { "statement": "VOLARIS.COM ZAPOPAN JAL", "country": "mx", "expectedId": "volaris", "expectedAggregator": null },
-  { "statement": "RAPPI*RAPPI MEXICO CDMX", "country": "mx", "expectedId": "rappi", "expectedAggregator": null },
-  { "statement": "MERCADONA VALENCIA ES", "country": "es", "expectedId": "mercadona", "expectedAggregator": null },
-  { "statement": "EL CORTE INGLES CASTELLANA MADRID", "country": "es", "expectedId": "el-corte-ingles", "expectedAggregator": null },
-  { "statement": "EROSKI CITY BILBAO ES", "country": "es", "expectedId": "eroski", "expectedAggregator": null },
-  { "statement": "ALCAMPO SA LA VAGUADA MADRID", "country": "es", "expectedId": "alcampo", "expectedAggregator": null },
-  { "statement": "E.S. REPSOL CAMPSA MADRID", "country": "es", "expectedId": "repsol", "expectedAggregator": null },
-  { "statement": "E.S. CEPSA SEVILLA ES", "country": "es", "expectedId": "moeve", "expectedAggregator": null },
-  { "statement": "TELEFONICA DE ESPANA SAU MADRID", "country": "es", "expectedId": "movistar", "expectedAggregator": null },
-  { "statement": "IBERIA LAE SA OPERADORA MADRID", "country": "es", "expectedId": "iberia", "expectedAggregator": null },
-  { "statement": "VUELING AIRLINES BARCELONA ES", "country": "es", "expectedId": "vueling", "expectedAggregator": null },
-  { "statement": "RENFE VIAJEROS SME SA MADRID", "country": "es", "expectedId": "renfe", "expectedAggregator": null },
-  { "statement": "CABIFY ESPANA SLU MADRID", "country": "es", "expectedId": "cabify", "expectedAggregator": null },
-  { "statement": "LULU HYPERMARKET AL BARSHA DUBAI AE", "country": "ae", "expectedId": "lulu-hypermarket", "expectedAggregator": null },
-  { "statement": "SPINNEYS DUBAI MARINA DUBAI AE", "country": "ae", "expectedId": "spinneys", "expectedAggregator": null },
-  { "statement": "TALABAT.COM DUBAI AE", "country": "ae", "expectedId": "talabat", "expectedAggregator": null },
-  { "statement": "CAREEM NETWORKS FZ LLC DUBAI AE", "country": "ae", "expectedId": "careem", "expectedAggregator": null },
-  { "statement": "NOON.COM ECOMMERCE DUBAI AE", "country": "ae", "expectedId": "noon", "expectedAggregator": null },
-  { "statement": "ETISALAT BY E& ABU DHABI AE", "country": "ae", "expectedId": "e-and", "expectedAggregator": null },
-  { "statement": "DU TELECOM ONLINE PAYMENT DUBAI AE", "country": "ae", "expectedId": "du-ae", "expectedAggregator": null },
-  { "statement": "ADNOC DISTRIBUTION 842 ABU DHABI AE", "country": "ae", "expectedId": "adnoc-distribution", "expectedAggregator": null },
-  { "statement": "ENOC RETAIL SITE 1045 DUBAI AE", "country": "ae", "expectedId": "enoc", "expectedAggregator": null },
-  { "statement": "ETIHAD AIRWAYS ABU DHABI AE", "country": "ae", "expectedId": "etihad-airways", "expectedAggregator": null },
-  { "statement": "RTA DUBAI NOL TOPUP DUBAI AE", "country": "ae", "expectedId": "rta-dubai", "expectedAggregator": null },
-  { "statement": "STC SAUDI TELECOM RIYADH SA", "country": "sa", "expectedId": "stc", "expectedAggregator": null },
-  { "statement": "MOBILY ETIHAD ETISALAT RIYADH SA", "country": "sa", "expectedId": "mobily", "expectedAggregator": null },
-  { "statement": "ZAIN KSA ONLINE RIYADH SA", "country": "sa", "expectedId": "zain-ksa", "expectedAggregator": null },
-  { "statement": "HYPERPANDA RIYADH PARK RIYADH SA", "country": "sa", "expectedId": "panda", "expectedAggregator": null },
-  { "statement": "AL OTHAIM MARKETS BR 112 RIYADH SA", "country": "sa", "expectedId": "al-othaim", "expectedAggregator": null },
-  { "statement": "ALBAIK FOOD SYSTEMS JEDDAH SA", "country": "sa", "expectedId": "albaik", "expectedAggregator": null },
-  { "statement": "HUNGERSTATION RIYADH SA", "country": "sa", "expectedId": "hungerstation", "expectedAggregator": null },
-  { "statement": "JAHEZ INTERNATIONAL RIYADH SA", "country": "sa", "expectedId": "jahez", "expectedAggregator": null },
-  { "statement": "SAUDI ARABIAN AIRLINES JEDDAH SA", "country": "sa", "expectedId": "saudia", "expectedAggregator": null },
-  { "statement": "FLYNAS AIRLINES RIYADH SA", "country": "sa", "expectedId": "flynas", "expectedAggregator": null },
-  { "statement": "JARIR BOOKSTORE OLAYA RIYADH SA", "country": "sa", "expectedId": "jarir-bookstore", "expectedAggregator": null },
-  { "statement": "SASCO FUEL STATION 418 RIYADH SA", "country": "sa", "expectedId": "sasco", "expectedAggregator": null },
-  { "statement": "MIGROS TICARET A.S. KADIKOY ISTANBUL TR", "country": "tr", "expectedId": "migros-tr", "expectedAggregator": null },
-  { "statement": "BIM BIRLESIK MAGAZALAR BESIKTAS TR", "country": "tr", "expectedId": "bim", "expectedAggregator": null },
-  { "statement": "A101 YENI MAGAZACILIK ANKARA TR", "country": "tr", "expectedId": "a101", "expectedAggregator": null },
-  { "statement": "SOK MARKETLER TICARET ISTANBUL TR", "country": "tr", "expectedId": "sok-market", "expectedAggregator": null },
-  { "statement": "TRENDYOL.COM ISTANBUL TR", "country": "tr", "expectedId": "trendyol", "expectedAggregator": null },
-  { "statement": "HEPSIBURADA.COM ISTANBUL TR", "country": "tr", "expectedId": "hepsiburada", "expectedAggregator": null },
-  { "statement": "GETIR PERAKENDE LOJISTIK ISTANBUL TR", "country": "tr", "expectedId": "getir", "expectedAggregator": null },
-  { "statement": "YEMEKSEPETI.COM ISTANBUL TR", "country": "tr", "expectedId": "yemeksepeti", "expectedAggregator": null },
-  { "statement": "TURKCELL ILETISIM HIZMETLERI ISTANBUL TR", "country": "tr", "expectedId": "turkcell", "expectedAggregator": null },
-  { "statement": "TURK TELEKOMUNIKASYON A.S. ANKARA TR", "country": "tr", "expectedId": "turk-telekom", "expectedAggregator": null },
-  { "statement": "OPET PETROLCULUK A.S. ISTANBUL TR", "country": "tr", "expectedId": "opet", "expectedAggregator": null },
-  { "statement": "PEGASUS HAVA TASIMACILIGI ISTANBUL TR", "country": "tr", "expectedId": "pegasus-airlines", "expectedAggregator": null },
-  { "statement": "BIEDRONKA 2418 WARSZAWA PL", "country": "pl", "expectedId": "biedronka", "expectedAggregator": null },
-  { "statement": "ZABKA Z5412 KRAKOW PL", "country": "pl", "expectedId": "zabka", "expectedAggregator": null },
-  { "statement": "ALLEGRO.PL POZNAN PL", "country": "pl", "expectedId": "allegro", "expectedAggregator": null },
-  { "statement": "ORLEN STACJA 1423 WARSZAWA PL", "country": "pl", "expectedId": "orlen", "expectedAggregator": null },
-  { "statement": "INPOST SP Z O O KRAKOW PL", "country": "pl", "expectedId": "inpost", "expectedAggregator": null },
-  { "statement": "P4 SP Z O O PLAY WARSZAWA PL", "country": "pl", "expectedId": "play-pl", "expectedAggregator": null },
-  { "statement": "POLKOMTEL PLUS.PL WARSZAWA PL", "country": "pl", "expectedId": "plus-pl", "expectedAggregator": null },
-  { "statement": "LOT POLISH AIRLINES WARSZAWA PL", "country": "pl", "expectedId": "lot-polish-airlines", "expectedAggregator": null },
-  { "statement": "PKP INTERCITY S.A. WARSZAWA PL", "country": "pl", "expectedId": "pkp-intercity", "expectedAggregator": null },
-  { "statement": "PYSZNE.PL WROCLAW PL", "country": "pl", "expectedId": "pyszne-pl", "expectedAggregator": null },
-  { "statement": "EMPIK.COM WARSZAWA PL", "country": "pl", "expectedId": "empik", "expectedAggregator": null },
-  { "statement": "PEPCO POLAND 0342 GDANSK PL", "country": "pl", "expectedId": "pepco", "expectedAggregator": null },
-  { "statement": "ICA SUPERMARKET MEDBORGARPLATSEN STOCKHOLM SE", "country": "se", "expectedId": "ica", "expectedAggregator": null },
-  { "statement": "STORA COOP BROMMA STOCKHOLM SE", "country": "se", "expectedId": "coop-se", "expectedAggregator": null },
-  { "statement": "SYSTEMBOLAGET DROTTNINGGATAN STOCKHOLM SE", "country": "se", "expectedId": "systembolaget", "expectedAggregator": null },
-  { "statement": "PRESSBYRAN T-CENTRALEN STOCKHOLM SE", "country": "se", "expectedId": "pressbyran", "expectedAggregator": null },
-  { "statement": "SJ AB BILJETT STOCKHOLM SE", "country": "se", "expectedId": "sj", "expectedAggregator": null },
-  { "statement": "SL BILJETT STOCKHOLM SE", "country": "se", "expectedId": "sl-stockholm", "expectedAggregator": null },
-  { "statement": "SAS SCANDINAVIAN AIRLINES STOCKHOLM SE", "country": "se", "expectedId": "sas", "expectedAggregator": null },
-  { "statement": "TELIA SVERIGE AB SOLNA SE", "country": "se", "expectedId": "telia", "expectedAggregator": null },
-  { "statement": "PREEM STATION GOTEBORG SE", "country": "se", "expectedId": "preem", "expectedAggregator": null },
-  { "statement": "MAX BURGERS HAMNGATAN STOCKHOLM SE", "country": "se", "expectedId": "max-burgers", "expectedAggregator": null },
-  { "statement": "FOODORA AB STOCKHOLM SE", "country": "se", "expectedId": "foodora", "expectedAggregator": null },
-  { "statement": "ELGIGANTEN KUNGENS KURVA HUDDINGE SE", "country": "se", "expectedId": "elgiganten", "expectedAggregator": null },
-  { "statement": "INDOMARET SUDIRMAN JAKARTA ID", "country": "id", "expectedId": "indomaret", "expectedAggregator": null },
-  { "statement": "ALFAMART KEMANG RAYA JAKARTA ID", "country": "id", "expectedId": "alfamart", "expectedAggregator": null },
-  { "statement": "GOJEK GOFOOD JAKARTA SELATAN ID", "country": "id", "expectedId": "gojek", "expectedAggregator": null },
-  { "statement": "TOKOPEDIA.COM JAKARTA ID", "country": "id", "expectedId": "tokopedia", "expectedAggregator": null },
-  { "statement": "BLIBLI.COM JAKARTA BARAT ID", "country": "id", "expectedId": "blibli", "expectedAggregator": null },
-  { "statement": "TRAVELOKA.COM JAKARTA ID", "country": "id", "expectedId": "traveloka", "expectedAggregator": null },
-  { "statement": "GARUDA INDONESIA TANGERANG ID", "country": "id", "expectedId": "garuda-indonesia", "expectedAggregator": null },
-  { "statement": "SPBU PERTAMINA 31.12902 JAKARTA ID", "country": "id", "expectedId": "pertamina", "expectedAggregator": null },
-  { "statement": "MYTELKOMSEL BILLING JAKARTA ID", "country": "id", "expectedId": "telkomsel", "expectedAggregator": null },
-  { "statement": "KOPI KENANGAN GRAND INDONESIA ID", "country": "id", "expectedId": "kopi-kenangan", "expectedAggregator": null },
-  { "statement": "MYBLUEBIRD TAXI JAKARTA ID", "country": "id", "expectedId": "bluebird", "expectedAggregator": null },
-  { "statement": "PLN MOBILE ELECTRICITY JAKARTA ID", "country": "id", "expectedId": "pln", "expectedAggregator": null },
-  { "statement": "LOTUS'S RAMA IV BANGKOK TH", "country": "th", "expectedId": "lotuss", "expectedAggregator": null },
-  { "statement": "BIG C SUPERCENTER RATCHADAMRI TH", "country": "th", "expectedId": "big-c", "expectedAggregator": null },
-  { "statement": "TOPS FOOD HALL CENTRALWORLD TH", "country": "th", "expectedId": "tops-th", "expectedAggregator": null },
-  { "statement": "PTT STATION VIBHAVADI BANGKOK TH", "country": "th", "expectedId": "ptt-station", "expectedAggregator": null },
-  { "statement": "BEM MRT CONTACTLESS BANGKOK TH", "country": "th", "expectedId": "mrt-bangkok", "expectedAggregator": null },
-  { "statement": "AIS MOBILE POSTPAID BANGKOK TH", "country": "th", "expectedId": "ais", "expectedAggregator": null },
-  { "statement": "TRUEMOVE H BILLING BANGKOK TH", "country": "th", "expectedId": "true-th", "expectedAggregator": null },
-  { "statement": "CENTRAL DEPT STORE CHIDLOM BKK TH", "country": "th", "expectedId": "central-retail", "expectedAggregator": null },
-  { "statement": "THAI AIRWAYS INTL BANGKOK TH", "country": "th", "expectedId": "thai-airways", "expectedAggregator": null },
-  { "statement": "MK RESTAURANT SIAM PARAGON TH", "country": "th", "expectedId": "mk-restaurants", "expectedAggregator": null },
-  { "statement": "LINEMAN WONGNAI BANGKOK TH", "country": "th", "expectedId": "line-man", "expectedAggregator": null },
-  { "statement": "CAFE AMAZON SUKHUMVIT BANGKOK TH", "country": "th", "expectedId": "cafe-amazon", "expectedAggregator": null },
-  { "statement": "THE GIOI DI DONG HO CHI MINH VN", "country": "vn", "expectedId": "the-gioi-di-dong", "expectedAggregator": null },
-  { "statement": "XANH SM TAXI HA NOI VN", "country": "vn", "expectedId": "xanh-sm", "expectedAggregator": null },
-  { "statement": "WINMART+ NGUYEN HUE HO CHI MINH VN", "country": "vn", "expectedId": "winmart", "expectedAggregator": null },
-  { "statement": "TIKI.VN HO CHI MINH VN", "country": "vn", "expectedId": "tiki", "expectedAggregator": null },
-  { "statement": "FPT TELECOM JSC HA NOI VN", "country": "vn", "expectedId": "fpt-telecom", "expectedAggregator": null },
-  { "statement": "VIETTEL TELECOM HA NOI VN", "country": "vn", "expectedId": "viettel", "expectedAggregator": null },
-  { "statement": "MOBIFONE BILLING HA NOI VN", "country": "vn", "expectedId": "mobifone", "expectedAggregator": null },
-  { "statement": "PETROLIMEX CHXD 01 HA NOI VN", "country": "vn", "expectedId": "petrolimex", "expectedAggregator": null },
-  { "statement": "VIETNAM AIRLINES HA NOI VN", "country": "vn", "expectedId": "vietnam-airlines", "expectedAggregator": null },
-  { "statement": "VIETJETAIR.COM HO CHI MINH VN", "country": "vn", "expectedId": "vietjet-air", "expectedAggregator": null },
-  { "statement": "HIGHLANDS COFFEE DIST 1 HCMC VN", "country": "vn", "expectedId": "highlands-coffee", "expectedAggregator": null },
-  { "statement": "EVNHCMC ELECTRICITY BILL HCMC VN", "country": "vn", "expectedId": "evn", "expectedAggregator": null },
-  { "statement": "PXMART DAAN STORE TAIPEI TW", "country": "tw", "expectedId": "px-mart", "expectedAggregator": null },
-  { "statement": "MOMOSHOP.COM.TW TAIPEI TW", "country": "tw", "expectedId": "momo-tw", "expectedAggregator": null },
-  { "statement": "PCHOME 24H SHOPPING TAIPEI TW", "country": "tw", "expectedId": "pchome", "expectedAggregator": null },
-  { "statement": "CPC GAS STATION XINYI TAIPEI TW", "country": "tw", "expectedId": "cpc-taiwan", "expectedAggregator": null },
-  { "statement": "CHUNGHWA TELECOM BILL TAIPEI TW", "country": "tw", "expectedId": "chunghwa-telecom", "expectedAggregator": null },
-  { "statement": "TAIWAN MOBILE TELECOM TAIPEI TW", "country": "tw", "expectedId": "taiwan-mobile", "expectedAggregator": null },
-  { "statement": "THSRC T-EXPRESS TAIPEI TW", "country": "tw", "expectedId": "thsr", "expectedAggregator": null },
-  { "statement": "EVA AIRWAYS CORP TAIPEI TW", "country": "tw", "expectedId": "eva-air", "expectedAggregator": null },
-  { "statement": "CHINA AIRLINES TAOYUAN TW", "country": "tw", "expectedId": "china-airlines", "expectedAggregator": null },
-  { "statement": "LOUISA COFFEE ZHONGXIAO TAIPEI TW", "country": "tw", "expectedId": "louisa-coffee", "expectedAggregator": null },
-  { "statement": "TAIWAN POWER COMPANY TAIPEI TW", "country": "tw", "expectedId": "taipower", "expectedAggregator": null },
-  { "statement": "DIN TAI FUNG TAIPEI 101 TAIPEI TW", "country": "tw", "expectedId": "din-tai-fung", "expectedAggregator": null },
-  { "statement": "WELLCOME SUPERMARKET CAUSEWAY BAY HK", "country": "hk", "expectedId": "wellcome", "expectedAggregator": null },
-  { "statement": "PARKNSHOP WAN CHAI HONG KONG HK", "country": "hk", "expectedId": "parknshop", "expectedAggregator": null },
-  { "statement": "HKTVMALL HONG KONG HK", "country": "hk", "expectedId": "hktvmall", "expectedAggregator": null },
-  { "statement": "MTR CORPORATION HONG KONG HK", "country": "hk", "expectedId": "mtr", "expectedAggregator": null },
-  { "statement": "CATHAY PACIFIC AIRWAYS HONG KONG HK", "country": "hk", "expectedId": "cathay-pacific", "expectedAggregator": null },
-  { "statement": "HK EXPRESS AIRWAYS HONG KONG HK", "country": "hk", "expectedId": "hk-express", "expectedAggregator": null },
-  { "statement": "CAFE DE CORAL CENTRAL HONG KONG HK", "country": "hk", "expectedId": "cafe-de-coral", "expectedAggregator": null },
-  { "statement": "TOWNGAS HONG KONG BILL HK", "country": "hk", "expectedId": "towngas", "expectedAggregator": null },
-  { "statement": "MANNINGS TSIM SHA TSUI HK", "country": "hk", "expectedId": "mannings", "expectedAggregator": null },
-  { "statement": "SMARTONE MOBILE COMMS HONG KONG HK", "country": "hk", "expectedId": "smartone", "expectedAggregator": null },
-  { "statement": "HKT CSL MOBILE BILL HONG KONG HK", "country": "hk", "expectedId": "hkt", "expectedAggregator": null },
-  { "statement": "CLP POWER HONG KONG LTD HK", "country": "hk", "expectedId": "clp-power", "expectedAggregator": null }
+  {
+    "statement": "SQ *BLUE BOTTLE COFFEE SAN FRANCISCO CA",
+    "country": "us",
+    "expectedId": "blue-bottle",
+    "expectedAggregator": "square"
+  },
+  {
+    "statement": "TST* SWEETGREEN NYC 0412",
+    "country": "us",
+    "expectedId": "sweetgreen",
+    "expectedAggregator": "toast"
+  },
+  {
+    "statement": "PAYPAL *SPOTIFY 4029357733",
+    "country": "us",
+    "expectedId": "spotify",
+    "expectedAggregator": "paypal"
+  },
+  {
+    "statement": "AMZN MKTP US*2K9X81AB",
+    "country": "us",
+    "expectedId": "amazon",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "AWS EMEA CLOUD SERVICES LUXEMBOURG",
+    "country": "de",
+    "expectedId": "aws",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "AMAZON WEB SERVICES SEATTLE WA",
+    "country": "us",
+    "expectedId": "aws",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "UBER *EATS PENDING 800-592-8996",
+    "country": "us",
+    "expectedId": "uber-eats",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "UBER *TRIP HELP.UBER.COM",
+    "country": "us",
+    "expectedId": "uber",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "APPLE.COM/BILL CUPERTINO CA",
+    "country": "us",
+    "expectedId": "apple",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "OPENAI *CHATGPT SUBSCR SAN FRANCISCO",
+    "country": "us",
+    "expectedId": "openai",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CLAUDE.AI SUBSCRIPTION ANTHROPIC",
+    "country": "us",
+    "expectedId": "anthropic",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "WM SUPERCENTER #2140 AUSTIN TX",
+    "country": "us",
+    "expectedId": "walmart",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "WHOLEFDS WFM 10293 BROOKLYN NY",
+    "country": "us",
+    "expectedId": "whole-foods",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "DD *DOORDASH DASHPASS",
+    "country": "us",
+    "expectedId": "doordash",
+    "expectedAggregator": "doordash"
+  },
+  {
+    "statement": "TFL TRAVEL CH TFL.GOV.UK/CP LONDON",
+    "country": "gb",
+    "expectedId": "tfl",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TESCO EXPRESS 2841 LONDON GB",
+    "country": "gb",
+    "expectedId": "tesco",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CRV*PRET A MANGER CANARY WHARF",
+    "country": "gb",
+    "expectedId": "pret",
+    "expectedAggregator": "curve"
+  },
+  {
+    "statement": "CARREFOUR CITY PARIS FR",
+    "country": "fr",
+    "expectedId": "carrefour",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SNCF CONNECT PARIS GARE DE LYON",
+    "country": "fr",
+    "expectedId": "sncf",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "DECATHLON FRANCE MADELEINE",
+    "country": "fr",
+    "expectedId": "decathlon",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "FNAC.COM PARIS 75001",
+    "country": "fr",
+    "expectedId": "fnac",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "LIDL SAGT DANKE BERLIN DE",
+    "country": "de",
+    "expectedId": "lidl",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "REWE SAGT DANKE MUNICH DE",
+    "country": "de",
+    "expectedId": "rewe",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "DB VERTRIEB GMBH FRANKFURT DE",
+    "country": "de",
+    "expectedId": "deutsche-bahn",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ZALANDO PAYMENTS GMBH BERLIN",
+    "country": "de",
+    "expectedId": "zalando",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "LAWSON SHIBUYA TOKYO JP",
+    "country": "jp",
+    "expectedId": "lawson",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "7-ELEVEN SHINJUKU TOKYO JP",
+    "country": "jp",
+    "expectedId": "seven-eleven",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "UNIQLO GINZA FLAGSHIP TOKYO",
+    "country": "jp",
+    "expectedId": "uniqlo",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "RAKUTEN ICHIBA TOKYO JP",
+    "country": "jp",
+    "expectedId": "rakuten",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "LOCAL CORNER BAKERY #42",
+    "country": "us",
+    "expectedId": null,
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TARGET #8919 CHICAGO IL",
+    "country": "us",
+    "expectedId": "target",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "COSTCO 7839 SEATTLE WA",
+    "country": "us",
+    "expectedId": "costco",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TRADERJOES.COM AUSTIN TX",
+    "country": "us",
+    "expectedId": "trader-joes",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CVS PHARMACY #5679 CHICAGO IL",
+    "country": "us",
+    "expectedId": "cvs",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "DELTA AIR LINES 4599 SEATTLE WA",
+    "country": "us",
+    "expectedId": "delta",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CASH.APP AUSTIN TX",
+    "country": "us",
+    "expectedId": "cash-app",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "VENMO #2439 CHICAGO IL",
+    "country": "us",
+    "expectedId": "venmo",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ZELLE 1359 SEATTLE WA",
+    "country": "us",
+    "expectedId": "zelle",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "KROGER.COM AUSTIN TX",
+    "country": "us",
+    "expectedId": "kroger",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "THE HOME DEPOT #8198 CHICAGO IL",
+    "country": "us",
+    "expectedId": "home-depot",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "BEST BUY 7118 SEATTLE WA",
+    "country": "us",
+    "expectedId": "best-buy",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "WALGREENS.COM AUSTIN TX",
+    "country": "us",
+    "expectedId": "walgreens",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SQ *CHIPOTLE CHICAGO IL",
+    "country": "us",
+    "expectedId": "chipotle",
+    "expectedAggregator": "square"
+  },
+  {
+    "statement": "DUNKIN 3878 SEATTLE WA",
+    "country": "us",
+    "expectedId": "dunkin",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "LYFT.COM AUSTIN TX",
+    "country": "us",
+    "expectedId": "lyft",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "GRUBHUB #1718 CHICAGO IL",
+    "country": "us",
+    "expectedId": "grubhub",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "INSTACART 9637 SEATTLE WA",
+    "country": "us",
+    "expectedId": "instacart",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "VERIZON.COM AUSTIN TX",
+    "country": "us",
+    "expectedId": "verizon",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "T-MOBILE 6397 SEATTLE WA",
+    "country": "us",
+    "expectedId": "t-mobile",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "UNITED.COM AUSTIN TX",
+    "country": "us",
+    "expectedId": "united",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "AMERICAN AIRLINES #4237 CHICAGO IL",
+    "country": "us",
+    "expectedId": "american-airlines",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "MARRIOTT 3157 SEATTLE WA",
+    "country": "us",
+    "expectedId": "marriott",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "HILTON.COM AUSTIN TX",
+    "country": "us",
+    "expectedId": "hilton",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TICKETMASTER #9996 CHICAGO IL",
+    "country": "us",
+    "expectedId": "ticketmaster",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ZILLOW 8916 SEATTLE WA",
+    "country": "us",
+    "expectedId": "zillow",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SAINSBURYS.CO.UK MANCHESTER",
+    "country": "gb",
+    "expectedId": "sainsburys",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "DELIVEROO #6756 LONDON",
+    "country": "gb",
+    "expectedId": "deliveroo",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "BOOTS 5676 LEEDS",
+    "country": "gb",
+    "expectedId": "boots",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ASDA.COM MANCHESTER",
+    "country": "gb",
+    "expectedId": "asda",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "WAITROSE #3516 LONDON",
+    "country": "gb",
+    "expectedId": "waitrose",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "MORRISONS 2436 LEEDS",
+    "country": "gb",
+    "expectedId": "morrisons",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "MARKSANDSPENCER.COM MANCHESTER",
+    "country": "gb",
+    "expectedId": "marks-and-spencer",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ARGOS #9275 LONDON",
+    "country": "gb",
+    "expectedId": "argos",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SUMUP *COSTA COFFEE LEEDS",
+    "country": "gb",
+    "expectedId": "costa",
+    "expectedAggregator": "sumup"
+  },
+  {
+    "statement": "GREGGS.CO.UK MANCHESTER",
+    "country": "gb",
+    "expectedId": "greggs",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SUMUP *JUST EAT LONDON",
+    "country": "gb",
+    "expectedId": "just-eat",
+    "expectedAggregator": "sumup"
+  },
+  {
+    "statement": "OCTOPUS.ENERGY MANCHESTER",
+    "country": "gb",
+    "expectedId": "octopus-energy",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "BRITISH AIRWAYS #2795 LONDON",
+    "country": "gb",
+    "expectedId": "british-airways",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "EASYJET 1715 LEEDS",
+    "country": "gb",
+    "expectedId": "easyjet",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "THETRAINLINE.COM MANCHESTER",
+    "country": "gb",
+    "expectedId": "trainline",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ORANGE #8554 PARIS",
+    "country": "fr",
+    "expectedId": "orange-fr",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "AIR FRANCE 7474 LILLE",
+    "country": "fr",
+    "expectedId": "air-france",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "E.LECLERC LYON",
+    "country": "fr",
+    "expectedId": "leclerc",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "AUCHAN #5314 PARIS",
+    "country": "fr",
+    "expectedId": "auchan",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "MONOPRIX 4234 LILLE",
+    "country": "fr",
+    "expectedId": "monoprix",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "FREE.FR LYON",
+    "country": "fr",
+    "expectedId": "free",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SFR #2074 PARIS",
+    "country": "fr",
+    "expectedId": "sfr",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "BOUYGUES TELECOM 9993 LILLE",
+    "country": "fr",
+    "expectedId": "bouygues-telecom",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "EDF.FR LYON",
+    "country": "fr",
+    "expectedId": "edf",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "RATP #7833 PARIS",
+    "country": "fr",
+    "expectedId": "ratp",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "BLABLACAR 6753 LILLE",
+    "country": "fr",
+    "expectedId": "blablacar",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SEPHORA.FR LYON",
+    "country": "fr",
+    "expectedId": "sephora",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "LEROY MERLIN #4593 PARIS",
+    "country": "fr",
+    "expectedId": "leroy-merlin",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "DEEZER 3513 LILLE",
+    "country": "fr",
+    "expectedId": "deezer",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CANALPLUS.COM LYON",
+    "country": "fr",
+    "expectedId": "canal-plus",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ALDI #1353 BERLIN",
+    "country": "de",
+    "expectedId": "aldi",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "LUFTHANSA 9272 HAMBURG",
+    "country": "de",
+    "expectedId": "lufthansa",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "EDEKA.DE MUENCHEN",
+    "country": "de",
+    "expectedId": "edeka",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "KAUFLAND #7112 BERLIN",
+    "country": "de",
+    "expectedId": "kaufland",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PENNY 6032 HAMBURG",
+    "country": "de",
+    "expectedId": "penny",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "NETTO-ONLINE.DE MUENCHEN",
+    "country": "de",
+    "expectedId": "netto",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ROSSMANN 2792 HAMBURG",
+    "country": "de",
+    "expectedId": "rossmann",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "MEDIAMARKT.DE MUENCHEN",
+    "country": "de",
+    "expectedId": "mediamarkt",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "OTTO #9631 BERLIN",
+    "country": "de",
+    "expectedId": "otto",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "LIEFERANDO 8551 HAMBURG",
+    "country": "de",
+    "expectedId": "lieferando",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TELEKOM.DE MUENCHEN",
+    "country": "de",
+    "expectedId": "telekom",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "VODAFONE #6391 BERLIN",
+    "country": "de",
+    "expectedId": "vodafone",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "FAMILYMART 5311 YOKOHAMA",
+    "country": "jp",
+    "expectedId": "familymart",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "MUJI.COM SHIBUYA-KU TOKYO",
+    "country": "jp",
+    "expectedId": "muji",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ANA #3151 OSAKA",
+    "country": "jp",
+    "expectedId": "ana",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "AEON 2071 YOKOHAMA",
+    "country": "jp",
+    "expectedId": "aeon",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "DONKI.COM SHIBUYA-KU TOKYO",
+    "country": "jp",
+    "expectedId": "don-quijote",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "DAISO #8910 OSAKA",
+    "country": "jp",
+    "expectedId": "daiso",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "YODOBASHI CAMERA 7830 YOKOHAMA",
+    "country": "jp",
+    "expectedId": "yodobashi",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "BICCAMERA.COM SHIBUYA-KU TOKYO",
+    "country": "jp",
+    "expectedId": "bic-camera",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "MERCARI #5670 OSAKA",
+    "country": "jp",
+    "expectedId": "mercari",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "YOSHINOYA 4590 YOKOHAMA",
+    "country": "jp",
+    "expectedId": "yoshinoya",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "MOS.JP SHIBUYA-KU TOKYO",
+    "country": "jp",
+    "expectedId": "mos-burger",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "DOUTOR #2430 OSAKA",
+    "country": "jp",
+    "expectedId": "doutor",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "JR EAST 1350 YOKOHAMA",
+    "country": "jp",
+    "expectedId": "jr-east",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "DOCOMO.NE.JP SHIBUYA-KU TOKYO",
+    "country": "jp",
+    "expectedId": "docomo",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SOFTBANK #8189 OSAKA",
+    "country": "jp",
+    "expectedId": "softbank",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "JAL.CO.JP SHIBUYA-KU TOKYO",
+    "country": "jp",
+    "expectedId": "jal",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "NETFLIX #4949 BERLIN",
+    "country": "de",
+    "expectedId": "netflix",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "STARBUCKS 3869 YOKOHAMA",
+    "country": "jp",
+    "expectedId": "starbucks",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "GITHUB.COM AUSTIN TX",
+    "country": "us",
+    "expectedId": "github",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "VERCEL #1709 LONDON",
+    "country": "gb",
+    "expectedId": "vercel",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CLOUDFLARE 9628 LILLE",
+    "country": "fr",
+    "expectedId": "cloudflare",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PAYPAL *FIGMA 85488548",
+    "country": "de",
+    "expectedId": "figma",
+    "expectedAggregator": "paypal"
+  },
+  {
+    "statement": "NOTION #7468 OSAKA",
+    "country": "jp",
+    "expectedId": "notion",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PAYPAL *LINEAR 63886388",
+    "country": "us",
+    "expectedId": "linear",
+    "expectedAggregator": "paypal"
+  },
+  {
+    "statement": "AIRBNB.COM MANCHESTER",
+    "country": "gb",
+    "expectedId": "airbnb",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "IKEA 3148 HAMBURG",
+    "country": "de",
+    "expectedId": "ikea",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "MCDONALDS.COM SHIBUYA-KU TOKYO",
+    "country": "jp",
+    "expectedId": "mcdonalds",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "GOOGLE #9987 CHICAGO IL",
+    "country": "us",
+    "expectedId": "google",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PAYPAL *MICROSOFT 89078907",
+    "country": "gb",
+    "expectedId": "microsoft",
+    "expectedAggregator": "paypal"
+  },
+  {
+    "statement": "ADOBE.COM LYON",
+    "country": "fr",
+    "expectedId": "adobe",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PAYPAL *DROPBOX 67476747",
+    "country": "de",
+    "expectedId": "dropbox",
+    "expectedAggregator": "paypal"
+  },
+  {
+    "statement": "SLACK 5667 YOKOHAMA",
+    "country": "jp",
+    "expectedId": "slack",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PAYPAL *ZOOM 45874587",
+    "country": "us",
+    "expectedId": "zoom",
+    "expectedAggregator": "paypal"
+  },
+  {
+    "statement": "GOOGLE CLOUD #3507 LONDON",
+    "country": "gb",
+    "expectedId": "google-cloud",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "DIGITALOCEAN 2427 LILLE",
+    "country": "fr",
+    "expectedId": "digitalocean",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "YOUTUBE.COM MUENCHEN",
+    "country": "de",
+    "expectedId": "youtube",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "DISNEY+ #9266 OSAKA",
+    "country": "jp",
+    "expectedId": "disney-plus",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "APPLE MUSIC 8186 SEATTLE WA",
+    "country": "us",
+    "expectedId": "apple-music",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TWITCH.TV MANCHESTER",
+    "country": "gb",
+    "expectedId": "twitch",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "STEAM #6026 PARIS",
+    "country": "fr",
+    "expectedId": "steam",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PAYPAL *PLAYSTATION 49464946",
+    "country": "de",
+    "expectedId": "playstation",
+    "expectedAggregator": "paypal"
+  },
+  {
+    "statement": "XBOX.COM SHIBUYA-KU TOKYO",
+    "country": "jp",
+    "expectedId": "xbox",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PAYPAL *NINTENDO 27862786",
+    "country": "us",
+    "expectedId": "nintendo",
+    "expectedAggregator": "paypal"
+  },
+  {
+    "statement": "EBAY 1706 LEEDS",
+    "country": "gb",
+    "expectedId": "ebay",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ETSY.COM LYON",
+    "country": "fr",
+    "expectedId": "etsy",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SHOPIFY #8545 BERLIN",
+    "country": "de",
+    "expectedId": "shopify",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ALIEXPRESS 7465 YOKOHAMA",
+    "country": "jp",
+    "expectedId": "aliexpress",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TEMU.COM AUSTIN TX",
+    "country": "us",
+    "expectedId": "temu",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SHEIN #5305 LONDON",
+    "country": "gb",
+    "expectedId": "shein",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ZARA.COM MUENCHEN",
+    "country": "de",
+    "expectedId": "zara",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "NIKE #2065 OSAKA",
+    "country": "jp",
+    "expectedId": "nike",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SQ *BURGER KING SEATTLE WA",
+    "country": "us",
+    "expectedId": "burger-king",
+    "expectedAggregator": "square"
+  },
+  {
+    "statement": "KFC.COM MANCHESTER",
+    "country": "gb",
+    "expectedId": "kfc",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SUMUP *SUBWAY PARIS",
+    "country": "fr",
+    "expectedId": "subway",
+    "expectedAggregator": "sumup"
+  },
+  {
+    "statement": "DOMINOS 6744 HAMBURG",
+    "country": "de",
+    "expectedId": "dominos",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "EXPEDIA.COM SHIBUYA-KU TOKYO",
+    "country": "jp",
+    "expectedId": "expedia",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TRIPADVISOR #4584 CHICAGO IL",
+    "country": "us",
+    "expectedId": "tripadvisor",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "RYANAIR 3504 LEEDS",
+    "country": "gb",
+    "expectedId": "ryanair",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "EMIRATES.COM LYON",
+    "country": "fr",
+    "expectedId": "emirates",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "BOLT #1344 BERLIN",
+    "country": "de",
+    "expectedId": "bolt",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "DUOLINGO 9263 YOKOHAMA",
+    "country": "jp",
+    "expectedId": "duolingo",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PAYPAL *COURSERA 81838183",
+    "country": "us",
+    "expectedId": "coursera",
+    "expectedAggregator": "paypal"
+  },
+  {
+    "statement": "UDEMY #7103 LONDON",
+    "country": "gb",
+    "expectedId": "udemy",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PATREON 6023 LILLE",
+    "country": "fr",
+    "expectedId": "patreon",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "WESTERNUNION.COM MUENCHEN",
+    "country": "de",
+    "expectedId": "western-union",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PELOTON #3863 OSAKA",
+    "country": "jp",
+    "expectedId": "peloton",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "AT&T *PAYMENT 800-288-2020 TX",
+    "country": "us",
+    "expectedId": "att",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "BT GROUP PLC DD 4955 LEEDS",
+    "country": "gb",
+    "expectedId": "bt",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "DM DROGERIE MARKT 3872 BERLIN",
+    "country": "de",
+    "expectedId": "dm",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "KDDI AU PAY YOKOHAMA",
+    "country": "jp",
+    "expectedId": "au",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "BOOKING.COM HOTEL AMSTERDAM",
+    "country": "fr",
+    "expectedId": "booking",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "H&M 4225 LILLE",
+    "country": "fr",
+    "expectedId": "hm",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "AU BON PAIN BOSTON MA",
+    "country": null,
+    "expectedId": null,
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ANA SUSHI BAR SEATTLE WA",
+    "country": null,
+    "expectedId": null,
+    "expectedAggregator": null
+  },
+  {
+    "statement": "DM AUTO REPAIR LLC",
+    "country": null,
+    "expectedId": null,
+    "expectedAggregator": null
+  },
+  {
+    "statement": "DM DROGERIE MARKT 3872 BERLIN",
+    "country": null,
+    "expectedId": "dm",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "BT GROUP PLC DD 4955 LEEDS",
+    "country": null,
+    "expectedId": "bt",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "KDDI AU PAY YOKOHAMA",
+    "country": null,
+    "expectedId": "au",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "AT&T *PAYMENT 800-288-2020 TX",
+    "country": null,
+    "expectedId": "att",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "H&M 4225 LILLE",
+    "country": null,
+    "expectedId": "hm",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ADIDAS.COM 800-982-9337 OR",
+    "country": "us",
+    "expectedId": "adidas",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ADIDAS OUTLET STORE PARIS",
+    "country": "fr",
+    "expectedId": "adidas",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SAMSUNG ELECTRONICS AMERICA 800-726-7864 NJ",
+    "country": "us",
+    "expectedId": "samsung",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SAMSUNG.COM/UK CHERTSEY",
+    "country": "gb",
+    "expectedId": "samsung",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SONY ELECTRONICS INC SAN DIEGO CA",
+    "country": "us",
+    "expectedId": "sony",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SONY CENTRE LONDON",
+    "country": "gb",
+    "expectedId": "sony",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "LEGO.COM ENFIELD CT",
+    "country": "us",
+    "expectedId": "lego",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "LEGO STORE LEICESTER SQUARE LONDON",
+    "country": "gb",
+    "expectedId": "lego",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PUMA.COM BOSTON MA",
+    "country": "us",
+    "expectedId": "puma",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PUMA OUTLET ZWEIBRUECKEN",
+    "country": "de",
+    "expectedId": "puma",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "VINTED.CO.UK LUXEMBOURG LUX",
+    "country": "gb",
+    "expectedId": "vinted",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PAYPAL *VINTED 35314369001",
+    "country": "fr",
+    "expectedId": "vinted",
+    "expectedAggregator": "paypal"
+  },
+  {
+    "statement": "ASOS.COM LTD LONDON GBR",
+    "country": "gb",
+    "expectedId": "asos",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "WWW.ASOS.COM 0203 0000 LONDON",
+    "country": "gb",
+    "expectedId": "asos",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PRIMARK STORES LTD MANCHESTER",
+    "country": "gb",
+    "expectedId": "primark",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PRIMARK OXFORD STREET LONDON",
+    "country": "gb",
+    "expectedId": "primark",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TACO BELL #031234 AUSTIN TX",
+    "country": "us",
+    "expectedId": "taco-bell",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "DD *TACO BELL 855-973-1040",
+    "country": "us",
+    "expectedId": "taco-bell",
+    "expectedAggregator": "doordash"
+  },
+  {
+    "statement": "PIZZA HUT 034512 DALLAS TX",
+    "country": "us",
+    "expectedId": "pizza-hut",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PIZZAHUT.CO.UK DELIVERY",
+    "country": "gb",
+    "expectedId": "pizza-hut",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "WENDYS #3412 COLUMBUS OH",
+    "country": "us",
+    "expectedId": "wendys",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "WENDY'S 10234 ORLANDO FL",
+    "country": "us",
+    "expectedId": "wendys",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "FIVE GUYS 1234 ARLINGTON VA",
+    "country": "us",
+    "expectedId": "five-guys",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "FIVE GUYS BURGERS AND FRIES LONDON",
+    "country": "gb",
+    "expectedId": "five-guys",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "GLOVO BARCELONA ESP",
+    "country": null,
+    "expectedId": "glovo",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "GLOVOAPP.COM 28SEP MADRID",
+    "country": null,
+    "expectedId": "glovo",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "WOLT HELSINKI FIN",
+    "country": null,
+    "expectedId": "wolt",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "WOLT.COM BERLIN",
+    "country": "de",
+    "expectedId": "wolt",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "FRN* HOLD.FREE-NOW.COM HAMBURG",
+    "country": "de",
+    "expectedId": "free-now",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "FREENOW LONDON GBR",
+    "country": "gb",
+    "expectedId": "free-now",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "LIM*RIDE COST SAN FRANCISCO CA",
+    "country": "us",
+    "expectedId": "lime",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "LIMEBIKE 888-546-3345",
+    "country": "us",
+    "expectedId": "lime",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "FLIXBUS.COM MUENCHEN DEU",
+    "country": "de",
+    "expectedId": "flixbus",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "FLIXBUS DACH GMBH BERLIN",
+    "country": "de",
+    "expectedId": "flixbus",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PRIME VIDEO*2K4LM81X3 888-802-3080 WA",
+    "country": "us",
+    "expectedId": "prime-video",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "AMAZON PRIME VIDEO LUXEMBOURG",
+    "country": "de",
+    "expectedId": "prime-video",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "Audible*2R8XK19Q3 Amzn.com/bill NJ",
+    "country": "us",
+    "expectedId": "audible",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "AUDIBLE UK*7H3KD20P1 LONDON",
+    "country": "gb",
+    "expectedId": "audible",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "HELP.MAX.COM NEW YORK NY",
+    "country": "us",
+    "expectedId": "hbo-max",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "HBO MAX HBOMAX.COM NY",
+    "country": "us",
+    "expectedId": "hbo-max",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PARAMOUNT+ 888-274-5343 CA",
+    "country": "us",
+    "expectedId": "paramount-plus",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PARAMOUNTPLUS.COM LONDON",
+    "country": "gb",
+    "expectedId": "paramount-plus",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CRUNCHYROLL*MEMBERSHIP SAN FRANCISCO CA",
+    "country": "us",
+    "expectedId": "crunchyroll",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "DAZN LIMITED LONDON GB",
+    "country": "gb",
+    "expectedId": "dazn",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "DAZN.COM 0800 PAYMENT",
+    "country": "de",
+    "expectedId": "dazn",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "HULU 877-8244858 CA",
+    "country": "us",
+    "expectedId": "hulu",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "Hulu.com/bill Santa Monica CA",
+    "country": "us",
+    "expectedId": "hulu",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "FACEBK *MMT93T8LN2 fb.me/ads IE",
+    "country": "gb",
+    "expectedId": "meta",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "META VERIFIED MENLO PARK CA",
+    "country": "us",
+    "expectedId": "meta",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "LINKEDIN PRE*030912474 LNKD.IN/BILL CA",
+    "country": "us",
+    "expectedId": "linkedin",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "LinkedIn SN *026645004 Dublin",
+    "country": "gb",
+    "expectedId": "linkedin",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "X CORP. PAID FEATURES SAN FRANCISCO CA",
+    "country": "us",
+    "expectedId": "x",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TWITTER PAID FEATURES 4153222034",
+    "country": "us",
+    "expectedId": "x",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TIKTOK ADS SINGAPORE",
+    "country": null,
+    "expectedId": "tiktok",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TIKTOK*ADS DUBLIN IE",
+    "country": "gb",
+    "expectedId": "tiktok",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "DISCORD* NITROMONTHLY SAN FRANCISCO USA",
+    "country": "us",
+    "expectedId": "discord",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PAYPAL *DISCORD 4029357733",
+    "country": "us",
+    "expectedId": "discord",
+    "expectedAggregator": "paypal"
+  },
+  {
+    "statement": "CANVA* I04281-1234567 SURRY HILLS AU",
+    "country": null,
+    "expectedId": "canva",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CANVA.COM 8558254005 CA",
+    "country": "us",
+    "expectedId": "canva",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ATLASSIAN PTY LTD SYDNEY AU",
+    "country": null,
+    "expectedId": "atlassian",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ATLASSIAN 415-701-1110 CA",
+    "country": "us",
+    "expectedId": "atlassian",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "DNH*GODADDY#3412345678 480-505-8855 AZ",
+    "country": "us",
+    "expectedId": "godaddy",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "DNH*GODADDY.COM EUR",
+    "country": "de",
+    "expectedId": "godaddy",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SQSP* INV123456789 SQUARESPACE.COM NY",
+    "country": "us",
+    "expectedId": "squarespace",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SQSP* DOMAIN#81234567 DUBLIN",
+    "country": "gb",
+    "expectedId": "squarespace",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "WIX.COM*1012345678 TEL AVIV IL",
+    "country": null,
+    "expectedId": "wix",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "WIX.COM LTD 877-3923334",
+    "country": "us",
+    "expectedId": "wix",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "NAME-CHEAP.COM* 4A7K2Q PHOENIX AZ",
+    "country": "us",
+    "expectedId": "namecheap",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "NAMECHEAP.COM 323-375-2822",
+    "country": null,
+    "expectedId": "namecheap",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TINDER*GOLD 6175000000 TX",
+    "country": "us",
+    "expectedId": "tinder",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "GOOGLE *Tinder g.co/helppay#",
+    "country": "us",
+    "expectedId": "tinder",
+    "expectedAggregator": "google-pay"
+  },
+  {
+    "statement": "GRAMMARLY INC SAN FRANCISCO CA",
+    "country": "us",
+    "expectedId": "grammarly",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "GRAMMARLY*PREMIUM 8889887210",
+    "country": null,
+    "expectedId": "grammarly",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "NORDVPN.COM CHEYENNE WY",
+    "country": "us",
+    "expectedId": "nordvpn",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "NORD SECURITY AMSTERDAM",
+    "country": "de",
+    "expectedId": "nordvpn",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "EXPRESSVPN.COM 1-800-000-0000",
+    "country": null,
+    "expectedId": "expressvpn",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "1PASSWORD 1PASSWORD.COM ON",
+    "country": null,
+    "expectedId": "1password",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "AGILEBITS INC TORONTO",
+    "country": null,
+    "expectedId": "1password",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "GOOGLE *Google Play g.co/helppay#",
+    "country": "us",
+    "expectedId": "google-play",
+    "expectedAggregator": "google-pay"
+  },
+  {
+    "statement": "GOOGLE PLAY APP MOUNTAIN VIEW",
+    "country": null,
+    "expectedId": "google-play",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "EPIC GAMES STORE CARY NC",
+    "country": "us",
+    "expectedId": "epic-games",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "EPICGAMES.COM FORTNITE",
+    "country": null,
+    "expectedId": "epic-games",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ROBLOX CORPORATION 888-858-2569 CA",
+    "country": "us",
+    "expectedId": "roblox",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ROBLOX.COM SAN MATEO",
+    "country": null,
+    "expectedId": "roblox",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "RIOTGAM*LOL LW7MGPWPM6FE IRL",
+    "country": "gb",
+    "expectedId": "riot-games",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "RIOT GAMES, INC LOS ANGELES CA",
+    "country": "us",
+    "expectedId": "riot-games",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "EA *ORIGIN.COM help.ea.com CHE",
+    "country": "gb",
+    "expectedId": "ea",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ELECTRONIC ARTS REDWOOD CITY CA",
+    "country": "us",
+    "expectedId": "ea",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "UBISOFT EMEA MONTREUIL FR",
+    "country": "fr",
+    "expectedId": "ubisoft",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PAYPAL *UBISOFT 4029357733",
+    "country": null,
+    "expectedId": "ubisoft",
+    "expectedAggregator": "paypal"
+  },
+  {
+    "statement": "BLIZZARD ENT*BLIZZ ENT IRVINE CA",
+    "country": "us",
+    "expectedId": "battle-net",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "BLIZZARD ENTERTAIN EU.BATTLE.NET",
+    "country": "fr",
+    "expectedId": "battle-net",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "AGODA.COM BANGKOK TH",
+    "country": null,
+    "expectedId": "agoda",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "AGODA COMPANY PTE LTD SINGAPORE",
+    "country": null,
+    "expectedId": "agoda",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "HOTELS.COM 7212345678 BELLEVUE WA",
+    "country": "us",
+    "expectedId": "hotels-com",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "HOTELS.COM LONDON",
+    "country": "gb",
+    "expectedId": "hotels-com",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TRIP.COM SINGAPORE SG",
+    "country": null,
+    "expectedId": "trip-com",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CTRIP.COM SHANGHAI CN",
+    "country": null,
+    "expectedId": "trip-com",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SKYSCANNER LTD EDINBURGH",
+    "country": "gb",
+    "expectedId": "skyscanner",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "KAYAK.COM STAMFORD CT",
+    "country": "us",
+    "expectedId": "kayak",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "HERTZ RENT-A-CAR ORLANDO FL",
+    "country": "us",
+    "expectedId": "hertz",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "HERTZ UK LTD HEATHROW",
+    "country": "gb",
+    "expectedId": "hertz",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SIXT GMBH PULLACH",
+    "country": "de",
+    "expectedId": "sixt",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SIXT RENT A CAR LLC MIAMI FL",
+    "country": "us",
+    "expectedId": "sixt",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ACCOR HOTELS PARIS",
+    "country": "fr",
+    "expectedId": "accor",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "NOVOTEL LONDON WEST",
+    "country": "gb",
+    "expectedId": "accor",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "HOLIDAY INN EXPRESS LONDON",
+    "country": "gb",
+    "expectedId": "ihg",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "IHG HOTELS ATLANTA GA",
+    "country": "us",
+    "expectedId": "ihg",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "HYATT REGENCY CHICAGO IL",
+    "country": "us",
+    "expectedId": "hyatt",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "GRAND HYATT TOKYO",
+    "country": "jp",
+    "expectedId": "hyatt",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "QATAR AIRWAYS 1572345678901 DOHA",
+    "country": null,
+    "expectedId": "qatar-airways",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "QATAR AIR 1571234567890",
+    "country": null,
+    "expectedId": "qatar-airways",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TURKISH AIRLINES 2351234567890 ISTANBUL",
+    "country": null,
+    "expectedId": "turkish-airlines",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "THY TURK HAVA YOLLARI ISTANBUL",
+    "country": null,
+    "expectedId": "turkish-airlines",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "KLM ROYAL DUTCH AIRLINES 0741234567890",
+    "country": null,
+    "expectedId": "klm",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "KLM.COM AMSTELVEEN NL",
+    "country": null,
+    "expectedId": "klm",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "WIZZ AIR HUNGARY BUDAPEST",
+    "country": null,
+    "expectedId": "wizz-air",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "WIZZAIR.COM BUDAPEST HU",
+    "country": null,
+    "expectedId": "wizz-air",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SHELL OIL 57442627106 HOUSTON TX",
+    "country": "us",
+    "expectedId": "shell",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SHELL HARROW",
+    "country": "gb",
+    "expectedId": "shell",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "BP CONNECT LEEDS",
+    "country": "gb",
+    "expectedId": "bp",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "BP OIL UK LTD 0123 READING",
+    "country": "gb",
+    "expectedId": "bp",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ESSO SOUTHAMPTON SO15",
+    "country": "gb",
+    "expectedId": "esso",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ESSO STATION 1234 PARIS",
+    "country": "fr",
+    "expectedId": "esso",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "EXXON MOBIL 47712345 DALLAS TX",
+    "country": "us",
+    "expectedId": "exxon",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "EXXONMOBIL 9876 HOUSTON TX",
+    "country": "us",
+    "expectedId": "exxon",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TOTALENERGIES MARKETING FRANCE NANTERRE",
+    "country": "fr",
+    "expectedId": "totalenergies",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "STATION TOTAL ACCESS LYON",
+    "country": "fr",
+    "expectedId": "totalenergies",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CHEVRON 0204567 SAN JOSE CA",
+    "country": "us",
+    "expectedId": "chevron",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CHEVRON/EXTRAMILE 0301234 LOS ANGELES CA",
+    "country": "us",
+    "expectedId": "chevron",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TAOBAO.COM HANGZHOU CN",
+    "country": "cn",
+    "expectedId": "taobao",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "JD.COM BEIJING CN",
+    "country": "cn",
+    "expectedId": "jd-com",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "MEITUAN DIANPING BEIJING CN",
+    "country": "cn",
+    "expectedId": "meituan",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "DIDI CHUXING BEIJING CN",
+    "country": "cn",
+    "expectedId": "didi",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PINDUODUO SHANGHAI CN",
+    "country": "cn",
+    "expectedId": "pinduoduo",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CHINA EASTERN AIRLINES SHANGHAI",
+    "country": "cn",
+    "expectedId": "china-eastern",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "AIR CHINA LTD BEIJING",
+    "country": "cn",
+    "expectedId": "air-china",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CHINA SOUTHERN AIRLINES GUANGZHOU",
+    "country": "cn",
+    "expectedId": "china-southern",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "LUCKIN COFFEE 1024 SHANGHAI",
+    "country": "cn",
+    "expectedId": "luckin-coffee",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "MIXUE BINGCHENG ZHENGZHOU",
+    "country": "cn",
+    "expectedId": "mixue",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CHINA RAILWAY 12306 BEIJING",
+    "country": "cn",
+    "expectedId": "china-railway",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CHINA MOBILE GUANGDONG",
+    "country": "cn",
+    "expectedId": "china-mobile",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "HAIDILAO HOT POT BEIJING",
+    "country": "cn",
+    "expectedId": "haidilao",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "COUPANG SEOUL KR",
+    "country": "kr",
+    "expectedId": "coupang",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "NAVER FINANCIAL SEONGNAM KR",
+    "country": "kr",
+    "expectedId": "naver",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "WOOWA BROTHERS BAEMIN SEOUL",
+    "country": "kr",
+    "expectedId": "baemin",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "KAKAO MOBILITY SEONGNAM KR",
+    "country": "kr",
+    "expectedId": "kakao-t",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CU MYEONGDONG STAR SEOUL",
+    "country": "kr",
+    "expectedId": "cu",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "GS25 HONGDAE SEOUL KR",
+    "country": "kr",
+    "expectedId": "gs25",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CJ OLIVE YOUNG MYEONGDONG",
+    "country": "kr",
+    "expectedId": "olive-young",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "EMART SEONGSU SEOUL",
+    "country": "kr",
+    "expectedId": "emart",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "KOREAN AIR LINES CO SEOUL",
+    "country": "kr",
+    "expectedId": "korean-air",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "KORAIL TALK DAEJEON KR",
+    "country": "kr",
+    "expectedId": "korail",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SK TELECOM SEOUL KR",
+    "country": "kr",
+    "expectedId": "sk-telecom",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "KT CORPORATION SEONGNAM",
+    "country": "kr",
+    "expectedId": "kt",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PARIS BAGUETTE GANGNAM SEOUL",
+    "country": "kr",
+    "expectedId": "paris-baguette",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "FLIPKART INTERNET PVT LTD BANGALORE",
+    "country": "in",
+    "expectedId": "flipkart",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "BUNDL TECHNOLOGIES BANGALORE",
+    "country": "in",
+    "expectedId": "swiggy",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ZOMATO LTD GURGAON IN",
+    "country": "in",
+    "expectedId": "zomato",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "OLA CABS BANGALORE",
+    "country": "in",
+    "expectedId": "ola",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ONE97 COMMUNICATIONS NOIDA",
+    "country": "in",
+    "expectedId": "paytm",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "IRCTC E-TICKETING NEW DELHI",
+    "country": "in",
+    "expectedId": "irctc",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "INTERGLOBE AVIATION GURGAON",
+    "country": "in",
+    "expectedId": "indigo",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "AIR INDIA LTD NEW DELHI",
+    "country": "in",
+    "expectedId": "air-india",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "RELIANCE JIO INFOCOMM MUMBAI",
+    "country": "in",
+    "expectedId": "jio",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "BHARTI AIRTEL LTD GURGAON",
+    "country": "in",
+    "expectedId": "airtel",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "MYNTRA DESIGNS BANGALORE",
+    "country": "in",
+    "expectedId": "myntra",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "BLINKIT GURGAON IN",
+    "country": "in",
+    "expectedId": "blinkit",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "MAKEMYTRIP INDIA GURGAON",
+    "country": "in",
+    "expectedId": "makemytrip",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "RELIANCE SMART BAZAAR MUMBAI",
+    "country": "in",
+    "expectedId": "reliance-retail",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TIM HORTONS #2216 TORONTO ON",
+    "country": "ca",
+    "expectedId": "tim-hortons",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "LOBLAWS #1012 TORONTO ON",
+    "country": "ca",
+    "expectedId": "loblaws",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SHOPPERS DRUG MART #0809 VANCOUVER BC",
+    "country": "ca",
+    "expectedId": "shoppers-drug-mart",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CANADIAN TIRE #145 CALGARY AB",
+    "country": "ca",
+    "expectedId": "canadian-tire",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SOBEYS #872 HALIFAX NS",
+    "country": "ca",
+    "expectedId": "sobeys",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "DOLLARAMA # 1093 MONTREAL QC",
+    "country": "ca",
+    "expectedId": "dollarama",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PETRO-CANADA 12345 OTTAWA ON",
+    "country": "ca",
+    "expectedId": "petro-canada",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ROGERS ******4821 TORONTO ON",
+    "country": "ca",
+    "expectedId": "rogers",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "BELL CANADA (OB) MONTREAL QC",
+    "country": "ca",
+    "expectedId": "bell-canada",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TELUS MOBILITY PREAUTH BURNABY BC",
+    "country": "ca",
+    "expectedId": "telus",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "AIR CANADA 0142112345678 WINNIPEG MB",
+    "country": "ca",
+    "expectedId": "air-canada",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "WESTJET 8381234567890 CALGARY AB",
+    "country": "ca",
+    "expectedId": "westjet",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SKIPTHEDISHES WINNIPEG MB",
+    "country": "ca",
+    "expectedId": "skipthedishes",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "LCBO/RAO #0217 TORONTO ON",
+    "country": "ca",
+    "expectedId": "lcbo",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "WOOLWORTHS 3254 BONDI JUNCTI AU",
+    "country": "au",
+    "expectedId": "woolworths",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "COLES 0745 SURRY HILLS AU",
+    "country": "au",
+    "expectedId": "coles",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "BUNNINGS 382000 ALEXANDRIA AU",
+    "country": "au",
+    "expectedId": "bunnings",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "KMART 1067 CHADSTONE AU",
+    "country": "au",
+    "expectedId": "kmart-au",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "BIG W 0312 PARRAMATTA AU",
+    "country": "au",
+    "expectedId": "big-w",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CHEMIST WAREHOUSE RICHMOND AU",
+    "country": "au",
+    "expectedId": "chemist-warehouse",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "JB HI FI CHATSWOOD AU",
+    "country": "au",
+    "expectedId": "jb-hi-fi",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TELSTRA CORP LTD MELBOURNE AU",
+    "country": "au",
+    "expectedId": "telstra",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "OPTUS BILLING SERVICES MACQUARIE PA AU",
+    "country": "au",
+    "expectedId": "optus",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "QANTAS AIRWAYS 0812345678 MASCOT AU",
+    "country": "au",
+    "expectedId": "qantas",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TRANSPORTFORNSW OPAL CHIPPENDALE AU",
+    "country": "au",
+    "expectedId": "transport-nsw",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "HUNGRY JACKS PTY LTD BLACKTOWN AU",
+    "country": "au",
+    "expectedId": "hungry-jacks",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "AMPOL FOODARY ALEXANDRIA AU",
+    "country": "au",
+    "expectedId": "ampol",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "MYER BOURKE ST MELBOURNE AU",
+    "country": "au",
+    "expectedId": "myer",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "GRAB* A-7KQ2XWZGWKZ3AV SINGAPORE SG",
+    "country": "sg",
+    "expectedId": "grab",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "NTUC FP-TAMPINES MALL SINGAPORE SG",
+    "country": "sg",
+    "expectedId": "fairprice",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "COLD STORAGE-GREAT WORLD SINGAPORE SG",
+    "country": "sg",
+    "expectedId": "cold-storage",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SHENG SIONG SUPERMARKET SINGAPORE SG",
+    "country": "sg",
+    "expectedId": "sheng-siong",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "GUARDIAN HEALTH & BEAUTY SINGAPORE SG",
+    "country": "sg",
+    "expectedId": "guardian-sg",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "WATSONS PERSONAL CARE ST SINGAPORE SG",
+    "country": "sg",
+    "expectedId": "watsons",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SINGTEL-MOBILE BILL SINGAPORE SG",
+    "country": "sg",
+    "expectedId": "singtel",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "STARHUB LTD SINGAPORE SG",
+    "country": "sg",
+    "expectedId": "starhub",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SINGAPORE AIRLINES 6181234567890 SINGAPORE SG",
+    "country": "sg",
+    "expectedId": "singapore-airlines",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "BUS/MRT 512345678 SINGAPORE SG",
+    "country": "sg",
+    "expectedId": "simplygo",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "FOODPANDA SINGAPORE SINGAPORE SG",
+    "country": "sg",
+    "expectedId": "foodpanda",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SHOPEE SINGAPORE MP SINGAPORE SG",
+    "country": "sg",
+    "expectedId": "shopee",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "LAZADA SINGAPORE SINGAPORE SG",
+    "country": "sg",
+    "expectedId": "lazada",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "COMFORTDELGRO TAXI SINGAPORE SG",
+    "country": "sg",
+    "expectedId": "comfortdelgro",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ESSELUNGA SPA MILANO VIALE PIAVE",
+    "country": "it",
+    "expectedId": "esselunga",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CONAD CITY ROMA VIA NAZIONALE",
+    "country": "it",
+    "expectedId": "conad",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "COOP ALLEANZA 3.0 BOLOGNA",
+    "country": "it",
+    "expectedId": "coop-italia",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "EUROSPIN ITALIA SPA VERONA",
+    "country": "it",
+    "expectedId": "eurospin",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TRENITALIA SPA ROMA",
+    "country": "it",
+    "expectedId": "trenitalia",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ITALOTRENO.IT ROMA",
+    "country": "it",
+    "expectedId": "italo",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ITA AIRWAYS 0551234567890",
+    "country": "it",
+    "expectedId": "ita-airways",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "AUTOSTRADE PER L'ITALIA BARRIERA MILANO SUD",
+    "country": "it",
+    "expectedId": "autostrade",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TIM SPA RICARICA ONLINE",
+    "country": "it",
+    "expectedId": "tim",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "WINDTRE SPA RICARICA",
+    "country": "it",
+    "expectedId": "windtre",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ENILIVE STATION 51234 TORINO",
+    "country": "it",
+    "expectedId": "enilive",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "MEDIAWORLD ITALIA ARESE",
+    "country": "it",
+    "expectedId": "mediaworld",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ALBERT HEIJN 1428 AMSTERDAM",
+    "country": "nl",
+    "expectedId": "albert-heijn",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "JUMBO SUPERMARKTEN UTRECHT",
+    "country": "nl",
+    "expectedId": "jumbo",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "NS GROEP IZ NS REIZIGERS UTRECHT",
+    "country": "nl",
+    "expectedId": "ns",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "GVB AMSTERDAM OV CHIPKAART",
+    "country": "nl",
+    "expectedId": "gvb",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "KRUIDVAT 7812 ROTTERDAM",
+    "country": "nl",
+    "expectedId": "kruidvat",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ETOS 1234 HAARLEM",
+    "country": "nl",
+    "expectedId": "etos",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "HEMA AMSTERDAM KALVERSTRAAT",
+    "country": "nl",
+    "expectedId": "hema",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "BOL.COM BV UTRECHT",
+    "country": "nl",
+    "expectedId": "bol",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "COOLBLUE BV ROTTERDAM",
+    "country": "nl",
+    "expectedId": "coolblue",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "KPN BV DEN HAAG",
+    "country": "nl",
+    "expectedId": "kpn",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ODIDO NETHERLANDS BV",
+    "country": "nl",
+    "expectedId": "odido",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "THUISBEZORGD.NL AMSTERDAM",
+    "country": "nl",
+    "expectedId": "thuisbezorgd",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TRANSAVIA AIRLINES SCHIPHOL",
+    "country": "nl",
+    "expectedId": "transavia",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "MIGROS MM ZUERICH LIMMATPLATZ",
+    "country": "ch",
+    "expectedId": "migros",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "MIGROLINO BERN BAHNHOF",
+    "country": "ch",
+    "expectedId": "migrolino",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "COOP PRONTO 4321 BERN",
+    "country": "ch",
+    "expectedId": "coop-ch",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "DENNER AG LUZERN",
+    "country": "ch",
+    "expectedId": "denner",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "VOLG LADEN GRINDELWALD",
+    "country": "ch",
+    "expectedId": "volg",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SBB CFF FFS ZUERICH HB",
+    "country": "ch",
+    "expectedId": "sbb",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "POSTAUTO AG BERN",
+    "country": "ch",
+    "expectedId": "postauto",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SWISS INTL AIR LINES 7241234567890",
+    "country": "ch",
+    "expectedId": "swiss",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SWISSCOM SCHWEIZ AG WORBLAUFEN",
+    "country": "ch",
+    "expectedId": "swisscom",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "DIGITEC GALAXUS AG ZUERICH",
+    "country": "ch",
+    "expectedId": "galaxus",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "K KIOSK ZUERICH HB",
+    "country": "ch",
+    "expectedId": "k-kiosk",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "IFD*RESTAURANTE SABOR CASEIRO SAO PAULO BR",
+    "country": "br",
+    "expectedId": "ifood",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "MERCADOLIVRE*3PRODUTOS OSASCO BR",
+    "country": "br",
+    "expectedId": "mercado-livre",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "99APP *99POP SAO PAULO BR",
+    "country": "br",
+    "expectedId": "99app",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PAO DE ACUCAR-1234 SAO PAULO BR",
+    "country": "br",
+    "expectedId": "pao-de-acucar",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ASSAI ATACADISTA LJ 045 SAO PAULO BR",
+    "country": "br",
+    "expectedId": "assai",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "MAGAZINE LUIZA S/A FRANCA BR",
+    "country": "br",
+    "expectedId": "magalu",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CASAS BAHIA 1023 SAO CAETANO DO SUL",
+    "country": "br",
+    "expectedId": "casas-bahia",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "DROGASIL 2345 SAO PAULO BR",
+    "country": "br",
+    "expectedId": "drogasil",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "AUTO POSTO PETROBRAS CENTRO CURITIBA BR",
+    "country": "br",
+    "expectedId": "petrobras",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TAM LINHAS AEREAS S/A SAO PAULO BR",
+    "country": "br",
+    "expectedId": "latam",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "GOL LINHAS AEREAS SA SAO PAULO BR",
+    "country": "br",
+    "expectedId": "gol",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "AZUL LINHAS AEREAS BARUERI BR",
+    "country": "br",
+    "expectedId": "azul",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "OXXO CUAUHTEMOC CDMX MX",
+    "country": "mx",
+    "expectedId": "oxxo",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "BODEGA AURRERA IZTAPALAPA CDMX",
+    "country": "mx",
+    "expectedId": "bodega-aurrera",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TIENDAS SORIANA SA DE CV MONTERREY",
+    "country": "mx",
+    "expectedId": "soriana",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CHEDRAUI SELECTO XALAPA VER MX",
+    "country": "mx",
+    "expectedId": "chedraui",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "DISTRIBUIDORA LIVERPOOL INSURGENTES CDMX",
+    "country": "mx",
+    "expectedId": "liverpool",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "COPPEL SA DE CV CULIACAN SIN",
+    "country": "mx",
+    "expectedId": "coppel",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "FARMACIAS GUADALAJARA SUC 123 ZAPOPAN",
+    "country": "mx",
+    "expectedId": "farmacias-guadalajara",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "GASOLINERA PEMEX 5678 QUERETARO",
+    "country": "mx",
+    "expectedId": "pemex",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "RADIOMOVIL DIPSA TELCEL CDMX",
+    "country": "mx",
+    "expectedId": "telcel",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "AEROVIAS DE MEXICO SA DE CV CDMX",
+    "country": "mx",
+    "expectedId": "aeromexico",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "VOLARIS.COM ZAPOPAN JAL",
+    "country": "mx",
+    "expectedId": "volaris",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "RAPPI*RAPPI MEXICO CDMX",
+    "country": "mx",
+    "expectedId": "rappi",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "MERCADONA VALENCIA ES",
+    "country": "es",
+    "expectedId": "mercadona",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "EL CORTE INGLES CASTELLANA MADRID",
+    "country": "es",
+    "expectedId": "el-corte-ingles",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "EROSKI CITY BILBAO ES",
+    "country": "es",
+    "expectedId": "eroski",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ALCAMPO SA LA VAGUADA MADRID",
+    "country": "es",
+    "expectedId": "alcampo",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "E.S. REPSOL CAMPSA MADRID",
+    "country": "es",
+    "expectedId": "repsol",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "E.S. CEPSA SEVILLA ES",
+    "country": "es",
+    "expectedId": "moeve",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TELEFONICA DE ESPANA SAU MADRID",
+    "country": "es",
+    "expectedId": "movistar",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "IBERIA LAE SA OPERADORA MADRID",
+    "country": "es",
+    "expectedId": "iberia",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "VUELING AIRLINES BARCELONA ES",
+    "country": "es",
+    "expectedId": "vueling",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "RENFE VIAJEROS SME SA MADRID",
+    "country": "es",
+    "expectedId": "renfe",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CABIFY ESPANA SLU MADRID",
+    "country": "es",
+    "expectedId": "cabify",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "LULU HYPERMARKET AL BARSHA DUBAI AE",
+    "country": "ae",
+    "expectedId": "lulu-hypermarket",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SPINNEYS DUBAI MARINA DUBAI AE",
+    "country": "ae",
+    "expectedId": "spinneys",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TALABAT.COM DUBAI AE",
+    "country": "ae",
+    "expectedId": "talabat",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CAREEM NETWORKS FZ LLC DUBAI AE",
+    "country": "ae",
+    "expectedId": "careem",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "NOON.COM ECOMMERCE DUBAI AE",
+    "country": "ae",
+    "expectedId": "noon",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ETISALAT BY E& ABU DHABI AE",
+    "country": "ae",
+    "expectedId": "e-and",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "DU TELECOM ONLINE PAYMENT DUBAI AE",
+    "country": "ae",
+    "expectedId": "du-ae",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ADNOC DISTRIBUTION 842 ABU DHABI AE",
+    "country": "ae",
+    "expectedId": "adnoc-distribution",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ENOC RETAIL SITE 1045 DUBAI AE",
+    "country": "ae",
+    "expectedId": "enoc",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ETIHAD AIRWAYS ABU DHABI AE",
+    "country": "ae",
+    "expectedId": "etihad-airways",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "RTA DUBAI NOL TOPUP DUBAI AE",
+    "country": "ae",
+    "expectedId": "rta-dubai",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "STC SAUDI TELECOM RIYADH SA",
+    "country": "sa",
+    "expectedId": "stc",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "MOBILY ETIHAD ETISALAT RIYADH SA",
+    "country": "sa",
+    "expectedId": "mobily",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ZAIN KSA ONLINE RIYADH SA",
+    "country": "sa",
+    "expectedId": "zain-ksa",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "HYPERPANDA RIYADH PARK RIYADH SA",
+    "country": "sa",
+    "expectedId": "panda",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "AL OTHAIM MARKETS BR 112 RIYADH SA",
+    "country": "sa",
+    "expectedId": "al-othaim",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ALBAIK FOOD SYSTEMS JEDDAH SA",
+    "country": "sa",
+    "expectedId": "albaik",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "HUNGERSTATION RIYADH SA",
+    "country": "sa",
+    "expectedId": "hungerstation",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "JAHEZ INTERNATIONAL RIYADH SA",
+    "country": "sa",
+    "expectedId": "jahez",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SAUDI ARABIAN AIRLINES JEDDAH SA",
+    "country": "sa",
+    "expectedId": "saudia",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "FLYNAS AIRLINES RIYADH SA",
+    "country": "sa",
+    "expectedId": "flynas",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "JARIR BOOKSTORE OLAYA RIYADH SA",
+    "country": "sa",
+    "expectedId": "jarir-bookstore",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SASCO FUEL STATION 418 RIYADH SA",
+    "country": "sa",
+    "expectedId": "sasco",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "MIGROS TICARET A.S. KADIKOY ISTANBUL TR",
+    "country": "tr",
+    "expectedId": "migros-tr",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "BIM BIRLESIK MAGAZALAR BESIKTAS TR",
+    "country": "tr",
+    "expectedId": "bim",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "A101 YENI MAGAZACILIK ANKARA TR",
+    "country": "tr",
+    "expectedId": "a101",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SOK MARKETLER TICARET ISTANBUL TR",
+    "country": "tr",
+    "expectedId": "sok-market",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TRENDYOL.COM ISTANBUL TR",
+    "country": "tr",
+    "expectedId": "trendyol",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "HEPSIBURADA.COM ISTANBUL TR",
+    "country": "tr",
+    "expectedId": "hepsiburada",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "GETIR PERAKENDE LOJISTIK ISTANBUL TR",
+    "country": "tr",
+    "expectedId": "getir",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "YEMEKSEPETI.COM ISTANBUL TR",
+    "country": "tr",
+    "expectedId": "yemeksepeti",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TURKCELL ILETISIM HIZMETLERI ISTANBUL TR",
+    "country": "tr",
+    "expectedId": "turkcell",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TURK TELEKOMUNIKASYON A.S. ANKARA TR",
+    "country": "tr",
+    "expectedId": "turk-telekom",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "OPET PETROLCULUK A.S. ISTANBUL TR",
+    "country": "tr",
+    "expectedId": "opet",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PEGASUS HAVA TASIMACILIGI ISTANBUL TR",
+    "country": "tr",
+    "expectedId": "pegasus-airlines",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "BIEDRONKA 2418 WARSZAWA PL",
+    "country": "pl",
+    "expectedId": "biedronka",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ZABKA Z5412 KRAKOW PL",
+    "country": "pl",
+    "expectedId": "zabka",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ALLEGRO.PL POZNAN PL",
+    "country": "pl",
+    "expectedId": "allegro",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ORLEN STACJA 1423 WARSZAWA PL",
+    "country": "pl",
+    "expectedId": "orlen",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "INPOST SP Z O O KRAKOW PL",
+    "country": "pl",
+    "expectedId": "inpost",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "P4 SP Z O O PLAY WARSZAWA PL",
+    "country": "pl",
+    "expectedId": "play-pl",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "POLKOMTEL PLUS.PL WARSZAWA PL",
+    "country": "pl",
+    "expectedId": "plus-pl",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "LOT POLISH AIRLINES WARSZAWA PL",
+    "country": "pl",
+    "expectedId": "lot-polish-airlines",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PKP INTERCITY S.A. WARSZAWA PL",
+    "country": "pl",
+    "expectedId": "pkp-intercity",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PYSZNE.PL WROCLAW PL",
+    "country": "pl",
+    "expectedId": "pyszne-pl",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "EMPIK.COM WARSZAWA PL",
+    "country": "pl",
+    "expectedId": "empik",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PEPCO POLAND 0342 GDANSK PL",
+    "country": "pl",
+    "expectedId": "pepco",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ICA SUPERMARKET MEDBORGARPLATSEN STOCKHOLM SE",
+    "country": "se",
+    "expectedId": "ica",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "STORA COOP BROMMA STOCKHOLM SE",
+    "country": "se",
+    "expectedId": "coop-se",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SYSTEMBOLAGET DROTTNINGGATAN STOCKHOLM SE",
+    "country": "se",
+    "expectedId": "systembolaget",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PRESSBYRAN T-CENTRALEN STOCKHOLM SE",
+    "country": "se",
+    "expectedId": "pressbyran",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SJ AB BILJETT STOCKHOLM SE",
+    "country": "se",
+    "expectedId": "sj",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SL BILJETT STOCKHOLM SE",
+    "country": "se",
+    "expectedId": "sl-stockholm",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SAS SCANDINAVIAN AIRLINES STOCKHOLM SE",
+    "country": "se",
+    "expectedId": "sas",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TELIA SVERIGE AB SOLNA SE",
+    "country": "se",
+    "expectedId": "telia",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PREEM STATION GOTEBORG SE",
+    "country": "se",
+    "expectedId": "preem",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "MAX BURGERS HAMNGATAN STOCKHOLM SE",
+    "country": "se",
+    "expectedId": "max-burgers",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "FOODORA AB STOCKHOLM SE",
+    "country": "se",
+    "expectedId": "foodora",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ELGIGANTEN KUNGENS KURVA HUDDINGE SE",
+    "country": "se",
+    "expectedId": "elgiganten",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "INDOMARET SUDIRMAN JAKARTA ID",
+    "country": "id",
+    "expectedId": "indomaret",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ALFAMART KEMANG RAYA JAKARTA ID",
+    "country": "id",
+    "expectedId": "alfamart",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "GOJEK GOFOOD JAKARTA SELATAN ID",
+    "country": "id",
+    "expectedId": "gojek",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TOKOPEDIA.COM JAKARTA ID",
+    "country": "id",
+    "expectedId": "tokopedia",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "BLIBLI.COM JAKARTA BARAT ID",
+    "country": "id",
+    "expectedId": "blibli",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TRAVELOKA.COM JAKARTA ID",
+    "country": "id",
+    "expectedId": "traveloka",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "GARUDA INDONESIA TANGERANG ID",
+    "country": "id",
+    "expectedId": "garuda-indonesia",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SPBU PERTAMINA 31.12902 JAKARTA ID",
+    "country": "id",
+    "expectedId": "pertamina",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "MYTELKOMSEL BILLING JAKARTA ID",
+    "country": "id",
+    "expectedId": "telkomsel",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "KOPI KENANGAN GRAND INDONESIA ID",
+    "country": "id",
+    "expectedId": "kopi-kenangan",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "MYBLUEBIRD TAXI JAKARTA ID",
+    "country": "id",
+    "expectedId": "bluebird",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PLN MOBILE ELECTRICITY JAKARTA ID",
+    "country": "id",
+    "expectedId": "pln",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "LOTUS'S RAMA IV BANGKOK TH",
+    "country": "th",
+    "expectedId": "lotuss",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "BIG C SUPERCENTER RATCHADAMRI TH",
+    "country": "th",
+    "expectedId": "big-c",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TOPS FOOD HALL CENTRALWORLD TH",
+    "country": "th",
+    "expectedId": "tops-th",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PTT STATION VIBHAVADI BANGKOK TH",
+    "country": "th",
+    "expectedId": "ptt-station",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "BEM MRT CONTACTLESS BANGKOK TH",
+    "country": "th",
+    "expectedId": "mrt-bangkok",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "AIS MOBILE POSTPAID BANGKOK TH",
+    "country": "th",
+    "expectedId": "ais",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TRUEMOVE H BILLING BANGKOK TH",
+    "country": "th",
+    "expectedId": "true-th",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CENTRAL DEPT STORE CHIDLOM BKK TH",
+    "country": "th",
+    "expectedId": "central-retail",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "THAI AIRWAYS INTL BANGKOK TH",
+    "country": "th",
+    "expectedId": "thai-airways",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "MK RESTAURANT SIAM PARAGON TH",
+    "country": "th",
+    "expectedId": "mk-restaurants",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "LINEMAN WONGNAI BANGKOK TH",
+    "country": "th",
+    "expectedId": "line-man",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CAFE AMAZON SUKHUMVIT BANGKOK TH",
+    "country": "th",
+    "expectedId": "cafe-amazon",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "THE GIOI DI DONG HO CHI MINH VN",
+    "country": "vn",
+    "expectedId": "the-gioi-di-dong",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "XANH SM TAXI HA NOI VN",
+    "country": "vn",
+    "expectedId": "xanh-sm",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "WINMART+ NGUYEN HUE HO CHI MINH VN",
+    "country": "vn",
+    "expectedId": "winmart",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TIKI.VN HO CHI MINH VN",
+    "country": "vn",
+    "expectedId": "tiki",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "FPT TELECOM JSC HA NOI VN",
+    "country": "vn",
+    "expectedId": "fpt-telecom",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "VIETTEL TELECOM HA NOI VN",
+    "country": "vn",
+    "expectedId": "viettel",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "MOBIFONE BILLING HA NOI VN",
+    "country": "vn",
+    "expectedId": "mobifone",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PETROLIMEX CHXD 01 HA NOI VN",
+    "country": "vn",
+    "expectedId": "petrolimex",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "VIETNAM AIRLINES HA NOI VN",
+    "country": "vn",
+    "expectedId": "vietnam-airlines",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "VIETJETAIR.COM HO CHI MINH VN",
+    "country": "vn",
+    "expectedId": "vietjet-air",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "HIGHLANDS COFFEE DIST 1 HCMC VN",
+    "country": "vn",
+    "expectedId": "highlands-coffee",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "EVNHCMC ELECTRICITY BILL HCMC VN",
+    "country": "vn",
+    "expectedId": "evn",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PXMART DAAN STORE TAIPEI TW",
+    "country": "tw",
+    "expectedId": "px-mart",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "MOMOSHOP.COM.TW TAIPEI TW",
+    "country": "tw",
+    "expectedId": "momo-tw",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PCHOME 24H SHOPPING TAIPEI TW",
+    "country": "tw",
+    "expectedId": "pchome",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CPC GAS STATION XINYI TAIPEI TW",
+    "country": "tw",
+    "expectedId": "cpc-taiwan",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CHUNGHWA TELECOM BILL TAIPEI TW",
+    "country": "tw",
+    "expectedId": "chunghwa-telecom",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TAIWAN MOBILE TELECOM TAIPEI TW",
+    "country": "tw",
+    "expectedId": "taiwan-mobile",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "THSRC T-EXPRESS TAIPEI TW",
+    "country": "tw",
+    "expectedId": "thsr",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "EVA AIRWAYS CORP TAIPEI TW",
+    "country": "tw",
+    "expectedId": "eva-air",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CHINA AIRLINES TAOYUAN TW",
+    "country": "tw",
+    "expectedId": "china-airlines",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "LOUISA COFFEE ZHONGXIAO TAIPEI TW",
+    "country": "tw",
+    "expectedId": "louisa-coffee",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TAIWAN POWER COMPANY TAIPEI TW",
+    "country": "tw",
+    "expectedId": "taipower",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "DIN TAI FUNG TAIPEI 101 TAIPEI TW",
+    "country": "tw",
+    "expectedId": "din-tai-fung",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "WELLCOME SUPERMARKET CAUSEWAY BAY HK",
+    "country": "hk",
+    "expectedId": "wellcome",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PARKNSHOP WAN CHAI HONG KONG HK",
+    "country": "hk",
+    "expectedId": "parknshop",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "HKTVMALL HONG KONG HK",
+    "country": "hk",
+    "expectedId": "hktvmall",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "MTR CORPORATION HONG KONG HK",
+    "country": "hk",
+    "expectedId": "mtr",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CATHAY PACIFIC AIRWAYS HONG KONG HK",
+    "country": "hk",
+    "expectedId": "cathay-pacific",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "HK EXPRESS AIRWAYS HONG KONG HK",
+    "country": "hk",
+    "expectedId": "hk-express",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CAFE DE CORAL CENTRAL HONG KONG HK",
+    "country": "hk",
+    "expectedId": "cafe-de-coral",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TOWNGAS HONG KONG BILL HK",
+    "country": "hk",
+    "expectedId": "towngas",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "MANNINGS TSIM SHA TSUI HK",
+    "country": "hk",
+    "expectedId": "mannings",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SMARTONE MOBILE COMMS HONG KONG HK",
+    "country": "hk",
+    "expectedId": "smartone",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "HKT CSL MOBILE BILL HONG KONG HK",
+    "country": "hk",
+    "expectedId": "hkt",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CLP POWER HONG KONG LTD HK",
+    "country": "hk",
+    "expectedId": "clp-power",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ROBINHOOD *4829 US",
+    "country": "us",
+    "expectedId": "robinhood",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "COINBASE *4829 US",
+    "country": "us",
+    "expectedId": "coinbase",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "BINANCE *4829 US",
+    "country": "us",
+    "expectedId": "binance",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ZERODHA *4829 IN",
+    "country": "in",
+    "expectedId": "zerodha",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TRADINGVIEW *4829 US",
+    "country": "us",
+    "expectedId": "tradingview",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "INTUIT *4829 US",
+    "country": "us",
+    "expectedId": "intuit",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "QUICKBOOKS *4829 US",
+    "country": "us",
+    "expectedId": "quickbooks",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "XERO *4829 AU",
+    "country": "au",
+    "expectedId": "xero",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "AFTERPAY *4829 AU",
+    "country": "au",
+    "expectedId": "afterpay",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CASTORAMA *4829 FR",
+    "country": "fr",
+    "expectedId": "castorama",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TRULIA *4829 US",
+    "country": "us",
+    "expectedId": "trulia",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "KHAN ACADEMY *4829 US",
+    "country": "us",
+    "expectedId": "khan-academy",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SKILLSHARE *4829 US",
+    "country": "us",
+    "expectedId": "skillshare",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CODECADEMY *4829 US",
+    "country": "us",
+    "expectedId": "codecademy",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "EDX.ORG *4829 US",
+    "country": "us",
+    "expectedId": "edx",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "QUIZLET *4829 US",
+    "country": "us",
+    "expectedId": "quizlet",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PLURALSIGHT *4829 US",
+    "country": "us",
+    "expectedId": "pluralsight",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "DATACAMP *4829 US",
+    "country": "us",
+    "expectedId": "datacamp",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "KAHOOT *4829 US",
+    "country": "us",
+    "expectedId": "kahoot",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "UDACITY *4829 US",
+    "country": "us",
+    "expectedId": "udacity",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "LEETCODE *4829 US",
+    "country": "us",
+    "expectedId": "leetcode",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ANKI *4829 US",
+    "country": "us",
+    "expectedId": "anki",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "MONEYGRAM *4829 US",
+    "country": "us",
+    "expectedId": "moneygram",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PAYONEER *4829 US",
+    "country": "us",
+    "expectedId": "payoneer",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PHONEPE *4829 IN",
+    "country": "in",
+    "expectedId": "phonepe",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "RAZORPAY *4829 IN",
+    "country": "in",
+    "expectedId": "razorpay",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PIX TRANSFER *4829 BR",
+    "country": "br",
+    "expectedId": "pix",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PICPAY *4829 BR",
+    "country": "br",
+    "expectedId": "picpay",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "STRAVA *4829 US",
+    "country": "us",
+    "expectedId": "strava",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "HEADSPACE *4829 US",
+    "country": "us",
+    "expectedId": "headspace",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "FITBIT *4829 US",
+    "country": "us",
+    "expectedId": "fitbit",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "GARMIN *4829 US",
+    "country": "us",
+    "expectedId": "garmin",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ALLTRAILS *4829 US",
+    "country": "us",
+    "expectedId": "alltrails",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "KOMOOT *4829 DE",
+    "country": "de",
+    "expectedId": "komoot",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "EVENTBRITE *4829 US",
+    "country": "us",
+    "expectedId": "eventbrite",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "STUBHUB *4829 US",
+    "country": "us",
+    "expectedId": "stubhub",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SEATGEEK *4829 US",
+    "country": "us",
+    "expectedId": "seatgeek",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "FANDANGO *4829 US",
+    "country": "us",
+    "expectedId": "fandango",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SQUARE ENIX *4829 JP",
+    "country": "jp",
+    "expectedId": "square-enix",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SEGA *4829 JP",
+    "country": "jp",
+    "expectedId": "sega",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "GOG.COM *4829 PL",
+    "country": "pl",
+    "expectedId": "gog",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "HUMBLE BUNDLE *4829 US",
+    "country": "us",
+    "expectedId": "humble-bundle",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ITCH.IO *4829 US",
+    "country": "us",
+    "expectedId": "itch-io",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CHESS.COM *4829 US",
+    "country": "us",
+    "expectedId": "chess-com",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TIDAL *4829 US",
+    "country": "us",
+    "expectedId": "tidal",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SOUNDCLOUD *4829 DE",
+    "country": "de",
+    "expectedId": "soundcloud",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "BILIBILI *4829 CN",
+    "country": "cn",
+    "expectedId": "bilibili",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "MUBI *4829 GB",
+    "country": "gb",
+    "expectedId": "mubi",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SUBSTACK *4829 US",
+    "country": "us",
+    "expectedId": "substack",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "MEDIUM *4829 US",
+    "country": "us",
+    "expectedId": "medium",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "NEBULA *4829 US",
+    "country": "us",
+    "expectedId": "nebula",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PLEX *4829 US",
+    "country": "us",
+    "expectedId": "plex",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SKY UK *4829 GB",
+    "country": "gb",
+    "expectedId": "sky",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "VIAPLAY *4829 SE",
+    "country": "se",
+    "expectedId": "viaplay",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "NYTIMES *4829 US",
+    "country": "us",
+    "expectedId": "nyt",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "HETZNER *4829 DE",
+    "country": "de",
+    "expectedId": "hetzner",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "OVHCLOUD *4829 FR",
+    "country": "fr",
+    "expectedId": "ovhcloud",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SCALEWAY *4829 FR",
+    "country": "fr",
+    "expectedId": "scaleway",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SUPABASE *4829 US",
+    "country": "us",
+    "expectedId": "supabase",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "RENDER *4829 US",
+    "country": "us",
+    "expectedId": "render",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "RAILWAY *4829 US",
+    "country": "us",
+    "expectedId": "railway",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "FLY.IO *4829 US",
+    "country": "us",
+    "expectedId": "fly-io",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "MONGODB *4829 US",
+    "country": "us",
+    "expectedId": "mongodb",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "DATADOG *4829 US",
+    "country": "us",
+    "expectedId": "datadog",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SENTRY *4829 US",
+    "country": "us",
+    "expectedId": "sentry",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "FASTLY *4829 US",
+    "country": "us",
+    "expectedId": "fastly",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "AKAMAI *4829 US",
+    "country": "us",
+    "expectedId": "akamai",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "VULTR *4829 US",
+    "country": "us",
+    "expectedId": "vultr",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ALIBABA CLOUD *4829 CN",
+    "country": "cn",
+    "expectedId": "alibaba-cloud",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "NETLIFY *4829 US",
+    "country": "us",
+    "expectedId": "netlify",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "HEROKU *4829 US",
+    "country": "us",
+    "expectedId": "heroku",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PERPLEXITY *4829 US",
+    "country": "us",
+    "expectedId": "perplexity",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "JETBRAINS *4829 US",
+    "country": "us",
+    "expectedId": "jetbrains",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "GITLAB *4829 US",
+    "country": "us",
+    "expectedId": "gitlab",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "POSTMAN *4829 US",
+    "country": "us",
+    "expectedId": "postman",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "MIRO *4829 NL",
+    "country": "nl",
+    "expectedId": "miro",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "LOOM *4829 US",
+    "country": "us",
+    "expectedId": "loom",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "AIRTABLE *4829 US",
+    "country": "us",
+    "expectedId": "airtable",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CLICKUP *4829 US",
+    "country": "us",
+    "expectedId": "clickup",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ASANA *4829 US",
+    "country": "us",
+    "expectedId": "asana",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "HUBSPOT *4829 US",
+    "country": "us",
+    "expectedId": "hubspot",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SALESFORCE *4829 US",
+    "country": "us",
+    "expectedId": "salesforce",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ZENDESK *4829 US",
+    "country": "us",
+    "expectedId": "zendesk",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "INTERCOM *4829 US",
+    "country": "us",
+    "expectedId": "intercom",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "MAILCHIMP *4829 US",
+    "country": "us",
+    "expectedId": "mailchimp",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "WEBFLOW *4829 US",
+    "country": "us",
+    "expectedId": "webflow",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "FRAMER *4829 NL",
+    "country": "nl",
+    "expectedId": "framer",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "RAYCAST *4829 GB",
+    "country": "gb",
+    "expectedId": "raycast",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "BITWARDEN *4829 US",
+    "country": "us",
+    "expectedId": "bitwarden",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PROTON *4829 CH",
+    "country": "ch",
+    "expectedId": "proton",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "MULLVAD VPN *4829 SE",
+    "country": "se",
+    "expectedId": "mullvad",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TAILSCALE *4829 CA",
+    "country": "ca",
+    "expectedId": "tailscale",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "REPLIT *4829 US",
+    "country": "us",
+    "expectedId": "replit",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ELEVENLABS *4829 PL",
+    "country": "pl",
+    "expectedId": "elevenlabs",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "BUKALAPAK *4829 ID",
+    "country": "id",
+    "expectedId": "bukalapak",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "KLOOK *4829 HK",
+    "country": "hk",
+    "expectedId": "klook",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "AIRASIA *4829 US",
+    "country": "us",
+    "expectedId": "airasia",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TESLA SUPERCHARGER *4829 US",
+    "country": "us",
+    "expectedId": "tesla-supercharger",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "LOWES *4829 US",
+    "country": "us",
+    "expectedId": "lowes",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "AXA ASSURANCE *4829 FR",
+    "country": "fr",
+    "expectedId": "axa",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "BIZUM PAGO *4829 ES",
+    "country": "es",
+    "expectedId": "bizum",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ALLIANZ *4829 DE",
+    "country": "de",
+    "expectedId": "allianz",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "HORNBACH *4829 DE",
+    "country": "de",
+    "expectedId": "hornbach",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "INTERAC E-TRANSFER *4829 CA",
+    "country": "ca",
+    "expectedId": "interac",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SWISH BETALNING *4829 SE",
+    "country": "se",
+    "expectedId": "swish",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "B&Q *4829 GB",
+    "country": "gb",
+    "expectedId": "bandq",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "FUNDA.NL *4829 NL",
+    "country": "nl",
+    "expectedId": "funda",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "OVO WALLET *4829 ID",
+    "country": "id",
+    "expectedId": "ovo",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "DANA ID *4829 ID",
+    "country": "id",
+    "expectedId": "dana",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "KRISPY KREME *4829 US",
+    "country": "us",
+    "expectedId": "krispy-kreme",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "LAVAZZA *4829 IT",
+    "country": "it",
+    "expectedId": "lavazza",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TCHIBO *4829 DE",
+    "country": "de",
+    "expectedId": "tchibo",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PANERA BREAD *4829 US",
+    "country": "us",
+    "expectedId": "panera-bread",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CAPCOM *4829 JP",
+    "country": "jp",
+    "expectedId": "capcom",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CINEPOLIS *4829 MX",
+    "country": "mx",
+    "expectedId": "cinepolis",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SWISS INTL AIR *4829 CH",
+    "country": "ch",
+    "expectedId": "swiss-air",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "EUROPCAR *4829 FR",
+    "country": "fr",
+    "expectedId": "europcar",
+    "expectedAggregator": null
+  }
 ]

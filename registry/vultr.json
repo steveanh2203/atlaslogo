@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "vultr",
+  "type": "registry:component",
+  "title": "Vultr",
+  "description": "Vultr (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/vultr.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwN0JGQyIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik04LjM2IDIuMTcyQTEuMTk0IDEuMTk0IDAgMDA3LjM0OCAxLjZIMS4yQTEuMiAxLjIgMCAwMDAgMi44YTEuMjExIDEuMjExIDAgMDAuMTgyLjY0bDExLjYgMTguNGExLjIwNiAxLjIwNiAwIDAwMi4wMzUgMGwzLjA3NS00Ljg3NGExLjIyOSAxLjIyOSAwIDAwLjE4Mi0uNjQgMS4yMTEgMS4yMTEgMCAwMC0uMTgyLS42NDJ6bTEwLjM0OSA4LjY4YTEuMjA2IDEuMjA2IDAgMDAyLjAzNSAwTDIxLjggOS4xNzhsMi4wMTctMy4yYTEuMjExIDEuMjExIDAgMDAuMTgzLS42NCAxLjIyOSAxLjIyOSAwIDAwLS4xODMtLjY0bC0xLjYtMi41MjZhMS4yMDYgMS4yMDYgMCAwMC0xLjAxNi0uNTcxaC02LjE0OGExLjIgMS4yIDAgMDAtMS4yMDEgMS4yIDEuMTQzIDEuMTQzIDAgMDAuMTg4LjY0eiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface VultrLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function VultrLogo({ size = 40, radius = 10, alt = \"Vultr\", style, ...props }: VultrLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

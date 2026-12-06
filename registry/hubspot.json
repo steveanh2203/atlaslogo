@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "hubspot",
+  "type": "registry:component",
+  "title": "HubSpot",
+  "description": "HubSpot (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/hubspot.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZGN0E1OSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjMTExMTExIj4KICAgIDxwYXRoIGQ9Ik0xOC4xNjQgNy45M1Y1LjA4NGEyLjE5OCAyLjE5OCAwIDAwMS4yNjctMS45Nzh2LS4wNjdBMi4yIDIuMiAwIDAwMTcuMjM4Ljg0NWgtLjA2N2EyLjIgMi4yIDAgMDAtMi4xOTMgMi4xOTN2LjA2N2EyLjE5NiAyLjE5NiAwIDAwMS4yNTIgMS45NzNsLjAxMy4wMDZ2Mi44NTJhNi4yMiA2LjIyIDAgMDAtMi45NjkgMS4zMWwuMDEyLS4wMS03LjgyOC02LjA5NUEyLjQ5NyAyLjQ5NyAwIDEwNC4zIDQuNjU2bC0uMDEyLjAwNiA3LjY5NyA1Ljk5MWE2LjE3NiA2LjE3NiAwIDAwLTEuMDM4IDMuNDQ2YzAgMS4zNDMuNDI1IDIuNTg4IDEuMTQ3IDMuNjA3bC0uMDEzLS4wMi0yLjM0MiAyLjM0M2ExLjk2OCAxLjk2OCAwIDAwLS41OC0uMDk1aC0uMDAyYTIuMDMzIDIuMDMzIDAgMTAyLjAzMyAyLjAzMyAxLjk3OCAxLjk3OCAwIDAwLS4xLS41OTVsLjAwNS4wMTQgMi4zMTctMi4zMTdhNi4yNDcgNi4yNDcgMCAxMDQuNzgyLTExLjEzNGwtLjAzNi0uMDA1em0tLjk2NCA5LjM3OGEzLjIwNiAzLjIwNiAwIDExMy4yMTUtMy4yMDd2LjAwMmEzLjIwNiAzLjIwNiAwIDAxLTMuMjA3IDMuMjA3eiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface HubspotLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function HubspotLogo({ size = 40, radius = 10, alt = \"HubSpot\", style, ...props }: HubspotLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

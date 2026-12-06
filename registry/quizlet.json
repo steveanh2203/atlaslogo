@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "quizlet",
+  "type": "registry:component",
+  "title": "Quizlet",
+  "description": "Quizlet (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/quizlet.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzQyNTVGRiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMi43NzkuMDI1YTExLjc4OSAxMS43ODkgMCAwIDAtNS4zMzguODk2QTExLjgyOSAxMS44MjkgMCAwIDAgMy4wNTggNC4xMSAxMS45MjggMTEuOTI4IDAgMCAwIC40MjcgMTQuMzYzYTExLjkyIDExLjkyIDAgMCAwIDIuMyA0LjkyMSAxMS44NDIgMTEuODQyIDAgMCAwIDQuMjQgMy4zNzggMTEuNzgzIDExLjc4MyAwIDAgMCAxMC41MzMtLjIyNi4zMjcuMzI3IDAgMCAxIC4zMzEuMDE4IDkuMTM2IDkuMTM2IDAgMCAwIDUuMTk3IDEuNTQ1LjMzMi4zMzIgMCAwIDAgLjMzMi0uMzMydi00LjAzOGEuMzM0LjMzNCAwIDAgMC0uMjc2LS4zMzEgNC43MzIgNC43MzIgMCAwIDEtMS4xMDYtLjMxOS4zMjkuMzI5IDAgMCAxLS4xOTEtLjM1Mi4zMy4zMyAwIDAgMSAuMDUtLjEzMyAxMS45NDMgMTEuOTQzIDAgMCAwIC43NzItMTEuODcxIDExLjg3IDExLjg3IDAgMCAwLTQuMDQyLTQuNjI4QTExLjc5MyAxMS43OTMgMCAwIDAgMTIuNzY1LjAxOGwuMDEzLjAwN2guMDAxWk00Ljg0MyAxMS44OThhNy4yNCA3LjI0IDAgMCAxIDEuMjA1LTQuMDA1IDcuMTggNy4xOCAwIDAgMSAzLjIxNS0yLjY1NyA3LjEzMyA3LjEzMyAwIDAgMSA3LjgxNSAxLjU1OCA3LjIzOSA3LjIzOSAwIDAgMSAxLjU1NSA3Ljg1NCA3LjIwMiA3LjIwMiAwIDAgMS0yLjY0MyAzLjIzNCA3LjE0NyA3LjE0NyAwIDAgMS05LjA0OS0uODk2IDcuMjI4IDcuMjI4IDAgMCAxLTIuMTAzLTUuMDg5bC4wMDUuMDAxWiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface QuizletLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function QuizletLogo({ size = 40, radius = 10, alt = \"Quizlet\", style, ...props }: QuizletLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

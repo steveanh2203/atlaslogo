@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "codecademy",
+  "type": "registry:component",
+  "title": "Codecademy",
+  "description": "Codecademy (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/codecademy.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzFGNDA1NiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0yMy44MjcgMTkuNzI5aC01LjU5NWMtLjA5NCAwLS4xNy4wNTgtLjE3LjE3MnYxLjUxNWMwIC4wOTQuMDU4LjE3LjE3Mi4xN2g1LjU5NGMuMDk2IDAgLjE3Mi0uMDQ0LjE3Mi0uMTY0di0xLjUxNWMwLS4xMDUtLjA1Ny0uMTY2LS4xNzMtLjE2NnYtLjAxNHpNMTYuNDYzIDIuNDYzYy4wMTYuMDM0LjAzLjA2Ny4wNDcuMTJ2MTguNzljMCAuMDYtLjAyLjA5Ni0uMDM3LjExNGEuMTY4LjE2OCAwIDAxLS4xMzUuMDZILjE1M2MtLjAzOCAwLS4wNzUgMC0uMDk3LS4wMkEuMTgxLjE4MSAwIDAxMCAyMS4zOTNWMi41NjRjMC0uMDc2LjA0LS4xMzQuMDk2LS4xNWgxNi4yNDJjLjA0IDAgLjA5Ni4wMTcuMTE1LjAzNHYuMDE2ek0xLjgxOCAxOS41NzNjMCAuMDcyLjAzOC4xMzUuMDk2LjE1MmgxMi42NDNjLjA1OC0uMDE5LjA5Ni0uMDc2LjA5Ni0uMTU0VjQuNDAyYzAtLjA3My0uMDM5LS4xMzQtLjA5OC0uMTVIMS45MTVjLS4wNTYuMDItLjA5Ni4wNzMtLjA5Ni4xNWwtLjAwMyAxNS4xN3ptNS4xNzQtOC4zNzVjLjY1IDAgMS4wMTQuMTc3IDEuMzk2LjYyLjA1OC4wNzQuMTUzLjA5My4yMy4wMzRsMS4wMzQtLjkyYy4wNzUtLjA0NC4wNTgtLjE2NC4wMi0uMjI0LS42MzUtLjc2NC0xLjU1NC0xLjI0NC0yLjc0LTEuMjQ0LTEuNTkgMC0yLjc5Ljc5NS0zLjI1NSAyLjIwNi0uMTY1LjQ5NS0uMjQgMS4xMjYtLjI0IDEuOTggMCAuODU0LjA3NSAxLjQ4My4yNTUgMS45OC40NjUgMS40MjUgMS42NjUgMi4yMDQgMy4yNTUgMi4yMDQgMS4yIDAgMi4xMTUtLjQ4IDIuNzQ1LTEuMjE2LjA0NS0uMDc0LjA2LS4xNjUtLjAxNS0uMjI2bC0xLjAzNy0uOTE1Yy0uMDczLS4wNDctLjE2My0uMDQ3LS4yMjQuMDI3LS4zOS40NS0uNzk1LjY5LTEuNDU0LjY5LS43MDYgMC0xLjI0NS0uMzQ1LTEuNDctMS4wMzUtLjEzNi0uMzktLjE2Ni0uODctLjE2Ni0xLjQ4MyAwLS42MTUuMDQ1LTEuMDY4LjE4LTEuNDcuMjQtLjY2Ljc2Ni0xLjAwOCAxLjQ4Ni0xLjAwOHoiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface CodecademyLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function CodecademyLogo({ size = 40, radius = 10, alt = \"Codecademy\", style, ...props }: CodecademyLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

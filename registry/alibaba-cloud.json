@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "alibaba-cloud",
+  "type": "registry:component",
+  "title": "Alibaba Cloud",
+  "description": "Alibaba Cloud (merchant, cn) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/alibaba-cloud.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZGNkEwMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0zLjk5NiA0LjUxN2g1LjI5MUw4LjAxIDYuMzI0IDQuMTUzIDcuNTA2YTEuNjY4IDEuNjY4IDAgMCAwLTEuMTY1IDEuNjAxdjUuNzg2YTEuNjY4IDEuNjY4IDAgMCAwIDEuMTY1IDEuNmwzLjg1NyAxLjE4MyAxLjI3NyAxLjgwN0gzLjk5NkEzLjk5NiAzLjk5NiAwIDAgMSAwIDE1LjQ4N1Y4LjUxM2EzLjk5NiAzLjk5NiAwIDAgMSAzLjk5Ni0zLjk5Nm0xNi4wMDggMGgtNS4yOTFsMS4yNzcgMS44MDcgMy44NTcgMS4xODJjLjcxNS4yMjcgMS4xNy44ODkgMS4xNjUgMS42MDF2NS43ODZhMS42NjggMS42NjggMCAwIDEtMS4xNjUgMS42bC0zLjg1NyAxLjE4My0xLjI3NyAxLjgwN2g1LjI5MUEzLjk5NiAzLjk5NiAwIDAgMCAyNCAxNS40ODdWOC41MTNhMy45OTYgMy45OTYgMCAwIDAtMy45OTYtMy45OTZtLTQuMDA3IDguMzQ1SDguMDAydi0xLjgwNGg3Ljk5NVoiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface AlibabaCloudLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function AlibabaCloudLogo({ size = 40, radius = 10, alt = \"Alibaba Cloud\", style, ...props }: AlibabaCloudLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

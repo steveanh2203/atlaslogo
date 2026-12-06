@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "tesla-supercharger",
+  "type": "registry:component",
+  "title": "Tesla Supercharger",
+  "description": "Tesla Supercharger (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/tesla-supercharger.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0NDMDAwMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMiA1LjM2MmwyLjQ3NS0zLjAyNnM0LjI0NS4wOSA4LjQ3MSAyLjA1NGMtMS4wODIgMS42MzYtMy4yMzEgMi40MzgtMy4yMzEgMi40MzgtLjE0Ni0xLjQzOS0xLjE1NC0xLjc5LTQuMzU0LTEuNzlMMTIgMjQgOC42MTkgNS4wMzRjLTMuMTggMC00LjE4OC4zNTQtNC4zMzUgMS43OTIgMCAwLTIuMTQ2LS43OTUtMy4yMjktMi40M0M1LjI4IDIuNDMxIDkuNTI1IDIuMzQgOS41MjUgMi4zNEwxMiA1LjM2MmwtLjAwNC4wMDJIMTJ2LS4wMDJ6bTAtMy44OTljMy40MTUtLjAzIDcuMzI2LjUyOCAxMS4zMjggMi4yOC41MzUtLjk2OC42NzItMS4zOTUuNjcyLTEuMzk1QzE5LjYyNS42MTIgMTUuNTI4LjAxNSAxMiAwIDguNDcyLjAxNSA0LjM3NS42MSAwIDIuMzQ5YzAgMCAuMTk1LjUyNS42NzIgMS4zOTZDNC42NzQgMS45ODkgOC41ODUgMS40MzUgMTIgMS40NnYuMDAzeiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface TeslaSuperchargerLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function TeslaSuperchargerLogo({ size = 40, radius = 10, alt = \"Tesla Supercharger\", style, ...props }: TeslaSuperchargerLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

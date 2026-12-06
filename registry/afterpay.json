@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "afterpay",
+  "type": "registry:component",
+  "title": "Afterpay",
+  "description": "Afterpay (merchant, au) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/afterpay.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0IyRkNFNCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjMTExMTExIj4KICAgIDxwYXRoIGQ9Ik0xMiAwQzUuMzczIDAgMCA1LjM3MyAwIDEyYzAgNi42MjggNS4zNzMgMTIgMTIgMTIgNi42MjggMCAxMi01LjM3MiAxMi0xMiAwLTYuNjI3LTUuMzcyLTEyLTEyLTEyWm0xLjIzNiA0LjkyNGEyLjIxIDIuMjEgMCAwIDEgMS4xNS4yOTlsNC40NTcgMi41NTdjMS40OTUuODU3IDEuNDk1IDMuMDEzIDAgMy44N2wtNC40NTcgMi41NThjLTEuNDg4Ljg1NC0zLjM0Mi0uMjItMy4zNDItMS45MzV2LS4zNGEuNDQxLjQ0MSAwIDAgMC0uNjYtLjM4M0w2LjI4NyAxMy45YS40NDEuNDQxIDAgMCAwIDAgLjc2NWw0LjA5NiAyLjM1YS40NC40NCAwIDAgMCAuNjYxLS4zODJ2LS42ODVjMC0uMzMzLjM2LS41NDIuNjQ5LS4zNzZsMS4wNDEuNTk3YS40NDEuNDQxIDAgMCAxIC4yMjIuMzgzdi4yOWMwIDEuNzE1LTEuODU0IDIuNzg5LTMuMzQyIDEuOTM1TDUuMTU3IDE2LjIyYy0xLjQ5NS0uODU3LTEuNDk1LTMuMDEzIDAtMy44N2w0LjQ1Ny0yLjU1OGMxLjQ4OC0uODU0IDMuMzQyLjIyIDMuMzQyIDEuOTM1di4zNGMwIC4zNC4zNjYuNTUxLjY2LjM4M2w0LjA5Ny0yLjM1YS40NDEuNDQxIDAgMCAwIDAtLjc2NWwtNC4wOTYtMi4zNTFhLjQ0MS40NDEgMCAwIDAtLjY2MS4zODJ2LjY4NWMwIC4zMzMtLjM2LjU0MS0uNjQ5LjM3NWwtMS4wNDEtLjU5N2EuNDQyLjQ0MiAwIDAgMS0uMjIyLS4zODN2LS4yOWMwLTEuMjg1IDEuMDQzLTIuMjEgMi4xOTItMi4yMzN6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface AfterpayLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function AfterpayLogo({ size = 40, radius = 10, alt = \"Afterpay\", style, ...props }: AfterpayLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

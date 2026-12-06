@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "klook",
+  "type": "registry:component",
+  "title": "Klook",
+  "description": "Klook (merchant, hk) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/klook.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZGNTcyMiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik00LjggMEE0Ljc5IDQuNzkgMCAwIDAgMCA0Ljh2MTQuNEMwIDIxLjg2IDIuMTQgMjQgNC44IDI0aDE0LjRjMi42NiAwIDQuOC0yLjE0IDQuOC00LjhWNC44QzI0IDIuMTQgMjEuODYgMCAxOS4yIDBINC44ek0xMiAzLjQ0OXYuMDAxYzQuMjQyIDAgNy44MzMgMS45MDQgNy44MzMgNi4xNyAwIDIuOTMyLTMuODYgNy44MTUtNi4xNjQgMTAuMTY0LS45OSAxLjAwOC0yLjMyIDEuMDM2LTMuMzM4IDAtMi4zMDMtMi4zNDktNi4xNjQtNy4yMzItNi4xNjQtMTAuMTY0IDAtNC4xNjIgMy40NzYtNi4xNzEgNy44MzMtNi4xNzF6bTMuNTQgMi4xNTVsLTUuMDUgNC45NiA1LjA1IDQuOTU2YTEuODQgMS44NCAwIDAgMCAwLTIuNjM0di0uMDAxbC0yLjM2Ni0yLjMyMyAyLjM2Ni0yLjMyM2ExLjg0IDEuODQgMCAwIDAgMC0yLjYzNXptLTcuMzQ5LjE0NHY5Ljc3MmExLjg2IDEuODYgMCAwIDAgMS44NjgtMS44NTJWNy42MDJhMS44NiAxLjg2IDAgMCAwLTEuODY2LTEuODU0aC0uMDAyeiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface KlookLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function KlookLogo({ size = 40, radius = 10, alt = \"Klook\", style, ...props }: KlookLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

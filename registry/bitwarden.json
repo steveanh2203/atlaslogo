@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "bitwarden",
+  "type": "registry:component",
+  "title": "Bitwarden",
+  "description": "Bitwarden (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/bitwarden.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzE3NUREQyIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0yMS43MjIuMjk2QS45NjQuOTY0IDAgMCAwIDIxLjAxOCAwSDIuOTgyYS45NTkuOTU5IDAgMCAwLS43MDMuMjk2Ljk2Ljk2IDAgMCAwLS4yOTcuNzAydjEyYzAgLjg5NS4xNzQgMS43ODMuNTIzIDIuNjY1LjM0OS44OC43ODMgMS42NiAxLjMgMi4zNDUuNTE3LjY4IDEuMTMyIDEuMzQ2IDEuODQ4IDEuOTkzYTIxLjgwNyAyMS44MDcgMCAwIDAgMS45OCAxLjYwOWMuNjA1LjQyNyAxLjIzNS44MyAxLjg5MyAxLjIxMi42NTcuMzgxIDEuMTI1LjYzOCAxLjQuNzcyLjI3Ni4xMzQuNS4yNDEuNjY0LjMxMWEuOTE2LjkxNiAwIDAgMCAuODE0IDBjLjE2OC0uMDczLjM4OS0uMTc3LjY2Ny0uMzExLjI3NS0uMTM0Ljc0My0uMzk0IDEuNDAxLS43NzJhMjUuMzA1IDI1LjMwNSAwIDAgMCAxLjg5NC0xLjIxMkEyMS44OTEgMjEuODkxIDAgMCAwIDE4LjM0OCAyMGMuNzE2LS42NDcgMS4zMy0xLjMxIDEuODQ3LTEuOTkzcy45NDktMS40NjMgMS4zLTIuMzQ1Yy4zNS0uODc5LjUyNC0xLjc2Ny41MjQtMi42NjVWMS4wMDFhLjk1Ljk1IDAgMCAwLS4yOTctLjcwNXptLTIuMzI1IDEyLjgxNWMwIDQuMzQ0LTcuMzk3IDguMDg3LTcuMzk3IDguMDg3VjIuNTdoNy4zOTd2MTAuNTR6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface BitwardenLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function BitwardenLogo({ size = 40, radius = 10, alt = \"Bitwarden\", style, ...props }: BitwardenLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "tradingview",
+  "type": "registry:component",
+  "title": "TradingView",
+  "description": "TradingView (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/tradingview.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzEzMTYyMiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xNS44NjU0IDguMjc4OWMwIDEuMzU0MS0xLjA5NzggMi40NTE5LTIuNDUyIDIuNDUxOS0xLjM1NCAwLTIuNDUxOS0xLjA5NzgtMi40NTE5LTIuNDUyIDAtMS4zNTQgMS4wOTc4LTIuNDUxOCAyLjQ1Mi0yLjQ1MTggMS4zNTQxIDAgMi40NTE5IDEuMDk3NyAyLjQ1MTkgMi40NTE5ek05Ljc1IDZIMHY0LjkwMzhoNC44NDYydjcuMjY5Mkg5Ljc1Wm04LjU5NjIgMEgyNGwtNS4xMDU4IDEyLjE3M2gtNS42NTM4eiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface TradingviewLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function TradingviewLogo({ size = 40, radius = 10, alt = \"TradingView\", style, ...props }: TradingviewLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
   <rect width="128" height="128" rx="28" fill="#FFFFFF"/>
-  <g transform="translate(12.00 50.58) scale(0.3118)">
+  <g transform="translate(14.00 51.10) scale(0.2998)">
     <defs
      id="m-five-guys-defs56" />
   
@@ -106,5 +106,5 @@
        style="font-size:124.89147949px;font-style:normal;font-weight:bold;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#c92027;fill-opacity:1;stroke:none;font-family:Sans;-inkscape-font-specification:Sans Bold" />
   </g>
   </g>
-  <rect x="1" y="1" width="126" height="126" rx="27" fill="none" stroke="#FEE2E2" stroke-width="2"/>
+  <rect x="1" y="1" width="126" height="126" rx="27" fill="none" stroke="#E2E8F0" stroke-width="2"/>
 </svg>

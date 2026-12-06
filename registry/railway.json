@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "railway",
+  "type": "registry:component",
+  "title": "Railway",
+  "description": "Railway (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/railway.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzBCMEQwRSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0uMTEzIDEwLjI3QTEzLjAyNiAxMy4wMjYgMCAwMDAgMTEuNDhoMTguMjNjLS4wNjQtLjEyNS0uMTUtLjIzNy0uMjM1LS4zNDctMy4xMTctNC4wMjctNC43OTMtMy42NzctNy4xOS0zLjc4LS44LS4wMzQtMS4zNC0uMDQ4LTQuNTI0LS4wNDgtMS43MDQgMC0zLjU1NS4wMDUtNS4zNTguMDEtLjIzNC42My0uNDU5IDEuMjQtLjU2NyAxLjczN2g5LjM0MnYxLjIxNkguMTEzdi4wMDJ6bTE4LjI2IDIuNDI2SC4wMDljLjAyLjMyNi4wNS42NDUuMDk0Ljk2MWgxNi45NTVjLjc1NCAwIDEuMTc5LS40MjkgMS4zMTUtLjk2em0tMTcuMzE4IDQuMjhzMi44MSA2LjkwMiAxMC45MyA3LjAyNGM0Ljg1NSAwIDkuMDI3LTIuODgzIDEwLjkyLTcuMDI0SDEuMDU2ek0xMS45ODggMEM3LjUgMCAzLjU5MyAyLjQ2NiAxLjUzMSA2LjEwOGw0Ljc1LS4wMDV2LS4wMDJjMy43MSAwIDMuODQ5LjAxNiA0LjU3My4wNDdsLjQ0OC4wMTZjMS41NjMuMDUyIDMuNDg1LjIyIDQuOTk2IDEuMzY0LjgyLjYyMSAyLjAwNyAxLjk5IDIuNzEyIDIuOTY1LjY1NC45MDIuODQyIDEuOTQuMzk2IDIuOTM0LS40MDguOTE0LTEuMjg5IDEuNDU4LTIuMzUzIDEuNDU4SC4zOTFzLjA5OS40Mi4yNDkuODg2aDIyLjc0OEExMi4wMjYgMTIuMDI2IDAgMDAyNCAxMi4wMDVDMjQgNS4zNzcgMTguNjIxIDAgMTEuOTg4IDB6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface RailwayLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function RailwayLogo({ size = 40, radius = 10, alt = \"Railway\", style, ...props }: RailwayLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

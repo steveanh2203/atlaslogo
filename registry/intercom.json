@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "intercom",
+  "type": "registry:component",
+  "title": "Intercom",
+  "description": "Intercom (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/intercom.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzZBRkRFRiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjMTExMTExIj4KICAgIDxwYXRoIGQ9Ik0yMSAwSDNDMS4zNDMgMCAwIDEuMzQzIDAgM3YxOGMwIDEuNjU4IDEuMzQzIDMgMyAzaDE4YzEuNjU4IDAgMy0xLjM0MiAzLTNWM2MwLTEuNjU3LTEuMzQyLTMtMy0zem0tNS44MDEgNC4zOTljMC0uNDQuMzYtLjguODAyLS44LjQ0IDAgLjguMzYuOC44djEwLjY4OGMwIC40NDItLjM2LjgwMS0uOC44MDEtLjQ0MyAwLS44MDItLjM1OS0uODAyLS44MDFWNC4zOTl6TTExLjIgMy45OTRjMC0uNDQuMzU3LS43OTkuOC0uNzk5cy44LjM1OS44Ljc5OXYxMS42MDJjMCAuNDQtLjM1Ny44LS44LjhzLS44LS4zNi0uOC0uOFYzLjk5NHptLTQgLjQwNWMwLS40NC4zNTktLjguNzk5LS44LjQ0MyAwIC44MDIuMzYuODAyLjh2MTAuNjg4YzAgLjQ0Mi0uMzYuODAxLS44MDIuODAxLS40NCAwLS43OTktLjM1OS0uNzk5LS44MDFWNC4zOTl6TTMuMTk5IDZjMC0uNDQyLjM2LS44LjgwMi0uOC40NCAwIC43OTkuMzU4Ljc5OS44djcuMTk1YzAgLjQ0MS0uMzU5LjgtLjc5OS44LS40NDMgMC0uODAyLS4zNi0uODAyLS44VjZ6TTIwLjUyIDE4LjIwMmMtLjEyMy4xMDUtMy4wODYgMi41OTMtOC41MiAyLjU5My01LjQzMyAwLTguMzk3LTIuNDg2LTguNTIxLTIuNTkzLS4zMzUtLjI4OC0uMzc1LS43OTItLjA4Ni0xLjEyOC4yODUtLjMzNC43OS0uMzc1IDEuMTI1LS4wOS4wNDcuMDQxIDIuNjkzIDIuMjExIDcuNDgxIDIuMjExIDQuODQ4IDAgNy40NTYtMi4xODYgNy40NzktMi4yMDcuMzM0LS4yODkuODM5LS4yNSAxLjEyOC4wODYuMjg5LjMzNi4yNS44NC0uMDg2IDEuMTI4em0uMjgxLTUuMDA3YzAgLjQ0MS0uMzYuOC0uODAxLjgtLjQ0MSAwLS44MDEtLjM2LS44MDEtLjhWNmMwLS40NDIuMzYxLS44LjgwMS0uOC40NDEgMCAuODAxLjM1Ny44MDEuOHY3LjE5NXoiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface IntercomLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function IntercomLogo({ size = 40, radius = 10, alt = \"Intercom\", style, ...props }: IntercomLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

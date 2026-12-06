@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "plex",
+  "type": "registry:component",
+  "title": "Plex",
+  "description": "Plex (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/plex.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0VCQUYwMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjMTExMTExIj4KICAgIDxwYXRoIGQ9Ik0zLjk4NyA4LjQwOWMtLjk2IDAtMS41ODcuMjgtMi4xMi45MzN2LS43MkgwdjguODhzLjAzOC4wMTguMTI3LjAzN2MuMTM4LjAzLjgyMS4xODcgMS4zMzEtLjI0OS40NDEtLjM3Ny41NDItLjgxNC41NDItMS4zMTh2LTEuMjgzYy41MzMuNTczIDEuMTQ3LjgxMyAyIC44MTMgMS44NCAwIDMuMjUzLTEuNDkzIDMuMjUzLTMuNDggMC0yLjEyLTEuMzYtMy42MTMtMy4yNjYtMy42MTNabTE2Ljc0OCA1LjU5NS40MDYuNTkxYy4zOTEuNjE0Ljg5NC45MDYgMS40OTIuOTA4LjYyMS0uMDEyIDEuMDY0LS41NjIgMS4yMjYtLjc1NSAwIDAtLjMwNy0uMjctLjY4Ni0uNzItLjUxNy0uNjE0LTEuMjE0LTEuNzU1LTEuMjQtMS44MDNsLTEuMTk4IDEuNzc5Wm0tMy4yMDUtMS45NTVjMC0yLjA4LTEuNTItMy42NC0zLjUyLTMuNjRzLTMuNDY3IDEuNTg3LTMuNDY3IDMuNTczYTMuNDggMy40OCAwIDAgMCAzLjUwNyAzLjUyYzEuNDEzIDAgMi42MjYtLjg0IDMuMjUzLTIuMjkzaC0yLjA0bC0uMDkzLjA5M2MtLjQyNy40LS43Mi41MzMtMS4yMjcuNTMzLS43ODcgMC0xLjM3My0uNTA2LTEuNDUzLTEuMjY2aDQuOTg2Yy4wNC0uMjE0LjA1NC0uMzA3LjA1NC0uNTJabS03LjY3MS0uMjE5YzAgLjc2OS4xMSAxLjcwMS44NjggMi43MjJsLjA1Ni4wNjljLS4zMDYuNTI2LS43NDIuODgtMS4yNDguODgtLjM5OSAwLS44MTQtLjIxMS0xLjEzOC0uNTc5YTIuMTc3IDIuMTc3IDAgMCAxLS41MzgtMS40NDFWNi40MDlIOS44NmwtLjAwMSA1LjQyMVptOS4yODMgMy40NmgtMi4zOWwyLjI0Ny0zLjMzMi0yLjI0Ny0zLjMzNWgyLjM5bDIuMjQ4IDMuMzM1LTIuMjQ4IDMuMzMyWm0xLjU5My0xLjI4NlptLTE3LjE2Mi0uMzQyYy0uOTMzIDAtMS42OC0uNzczLTEuNjgtMS43MnMuNzYtMS42NjYgMS42OC0xLjY2NmMuOTIgMCAxLjY4LjczMyAxLjY4IDEuNjggMCAuOTQ2LS43MzMgMS43MDYtMS42OCAxLjcwNlptMTguMzYxLTEuOTc0TDI0IDguNjIyaC0yLjM5MWwtLjg3IDEuMjkzIDEuMTk1IDEuNzczWm0tOS40MDQtLjQ2NmMuMTYtLjcwNi43Mi0xLjEzMyAxLjQ5My0xLjEzMy43NzMgMCAxLjM3My40NjcgMS41MDcgMS4xMzNoLTNaIi8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface PlexLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function PlexLogo({ size = 40, radius = 10, alt = \"Plex\", style, ...props }: PlexLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

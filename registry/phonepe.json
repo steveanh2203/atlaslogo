@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "phonepe",
+  "type": "registry:component",
+  "title": "PhonePe",
+  "description": "PhonePe (merchant, in) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/phonepe.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzVGMjU5RiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMC4yMDYgOS45NDFoMi45NDl2NC42OTJjLS40MDIuMjAxLS45MzguMjY4LTEuMzQuMjY4LTEuMDcyIDAtMS42MDktLjUzNi0xLjYwOS0xLjc0M1Y5Ljk0MXptMTMuNDcgNC44MTZjLTEuNTIzIDYuNDQ5LTcuOTg1IDEwLjQ0Mi0xNC40MzMgOC45MTlDMi43OTQgMjIuMTU0LTEuMTk5IDE1LjY5MS4zMjQgOS4yNDMgMS44NDcgMi43OTQgOC4zMDktMS4xOTkgMTQuNzU3LjMyNGM2LjQ0OSAxLjUyMyAxMC40NDIgNy45ODUgOC45MTkgMTQuNDMzem0tNi4yMzEtNS44ODhhLjg4Ny44ODcgMCAwIDAtLjg3MS0uODcxaC0xLjYwOWwtMy42ODYtNC4yMjJjLS4zMzUtLjQwMi0uODcxLS41MzYtMS40MDctLjQwMmwtMS4yNzQuNDAxYy0uMjAxLjA2Ny0uMjY4LjMzNS0uMTM0LjQ2OWw0LjAyMSAzLjgySDYuMzg2Yy0uMjAxIDAtLjMzNS4xMzQtLjMzNS4zMzV2LjY3YzAgLjQ2OS40MDIuODcxLjg3MS44NzFoLjkzOHYzLjIxN2MwIDIuNDEzIDEuMjczIDMuODIgMy40MTggMy44Mi42NyAwIDEuMjA2LS4wNjcgMS44NzctLjMzNXYyLjE0NWMwIC42MDMuNDY5IDEuMDcyIDEuMDcyIDEuMDcyaC45MzhhLjQzMi40MzIgMCAwIDAgLjQwMi0uNDAyVjkuODc0aDEuNTQyYy4yMDEgMCAuMzM1LS4xMzQuMzM1LS4zMzV2LS42N3oiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface PhonepeLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function PhonepeLogo({ size = 40, radius = 10, alt = \"PhonePe\", style, ...props }: PhonepeLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "datacamp",
+  "type": "registry:component",
+  "title": "DataCamp",
+  "description": "DataCamp (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/datacamp.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAzRUY2MiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjMTExMTExIj4KICAgIDxwYXRoIGQ9Ik0xMi45NDYgMTguMTUxdi01LjIzOUwyMS4yMDkgOC4yIDE5LjIgNy4wNDhsLTYuMjU0IDMuNTY3VjUuMzZjMC0uMzU2LS4xOTItLjY4OS0uNS0uODY2TDQuOTIyLjE3N2ExLjQzNCAxLjQzNCAwIDAgMC0xLjQ1NS4wNDQgMS40MzggMS40MzggMCAwIDAtLjY3NiAxLjIyNHYxNC43NzdBMS40NCAxLjQ0IDAgMCAwIDQuOTIgMTcuNDlsNi4wMzItMy40NHY0LjY4M2ExIDEgMCAwIDAgLjUwNC44NjdsNy43MyA0LjQgMi4wMS0xLjE1Mi04LjI1LTQuNjk3ek0xMC45NTMgNS45Mzh2NS44MTRMNC43ODUgMTUuMjdWMi40bDYuMTY4IDMuNTM5di0uMDAxeiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface DatacampLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function DatacampLogo({ size = 40, radius = 10, alt = \"DataCamp\", style, ...props }: DatacampLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

@@ -9,14 +9,14 @@
 
 ### 1. Kiến trúc lõi, Dữ liệu & SDK đa nền tảng
 - [x] Khởi tạo kiến trúc **Single Source of Truth** (`data/` + `logos/`) với **0 runtime dependencies**.
-- [x] Xây dựng **27 Country Packs** hoàn chỉnh (`ae`, `au`, `br`, `ca`, `ch`, `cn`, `de`, `es`, `fr`, `gb`, `hk`, `id`, `in`, `it`, `jp`, `kr`, `mx`, `nl`, `pl`, `sa`, `se`, `sg`, `th`, `tr`, `tw`, `us`, `vn`) + `global`: **214 ngân hàng**, **506 thương hiệu**, **18 mạng thẻ & ví**, **579 mẫu sao kê** (`data/fixtures/statements.json`, phủ mọi thương hiệu).
+- [x] Xây dựng **27 Country Packs** hoàn chỉnh (`ae`, `au`, `br`, `ca`, `ch`, `cn`, `de`, `es`, `fr`, `gb`, `hk`, `id`, `in`, `it`, `jp`, `kr`, `mx`, `nl`, `pl`, `sa`, `se`, `sg`, `th`, `tr`, `tw`, `us`, `vn`) + `global`: **214 ngân hàng**, **623 thương hiệu** (phủ dày đủ 16 ngành hàng: Finance, Housing, Education, Transfers, Health, Coffee, Entertainment, Streaming, Cloud, Software...), **18 mạng thẻ & ví**, **696 mẫu sao kê** (`data/fixtures/statements.json`, phủ mọi thương hiệu).
 - [x] Viết engine làm giàu sao kê thẻ offline (`matchMerchant` / `match_merchant`) với tách tiền tố aggregator, chuẩn hoá token, khớp alias, gắn mã ISO 18245 MCC & parity 100% giữa **JS (ESM/CJS)** và **Python SDK**.
 - [x] Xây dựng wrapper cho **React**, **Vue 3**, **Svelte 5** và công cụ CLI `npx atlaslogo` hỗ trợ `--json` cho AI Agents.
 - [x] Tự động sinh **shadcn/ui Registry** (`registry.json` + component JSON trong `registry/`).
 - [x] Đóng gói bộ **AI Agent Skill** (`AGENTS.md`, `CLAUDE.md`, `skills/atlaslogo/SKILL.md`, `.claude-plugin/plugin.json`).
 
 ### 2. Kho tài sản SVG & Đồ hoạ MIT gốc
-- [x] Đồng bộ & làm sạch XML **665 SVG màu chính thức** (đạt ~90% trên tổng 738 thương hiệu/ngân hàng/mạng thẻ, chỉ còn 73 placeholder) từ Wikimedia Commons, VectorLogoZone, svgl.app, Simple Icons và website chính chủ, kèm nhật ký nguồn `extra/sources.json` (mọi SVG hợp lệ XML, qua kiểm duyệt bảo mật SVG). Bản mono của ngân hàng không có trên Simple Icons được in một màu từ logo màu chính chủ (`scripts/derive-mono.mjs`: 169 bản mono).
+- [x] Đồng bộ & làm sạch XML **782 SVG màu chính thức** (đạt **91.5%** trên tổng 855 thương hiệu/ngân hàng/mạng thẻ, chỉ còn 73 placeholder) từ Wikimedia Commons, VectorLogoZone, svgl.app, Simple Icons và website chính chủ, kèm nhật ký nguồn `extra/sources.json` (mọi SVG hợp lệ XML, qua kiểm duyệt bảo mật SVG). Bản mono của ngân hàng không có trên Simple Icons được in một màu từ logo màu chính chủ (`scripts/derive-mono.mjs`: 169 bản mono).
 - [x] Sửa độ tương phản logo `sweetgreen.svg` và giữ nguyên `fill` gốc của `stripe.svg`.
 - [x] Thiết kế **16 Fintech Category Icons** gốc (MIT) tại `logos/categories/`.
 - [x] Vẽ tay **15 tác phẩm City Atlas** gốc (MIT) cho 5 thành phố (`new-york`, `london`, `paris`, `berlin`, `tokyo` — mỗi thành phố 3 bản `line`, `duotone`, `seal`).

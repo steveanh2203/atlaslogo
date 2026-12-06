@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "mubi",
+  "type": "registry:component",
+  "title": "MUBI",
+  "description": "MUBI (merchant, gb) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/mubi.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwMDAwMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0zLjM1Ny4wMzNBMy4zNTcgMy4zNTcgMCAwIDAgMCAzLjM5YTMuMzU3IDMuMzU3IDAgMCAwIDMuMzU3IDMuMzU3QTMuMzU3IDMuMzU3IDAgMCAwIDYuNzEzIDMuMzkgMy4zNTcgMy4zNTcgMCAwIDAgMy4zNTcuMDMzWm04LjY0MyAwQTMuMzU3IDMuMzU3IDAgMCAwIDguNjQ1IDMuMzkgMy4zNTcgMy4zNTcgMCAwIDAgMTIgNi43NDZhMy4zNTcgMy4zNTcgMCAwIDAgMy4zNTctMy4zNTdBMy4zNTcgMy4zNTcgMCAwIDAgMTIgLjAzM1ptLTguNjQzIDguNjFBMy4zNTcgMy4zNTcgMCAwIDAgMCAxMmEzLjM1NyAzLjM1NyAwIDAgMCAzLjM1NyAzLjM1NUEzLjM1NyAzLjM1NyAwIDAgMCA2LjcxMyAxMmEzLjM1NyAzLjM1NyAwIDAgMC0zLjM1Ni0zLjM1N1ptOC42NDMgMEEzLjM1NyAzLjM1NyAwIDAgMCA4LjY0NSAxMiAzLjM1NyAzLjM1NyAwIDAgMCAxMiAxNS4zNTUgMy4zNTcgMy4zNTcgMCAwIDAgMTUuMzU3IDEyIDMuMzU3IDMuMzU3IDAgMCAwIDEyIDguNjQzem04LjY0MyAwQTMuMzU3IDMuMzU3IDAgMCAwIDE3LjI4NyAxMmEzLjM1NyAzLjM1NyAwIDAgMCAzLjM1NiAzLjM1NUEzLjM1NyAzLjM1NyAwIDAgMCAyNCAxMmEzLjM1NyAzLjM1NyAwIDAgMC0zLjM1Ny0zLjM1N1ptLTE3LjI4NiA4LjYxQTMuMzU3IDMuMzU3IDAgMCAwIDAgMjAuNjEyYTMuMzU3IDMuMzU3IDAgMCAwIDMuMzU3IDMuMzU2IDMuMzU3IDMuMzU3IDAgMCAwIDMuMzU2LTMuMzU2IDMuMzU3IDMuMzU3IDAgMCAwLTMuMzU2LTMuMzU3Wm04LjY0MyAwYTMuMzU3IDMuMzU3IDAgMCAwLTMuMzU1IDMuMzU4QTMuMzU3IDMuMzU3IDAgMCAwIDEyIDIzLjk2N2EzLjM1NyAzLjM1NyAwIDAgMCAzLjM1Ny0zLjM1NkEzLjM1NyAzLjM1NyAwIDAgMCAxMiAxNy4yNTR6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface MubiLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function MubiLogo({ size = 40, radius = 10, alt = \"MUBI\", style, ...props }: MubiLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

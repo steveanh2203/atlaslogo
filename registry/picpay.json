@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "picpay",
+  "type": "registry:component",
+  "title": "PicPay",
+  "description": "PicPay (merchant, br) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/picpay.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzIxQzI1RSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjMTExMTExIj4KICAgIDxwYXRoIGQ9Ik0xNi40NjMgMS41ODd2Ny41MzdIMjRWMS41ODd6bTEuMjU2IDEuMjU2aDUuMDI1djUuMDI1aC01LjAyNXptMS4yNTYgMS4yNTZ2Mi41MTNoMi41MTNWNC4wOTl6TTMuNzcgNS4zNTVWOC41M2gzLjM3NmMyLjE0MiAwIDMuMzU4IDEuMDQgMy4zNTggMi45MzkgMCAxLjk0Ny0xLjIxNiAzLjAxMS0zLjM1OCAzLjAxMUgzLjc2OVY4LjUzSDB2MTMuODg0aDMuNzY5di00Ljc2aDMuNTdjNC4zMzMgMCA2LjgxNS0yLjM1MiA2LjgxNS02LjMyIDAtMy43NzEtMi40ODItNS45NzgtNi44MTQtNS45NzhaIi8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface PicpayLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function PicpayLogo({ size = 40, radius = 10, alt = \"PicPay\", style, ...props }: PicpayLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}
