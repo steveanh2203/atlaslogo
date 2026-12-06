@@ -97,4 +97,18 @@ for (const m of esm.merchants) {
   assert.deepEqual(lost, [], `logos/merchants/${m.id}.svg: ${lost.join(", ")} nearly vanishes into its ${bg} tile`);
 }
 
-console.log(`All JS core, 5 Country Packs, 5 City Atlas sets, ${fixtures.length} statement fixtures, and CLI tests passed.`);
+// Worker: one canonical host, and a real 404 status for paths the site doesn't have.
+{
+  const { default: worker } = await import(join(root, "worker/index.js"));
+  const env = { ASSETS: { fetch: async () => new Response("<html></html>", { headers: { "content-type": "text/html" } }) } };
+  const go = (url, init) => worker.fetch(new Request(url, init), env);
+  let res = await go("https://www.atlaslogo.com/logos?q=chase");
+  assert.equal(res.status, 301);
+  assert.equal(res.headers.get("location"), "https://atlaslogo.com/logos?q=chase");
+  assert.equal((await go("https://www.atlaslogo.com/api/webhooks/polar", { method: "POST", body: "{}" })).status, 308);
+  assert.equal((await go("https://atlaslogo.com/docs/")).status, 200);
+  assert.equal((await go("https://atlaslogo.com/no-such-page")).status, 404);
+  assert.equal((await go("https://atlaslogo.com/api/health")).status, 200);
+}
+
+console.log(`All JS core, 5 Country Packs, 5 City Atlas sets, ${fixtures.length} statement fixtures, worker routing, and CLI tests passed.`);

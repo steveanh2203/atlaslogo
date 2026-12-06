@@ -4,6 +4,17 @@
 // - Receives Polar.sh webhooks at POST /api/webhooks/polar with HMAC-SHA256 verification
 import { matchMerchant, version, regions } from "../dist/index.js";
 
+const CANONICAL_HOST = "atlaslogo.com";
+// The site's routes; keep in step with PAGES in web/src/App.tsx.
+const PAGES = new Set(["/", "/logos", "/docs", "/sponsor", "/pricing"]);
+
+// A loop, not /\/+$/, which backtracks quadratically on long runs of "/" in a request path.
+function trimTrailingSlashes(path) {
+  let end = path.length;
+  while (end > 1 && path[end - 1] === "/") end--;
+  return path.slice(0, end);
+}
+
 function json(data, status = 200, extraHeaders = {}) {
   return new Response(JSON.stringify(data, null, 2), {
     status,
@@ -34,6 +45,13 @@ export default {
   async fetch(request, env) {
     const url = new URL(request.url);
 
+    // One public address: www and the workers.dev fallback move to atlaslogo.com, so search engines index a single copy.
+    if (url.hostname === `www.${CANONICAL_HOST}` || url.hostname.endsWith(".workers.dev")) {
+      url.hostname = CANONICAL_HOST;
+      const keepsMethod = request.method !== "GET" && request.method !== "HEAD";
+      return Response.redirect(url.toString(), keepsMethod ? 308 : 301);
+    }
+
     if (url.pathname === "/api/health") {
       return json({ ok: true, service: "atlaslogo", version, regions });
     }
@@ -61,7 +79,13 @@ export default {
     }
 
     if (env.ASSETS) {
-      return env.ASSETS.fetch(request);
+      const res = await env.ASSETS.fetch(request);
+      // The SPA fallback answers any unknown path with index.html; the app shows its 404 page, and crawlers get a 404 status.
+      const isPage = PAGES.has(trimTrailingSlashes(url.pathname));
+      if (!isPage && res.status === 200 && (res.headers.get("content-type") || "").includes("text/html")) {
+        return new Response(res.body, { status: 404, headers: res.headers });
+      }
+      return res;
     }
 
     return json({ error: "Static assets binding not configured" }, 404);
