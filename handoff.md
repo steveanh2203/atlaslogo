@@ -153,14 +153,12 @@ sbx --cloud rm --force atlaslogo-check
    npx wrangler secret put POLAR_WEBHOOK_SECRET
    ```
 
-### Bước 3 — Publish lên npm & PyPI (`v0.1.0`)
-1. Cấu hình trusted publishing trên npmjs.com và pypi.org (xem mục 5), hoặc lưu `NPM_TOKEN` / `PYPI_API_TOKEN` vào GitHub Secrets.
-2. Tạo tag release đầu tiên:
-   ```bash
-   git tag v0.1.0
-   git push origin v0.1.0
-   ```
-   Workflow `.github/workflows/release.yml` sẽ tự động verify, build Python wheel (qua `scripts/py-bundle.mjs`), và publish đồng thời lên **npm (`atlaslogo`)** và **PyPI (`atlaslogo`)**.
+### Bước 3 — Phát hành npm & PyPI ✅
+`atlaslogo@0.1.0` đã lên npm (đăng tay, vì npm chỉ nhận trusted publisher cho gói đã tồn tại). Trusted publisher đã khai báo trên cả npmjs.com (environment `npm`) và pypi.org (environment `pypi`), nên các bản sau chỉ cần:
+1. Tăng `version` trong `package.json`, `pyproject.toml` và `.claude-plugin/plugin.json`, merge vào `main`.
+2. Tạo tag: `git tag -a vX.Y.Z -m "AtlasLogo X.Y.Z" && git push origin vX.Y.Z`
+
+Workflow `.github/workflows/release.yml` tự verify, đăng npm + PyPI (OIDC, không cần token), đẩy image `ghcr.io/steveanh2203/atlaslogo` và tạo GitHub Release.
 
 ---
 

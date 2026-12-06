@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "atlaslogo"
-version = "0.1.0"
+version = "0.1.1"
 description = "Offline international bank, payment network & merchant logos, card statement enrichment matcher, and MIT fintech category icons."
 readme = "README.md"
 license = { text = "MIT" }
