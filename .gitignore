@@ -19,3 +19,8 @@ python/*.egg-info/
 
 # AtlasLogo Pro: commercial, never part of the MIT repo or the npm package
 pro/
+
+# Python build output (scripts/py-bundle.mjs, python -m build)
+python/src/atlaslogo/_data/
+*.egg-info/
+pydist/

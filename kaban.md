@@ -46,9 +46,9 @@
 | ID | Đầu việc | Ưu tiên | Dự toán | Ghi chú triển khai |
 | :--- | :--- | :---: | :---: | :--- |
 | ~~`L-01`~~ | ~~Mua tên miền & trỏ DNS~~ ✅ `atlaslogo.com` (Spaceship → Cloudflare), custom domain trong `wrangler.jsonc` | | | |
-| `L-02` | Thêm GitHub Secrets `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`, `DOCKER_USERNAME`, `DOCKER_PAT`; bật branch protection cho `main` (check bắt buộc: `CI passed`) | `P0` | `XS` (15m) | Auto-deploy sau khi CI xanh + kiểm tra Docker Cloud Sandbox mỗi đêm (xem `handoff.md` mục 5) |
+| ~~`L-02`~~ | ~~GitHub Secrets (Cloudflare, Docker) + branch protection cho `main`~~ ✅ auto-deploy + Docker Cloud Sandbox đã chạy thật | | | |
 | `L-03` | Tạo trang **Polar.sh** (`polar.sh/atlaslogo`) + sản phẩm *Any amount* & gắn `VITE_POLAR_DONATE_URL`, `VITE_WAITLIST_URL` | `P0` | `S` (1h) | Gắn `POLAR_WEBHOOK_SECRET` trên Cloudflare Worker để nhận webhook |
-| `L-04` | Publish bản đầu tiên **`v0.1.0`** lên **npm** & **PyPI** | `P0` | `S` (1h) | Thêm `NPM_TOKEN`, `PYPI_API_TOKEN` rồi chạy `git tag v0.1.0 && git push --tags` |
+| ~~`L-04`~~ | ~~Publish bản đầu lên **npm** & **PyPI**~~ ✅ npm `0.1.0`, trusted publisher trên npm + PyPI; `v0.1.1` phát hành qua workflow | | | |
 | `L-05` | Thay 3 logo màu còn là placeholder (`blue-bottle`, `lieferando`, `greggs`; website chặn tải tự động) và 16 bản mono ngân hàng có khối màu/chữ sáng | `P1` | `S` (1–2h) | Tải tay từ press kit, thêm vào `OFFICIAL_SITE` trong `scripts/sync-logos.mjs` hoặc vẽ bản một màu từ nguồn chính chủ |
 | ~~`L-06`~~ | ~~Ảnh Open Graph & meta `og:*`/`twitter:*`~~ ✅ `web/public/og.png` | | | |
 

@@ -93,10 +93,12 @@ jobs:
         with:
           python-version: "3.12"
       - run: npm run build && node scripts/py-bundle.mjs && npm run py:test
-      - run: python -m pip install --upgrade build && python -m build
+      # Build into its own folder: dist/ also holds the npm build, which the PyPI upload would reject.
+      - run: python -m pip install --upgrade build && python -m build --outdir pydist
       # An empty password means trusted publishing; a PYPI_API_TOKEN secret overrides it.
       - uses: pypa/gh-action-pypi-publish@release/v1
         with:
+          packages-dir: pydist/
           password: ${{ secrets.PYPI_API_TOKEN }}
           skip-existing: true # a re-run of the same tag shouldn't fail
 
