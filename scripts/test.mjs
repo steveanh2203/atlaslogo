@@ -71,4 +71,30 @@ try {
   rmSync(scratch, { recursive: true, force: true });
 }
 
+// 6. Merchant tiles: a mark must stand out from a coloured tile, or it vanishes (a blue wordmark on a blue tile).
+// shortcut: reads explicit #RRGGBB fills only, so white tiles (marks often rely on default black) are skipped.
+const lum = (c) =>
+  [1, 3, 5]
+    .map((i) => parseInt(c.slice(i, i + 2), 16) / 255)
+    .map((x) => (x <= 0.03928 ? x / 12.92 : ((x + 0.055) / 1.055) ** 2.4))
+    .reduce((s, v, i) => s + v * [0.2126, 0.7152, 0.0722][i], 0);
+const contrast = (a, b) => {
+  const [x, y] = [lum(a), lum(b)].sort((p, q) => q - p);
+  return (x + 0.05) / (y + 0.05);
+};
+for (const m of esm.merchants) {
+  const file = join(root, `logos/merchants/${m.id}.svg`);
+  if (!existsSync(file)) continue;
+  const svg = readFileSync(file, "utf8");
+  const bg = svg.match(/<rect width="128" height="128" rx="28" fill="(#[0-9A-Fa-f]{6})"/)?.[1];
+  if (!bg || bg.toUpperCase() === "#FFFFFF") continue;
+  const fills = [...svg.slice(svg.indexOf("<g")).matchAll(/fill(?:="|:\s*)(#[0-9A-Fa-f]{6})/g)].map((f) => f[1]);
+  if (!fills.length) continue;
+  const best = Math.max(...fills.map((f) => contrast(f, bg)));
+  assert.ok(best >= 1.5, `logos/merchants/${m.id}.svg: mark blends into its ${bg} tile (best contrast ${best.toFixed(2)})`);
+  // A fill near but not equal to the tile colour is a shape that vanishes (Booking's navy B on navy); ~equal is the logo's own backdrop.
+  const lost = fills.filter((f) => contrast(f, bg) >= 1.02 && contrast(f, bg) < 1.5);
+  assert.deepEqual(lost, [], `logos/merchants/${m.id}.svg: ${lost.join(", ")} nearly vanishes into its ${bg} tile`);
+}
+
 console.log(`All JS core, 5 Country Packs, 5 City Atlas sets, ${fixtures.length} statement fixtures, and CLI tests passed.`);

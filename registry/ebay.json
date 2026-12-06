@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "ebay",
+  "type": "registry:component",
+  "title": "eBay",
+  "description": "eBay (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/ebay.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0U1MzIzOCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI2Ljg4IDI2Ljg4KSBzY2FsZSgzLjA5MzMpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik02LjA1NiAxMi4xMzJ2LTQuOTJoMS4ydjMuMDI2Yy41OS0uNzAzIDEuNDAyLS45MDYgMi4yMDItLjkwNiAxLjM0IDAgMi44MjguOTA0IDIuODI4IDIuODU1IDAgLjIzMy0uMDE1LjQ1Ny0uMDYuNjY4LjI0LS45NTMgMS4yNzQtMS4zMDUgMi44OTYtMS4zNDQuNTEtLjAxOCAxLjA5NS0uMDE4IDEuNTYtLjAxOHYtLjEzNWMwLS44ODUtLjU1Ni0xLjI0NC0xLjUzLTEuMjQ0LS43MiAwLTEuMjQ1LjMtMS4zMDUuODFoLTEuMjc1Yy4xMzYtMS4yOSAxLjUtMS42MiAyLjY4Ni0xLjYyIDEuMDY0IDAgMS45OTUuMjcgMi40MTUgMS4wMmwtLjQzNi0uODRoMS40MWwyLjA1NSA0LjEyNSAyLjA1NS00LjEyNkgyNGwtMy43MiA3LjMwNWgtMS4zNDZsMS4wNy0yLjA0LTIuMzMtNC4zOGMuMTMuMjU1LjIuNTU1LjIuOTN2Mi40NmMwIC4zNDYuMDEuNjkuMDQgMS4wMDVIMTYuOGE2LjU0MyA2LjU0MyAwIDAxLS4wNDYtLjc2NWMtLjYwMy43MzQtMS4zMi45Ni0yLjMyLjk2LTEuNDggMC0yLjI3Mi0uNzgtMi4yNzItMS42OTUgMC0uMTUuMDE1LS4yODQuMDM3LS40MDUtLjMgMS4yNDYtMS4zNiAyLjA4Ni0yLjc2NyAyLjA4Ni0uODcgMC0xLjY5NC0uMzE1LTIuMi0uOTMgMCAuMjQtLjAxNS40OTQtLjA0LjczNGgtMS4xOGMuMDItLjM5LjA0LS44NTUuMDQtMS4yNDV2LTEuMDVoLTQuODNjLjA2NSAxLjA5NS44MTggMS43NCAxLjg1MyAxLjc0LjcxOCAwIDEuMzU1LS4zIDEuNTY4LS45M2gxLjI0Yy0uMjQgMS4yOS0xLjYxIDEuNzI1LTIuNzkgMS43MjVDLjk1IDE1LjAwOSAwIDEzLjgyMiAwIDEyLjIzMmMwLTEuNzU0Ljk4Mi0yLjkxIDMuMTE2LTIuOTEgMS42ODggMCAyLjkzLjg4NiAyLjk0IDIuODA2di4wMDV6bTkuMTM3LjE4M2MtMS4wOTUuMDM0LTEuNzcuMjMzLTEuNzcuOTUgMCAuNDY1LjM2Ljk3IDEuMzA1Ljk3IDEuMjYgMCAxLjkzNS0uNjkgMS45MzUtMS44MTR2LS4xM2MtLjQ1IDAtLjk5LjAwNi0xLjQ4NC4wMjJoLjAxMnptLTYuMDYgMS44NzVjMS4xMSAwIDEuODc2LS44MDYgMS44NzYtMi4wMnMtLjc2OC0yLjAyLTEuODkzLTIuMDJjLTEuMTEgMC0xLjg5LjgwNi0xLjg5IDIuMDJzLjc2NSAyLjAyIDEuODc1IDIuMDJoLjAzem0tNC4zNS0yLjUxNGMtLjA0NC0xLjEyNS0uODU0LTEuNTQ2LTEuNzI1LTEuNTQ2LS45NDQgMC0xLjY5NC40NzQtMS44MTUgMS41NDZ6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface EbayLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function EbayLogo({ size = 40, radius = 10, alt = \"eBay\", style, ...props }: EbayLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

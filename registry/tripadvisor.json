@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "tripadvisor",
+  "type": "registry:component",
+  "title": "Tripadvisor",
+  "description": "Tripadvisor (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/tripadvisor.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzM0RTBBMSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI2Ljg4IDI2Ljg4KSBzY2FsZSgzLjA5MzMpIiBmaWxsPSIjMDAwMDAwIj4KICAgIDxwYXRoIGQ9Ik0xMi4wMDYgNC4yOTVjLTIuNjcgMC01LjMzOC43ODQtNy42NDUgMi4zNTNIMGwxLjk2MyAyLjEzNWE1Ljk5NyA1Ljk5NyAwIDAgMCA0LjA0IDEwLjQzIDUuOTc2IDUuOTc2IDAgMCAwIDQuMDc1LTEuNkwxMiAxOS43MDVsMS45MjItMi4wOWE1Ljk3MiA1Ljk3MiAwIDAgMCA0LjA3MiAxLjU5OCA2IDYgMCAwIDAgNi01Ljk5OCA1Ljk4MiA1Ljk4MiAwIDAgMC0xLjk1Ny00LjQzMkwyNCA2LjY0OGgtNC4zNWExMy41NzMgMTMuNTczIDAgMCAwLTcuNjQ0LTIuMzUzek0xMiA2LjI1NWMxLjUzMSAwIDMuMDYzLjMwMyA0LjUwNC45MDNDMTMuOTQzIDguMTM4IDEyIDEwLjQzIDEyIDEzLjFjMC0yLjY3MS0xLjk0Mi00Ljk2Mi00LjUwNC01Ljk0MkExMS43MiAxMS43MiAwIDAgMSAxMiA2LjI1NnpNNi4wMDIgOS4xNTdhNC4wNTkgNC4wNTkgMCAxIDEgMCA4LjExOCA0LjA1OSA0LjA1OSAwIDAgMSAwLTguMTE4em0xMS45OTIuMDAyYTQuMDU3IDQuMDU3IDAgMSAxIC4wMDMgOC4xMTUgNC4wNTcgNC4wNTcgMCAwIDEtLjAwMy04LjExNXptLTExLjk5MiAxLjkzYTIuMTI4IDIuMTI4IDAgMCAwIDAgNC4yNTYgMi4xMjggMi4xMjggMCAwIDAgMC00LjI1NnptMTEuOTkyIDBhMi4xMjggMi4xMjggMCAwIDAgMCA0LjI1NiAyLjEyOCAyLjEyOCAwIDAgMCAwLTQuMjU2eiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface TripadvisorLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function TripadvisorLogo({ size = 40, radius = 10, alt = \"Tripadvisor\", style, ...props }: TripadvisorLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "hilton",
+  "type": "registry:component",
+  "title": "Hilton",
+  "description": "Hilton (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/hilton.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzIzMUYyMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI2Ljg4IDI2Ljg4KSBzY2FsZSgzLjA5MzMpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0wIDcuNTQ0djguOTEyaDI0VjcuNTQ0SDB6bTIzLjU4OCA4LjUwM0guNDA2VjcuOTVoMjMuMTgydjguMDk3ek0zLjY4MiAxNC40MWgtMS42MnYtLjI0OWwuMzI0LS4wNDRWOS44NzNsLS4zMjQtLjA0NXYtLjI0MmgxLjYydi4yNDJsLS4zMjQuMDQ1djEuODEzaDIuMTA3VjkuODczbC0uMzU1LS4wNDV2LS4yNDJoMS42NDd2LjI0MmwtLjMzNC4wNDV2NC4yNDRsLjMzNC4wNDR2LjI1SDUuMTF2LS4yNWwuMzU1LS4wNDR2LTEuOTMzSDMuMzU4djEuOTMzbC4zMjQuMDQ0di4yNXptNS4yOTggMEg3LjQ2NnYtLjIxOGwuMzEtLjA0NFYxMS4yNGwtLjMxLS4wNDV2LS4yMThoMS4yMDN2My4xN2wuMzEuMDQ1di4yMTh6bTIuMTcxLjAwNEg5LjYzOHYtLjIxNWwuMzAzLS4wNDFWOS44NDVsLS4zMDMtLjA0NFY5LjU5aDEuMjAzdjQuNTY4bC4zMS4wNHYuMjE2em0uOTQxLTMuMTE2aC0uNjM0di0uMzJoLjY1OHYtLjcxN2wuODgtLjI2MnYuOTc4aC44MDd2LjMyaC0uODF2Mi4wNDNjMCAuNTI4LjEwOC42OTUuNTg5LjY5NS4xNzcgMCAuMzM0IDAgLjQ4LS4wMzd2LjIzNWMtLjQzNi4xNTMtLjgwNC4yMTgtMS4xMTQuMjE4LS42OTYgMC0uODU2LS4zMTQtLjg1Ni0uOTE0di0yLjI0em0zLjkyNCAzLjIxNGMxLjEzOSAwIDEuODYxLS43MTUgMS44NjEtMS43ODYgMC0xLjE3Ni0uNjc4LTEuODQ0LTEuODAzLTEuODQ0LTEuMTM5IDAtMS44NjEuNzQtMS44NjEgMS44NDQgMCAxLjMyLjcwMiAxLjc4NiAxLjgwMyAxLjc4NnptLjAyNC0zLjM2NGMuNTI1IDAgLjg0OS40NzQuODQ5IDEuNTU4IDAgMS4xMTEtLjMwNCAxLjU0NC0uODUgMS41NDQtLjUxIDAtLjgzNC0uNDUzLS44MzQtMS41NDQgMC0xLjEwNS4zMjMtMS41NTguODM1LTEuNTU4em0zLjcyIDMuMjYyaC0xLjUyMXYtLjIxOGwuMzEtLjA0NHYtMi44ODRsLS4zMS0uMDQ1di0uMjQyaDEuMjF2LjQ3OGMuMzc1LS4zLjc0LS41NDMgMS4yNDgtLjU0My42NzggMCAuOTgxLjM5Ni45ODEgMS4xNzN2Mi4wNjZsLjMxLjA0MXYuMjE4aC0xLjUxM3YtLjIxOGwuMzAzLS4wNDR2LTEuOTU0YzAtLjU0Mi0uMi0uNzg0LS42MTMtLjc4NC0uMTkxIDAtLjQ5NS4xMzMtLjcxNi4yODd2Mi40NWwuMzEuMDQ1di4yMTh6TTcuNzM4IDEwLjA3YS40ODcuNDg3IDAgMCAxIC45NzUgMCAuNDg3LjQ4NyAwIDAgMS0uNDg4LjQ4NS40ODUuNDg1IDAgMCAxLS40ODctLjQ4NXoiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface HiltonLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function HiltonLogo({ size = 40, radius = 10, alt = \"Hilton\", style, ...props }: HiltonLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "zelle",
+  "type": "registry:component",
+  "title": "Zelle",
+  "description": "Zelle (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/zelle.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzZEMUVENCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI2Ljg4IDI2Ljg4KSBzY2FsZSgzLjA5MzMpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMy41NTkgMjRoLTIuODQxYS40ODMuNDgzIDAgMCAxLS40ODMtLjQ4M3YtMi43NjVINS42MzhhLjY2Ny42NjcgMCAwIDEtLjY2Ni0uNjY2di0yLjIzNGEuNjcuNjcgMCAwIDEgLjE0Mi0uNDEybDguMTM5LTEwLjM4MmgtNy4yNWEuNjY3LjY2NyAwIDAgMS0uNjY3LS42NjdWMy45MTRjMC0uMzY3LjI5OS0uNjY2LjY2Ni0uNjY2aDQuMjNWLjQ4M2MwLS4yNjYuMjE3LS40ODMuNDgzLS40ODNoMi44NDFjLjI2NiAwIC40ODMuMjE3LjQ4My40ODN2Mi43NjVoNC4zMjNjLjM2NyAwIC42NjYuMjk5LjY2Ni42NjZ2Mi4xMzdhLjY3LjY3IDAgMCAxLS4xNDEuNDFsLTguMTkgMTAuNDgxaDcuNjY1Yy4zNjcgMCAuNjY2LjI5OS42NjYuNjY2djIuNDc3YS42NjcuNjY3IDAgMCAxLS42NjYuNjY3aC00LjMydjIuNzY1YS40ODMuNDgzIDAgMCAxLS40ODMuNDgzWiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface ZelleLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function ZelleLogo({ size = 40, radius = 10, alt = \"Zelle\", style, ...props }: ZelleLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

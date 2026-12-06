@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "edeka",
+  "type": "registry:component",
+  "title": "Edeka",
+  "description": "Edeka (merchant, de) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/edeka.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzFCNjZCMyIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI2Ljg4IDI2Ljg4KSBzY2FsZSgzLjA5MzMpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMC45MDEgMTguOTk3aDIuNjg4di42OTloLTEuODU3di4yOTdoMS44NTd2LjY5OWgtMS44NTd2LjI5NWgxLjg1N3YuNjk4aC0yLjY4OHptLTYuNDc2IDBoMi42ODZ2LjY5OUg1LjI1M3YuMjk3aDEuODU4di42OTlINS4yNTN2LjI5NWgxLjg1OHYuNjk4SDQuNDI1Wk0xNy45OTYgMTlsLS45MiAyLjY4NWguODI3bC4xODItLjU1MmgxLjA2NmwuMTcyLjU1MmguODM0TDE5LjIzMyAxOVptLjYxNy41OTMuMzE5LjkxaC0uNjM1Wk0xNC4wNzYgMTloLjgyN3YxLjAyNEwxNS44MzkgMTloMS4wODlsLTEuMDU1IDEuMTQ0IDEuMTQ0IDEuNTQxaC0xLjA1M2wtLjY3My0uOTE0LS4zODcuNDAydi41MTJoLS44Mjh6bS02LjQ1OSAwdjIuNjg1aDEuNTlhMS4zNDQgMS4zNDQgMCAwIDAgMC0yLjY4NXptLjgyNy43MWguNjUyYS42MzM1LjYzMzUgMCAxIDEgMCAxLjI2N2gtLjY1Wk00LjQzMiAyLjMxOGgxNS4xMzZWNi4zMkg5LjEwNHYxLjU2M2gxMC40NjN2NC4wMDRIOS4xMDR2MS41NmgxMC40NjN2NC4wMDRINC40MzJaTTIuMTE2IDB2MjRoMTkuNzY4VjBabS4xNzYuMTc3aDE5LjQxM3YyMy42NDdIMi4yOTFabTIuMTM2NCAxOC44MjA2aDIuNjg1MnYuNjk4OEg1LjI1NjR2LjI5NjdoMS44NTcydi42OTg5SDUuMjU2NHYuMjk0M2gxLjg1NzJ2LjY5ODhINC40Mjg0Wm02LjQ3NTggMGgyLjY4NzZ2LjY5ODhoLTEuODU3di4yOTY3aDEuODU3di42OTg5aC0xLjg1N3YuMjk0M2gxLjg1N3YuNjk4OGgtMi42ODc2ek0xNy45OTggMTlsLS45MTk5IDIuNjg1NWguODI4MWwuMTgxNy0uNTUyN2gxLjA2NDRsLjE3Mi41NTI3aC44MzU5bC0uOTIzOS0yLjY4NTV6bS42MTcyLjU5MzcuMzE4NC45MDgyaC0uNjM0OFpNMTQuMDc4IDE5aC44Mjh2MS4wMjQzTDE1Ljg0MTcgMTloMS4wODg5bC0xLjA1NTQgMS4xNDQgMS4xNDQgMS41NDEySDE1Ljk2NmwtLjY3MjUtLjkxNDItLjM4NzcuNDAydi41MTIyaC0uODI4ek03LjYyMSAxOXYyLjY4NTVIOS4yMDljLjczOTUtLjAwMjMgMS4zMzg0LS42MDgxIDEuMzM2LTEuMzQ3Ni0uMDAyNS0uNzM0Ny0uNTk5LTEuMzM1NS0xLjMzNi0xLjMzNzlabS44MjYyLjcxMWguNjUwNGMuMzQ5NCAwIC42MzQ3LjI4MTQuNjM0Ny42MzA4IDAgLjM0OTQtLjI4NTMuNjM0OC0uNjM0Ny42MzQ4aC0uNjUwNFpNNC40MzQ1IDIuMzE3aDE1LjEzNDd2NC4wMDRIOS4xMDZ2MS41NjI3aDEwLjQ2M3Y0LjAwMzlIOS4xMDYydjEuNTYwNGgxMC40NjN2NC4wMDM5SDQuNDM0NloiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface EdekaLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function EdekaLogo({ size = 40, radius = 10, alt = \"Edeka\", style, ...props }: EdekaLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

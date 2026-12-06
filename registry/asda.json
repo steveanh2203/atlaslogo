@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "asda",
+  "type": "registry:component",
+  "title": "Asda",
+  "description": "Asda (merchant, gb) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/asda.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzY4QTUxQyIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI2Ljg4IDI2Ljg4KSBzY2FsZSgzLjA5MzMpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0yMS43NTk2IDguNjczaC0yLjQ3NWwtMS40MTE0IDQuMDg1MWMuMDYzMi0uMzM5Mi4wNzQzLS42MTA0LjA3NDMtLjcyODMgMC0xLjcxMTQtLjk4MDUtMy4zNTY4LTMuMjg0My0zLjM1NjhoLTIuNjQ1OGwuMDA3OCA0LjA2MzVjLS4yMjg3LTEuMTU0Ni0xLjI4MzUtMS40NjM5LTIuNTk1Mi0xLjg2MjYtLjQ5MDItLjE1MS0uNzU5NC0uMzkwOC0uNjYxMi0uNjE0My4wODM5LS4xOTUyLjM4NDUtLjI1NjQuNzQ5NC0uMjA2LjU1NjQuMDc5NiAxLjAwMDguMjY1NyAxLjQyODcuNDk4NmwuNTg0Ny0xLjQ0OWMtLjEzMTgtLjA2NS0xLjA3OTItLjYzMzctMi4yNjY1LS42MzM3LTEuNjU1NyAwLTIuNzEzMS44MDc4LTIuNzEzMSAxLjk5OTkgMCAxLjA2MjIuNjU0MiAxLjY3OTggMS44NTcyIDIuMDI2IDEuMjkzOC4zNzUzIDEuNjIxOC41MjYzIDEuNTgyOC44OTg0LS4wMzM1LjMyMDctLjgzNTQuNzExMy0yLjc5NzQtLjQ5NThsLS41ODI5IDEuMjA2Mi0xLjc5OTQtNS40MzFIMi4zMzgyTDAgMTUuNDI0NGgxLjk1MDJsLjM3NzctMS4wOWgyLjI4NzVsLjM4ODYgMS4wOTAyaDIuMDQ3M2wtLjIzMjItLjY2MDNjLjY5MjEuNCAxLjU1MDQuNzY2MiAyLjU3NzIuNzY2MiAxLjU3MjggMCAyLjQyMzEtLjg1OSAyLjYyNi0xLjY4MjN2MS41NzY0aDIuNjM4YzEuNTcyNyAwIDIuMzk1My0uNzQ5OCAyLjgyNTEtMS41NTI0bC0uNTM5NiAxLjU1MjRoMS45NDg3bC4zOS0xLjA5MDFoMi4zMjNsLjM0MjUgMS4wOUgyNEwyMS43NTk0IDguNjczWm0tMTguOTk2IDQuMTM2NS43MjcyLTIuMzE5Ni42ODg5IDIuMzE5NlptMTEuMjE5My44NzR2LTMuMjcwM2guNDY1Yy42NjMgMCAxLjM4NjcuMjY4NCAxLjM4NjcgMS42MzUyIDAgMS4yMTA1LS42MzkyIDEuNjM1MS0xLjM4MSAxLjYzNTF6bTUuNzczLS44NzQuNjkzNi0yLjI5Mi43MjI0IDIuMjkyeiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface AsdaLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function AsdaLogo({ size = 40, radius = 10, alt = \"Asda\", style, ...props }: AsdaLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

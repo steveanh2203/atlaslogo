@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "jr-east",
+  "type": "registry:component",
+  "title": "JR East",
+  "description": "JR East (merchant, jp) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/jr-east.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZGRkZGRiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE0LjAwIDM2Ljk3KSBzY2FsZSgxLjM1MTQpIiBmaWxsPSJub25lIj4KICAgIDxwYXRoIGQ9Ik03My4yMjIgMzlINjEuODg2TDQzLjkwNSAxNi42MjdINjEuMTY0QzYxLjc0MyAxNi42MjcgNjQuMTggMTYuNjI3IDY0LjE4IDEyLjczN0M2NC4xOCA5Ljc4IDYyLjgxOSA4Ljg0NyA2MS4xMjcgOC44NDdIMzcuN1YyNy43MjNDMzcuNyAzMS44OTkgMzYuOTA2IDMzLjEyOSAzNS4wMzMgMzUuMDAzQzMxLjE1NSAzOC44NzYgMjQuMjA1IDM5LjU5MSAxOS4yMDcgMzkuNTkxQzEyLjAzNSAzOS41OTEgNi40MjE5OSAzNy44ODQgMy40Nzc5OSAzNC44NjhDMC43MjI5OTQgMzIuMDUgMC41Njc5OTMgMjkuNjM2IDAuNTY3OTkzIDI2Ljg3NFYxNi4xOTFIOS4zMDM5OVYyNS42OTFDOS4zMDM5OSAzMC4yNzEgMTIuNTUxIDMxLjE5MSAxOC42NDQgMzEuMTkxQzI1LjMxNiAzMS4xOTEgMjguNzg5IDMwLjA4IDI4Ljk2OCAyNy4yNDZWMC40MDg5OTdINjMuMDI4QzY2LjAyOCAwLjQwODk5NyA2OC42MjggMS4xNDY5OSA3MC4yNDQgMy4wOTk5OUM3Mi40MTUyIDUuOTQ1NzEgNzMuNTM4MSA5LjQ1MzQyIDczLjQyMyAxMy4wMzFDNzMuMjgxIDE3LjUxMiA3Mi4xMzcgMjAuMzMxIDY5LjkyMyAyMi41MzlDNjguMTEzIDI0LjMzOSA2Ni43NjggMjQuNTU2IDY0LjAyMyAyNC41NTZMNjEuMiAyNC41MDhMNzMuMjIyIDM5WiIgZmlsbD0iIzBBOEMwRCIvPgogIDwvZz4KICA8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMTI2IiBoZWlnaHQ9IjEyNiIgcng9IjI3IiBmaWxsPSJub25lIiBzdHJva2U9IiNFMkU4RjAiIHN0cm9rZS13aWR0aD0iMiIvPgo8L3N2Zz4K\";\n\nexport interface JrEastLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function JrEastLogo({ size = 40, radius = 10, alt = \"JR East\", style, ...props }: JrEastLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

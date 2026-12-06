@@ -214,7 +214,8 @@ def match_merchant(
             a_words = alias["words"]
             joined = "".join(a_words)
             if len(joined) <= 2:
-                start = 0 if words == a_words else None
+                # Short aliases (H&M, BT, DM) only count as the statement's first words, where real descriptors put them.
+                start = 0 if words[: len(a_words)] == a_words else None
             elif compact == joined:
                 start = 0
             else:

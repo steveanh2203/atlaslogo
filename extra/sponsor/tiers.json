@@ -1,60 +1,73 @@
 {
-  "model": "100% Open Source & Community-Funded",
-  "philosophy": "Every bank/merchant catalog, statement matcher, MIT category icon, and hand-drawn City Atlas artwork (Line, Duotone & Passport Seal) is free and open-source forever. No paywalls — sustained by donations and fintech sponsors.",
+  "model": "Open Core — Free MIT Core, Community-Funded",
+  "philosophy": "Every bank/merchant catalog, statement matcher, MIT category icon, and hand-drawn City Atlas artwork (Line, Duotone & Passport Seal) is free and open-source forever. Sponsors fund new country packs today; a hosted Match API and Pro packs of original icons are planned on top of the free core, never in place of it.",
   "nextCountriesVote": [
     { "code": "kr", "name": "South Korea", "flag": "🇰🇷", "highlights": "KakaoBank, Toss, KB, Coupang, Seoul Seal" },
     { "code": "sg", "name": "Singapore", "flag": "🇸🇬", "highlights": "DBS, OCBC, UOB, Grab, FairPrice, Marina Bay Seal" },
     { "code": "ca", "name": "Canada", "flag": "🇨🇦", "highlights": "RBC, TD, Wealthsimple, Tim Hortons, Toronto Seal" },
     { "code": "au", "name": "Australia", "flag": "🇦🇺", "highlights": "CommBank, Up, Woolworths, Coles, Sydney Seal" }
   ],
-  "tiers": [
+  "options": [
     {
-      "id": "coffee-fuel",
-      "name": "Fuel a Country Pack",
-      "badge": "One-time Donation",
-      "amountUsd": 15,
-      "cadence": "one-time",
-      "tagline": "Buy the maintainers a round of coffee and cast your vote for the next Country Pack & City Seal.",
-      "perks": [
-        "100% funds open-source data & hand-drawn City Atlas seals",
-        "Vote on the next Country Pack (KR, SG, CA, AU...)",
-        "Optional name credit in CHANGELOG & Supporters list",
-        "Zero recurring obligation — cancel never needed"
-      ],
+      "id": "sponsor-card",
+      "audience": "For companies",
+      "name": "Sponsor card",
+      "status": "soon",
+      "priceLabel": "Opens after launch",
+      "summary": "Your logo, one line and a link, first in the logo grid and on every logo page.",
+      "href": "#sponsor-card"
+    },
+    {
+      "id": "pro-packs",
+      "audience": "For designers and teams",
+      "name": "Pro icon packs",
+      "status": "soon",
+      "priceLabel": "One license key",
+      "summary": "Original icons drawn in AtlasLogo's own style. You get files you can use, and the project gets paid.",
+      "href": "/pricing"
+    },
+    {
+      "id": "any-amount",
+      "audience": "For anyone",
+      "name": "Any amount",
+      "status": "live",
+      "priceLabel": "Pay what you want",
+      "summary": "A one-off or monthly gift through Polar. Small amounts add up to new logos and new packs.",
       "envKey": "VITE_POLAR_DONATE_URL",
       "fallbackUrl": "https://polar.sh/atlaslogo"
-    },
-    {
-      "id": "community-sponsor",
-      "name": "Community Sponsor",
-      "badge": "Monthly Backer",
-      "amountUsd": 19,
-      "cadence": "/month",
-      "tagline": "Help keep bank statement aliases, MCC accuracy, and new country packs updated every single week.",
-      "perks": [
-        "Your avatar & link on the AtlasLogo README & homepage",
-        "Priority review on your bank/merchant PR requests",
-        "Early preview of upcoming hand-drawn City Atlas packs",
-        "Managed cleanly via Polar.sh or GitHub Sponsors"
-      ],
-      "envKey": "VITE_POLAR_SPONSOR_URL",
-      "fallbackUrl": "https://polar.sh/atlaslogo"
-    },
-    {
-      "id": "fintech-backer",
-      "name": "Fintech Company Backer",
-      "badge": "Company Sponsor",
-      "amountUsd": 149,
-      "cadence": "/month",
-      "tagline": "For startups and teams shipping AtlasLogo in production who want visibility and fast country coverage.",
-      "perks": [
-        "Featured company logo & link on homepage & GitHub README",
-        "Fast-track custom Country Pack or merchant alias additions",
-        "Direct guidance for self-hosting Cloudflare Edge /api/match",
-        "Clean invoice via Polar.sh (Merchant of Record)"
-      ],
-      "envKey": "VITE_POLAR_COMPANY_URL",
-      "fallbackUrl": "https://polar.sh/atlaslogo"
     }
+  ],
+  "sponsorCard": {
+    "slots": 2,
+    "placement": [
+      "First in the logo grid on the library page, whenever no search or filter is on. Never inside search results.",
+      "Next to the details on every logo page, where people open a logo to download it.",
+      "In light and dark themes, the same size as a logo tile."
+    ],
+    "includes": [
+      "Your logo, one line and a direct link",
+      "Labelled “Sponsor”, so visitors always know why it is there",
+      "No tracking pixel or script: the site stays cookie-free",
+      "Shown for 30 full days from the day it goes live"
+    ],
+    "opensWhen": "Booking opens once AtlasLogo publishes real, cookie-free traffic numbers, so you know who you are paying to reach."
+  },
+  "inKind": "A company can back AtlasLogo with its open-source programme instead of money: hosting, CI, design tools, fonts or API credits. It gets the same card, in the same place, labelled “In kind”, for as long as the support lasts.",
+  "houseRules": [
+    "Products for people who build: tools, APIs, hosting, design, courses, communities, jobs.",
+    "No gambling, crypto speculation, payday loans, adult content, or anything misleading.",
+    "A bank or brand in the library can book a card, but its own logo never moves: order, colours and data stay the same for everyone.",
+    "Two cards at a time, first come, first served. AtlasLogo may turn down a sponsor that doesn't fit."
+  ],
+  "anyAmount": [
+    { "usd": 3, "label": "a coffee for the maintainer" },
+    { "usd": 10, "label": "one new brand, sourced, checked and shipped" },
+    { "usd": 30, "label": "an evening fixing statement aliases" }
+  ],
+  "fundsGoTo": [
+    "Sourcing and checking official logos, and fixing the ones that change.",
+    "Statement aliases and MCC codes, so the matcher keeps up with real card lines.",
+    "Drawing new City Atlas seals and building the next country pack.",
+    "The domain, hosting, and time for issues and pull requests."
   ]
 }

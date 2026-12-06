@@ -1,0 +1,73 @@
+name: Docker Cloud Sandbox
+
+# Verifies a commit from scratch in an ephemeral Docker Cloud Sandbox (Docker Agentic Platform, shell kit):
+# fresh clone, `docker build` of this repo's Dockerfile (which runs `npm run verify`), container smoke test.
+# Trusted events only: never pull_request, so fork code never reaches the Docker account or its credit.
+# Needs repo secrets DOCKER_USERNAME and DOCKER_PAT (a Docker personal access token, Read scope);
+# without them the job notes it and passes.
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 19 * * *" # 02:17 in Asia/Ho_Chi_Minh, every night
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: Branch, tag or commit SHA to verify
+        default: main
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sandbox-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    name: Verify in a Docker Cloud Sandbox
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      DOCKER_USERNAME: ${{ secrets.DOCKER_USERNAME }}
+      DOCKER_PAT: ${{ secrets.DOCKER_PAT }}
+      REF: ${{ inputs.ref || github.sha }}
+      SANDBOX: atlaslogo-ci-${{ github.run_id }}-${{ github.run_attempt }}
+    steps:
+      - name: Check credentials
+        id: creds
+        run: |
+          if [ -z "$DOCKER_USERNAME" ] || [ -z "$DOCKER_PAT" ]; then
+            echo "::notice::DOCKER_USERNAME / DOCKER_PAT are not set; skipping the Docker Cloud Sandbox run."
+            echo "ok=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Install the sbx CLI
+        if: steps.creds.outputs.ok == 'true'
+        run: |
+          curl -fsSL https://get.docker.com | sudo REPO_ONLY=1 sh
+          sudo apt-get install -y docker-sbx
+          sbx version
+
+      - name: Sign in to Docker
+        if: steps.creds.outputs.ok == 'true'
+        run: |
+          echo "$DOCKER_PAT" | sbx login --username "$DOCKER_USERNAME" --password-stdin
+          sbx --cloud diagnose
+
+      # 2 CPUs / 4 GiB is the smallest shape that builds the image; the TTL deletes the sandbox
+      # even if this runner dies before the cleanup step.
+      - name: Create the sandbox
+        if: steps.creds.outputs.ok == 'true'
+        run: sbx --cloud create shell --name "$SANDBOX" --cpus 2 --memory 4g --ttl 1h --on-timeout delete --no-input
+
+      - name: Verify ${{ env.REF }}
+        if: steps.creds.outputs.ok == 'true'
+        run: |
+          sbx --cloud exec "$SANDBOX" sh -c "curl -fsSL https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/${REF}/scripts/sandbox-verify.sh | sh -s -- '${REF}' 'https://github.com/${GITHUB_REPOSITORY}.git'"
+
+      - name: Delete the sandbox
+        if: always() && steps.creds.outputs.ok == 'true'
+        run: sbx --cloud rm --force "$SANDBOX" || true

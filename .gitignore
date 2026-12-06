@@ -16,3 +16,6 @@ python/*.egg-info/
 .env.local
 .DS_Store
 *.log
+
+# AtlasLogo Pro: commercial, never part of the MIT repo or the npm package
+pro/

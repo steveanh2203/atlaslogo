@@ -4,5 +4,10 @@
   { "id": "barclays", "name": "Barclays", "mark": "BARC", "color": "#00AEEF", "accent": "#00395D", "website": "https://www.barclays.co.uk/" },
   { "id": "lloyds", "name": "Lloyds Bank", "mark": "LLOY", "color": "#006A4D", "accent": "#111827", "website": "https://www.lloydsbank.com/" },
   { "id": "revolut", "name": "Revolut", "mark": "REV", "color": "#191C1F", "accent": "#FFFFFF", "website": "https://www.revolut.com/" },
-  { "id": "wise", "name": "Wise", "mark": "WISE", "color": "#9FE870", "accent": "#163300", "website": "https://wise.com/" }
+  { "id": "wise", "name": "Wise", "mark": "WISE", "color": "#9FE870", "accent": "#163300", "website": "https://wise.com/" },
+  { "id": "hsbc", "name": "HSBC", "mark": "HSBC", "color": "#DB0011", "accent": "#000000", "website": "https://www.hsbc.co.uk/" },
+  { "id": "natwest", "name": "NatWest", "mark": "NW", "color": "#44195E", "accent": "#44195E", "website": "https://www.natwest.com/" },
+  { "id": "santander", "name": "Santander", "mark": "SANT", "color": "#FE001E", "accent": "#FE001E", "website": "https://www.santander.co.uk/" },
+  { "id": "nationwide", "name": "Nationwide", "mark": "NATI", "color": "#1A1E5B", "accent": "#1A1E5B", "website": "https://www.nationwide.co.uk/" },
+  { "id": "halifax", "name": "Halifax", "mark": "HALI", "color": "#005EB8", "accent": "#005EB8", "website": "https://www.halifax.co.uk/" }
 ]

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "nike",
+  "type": "registry:component",
+  "title": "Nike",
+  "description": "Nike (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/nike.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzExMTExMSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI2Ljg4IDI2Ljg4KSBzY2FsZSgzLjA5MzMpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0yNCA3LjhMNi40NDIgMTUuMjc2Yy0xLjQ1Ni42MTYtMi42NzkuOTI1LTMuNjY4LjkyNS0xLjEyIDAtMS45MzMtLjM5Mi0yLjQzNy0xLjE3Ny0uMzE3LS41MDQtLjQxLTEuMTQzLS4yOC0xLjkxOC4xMy0uNzc1LjQ3Ni0xLjYgMS4wMzYtMi40NzguNDY3LS43MSAxLjIzMi0xLjY0MyAyLjI5Ny0yLjhhNi4xMjIgNi4xMjIgMCAwMC0uNzg0IDEuODQ4Yy0uMjggMS4xOTUtLjAyOCAyLjA3Mi43NTYgMi42MzIuMzczLjI2MS44ODYuMzkyIDEuNTQuMzkyLjUyMiAwIDEuMTEtLjA4NCAxLjc2NC0uMjUyTDI0IDcuOHoiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface NikeLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function NikeLogo({ size = 40, radius = 10, alt = \"Nike\", style, ...props }: NikeLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

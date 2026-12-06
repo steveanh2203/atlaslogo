@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "bt",
+  "type": "registry:component",
+  "title": "BT",
+  "description": "BT (merchant, gb) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/bt.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzY0MDBBQSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI2Ljg4IDI2Ljg4KSBzY2FsZSgzLjA5MzMpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMi41ODkgNy45MWg1Ljk3N3YxLjc1M0gxNi41NnY2LjQxaC0xLjk3di02LjQxaC0yek0xMiAyMi41MjNDNi4xOTMgMjIuNTIzIDEuNDc3IDE3LjgwNyAxLjQ3NyAxMiAxLjQ3NyA2LjE5MyA2LjE5MyAxLjQ3NyAxMiAxLjQ3N2M1LjgwNyAwIDEwLjUyMyA0LjcxNiAxMC41MjMgMTAuNTIzIDAgNS44MDctNC43MTYgMTAuNTIzLTEwLjUyMyAxMC41MjNNMTIgMjRjNi42MjYgMCAxMi01LjM3NCAxMi0xMlMxOC42MjYgMCAxMiAwQzUuMzc5IDAgMCA1LjM3NCAwIDEyczUuMzc5IDEyIDEyIDEyTTkuOTcgMTMuNTc0YzAtLjUxNi0uMzIxLS44NjUtLjg3My0uODY1aC0xLjMydjEuNzAyaDEuMzJjLjU1MiAwIC44NzQtLjM0NS44NzQtLjgzN20tLjI0LTMuMjc2YzAtLjQzMy0uMjc1LS43MzItLjc0NS0uNzMyaC0xLjIxdjEuNDg2aDEuMjFjLjQ3IDAgLjc0Ni0uMjk5Ljc0Ni0uNzU0bTIuMjMxIDMuMzcyYzAgMS41NDYtMS4wOSAyLjQwMi0yLjY1IDIuNDAySDUuODM0VjcuOTFoMy4yNDljMS41NzMgMCAyLjY0LjgwNSAyLjY0IDIuMjc3IDAgLjY3Mi0uMjk4IDEuMjctLjc4MSAxLjYzNC41NTIuMzI2IDEuMDIxLjk0NyAxLjAyMSAxLjg1WiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface BtLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function BtLogo({ size = 40, radius = 10, alt = \"BT\", style, ...props }: BtLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

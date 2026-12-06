@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "t-mobile",
+  "type": "registry:component",
+  "title": "T-Mobile",
+  "description": "T-Mobile (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/t-mobile.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZGRkZGRiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE0LjAwIDE0LjAwKSBzY2FsZSgxLjkyMzEpIj4KICAgIDxwYXRoIGZpbGw9IiNlMjAwNzQiIGQ9Ik0wIDBoNTJ2NTJIMHoiLz4KICA8cGF0aCBkPSJNMTcuODMxMiAzMS45NDE1NWgtNy40Mjg1OHYtNy40Mjg1N2g3LjQxNTQ3djcuNDI4NTd6TTEwLjQwMjYxIDcuNDI4NTd2MTIuNjI5ODhoMi4yMjcyNnYtLjM2Njg0YzAtNS45NDgxIDMuMzQwOS05LjY1NTgzIDkuNjU1ODMtOS42NTU4M2guMzY2ODVWMzYuNzc2YzAgMy43MDc3NC0xLjQ4MDQ4IDUuMjAxMzEtNS4yMDEzMSA1LjIwMTMxaC0xLjExMzYzdjIuNTk0MWgxOS4zMTE2NnYtMi41OTQxaC0xLjExMzYzYy0zLjcwNzczIDAtNS4yMDEzLTEuNDgwNDctNS4yMDEzLTUuMjAxM1YxMC4wMjI2N2guMzY2ODNjNi4zMTQ5NSAwIDkuNjU1ODQgMy43MDc3MyA5LjY1NTg0IDkuNjU1ODN2LjM2Njg0aDIuMjI3MjZWNy40Mjg1N1ptMjMuNzY2MTkgMjQuNTEyOThoNy40Mjg1N3YtNy40Mjg1N2gtNy40MTU0N3Y3LjQyODU3eiIgZmlsbD0iI2ZmZiIvPgogIDwvZz4KICA8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMTI2IiBoZWlnaHQ9IjEyNiIgcng9IjI3IiBmaWxsPSJub25lIiBzdHJva2U9IiNFMkU4RjAiIHN0cm9rZS13aWR0aD0iMiIvPgo8L3N2Zz4K\";\n\nexport interface TMobileLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function TMobileLogo({ size = 40, radius = 10, alt = \"T-Mobile\", style, ...props }: TMobileLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

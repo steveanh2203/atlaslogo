@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "shopify",
+  "type": "registry:component",
+  "title": "Shopify",
+  "description": "Shopify (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/shopify.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzdBQjU1QyIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI2Ljg4IDI2Ljg4KSBzY2FsZSgzLjA5MzMpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xNS4zMzcgMjMuOTc5bDcuMjE2LTEuNTYxcy0yLjYwNC0xNy42MTMtMi42MjUtMTcuNzNjLS4wMTgtLjExNi0uMTE0LS4xOTItLjIxMS0uMTkycy0xLjkyOS0uMTM2LTEuOTI5LS4xMzYtMS4yNzUtMS4yNzQtMS40MzktMS40MTFjLS4wNDUtLjAzNy0uMDc1LS4wNTctLjEyMS0uMDc0bC0uOTE0IDIxLjEwNGguMDIzek0xMS43MSAxMS4zMDVzLS44MS0uNDI0LTEuNzc0LS40MjRjLTEuNDQ3IDAtMS41MDQuOTA2LTEuNTA0IDEuMTQxIDAgMS4yMzIgMy4yNCAxLjcxNSAzLjI0IDQuNjI5IDAgMi4yOTUtMS40NCAzLjc2LTMuNDA2IDMuNzYtMi4zNTQgMC0zLjU0LTEuNDY1LTMuNTQtMS40NjVsLjY0Ni0yLjA4NnMxLjI0NSAxLjA2NiAyLjI4IDEuMDY2Yy42NzUgMCAuOTc1LS41NDUuOTc1LS45MzIgMC0xLjYxOS0yLjY1NC0xLjY5NC0yLjY1NC00LjM1OS0uMDM0LTIuMjM3IDEuNTcxLTQuNDE2IDQuODI3LTQuNDE2IDEuMjU3IDAgMS44NzUuMzYxIDEuODc1LjM2MWwtLjk0NSAyLjcxNS0uMDIuMDF6TTExLjE3LjgzYy4xMzYgMCAuMjcxLjAzOC40MDUuMTM1LS45ODQuNDY1LTIuMDY0IDEuNjM5LTIuNTA4IDMuOTkyLS42NTYuMjEzLTEuMjkzLjQwNS0xLjg4OS41NzhDNy42OTcgMy43NSA4Ljk1MS44NCAxMS4xNy44NFYuODN6bTEuMjM1IDIuOTQ5di4xMzVjLS43NTQuMjMyLTEuNTgzLjQ4NC0yLjM5NC43MzYuNDY2LTEuNzc3IDEuMzMzLTIuNjQ1IDIuMDg1LTIuOTcxLjE5My41MDEuMzA5IDEuMTc2LjMwOSAyLjF6bS41MzktMi4yMzRjLjY5NC4wNzQgMS4xNDEuODY3IDEuNDI5IDEuNzU1LS4zNDkuMTE0LS43MzUuMjMxLTEuMTU4LjM2NnYtLjI1MmMwLS43NTItLjA5Ni0xLjM3MS0uMjcxLTEuODcxdi4wMDJ6bTIuOTkyIDEuMjg5Yy0uMDIgMC0uMDYuMDIxLS4wNzguMDIxcy0uMjg5LjA3NS0uNzE0LjIxYy0uNDIzLTEuMjMzLTEuMTc2LTIuMzctMi41MDgtMi4zN2gtLjExNUMxMi4xMzUuMjA5IDExLjY2OSAwIDExLjI2NSAwIDguMTU5IDAgNi42NzUgMy44NzcgNi4yMSA1Ljg0NmMtMS4xOTQuMzY1LTIuMDYzLjYzNi0yLjE2LjY3NC0uNjc1LjIxMy0uNjk0LjIzMi0uNzcyLjg3LS4wNzUuNDYyLTEuODMgMTQuMDYzLTEuODMgMTQuMDYzTDE1LjAwOSAyNGwuOTI3LTIxLjE2NnoiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface ShopifyLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function ShopifyLogo({ size = 40, radius = 10, alt = \"Shopify\", style, ...props }: ShopifyLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

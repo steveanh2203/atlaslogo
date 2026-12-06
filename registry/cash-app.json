@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "cash-app",
+  "type": "registry:component",
+  "title": "Cash App",
+  "description": "Cash App (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/cash-app.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwQzI0NCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI2Ljg4IDI2Ljg4KSBzY2FsZSgzLjA5MzMpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0yMy41OSAzLjQ3NWE1LjEgNS4xIDAgMDAtMy4wNS0zLjA1Yy0xLjMxLS40Mi0yLjUtLjQyLTQuOTItLjQySDguMzZjLTIuNCAwLTMuNjEgMC00LjkuNGE1LjEgNS4xIDAgMDAtMy4wNSAzLjA2QzAgNC43NjUgMCA1Ljk2NSAwIDguMzY1djcuMjdjMCAyLjQxIDAgMy42LjQgNC45YTUuMSA1LjEgMCAwMDMuMDUgMy4wNWMxLjMuNDEgMi41LjQxIDQuOS40MWg3LjI4YzIuNDEgMCAzLjYxIDAgNC45LS40YTUuMSA1LjEgMCAwMDMuMDYtMy4wNmMuNDEtMS4zLjQxLTIuNS40MS00Ljl2LTcuMjVjMC0yLjQxIDAtMy42MS0uNDEtNC45MXptLTYuMTcgNC42M2wtLjkzLjkzYS41LjUgMCAwMS0uNjcuMDEgNSA1IDAgMDAtMy4yMi0xLjE4Yy0uOTcgMC0xLjk0LjMyLTEuOTQgMS4yMSAwIC45IDEuMDQgMS4yIDIuMjQgMS42NSAyLjEuNyAzLjg0IDEuNTggMy44NCAzLjY0IDAgMi4yNC0xLjc0IDMuNzgtNC41OCAzLjk1bC0uMjYgMS4yYS40OS40OSAwIDAxLS40OC4zOUg5LjYzbC0uMDktLjAxYS41LjUgMCAwMS0uMzgtLjU5bC4yOC0xLjI3YTYuNTQgNi41NCAwIDAxLTIuODgtMS41N3YtLjAxYS40OC40OCAwIDAxMC0uNjhsMS0uOTdhLjQ5LjQ5IDAgMDEuNjcgMGMuOTEuODYgMi4xMyAxLjM0IDMuMzkgMS4zMiAxLjMgMCAyLjE3LS41NSAyLjE3LTEuNDIgMC0uODctLjg4LTEuMS0yLjU0LTEuNzItMS43Ni0uNjMtMy40My0xLjUyLTMuNDMtMy42IDAtMi40MiAyLjAxLTMuNiA0LjM5LTMuNzFsLjI1LTEuMjNhLjQ4LjQ4IDAgMDEuNDgtLjM4aDEuNzhsLjEuMDFjLjI2LjA2LjQzLjMxLjM3LjU3bC0uMjcgMS4zN2MuOS4zIDEuNzUuNzcgMi40OCAxLjM5bC4wMi4wMmMuMTkuMi4xOS41IDAgLjY4eiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface CashAppLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function CashAppLogo({ size = 40, radius = 10, alt = \"Cash App\", style, ...props }: CashAppLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

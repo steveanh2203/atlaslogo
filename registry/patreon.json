@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "patreon",
+  "type": "registry:component",
+  "title": "Patreon",
+  "description": "Patreon (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/patreon.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwMDAwMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI2Ljg4IDI2Ljg4KSBzY2FsZSgzLjA5MzMpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0yMi45NTcgNy4yMWMtLjAwNC0zLjA2NC0yLjM5MS01LjU3Ni01LjE5MS02LjQ4Mi0zLjQ3OC0xLjEyNS04LjA2NC0uOTYyLTExLjM4NC42MDRDMi4zNTcgMy4yMzEgMS4wOTMgNy4zOTEgMS4wNDYgMTEuNTRjLS4wMzkgMy40MTEuMzAyIDEyLjM5NiA1LjM2OSAxMi40NiAzLjc2NS4wNDcgNC4zMjYtNC44MDQgNi4wNjgtNy4xNDEgMS4yNC0xLjY2MiAyLjgzNi0yLjEzMiA0LjgwMS0yLjYxOCAzLjM3Ni0uODM2IDUuNjc4LTMuNTAxIDUuNjczLTcuMDMxWiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface PatreonLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function PatreonLogo({ size = 40, radius = 10, alt = \"Patreon\", style, ...props }: PatreonLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

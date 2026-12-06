@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "instacart",
+  "type": "registry:component",
+  "title": "Instacart",
+  "description": "Instacart (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/instacart.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzQzQjAyQSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI2Ljg4IDI2Ljg4KSBzY2FsZSgzLjA5MzMpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xNS42MjkgOS42MTljMS40MjEgMS40MjkgMi41OCAzLjc2NiAxLjkxNyA1LjE1Mi0xLjc3OCAzLjcxNS0xNS4wNCAxMC4yMjYtMTYuMTY5IDkuMUMuMjUyIDIyLjc0NiA2Ljc2OCA5LjQ3NiAxMC40ODEgNy42OTdjMS4zODgtLjY2IDMuNzI0LjUxIDUuMTUyIDEuOTJsLS4wMDUuMDE0di0uMDEyem03LjAyOC0xLjU2NmMtLjIzMS0uODU1LS44MjEtMS43MTctMS43LTEuODItMS42MS0uMTg2LTQuMTUxIDIuNjYzLTMuOTcxIDMuMzM5LjE4MS42OSAzLjc2NiAxLjg3NSA1LjEuOTE1LjY5MS0uNDk0Ljc4MS0xLjU2LjU1Ni0yLjQxNGwuMDE1LS4wMnpNMTcuNjY2LjE1OGMxLjE5OC4zMjQgMi40MDcgMS4xNDggMi41NTEgMi4zODIuMjYxIDIuMjU5LTMuNzMyIDUuODE5LTQuNjggNS41NjQtLjk0OC0uMjUxLTIuNjE4LTUuMjg0LTEuMjY5LTcuMTYyLjY5NS0uOTcyIDIuMjAxLTEuMTA2IDMuMzk5LS43ODh2LjAwNGgtLjAwMXoiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface InstacartLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function InstacartLogo({ size = 40, radius = 10, alt = \"Instacart\", style, ...props }: InstacartLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

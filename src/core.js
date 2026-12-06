@@ -69,7 +69,14 @@ export function logoUrl(entry, baseUrl = "/logos", variant = "color") {
     (entry.logos[variant] || entry.logos.color || entry.logos.duotone || entry.logos.line || entry.logos.icon);
   const file = entry.logo ? entry.logo.file : pick ? pick.file : undefined;
   if (!file) return undefined;
-  return String(baseUrl ?? "/logos").replace(/\/+$/, "") + "/" + file;
+  return trimTrailingSlashes(String(baseUrl ?? "/logos")) + "/" + file;
+}
+
+// A loop, not /\/+$/, which backtracks quadratically on long runs of "/".
+function trimTrailingSlashes(s) {
+  let end = s.length;
+  while (end > 0 && s[end - 1] === "/") end--;
+  return s.slice(0, end);
 }
 
 /** Normalize text to ASCII lowercase alphanumeric word tokens. */
@@ -185,7 +192,8 @@ export function matchMerchant(statement, options = {}) {
       const joined = alias.words.join("");
       let start;
       if (joined.length <= 2) {
-        start = sameWords(words, alias.words) ? 0 : undefined;
+        // Short aliases (H&M, BT, DM) only count as the statement's first words, where real descriptors put them.
+        start = sameWords(words.slice(0, alias.words.length), alias.words) ? 0 : undefined;
       } else if (compact === joined) {
         start = 0;
       } else {

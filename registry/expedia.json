@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "expedia",
+  "type": "registry:component",
+  "title": "Expedia",
+  "description": "Expedia (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/expedia.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzE5MUUzQiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI2Ljg4IDI2Ljg4KSBzY2FsZSgzLjA5MzMpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xOS4wNjcgMEg0LjkzM0E0Ljk0IDQuOTQgMCAwIDAgMCA0LjkzM3YxNC4xMzRBNC45MzIgNC45MzIgMCAwIDAgNC45MzMgMjRoMTQuMTM0QTQuOTMyIDQuOTMyIDAgMCAwIDI0IDE5LjA2N1Y0LjkzM0MyNC4wMSAyLjIxMyAyMS43OTcgMCAxOS4wNjcgMFpNNy4zMzYgMTkuMzQxYzAgLjE5LS4xNDguMzM3LS4zMzcuMzM3aC0yLjMzYS4zMzMuMzMzIDAgMCAxLS4zMzctLjMzN3YtMi4zM2MwLS4xODkuMTQ4LS4zMzYuMzM3LS4zMzZIN2MuMTkgMCAuMzM3LjE0Ny4zMzcuMzM3em0xMi4xMjEtMS40ODYtMi4zMDggMi4yOThjLS4xNjkuMTY4LS40MjIuMDUzLS40MjItLjJWOS41N2wtNi40NCA2LjQ0YS41MzMuNTMzIDAgMCAxLS40MjEuMTdIOC4xNjlhLjMyLjMyIDAgMCAxLS4zMzgtLjMzOHYtMS42OTdjMC0uMi4wNTMtLjMxNi4xNjktLjQyMmw2LjQ0LTYuNDRINC4wNThjLS4yNTMgMC0uMzY5LS4yNTMtLjItLjQyMWwyLjI5Ny0yLjMwOWMuMTM3LS4xMzcuMjg1LS4yMzIuNTE3LS4yMzJIMTguMTVjLjg1NCAwIDEuNTM5LjY4NiAxLjUzOSAxLjU0djExLjQ3OGMtLjAxLjIzMS0uMDk1LjM2OC0uMjMyLjUxNnoiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface ExpediaLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function ExpediaLogo({ size = 40, radius = 10, alt = \"Expedia\", style, ...props }: ExpediaLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

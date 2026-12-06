@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "monoprix",
+  "type": "registry:component",
+  "title": "Monoprix",
+  "description": "Monoprix (merchant, fr) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/monoprix.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZCMTkxMSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI2Ljg4IDI2Ljg4KSBzY2FsZSgzLjA5MzMpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0yMS4wNzIgOC4wNDJDMjEuMDcyIDMuNjEyIDE2Ljk4MSAwIDEyIDAgNi45OTEgMCAyLjkyOCAzLjYxMiAyLjkyOCA4LjA0MlM2Ljk5IDE2LjA4NSAxMiAxNi4wODVjLjI4MiAwIC41NjQtLjAyOS44NDctLjA0My42Mi4zMzkuNzQ3LjcwNi43NjEuOTg4LjE0MiAxLjYwOC0yLjQ0IDUuMDgtNC4zMDMgNi40OWwuMjU0LjQ4Yy4xMTMtLjAyOCAxMC43MjMtMy40NyAxMS40MjktMTUuMDI2LjA1Ni0uMjgzLjA3LS41NjUuMDg0LS44NzV2LS4wNDN6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface MonoprixLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function MonoprixLogo({ size = 40, radius = 10, alt = \"Monoprix\", style, ...props }: MonoprixLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

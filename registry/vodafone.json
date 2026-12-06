@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "vodafone",
+  "type": "registry:component",
+  "title": "Vodafone",
+  "description": "Vodafone (merchant, de) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/vodafone.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0U2MDAwMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI2Ljg4IDI2Ljg4KSBzY2FsZSgzLjA5MzMpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMiAwQTEyIDEyIDAgMCAwIDAgMTJBMTIgMTIgMCAwIDAgMTIgMjRBMTIgMTIgMCAwIDAgMjQgMTJBMTIgMTIgMCAwIDAgMTIgME0xNi4yNSAxLjEyQzE2LjU3IDEuMTIgMTYuOSAxLjE1IDE3LjExIDEuMjJDMTQuOTQgMS42NyAxMy4yMSAzLjY5IDEzLjIyIDZDMTMuMjIgNi4wNSAxMy4yMiA2LjExIDEzLjIzIDYuMTdDMTYuODcgNy4wNiAxOC41IDkuMjUgMTguNSAxMi4yOEMxOC41NCAxNS4zMSAxNi4xNCAxOC42NCAxMi4wOSAxOC42NUM4LjgyIDE4LjY2IDUuNDEgMTUuODYgNS4zOSAxMS4zN0M1LjM4IDguNCA3IDUuNTQgOS4wNCAzLjg1QzExLjA0IDIuMTkgMTMuNzcgMS4xMyAxNi4yNSAxLjEyWiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface VodafoneLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function VodafoneLogo({ size = 40, radius = 10, alt = \"Vodafone\", style, ...props }: VodafoneLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

@@ -82,8 +82,9 @@ const DEMO = ["5462", "5411", "4111", "5815", "6011", "5912"];
 // Same rule as getCategoryByMcc in src/core.js: the first category listing the code wins.
 const byMcc = (code: string) => ICONS.find((c) => c.mccs.includes(code));
 
-/** MCC keypad: type a merchant category code and its icon key lights up. Demos itself until the visitor types. */
-export function CategoryGrid({ onOpen }: { onOpen: (it: UnifiedItem) => void }) {
+/** MCC keypad: type a merchant category code and its icon key lights up. Demos itself until the visitor types.
+ * Each key opens the library filtered to that industry. */
+export function CategoryGrid() {
   const [ref, inView] = useInView<HTMLDivElement>(0.15);
   const [code, setCode] = useState("");
   const [typed, setTyped] = useState(false);
@@ -156,9 +157,9 @@ export function CategoryGrid({ onOpen }: { onOpen: (it: UnifiedItem) => void }) 
           const lit = hit?.id === it.id;
           return (
             <li key={it.key} className="ma-reveal" style={{ ["--d" as string]: `${(i % 8) * 40}ms` }}>
-              <button
-                type="button"
-                onClick={() => onOpen(it)}
+              <Link
+                href={`/logos?category=${it.id}&group=industry`}
+                aria-label={`${it.name}: see its brands in the library`}
                 className={`group flex h-full min-h-32 w-full flex-col rounded-lg border bg-sheet p-4 text-left transition-[border-color,box-shadow] duration-300 ${
                   lit ? "border-transparent" : "border-line hover:border-line-strong"
                 }`}
@@ -177,7 +178,7 @@ export function CategoryGrid({ onOpen }: { onOpen: (it: UnifiedItem) => void }) 
                 </span>
                 <span className="mt-auto pt-5 text-sm font-bold leading-snug">{it.name}</span>
                 <span className="mt-1 font-mono text-[10px] text-mute">MCC {it.mccs.slice(0, 2).join(" · ")}</span>
-              </button>
+              </Link>
             </li>
           );
         })}
@@ -190,7 +191,7 @@ const PILLARS = [
   ["MIT", "Code, matcher, category icons and city artwork are free forever, commercial work included."],
   ["Offline", "No API key and no network calls. Runs in the browser, a worker, Node or Python."],
   ["0 deps", "The npm and PyPI packages add nothing to your install beyond the marks you use."],
-  ["Sourced", "Official marks come from owners' press kits, with source URLs recorded. Owners can ask for changes or removal."],
+  ["Sourced", "Official marks come from owners' press kits, Wikimedia Commons, or Simple Icons, with every source URL recorded. Owners can ask for changes or removal."],
 ];
 
 export function OpenSource() {
@@ -210,7 +211,7 @@ export function OpenSource() {
 const FAQ: Array<[string, string]> = [
   [
     "Is AtlasLogo free?",
-    "Yes. The code, statement matcher, category icons and city artwork are MIT licensed. Sponsors fund new country packs, but nothing is behind a paywall.",
+    "Yes. The code, statement matcher, category icons and city artwork are MIT licensed. Sponsors fund new country packs, and nothing in the free core will ever move behind a paywall.",
   ],
   [
     "Who owns the bank and merchant logos?",
@@ -261,14 +262,11 @@ function Row({ marks, reverse = false }: { marks: UnifiedItem[]; reverse?: boole
   );
 }
 
-// Runway lamps, two rows; the far end (top) lights last so the chase runs toward the button.
-const LAMPS = Array.from({ length: 12 }, (_, i) => ({ top: 12 + i * 22, d: `${((11 - i) / 12) * 1.4}s` }));
-
 export function FinalCta() {
   const [ref, inView] = useInView<HTMLElement>(0.3);
   return (
     <section ref={ref} id="start" className={`overflow-hidden pt-24 text-center sm:pt-36 ${inView ? "in" : ""}`}>
-      <p className="font-mono text-[11px] tracking-[0.14em] text-mute">AL·001 · ARRIVING AT GATE GO</p>
+      <p className="font-mono text-[11px] tracking-[0.14em] text-mute">FREE · MIT · NO ACCOUNT</p>
       <h2 className="mx-auto mt-4 max-w-[10em] px-4 text-[clamp(44px,7vw,88px)] font-bold leading-[0.95]">
         Start with one mark<span className="text-accent">.</span>
       </h2>
@@ -280,21 +278,7 @@ export function FinalCta() {
           Read the docs
         </Link>
       </div>
-      {/* A runway leading up to the buttons, drawn flat and tilted away. */}
-      <div aria-hidden className="relative mx-auto -mt-2 h-[200px] w-full max-w-[560px] [perspective:700px]">
-        <div className="absolute inset-x-0 top-0 h-[280px] origin-top rounded-md bg-gradient-to-b from-well to-sheet [transform:rotateX(62deg)]">
-          {LAMPS.map((l, i) => (
-            <span key={i}>
-              <span className="ma-lamp absolute left-8 h-2 w-2 rounded-full" style={{ top: l.top, ["--d" as string]: l.d }} />
-              <span className="ma-lamp absolute right-8 h-2 w-2 rounded-full" style={{ top: l.top, ["--d" as string]: l.d }} />
-            </span>
-          ))}
-          {Array.from({ length: 6 }, (_, i) => (
-            <span key={i} className="absolute left-1/2 h-6 w-1.5 -translate-x-1/2 bg-line-strong" style={{ top: 12 + i * 46 }} />
-          ))}
-        </div>
-      </div>
-      <div aria-hidden className="ma-fade-x mt-6 flex flex-col gap-3.5 pb-4">
+      <div aria-hidden className="ma-fade-x mt-16 flex flex-col gap-3.5 pb-4">
         <Row marks={ROW_A} />
         <Row marks={ROW_B} reverse />
       </div>
@@ -302,7 +286,7 @@ export function FinalCta() {
   );
 }
 
-/** Oversized footer wordmark that lights up letter by letter, like an airport sign at arrival. */
+/** Oversized footer wordmark that lights up letter by letter as it scrolls in. */
 export function Wordmark() {
   const [ref, inView] = useInView<HTMLParagraphElement>(0.4);
   return (

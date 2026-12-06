@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "zillow",
+  "type": "registry:component",
+  "title": "Zillow",
+  "description": "Zillow (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/zillow.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwNkFGRiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI2Ljg4IDI2Ljg4KSBzY2FsZSgzLjA5MzMpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMi4wMDYgMEwxLjA4NiA4LjYyN3YzLjg2OGMzLjM4Ni0yLjAxMyAxMS4yMTktNS4xMyAxNC43NjMtNi4wMTUuMTEtLjAyNC4xNi4wMDUuMjI3LjA3OC4zNzIuNDI3IDEuNTg2IDEuODk5IDEuOTE2IDIuMzAxYS4xMjguMTI4IDAgMCAxLS4wMy4xOTUgNDMuNjA3IDQzLjYwNyAwIDAgMC02LjY3IDYuNTI3Yy0uMDMuMDM3LS4wMDYuMDQzLjAxMi4wMyAyLjY0Mi0xLjEzNCA4LjgyOC0yLjk0IDExLjYyMi0zLjQ1MlY4LjYyN3ptLS40OCAxMS4xNzdjLTIuMTM2LjcwOC04LjE5NSAzLjMwNy0xMC40NTIgNC41NzZWMjRoMjEuODUydi03LjkzNmMtMi45OS41MDYtMTEuOTAyIDMuMTYtMTUuOTU5IDUuMjQ2YS4xODMuMTgzIDAgMCAxLS4yMy0uMDM2bC0yLjA0NC0yLjQyOWMtLjA1NS0uMDYxLS4wNjItLjA5OC4wMTEtLjIwOCAxLjU3NC0yLjMgNC43ODktNS44OTkgNi44MzMtNy40MTguMDQyLS4wMy4wMzEtLjA2LS4wMTItLjA0MloiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface ZillowLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function ZillowLogo({ size = 40, radius = 10, alt = \"Zillow\", style, ...props }: ZillowLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}
