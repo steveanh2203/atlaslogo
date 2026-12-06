@@ -5,12 +5,11 @@ All notable changes to the `atlaslogo` npm and PyPI packages. Versions follow [S
 ## Unreleased
 
 ### Added
-- Official logos replace 38 monogram placeholders across banks, networks and merchants:
-  - **Banks:** RBC, CIBC, NAB, DBS, EQ Bank, bunq, Nubank, stc bank, Kotak Mahindra Bank, Techcombank, ASN Bank,
+- Official logos replace 34 monogram placeholders across banks, networks and merchants:
+  - **Banks:** RBC, CIBC, NAB, DBS, EQ Bank, bunq, Nubank, Kotak Mahindra Bank, Techcombank, ASN Bank,
     LINE BK, Emirates NBD, Yapı Kredi, Yuh, Wio Bank (plus derived mono variants).
-  - **Networks:** WeChat Pay.
-  - **Merchants:** Lieferando, Thuisbezorgd, Pyszne.pl, 99, Empik, Blibli, TotalEnergies, Loblaws, Accor, bp,
-    Luckin Coffee, Ampol, StarHub, Conad, Al-Othaim, PX Mart, THSR, migrolino, k kiosk, Transport for NSW, Cold Storage.
+  - **Merchants:** Lieferando, Thuisbezorgd, Pyszne.pl, 99, Empik, Blibli, TotalEnergies, Accor, bp,
+    Luckin Coffee, Ampol, StarHub, Conad, Al-Othaim, PX Mart, THSR, migrolino, k kiosk, Transport for NSW.
 
 ### Changed
 - Upgraded 15 logos to their latest official rebrands, full emblems, or pure-vector files (eliminating raster-embedded SVGs):
