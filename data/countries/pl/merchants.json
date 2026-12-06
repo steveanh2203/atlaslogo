@@ -13,5 +13,6 @@
   {"id":"pepco","name":"Pepco","mark":"PEPC","background":"#0066CC","foreground":"#FFFFFF","domain":"pepco.pl","category":"shopping","mccs":["5310","5651"],"aliases":["pepco poland","pepco sklep","pepco.pl"]},
   {"id":"gog","name":"GOG.com","mark":"GOGC","background":"#86328A","foreground":"#FFFFFF","domain":"gog.com","category":"entertainment","mccs":["7832","7922"],"aliases":["gog.com","gog games","good old games"]},
   {"id":"elevenlabs","name":"ElevenLabs","mark":"ELEV","background":"#000000","foreground":"#FFFFFF","domain":"elevenlabs.io","category":"software","mccs":["5734","7372"],"aliases":["elevenlabs","eleven labs"]},
-  {"id":"cd-projekt","name":"CD PROJEKT","mark":"CDPR","background":"#DC0D15","foreground":"#FFFFFF","domain":"cdprojekt.com","category":"entertainment","mccs":["7832","7922"],"aliases":["cd projekt","cdprojekt","cdprojekt.com"]}
+  {"id":"cd-projekt","name":"CD PROJEKT","mark":"CDPR","background":"#DC0D15","foreground":"#FFFFFF","domain":"cdprojekt.com","category":"entertainment","mccs":["7832","7922"],"aliases":["cd projekt","cdprojekt","cdprojekt.com"]},
+  {"id":"livechat","name":"LiveChat","mark":"LIVE","background":"#FF5100","foreground":"#FFFFFF","domain":"livechat.com","category":"software","mccs":["5734","7372"],"aliases":["livechat","livechat.com"]}
 ]

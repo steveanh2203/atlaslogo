@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "toyota",
+  "type": "registry:component",
+  "title": "Toyota",
+  "description": "Toyota (merchant, jp) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/toyota.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0VCMEExRSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMiAzLjg0OEM1LjIyMyAzLjg0OCAwIDcuMjk4IDAgMTJjMCA0LjcwMiA1LjIyNCA4LjE1MiAxMiA4LjE1MlMyNCAxNi43MDIgMjQgMTJjMC00LjcwMi01LjIyMy04LjE1Mi0xMi04LjE1MnptNy4zMzQgMy44MzljMCAxLjA4LTEuNzI1IDEuOTEzLTQuNDg4IDIuMjQ2LS4yNi0yLjU4LTEuMDA1LTQuMjc5LTEuOTYzLTQuOTEzIDIuOTQ4LjE4NCA2LjQ1IDEuMjI3IDYuNDUgMi42Njd6TTEyIDE2LjQwMWMtLjk2IDAtMS43NDYtMS41LTEuODA4LTQuMzg5LjU3Ny4wNDcgMS4xOC4wNzIgMS44MDguMDcyLjYyOCAwIDEuMjMtLjAyNSAxLjgwNy0uMDcyLS4wNjEgMi44OS0uODQ3IDQuMzg5LTEuODA3IDQuMzg5em0wLTYuMzA4Yy0uNTkgMC0xLjE1NS0uMDE5LTEuNjktLjA1NC4yNjEtMS43MjguOTItMy4xNSAxLjY5LTMuMTUuNzcgMCAxLjQyOCAxLjQyMiAxLjY4OSAzLjE1LS41MzUuMDM0LTEuMDk5LjA1NC0xLjY4OS4wNTR6bS0uODgyLTUuMDc1Yy0uOTU2LjYzMy0xLjcwNiAyLjMzMy0xLjk2NCA0LjkxNUM2LjM5MSA5LjYgNC42NjUgOC43NjcgNC42NjUgNy42ODdjMC0xLjQ0IDMuNTA0LTIuNDkgNi40NTMtMi42Njl6TTIuMDM3IDExLjY4YTUuMjY1IDUuMjY1IDAgMDExLjA0OC0zLjE2NGMuMjcgMS41NDcgMi41MjIgMi44ODEgNS45NzIgMy4zN1YxMmMwIDMuNzcyLjg3OSA2LjIwMyAyLjA4NyA2Ljk3LTUuMTA3LS4zMjEtOS4xMDctMy40OC05LjEwNy03LjI5em0xMC44MjMgNy4yOWMxLjIwNy0uNzY3IDIuMDg3LTMuMTk4IDIuMDg3LTYuOTd2LS4xMTVjMy40NDctLjQ4OCA1LjcwNC0xLjgyNiA1Ljk3Mi0zLjM3YTUuMjYgNS4yNiAwIDAxMS4wNDkgMy4xNjVjLS4wMDQgMy44MS00LjAwOCA2Ljk2OS05LjEwOSA3LjI5eiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface ToyotaLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function ToyotaLogo({ size = 40, radius = 10, alt = \"Toyota\", style, ...props }: ToyotaLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

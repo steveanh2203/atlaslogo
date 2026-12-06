@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "product-hunt",
+  "type": "registry:component",
+  "title": "Product Hunt",
+  "description": "Product Hunt (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/product-hunt.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0RBNTUyRiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMy42MDQgOC40aC0zLjQwNVYxMmgzLjQwNWMuOTk1IDAgMS44MDEtLjgwNiAxLjgwMS0xLjgwMSAwLS45OTMtLjgwNS0xLjc5OS0xLjgwMS0xLjc5OXpNMTIgMEM1LjM3MiAwIDAgNS4zNzIgMCAxMnM1LjM3MiAxMiAxMiAxMiAxMi01LjM3MiAxMi0xMlMxOC42MjggMCAxMiAwem0xLjYwNCAxNC40aC0zLjQwNVYxOEg3LjgwMVY2aDUuODA0YzIuMzE5IDAgNC4yIDEuODggNC4yIDQuMTk5IDAgMi4zMjEtMS44ODEgNC4yMDEtNC4yMDEgNC4yMDF6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface ProductHuntLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function ProductHuntLogo({ size = 40, radius = 10, alt = \"Product Hunt\", style, ...props }: ProductHuntLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

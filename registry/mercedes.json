@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "mercedes",
+  "type": "registry:component",
+  "title": "Mercedes-Benz",
+  "description": "Mercedes-Benz (merchant, de) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/mercedes.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzI0MjQyNCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMiAwYzYuNjIzIDAgMTIgNS4zNzcgMTIgMTJzLTUuMzc3IDEyLTEyIDEyUzAgMTguNjIzIDAgMTIgNS4zNzcgMCAxMiAwek0zLjI0NSAxNy41MzlBMTAuMzU3IDEwLjM1NyAwIDAwMTIgMjIuMzZjMy42ODEgMCA2LjkxNy0xLjkyNCA4Ljc1NS00LjgyMUwxMiAxNC4yMDN6bTEwLjY2My02LjY0MWw3LjI2NyA1LjkxNUExMC4zMDYgMTAuMzA2IDAgMDAyMi4zNiAxMmMwLTUuNTc3LTQuNDE3LTEwLjEzMS05Ljk0LTEwLjM1MnptLTIuMzI4LTkuMjVDNi4wNTcgMS44NjkgMS42NCA2LjQyMyAxLjY0IDEyYzAgMS43MzcuNDI4IDMuMzc0IDEuMTg1IDQuODEzbDcuMjY3LTUuOTE1eiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface MercedesLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function MercedesLogo({ size = 40, radius = 10, alt = \"Mercedes-Benz\", style, ...props }: MercedesLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "suzuki",
+  "type": "registry:component",
+  "title": "Suzuki",
+  "description": "Suzuki (merchant, jp) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/suzuki.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0UzMDYxMyIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xNy4zNjkgMTkuOTk1QzEzLjUxIDIyLjM5IDEyIDI0IDEyIDI0TC4xMDUgMTUuNzA1czUuMDAzLTMuNzE1IDkuMTg2LS44N2w1LjYxIDMuODgyLjY4My0uNDUzTC4xMDYgNy4zMjFzMi4yMjYtLjY1IDYuNTI0LTMuMzE1QzEwLjQ5IDEuNjA5IDEyIDAgMTIgMGwxMS44OTUgOC4yOTZzLTUuMDAzIDMuNzE1LTkuMTg3Ljg3TDkuMSA1LjI4MWwtLjY4My40NTRMMjMuODkzIDE2LjY4cy0yLjIyNC42NDktNi41MjQgMy4zMTVaIi8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface SuzukiLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function SuzukiLogo({ size = 40, radius = 10, alt = \"Suzuki\", style, ...props }: SuzukiLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "fortinet",
+  "type": "registry:component",
+  "title": "Fortinet",
+  "description": "Fortinet (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/fortinet.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0VFMzEyNCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0wIDkuNzg1aDYuNzg4djQuNDU0SDB6bTguNjY2LTYuMzNoNi42Njh2NC40NTNIOC42NjZ6bTAgMTIuNjM3aDYuNjY4djQuNDU0SDguNjY2em04LjUyMi02LjMwN0gyNHY0LjQ1NGgtNi44MTJ6TTIuNzkyIDMuNDU1QzEuMzcyIDMuODE0LjI2NSA1LjQwNCAwIDcuNDI1di41MDZoNi43ODhWMy40NTR6TTAgMTYuMDkxdi41NTRjLjI0IDEuOTI2IDEuMjc2IDMuNDY2IDIuNjI0IDMuOWg0LjE4OHYtNC40NTR6bTI0LTguMTg0di0uNTA2Yy0uMjY1LTEuOTk4LTEuMzcyLTMuNTg3LTIuNzkyLTMuOTcyaC00LjAydjQuNDU0SDI0ek0yMS4zNzYgMjAuNTdjMS4zMjQtLjQ1OCAyLjM2LTEuOTc0IDIuNjI0LTMuOXYtLjU1NGgtNi44MTJ2NC40NTRaIi8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface FortinetLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function FortinetLogo({ size = 40, radius = 10, alt = \"Fortinet\", style, ...props }: FortinetLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

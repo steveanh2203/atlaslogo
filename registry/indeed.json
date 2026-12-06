@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "indeed",
+  "type": "registry:component",
+  "title": "Indeed",
+  "description": "Indeed (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/indeed.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwM0E5QiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMS41NjYgMjEuNTYzM3YtOC43NjJjLjI1NTMuMDIzMS41MDA5LjAzNDYuNzU4LjAzNDYgMS4yMjI1IDAgMi4zNzM5LS4zMjA2IDMuMzUwNi0uODkyOHY5LjYxODJjMCAuODIxOS0uMTk1NyAxLjQyODctLjU3NTcgMS44MzM4LS4zNzguNDAzMy0uODgwOC42MDQ5LTEuNDkxLjYwNDktLjYwMDcgMC0xLjA3NjYtLjIwMTYtMS40NjgtLjYxODMtLjM3ODEtLjQwMzItLjU3MzktMS4wMS0uNTczOS0xLjgxODR6TTExLjU4OS41NjU5YzIuNTQ0Ny0uODkyOSA1LjQ0MjQtLjg0NDkgNy42MTg2Ljk4Ny40MDUuMzY4Ny44NjczLjgzMzQgMS4wNTE1IDEuMzgwNi4yMjA3LjY5MTMtLjc2OTUtLjA3My0uOTA1Ny0uMTY3LS43MS0uNDUzMi0xLjQxODItLjgzMzQtMi4yMTI3LTEuMDk0NkMxMi44NjE0LjM4NzMgOC44MTIyIDIuNzA5IDYuMjk0NSA2LjMxNWMtMS4wNTE2IDEuNTkzOS0xLjczNjcgMy4yNzIxLTIuMjk5IDUuMTE3NC0uMDYxNC4yMDE3LS4xMDk0LjQ2NDctLjIyMDcuNjQxMy0uMTExMy4yMDM2LS4wNDgtLjU0NTMtLjA0OC0uNTcwMi4wODQ1LS43NjIzLjI0MzgtMS40OTk3LjQ0MTQtMi4yMzdDNS4zMjkyIDUuMzM3NSA3Ljg5NyAyLjA2NTUgMTEuNTg5MS41NjU4em00LjkyODEgNy4wNTg3YzAgMS42Njg2LTEuMzUzIDMuMDIyNC0zLjAyMDUgMy4wMjI0LTEuNjY3NyAwLTMuMDE4Ni0xLjM1MzgtMy4wMTg2LTMuMDIyNCAwLTEuNjY4NyAxLjM1MS0zLjAyMjQgMy4wMTg2LTMuMDIyNCAxLjY2NzYgMCAzLjAyMDUgMS4zNTE4IDMuMDIwNSAzLjAyMjRaIi8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface IndeedLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function IndeedLogo({ size = 40, radius = 10, alt = \"Indeed\", style, ...props }: IndeedLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

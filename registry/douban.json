@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "douban",
+  "type": "registry:component",
+  "title": "Douban",
+  "description": "Douban (merchant, cn) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/douban.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzJEOTYzRCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0uNTEgMy4wNmgyMi45OFYuNzU1SC41MVYzLjA2Wm0yMC45NzYgMi41Mzd2OS42MDhoLTIuMTM3bC0xLjY2OSA1Ljc2SDI0djIuMjhIMHYtMi4yOGg2LjMybC0xLjY3LTUuNzZIMi41MTVWNS41OTdoMTguOTcyWm0tNS4wNjYgOS42MDhINy41OGwxLjY3IDUuNzZoNS41MDFsMS42Ny01Ljc2Wk0xOC4zNjcgNy45SDUuNjM0djUuMDI1aDEyLjczM1Y3LjlaIi8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface DoubanLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function DoubanLogo({ size = 40, radius = 10, alt = \"Douban\", style, ...props }: DoubanLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "boulanger",
+  "type": "registry:component",
+  "title": "Boulanger",
+  "description": "Boulanger (merchant, fr) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/boulanger.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZENTMwMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik04LjQwNSAzLjYxMnYzLjU3NzdoNS42NjE2YzIuOTg3LjAzNDcgNS4zODM2IDIuNDMxMSA1LjM4MzYgNS40MTgxLS4wMzQ3IDIuOTg3LTIuNDMxMyA1LjM4MzQtNS4zODM2IDUuNDE4MWgtMy4xMjU5Yy0yLjk4NyAwLTUuNDE4MS0yLjQzMS01LjQxODEtNS40MThWOC40MDUyYzAtMi4wODQgMS4xNDU4LTMuODkwMyAyLjg4MjQtNC43OTMzekMzLjc4NTYgMy42MTIgMCA3LjM5NzUgMCAxMi4wMTdjMCA0LjYxOTQgMy43MTYyIDguMzcxIDguMzcwNCA4LjM3MWg3LjI1OTJDMjAuMjQ5IDIwLjM4OCAyNCAxNi42NzExIDI0IDEyLjAxN2MwLTQuNjU0Mi0zLjY4MTUtOC40MDUtOC4zNzA0LTguNDA1em0uMDM1MyA2LjQyNTV2Mi41MzU3YzAgMS4zODkzIDEuMTQ1NyAyLjUzNSAyLjUzNSAyLjUzNWgzLjAyMjJjMS4zODkzIDAgMi41MzUtMS4xNDU3IDIuNTM1LTIuNTM1IDAtMS4zODkzLTEuMTExLTIuNTM1Ny0yLjUzNS0yLjUzNTd6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface BoulangerLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function BoulangerLogo({ size = 40, radius = 10, alt = \"Boulanger\", style, ...props }: BoulangerLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

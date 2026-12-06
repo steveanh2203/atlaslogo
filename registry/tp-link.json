@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "tp-link",
+  "type": "registry:component",
+  "title": "TP-Link",
+  "description": "TP-Link (merchant, cn) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/tp-link.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzRBQ0JENiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjMTExMTExIj4KICAgIDxwYXRoIGQ9Ik0xNS4xODUgMEMxMC4yMTggMCA2LjI1IDMuOTg0IDYuMjUgOC45MDNWMTAuOGg0Ljk5VjguOTAzYzAtMi4xMzUgMS43MzYtMy44NjMgMy45NDYtMy44NjMgMi4xODcgMCAzLjcwOCAxLjUzNiAzLjcwOCAzLjgxNSAwIDIuMjU3LTEuNjQgMy45MTItMy44MjcgMy45MTJoLTEuODc4djUuMDM5aDEuODc4YzQuODc0IDAgOC44MTktNC4wMDcgOC44MTktOC45NTJDMjMuODg1IDMuNzIgMjAuMiAwIDE1LjE4NSAwek0uMTE1IDEyLjZ2NC4xMDNjMCAuNjI0LjUyMyAxLjI0OCAxLjIzNiAxLjI0OGg0Ljc1M3Y0LjgwMWMwIC42MjQuNTIzIDEuMjQ4IDEuMjM2IDEuMjQ4aDQuMDY1VjEyLjZaIi8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface TpLinkLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function TpLinkLogo({ size = 40, radius = 10, alt = \"TP-Link\", style, ...props }: TpLinkLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

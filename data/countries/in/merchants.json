@@ -15,5 +15,7 @@
   {"id":"reliance-retail","name":"Reliance Retail","mark":"RR","background":"#D1AB66","foreground":"#111111","domain":"relianceretail.com","category":"shopping","mccs":["5311","5411"],"aliases":["reliance smart","reliance fresh","reliance digital","reliance trends","smart bazaar"]},
   {"id":"zerodha","name":"Zerodha","mark":"ZERO","background":"#387ED1","foreground":"#FFFFFF","domain":"zerodha.com","category":"finance","mccs":["6211","6012"],"aliases":["zerodha","zerodha.com"]},
   {"id":"phonepe","name":"PhonePe","mark":"PHON","background":"#5F259F","foreground":"#FFFFFF","domain":"phonepe.com","category":"transfers","mccs":["4829","6012"],"aliases":["phonepe","phonepe.com"]},
-  {"id":"razorpay","name":"Razorpay","mark":"RAZO","background":"#0C2451","foreground":"#FFFFFF","domain":"razorpay.com","category":"transfers","mccs":["4829","6012"],"aliases":["razorpay","razorpay.com"]}
+  {"id":"razorpay","name":"Razorpay","mark":"RAZO","background":"#0C2451","foreground":"#FFFFFF","domain":"razorpay.com","category":"transfers","mccs":["4829","6012"],"aliases":["razorpay","razorpay.com"]},
+  {"id":"tata-motors","name":"Tata","mark":"TATA","background":"#486AAE","foreground":"#FFFFFF","domain":"tata.com","category":"transport","mccs":["7512","5511"],"aliases":["tata","tata.com"]},
+  {"id":"zoho","name":"Zoho","mark":"ZOHO","background":"#E42527","foreground":"#FFFFFF","domain":"zoho.com","category":"software","mccs":["5734","7372"],"aliases":["zoho","zoho.com"]}
 ]

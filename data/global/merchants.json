@@ -217,5 +217,12 @@
   {"id":"sanity","name":"Sanity","mark":"SANI","background":"#F03E2F","foreground":"#FFFFFF","domain":"sanity.io","category":"software","mccs":["5734","7372"],"aliases":["sanity","sanity.io"]},
   {"id":"plausible","name":"Plausible","mark":"PLAU","background":"#5850EC","foreground":"#FFFFFF","domain":"plausible.io","category":"software","mccs":["5734","7372"],"aliases":["plausible","plausible.io"]},
   {"id":"hotjar","name":"Hotjar","mark":"HOTJ","background":"#FF3C00","foreground":"#FFFFFF","domain":"hotjar.com","category":"software","mccs":["5734","7372"],"aliases":["hotjar","hotjar.com"]},
-  {"id":"jollibee","name":"Jollibee","mark":"JOLL","background":"#E0163D","foreground":"#FFFFFF","domain":"jollibee.com","category":"dining","mccs":["5814","5812"],"aliases":["jollibee","jollibee.com"]}
+  {"id":"jollibee","name":"Jollibee","mark":"JOLL","background":"#E0163D","foreground":"#FFFFFF","domain":"jollibee.com","category":"dining","mccs":["5814","5812"],"aliases":["jollibee","jollibee.com"]},
+  {"id":"waze","name":"Waze","mark":"WAZE","background":"#33CCFF","foreground":"#111111","domain":"waze.com","category":"transport","mccs":["7512","5511"],"aliases":["waze","waze.com"]},
+  {"id":"air-serbia","name":"Air Serbia","mark":"AIRS","background":"#0E203F","foreground":"#FFFFFF","domain":"airserbia.com","category":"travel","mccs":["4511","4722"],"aliases":["air serbia","airserbia","airserbia.com"]},
+  {"id":"fiverr","name":"Fiverr","mark":"FIVE","background":"#1DBF73","foreground":"#111111","domain":"fiverr.com","category":"software","mccs":["5734","7372"],"aliases":["fiverr","fiverr.com"]},
+  {"id":"hostinger","name":"Hostinger","mark":"HOST","background":"#673DE6","foreground":"#FFFFFF","domain":"hostinger.com","category":"cloud","mccs":["7372","5734"],"aliases":["hostinger","hostinger.com"]},
+  {"id":"excalidraw","name":"Excalidraw","mark":"EXCA","background":"#6965DB","foreground":"#FFFFFF","domain":"excalidraw.com","category":"software","mccs":["5734","7372"],"aliases":["excalidraw","excalidraw.com"]},
+  {"id":"prezi","name":"Prezi","mark":"PREZ","background":"#3181FF","foreground":"#FFFFFF","domain":"prezi.com","category":"software","mccs":["5734","7372"],"aliases":["prezi","prezi.com"]},
+  {"id":"zen-browser","name":"Zen Browser","mark":"ZENB","background":"#111111","foreground":"#FFFFFF","domain":"zen-browser.app","category":"software","mccs":["5734","7372"],"aliases":["zen browser","zenbrowser","zen-browser.app"]}
 ]

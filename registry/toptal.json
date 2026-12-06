@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "toptal",
+  "type": "registry:component",
+  "title": "Toptal",
+  "description": "Toptal (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/toptal.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzM4NjNBMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0yMC4yMjcgMTAuMDM4TDEwLjE4OCAwbC0yLjA0IDIuMDQgMy43NzMgMy43NjktOC4xNTUgOC4xNTNMMTMuODA3IDI0bDIuMDM5LTIuMDM5LTMuNzcyLTMuNzcxIDguMTYtOC4xNTJoLS4wMDd6TTguMzAxIDE0LjI2OWw2LjA2Ni02LjA2MyAxLjIyMyAxLjIyMy02LjA2NCA2LjExMy0xLjIyMy0xLjI2LS4wMDItLjAxM3oiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface ToptalLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function ToptalLogo({ size = 40, radius = 10, alt = \"Toptal\", style, ...props }: ToptalLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

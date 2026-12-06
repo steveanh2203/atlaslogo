@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "farfetch",
+  "type": "registry:component",
+  "title": "FARFETCH",
+  "description": "FARFETCH (merchant, gb) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/farfetch.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwMDAwMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0yNCAxMC4yNDhWNi43NDlIMTMuNTg2Yy0zLjA2MiAwLTQuNzM3IDEuODM3LTQuNzM3IDQuNDg4djIuMjMxSDQuMzIxVjguNTk5YzAtMy40MjUuMzMyLTUuMDc0IDQuMjEyLTUuMDc0SDI0VjBINi4yNTlDMi4zMzYgMCAwIDIuNTg5IDAgNi4zODZWMjRoNC4zMjF2LTcuMDMzaDQuNTI3VjI0aDQuMzM5di03LjAzM0gyNHYtMy40OTlIMTMuMTg4di0xLjE1NWMwLTEuNDYxLjIzMi0yLjA2NCAyLjI1Ny0yLjA2NEgyNHoiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface FarfetchLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function FarfetchLogo({ size = 40, radius = 10, alt = \"FARFETCH\", style, ...props }: FarfetchLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

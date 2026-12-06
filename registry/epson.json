@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "epson",
+  "type": "registry:component",
+  "title": "Epson",
+  "description": "Epson (merchant, jp) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/epson.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwMzM5OSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xNi42MTYgMTMuOTE1Yy0xLjAyOSAwLTEuNDI4LS45NTItMS40MjgtMS45MTUgMC0uOTc1LjM5OC0xLjkyNyAxLjQyOC0xLjkyNyAxLjAzIDAgMS40MjkuOTUyIDEuNDI5IDEuOTI3IDAgLjk2My0uMzk5IDEuOTE1LTEuNDI5IDEuOTE1bTAtNC44MDVjLTEuNjI3IDAtMi41NjcgMS4yMTgtMi41NjcgMi44OXMuOTQgMi44OSAyLjU2NyAyLjg5YzEuNjI4IDAgMi41NjgtMS4yMTggMi41NjgtMi44OXMtLjk0LTIuODktMi41NjgtMi44OXpNMCA5LjI2Nmg0LjA4NXYuOTc0SDEuMTQxdjEuMjA3aDIuNzQ1di45NTJIMS4xNDF2MS4zNTFoMi45NDR2Ljk3NUgwVjkuMjY2ek02LjczIDEyLjExSDUuNzAxdi0xLjg3MUg2LjczYy43MDkgMCAxLjE4NS4zMTEgMS4xODUuOTQxIDAgLjYyMS0uNDc2LjkzLTEuMTg1LjkzbS0yLjE2OCAyLjYxNGgxLjE0di0xLjYzOUg2LjczYzEuMzg0IDAgMi4zMTQtLjY4NyAyLjMxNC0xLjkwNCAwLTEuMjI5LS45MzEtMS45MTUtMi4zMTQtMS45MTVINC41NjJ2NS40NTh6TTIwLjc2OCA5LjI2NmgtMS4xNjJ2NS40NThoMS4xMTh2LTIuMjE1YzAtLjU5OC0uMDIyLTEuMTQtLjA0NC0xLjYwNS4xMzMuMjY3LjUzMSAxLjA4NS43MDggMS4zOTZsMS40NSAyLjQyNUgyNFY5LjI2NmgtMS4xMDZ2Mi4xNThjMCAuNTk5LjAyMiAxLjE5Ni4wNDQgMS42NzItLjEzMy0uMjc2LS41MzEtMS4wOTYtLjcyLTEuNDA2bC0xLjQ1LTIuNDI0ek0xMC4zNCAxMi45MTljMCAuNzMuNjA4IDEuMDE5IDEuMjUxIDEuMDE5LjQyMSAwIDEuMTE4LS4xMjIgMS4xMTgtLjY4NyAwLS41OTgtLjg0Mi0uNzA5LTEuNjQ5LS45MTktLjg1My0uMjMyLTEuNjcyLS41NDMtMS42NzItMS41NjEgMC0xLjEzIDEuMDYzLTEuNjYxIDIuMDU5LTEuNjYxIDEuMTUyIDAgMi4yMDQuNDk4IDIuMjA0IDEuNzcxaC0xLjEzYy0uMDQ0LS42NjQtLjU1NC0uODMtMS4xMjktLjgzLS4zODggMC0uODc1LjE1NC0uODc1LjYxOSAwIC40MjEuMjc3LjQ4NyAxLjY2MS44NDIuMzk4LjExIDEuNjYuMzU0IDEuNjYgMS41OTUgMCAxLjAxOC0uNzk3IDEuNzcxLTIuMjkyIDEuNzcxLTEuMjE3IDAtMi4zNTctLjU5OC0yLjM0Ny0xLjk1OWgxLjE0MXoiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface EpsonLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function EpsonLogo({ size = 40, radius = 10, alt = \"Epson\", style, ...props }: EpsonLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

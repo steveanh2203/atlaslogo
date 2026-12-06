@@ -9,5 +9,6 @@
   {"id":"adnoc-distribution","name":"ADNOC Distribution","mark":"ADNC","background":"#004B8D","foreground":"#FFFFFF","domain":"adnocdistribution.ae","category":"transport","mccs":["5541","5542"],"aliases":["adnoc","adnoc distribution","adnoc oasis","adnoc fuel"]},
   {"id":"enoc","name":"ENOC","mark":"ENOC","background":"#0066B3","foreground":"#FFFFFF","domain":"enoc.com","category":"transport","mccs":["5541","5499"],"aliases":["enoc site","enoc retail","eppco","zoom enoc"]},
   {"id":"etihad-airways","name":"Etihad Airways","mark":"EY","background":"#BD8B13","foreground":"#111111","domain":"etihad.com","category":"travel","mccs":["4511"],"aliases":["etihad","etihad airways","etihad.com"]},
-  {"id":"rta-dubai","name":"RTA Dubai","mark":"RTA","background":"#D6001C","foreground":"#FFFFFF","domain":"rta.ae","category":"transport","mccs":["4111","4784"],"aliases":["rta dubai","rta nol","rta parking","rta salik"]}
+  {"id":"rta-dubai","name":"RTA Dubai","mark":"RTA","background":"#D6001C","foreground":"#FFFFFF","domain":"rta.ae","category":"transport","mccs":["4111","4784"],"aliases":["rta dubai","rta nol","rta parking","rta salik"]},
+  {"id":"telegram","name":"Telegram","mark":"TELE","background":"#26A5E4","foreground":"#FFFFFF","domain":"telegram.org","category":"software","mccs":["5734","7372"],"aliases":["telegram","telegram.org"]}
 ]

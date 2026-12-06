@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "wellfound",
+  "type": "registry:component",
+  "title": "Wellfound",
+  "description": "Wellfound (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/wellfound.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwMDAwMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0yMy45OTggOC4xMjhjLjA2My0xLjM3OS0xLjYxMi0yLjM3Ni0yLjc5NS0xLjY2NC0xLjIzLjU5OC0xLjMyMiAyLjUyLS4xNTYgMy4yMzQgMS4yLjg2MiAyLjk5NS0uMDkgMi45NTEtMS41N3ptMCA3Ljc0OGMuMDYzLTEuMzgtMS42MTItMi4zNzctMi43OTUtMS42NjUtMS4yMy41OTgtMS4zMjIgMi41Mi0uMTU2IDMuMjM0IDEuMi44NjMgMi45OTUtLjA5IDIuOTUxLTEuNTd6bS0yMC41IDEuNzYyTDAgNi4zNjRoMy4yNTdsMi4wNjYgOC4xMDYgMi4yNDUtOC4xMDZoMy4yNjdsMi4yNDQgOC4xMDYgMi4wNjUtOC4xMDZoMy4yNTdsLTMuNTQgMTEuMjc0SDExLjM5Yy0uNzMtMi43MTMtMS40Ni01LjQyNi0yLjE4OC04LjE0bC0yLjIzMyA4LjE0SDMuNXoiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface WellfoundLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function WellfoundLogo({ size = 40, radius = 10, alt = \"Wellfound\", style, ...props }: WellfoundLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

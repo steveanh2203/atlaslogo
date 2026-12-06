@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "audio-technica",
+  "type": "registry:component",
+  "title": "Audio-Technica",
+  "description": "Audio-Technica (merchant, jp) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/audio-technica.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwMDAwMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMiAwQTExLjk5MiAxMS45OTIgMCAwMC4wMTUgMTEuOTg1IDEyLjAxOSAxMi4wMTkgMCAwMDEyIDI0YTEyLjAxOSAxMi4wMTkgMCAwMDExLjk4NS0xMi4wMTVBMTEuOTkyIDExLjk5MiAwIDAwMTIuMDA0IDB6bTAgLjkwM2ExMS4wNzggMTEuMDc4IDAgMDExMS4wODUgMTEuMDc4YzAgNi4xMjMtNC45NTggMTEuMTEyLTExLjA4NSAxMS4xMTJBMTEuMTA0IDExLjEwNCAwIDAxLjkyMiAxMS45ODUgMTEuMDc4IDExLjA3OCAwIDAxMTEuOTk2LjkwN3ptLjA4NyAxLjE2bC0uNDMgMS4yNTItNS42NzQgMTYuMDYzLS4yMDQuNjA0aDEyLjY1NGwtLjIzLS42MDRMMTIuNTI0IDMuMzF6bTAgMi43OTdsMi4wMDcgNS42NDMtMy4wMjQgOC41NTNINy4wNTZ6bTIuNTAyIDcuMDM4bDIuNTMyIDcuMTU1aC01LjA5eiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface AudioTechnicaLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function AudioTechnicaLogo({ size = 40, radius = 10, alt = \"Audio-Technica\", style, ...props }: AudioTechnicaLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

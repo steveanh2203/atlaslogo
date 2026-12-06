@@ -15,5 +15,8 @@
   {"id":"logitech","name":"Logitech","mark":"LOGI","background":"#00B8FC","foreground":"#111111","domain":"logitech.com","category":"shopping","mccs":["5311","5999"],"aliases":["logitech","logitech.com"]},
   {"id":"protonvpn","name":"Proton VPN","mark":"PROT","background":"#66DEB1","foreground":"#111111","domain":"protonvpn.com","category":"software","mccs":["5734","7372"],"aliases":["proton vpn","protonvpn","protonvpn.com"]},
   {"id":"nespresso","name":"Nespresso","mark":"NESP","background":"#111111","foreground":"#FFFFFF","domain":"nespresso.com","category":"coffee","mccs":["5814"],"aliases":["nespresso","nespresso.com"]},
-  {"id":"twint","name":"TWINT","mark":"TWIN","background":"#111111","foreground":"#FFFFFF","domain":"twint.ch","category":"transfers","mccs":["4829","6012"],"aliases":["twint","twint.ch"]}
+  {"id":"twint","name":"TWINT","mark":"TWIN","background":"#111111","foreground":"#FFFFFF","domain":"twint.ch","category":"transfers","mccs":["4829","6012"],"aliases":["twint","twint.ch"]},
+  {"id":"fifa","name":"FIFA","mark":"FIFA","background":"#326295","foreground":"#FFFFFF","domain":"fifa.com","category":"entertainment","mccs":["7832","7922"],"aliases":["fifa","fifa.com"]},
+  {"id":"sonarqube","name":"SonarQube","mark":"SONA","background":"#4E9BCD","foreground":"#FFFFFF","domain":"sonarsource.com","category":"cloud","mccs":["7372","5734"],"aliases":["sonarqube","sonarsource.com"]},
+  {"id":"plesk","name":"Plesk","mark":"PLES","background":"#52BBE6","foreground":"#111111","domain":"plesk.com","category":"cloud","mccs":["7372","5734"],"aliases":["plesk","plesk.com"]}
 ]

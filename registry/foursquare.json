@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "foursquare",
+  "type": "registry:component",
+  "title": "Foursquare",
+  "description": "Foursquare (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/foursquare.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzMzMzNGRiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0yLjM3NiAwaDcuMzM4djEuMjA0aC02LjEydjMuMzcyaDUuNDRWNS43OGgtNS40NHY0Ljg3NEgyLjM3NlYwem0tLjIwOCAyMC4xNmwxLjE5LS4yNjhjLjIxMyAxLjQ3MyAxLjIzMiAyLjM1MiAyLjg5IDIuMzUyIDEuNDg3IDAgMi42NjQtLjY5NCAyLjY2NC0xLjgyOCAwLS44MDctLjU5NS0xLjQ4Ny0yLjkxOS0yLjE4LTIuNjM1LS43NTItMy41MTMtMS43MTUtMy41MTMtMy4xMyAwLTEuODI5IDEuNDczLTIuODA1IDMuNjEzLTIuODA1IDIuMzkzIDAgMy40NTYgMS4yMTggMy44MjUgMi44OWwtMS4xOS4yNjljLS4yOTktMS4zNzQtMS4yMzMtMS45NTUtMi42NzktMS45NTUtMS4zNiAwLTIuMzIzLjUxLTIuMzIzIDEuNDg3IDAgLjc5My42MjQgMS40MDMgMi43NzcgMi4wODMgMi41NjUuNzkzIDMuNjcgMS42NTggMy42NyAzLjMwMSAwIDIuMDQtMS43MTUgMy4xMDMtMy44OTYgMy4xMDMtMi4yODEtLjAwMy0zLjg0LTEuMTkzLTQuMTEtMy4zMTh6bTkuMjIzLTIuMjM4YzAtMy4xNTkgMi4wNjgtNS42MjQgNS4yNDItNS42MjQgMy4xNTkgMCA1LjIgMi40NzkgNS4yIDUuNjI0IDAgMS41NzMtLjUyNSAyLjkzMy0xLjQwNCAzLjkyNWEzNi4xNTUgMzYuMTU1IDAgMDExLjI0NyAxLjMwM2wtLjg3OS44NWE1Ny4xNiA1Ny4xNiAwIDAwLTEuMzAzLTEuMzQ2Yy0uODA3LjUyNC0xLjc3MS44MjItMi44NjEuODIyLTMuMDYxIDAtNS4yNDItMi4zNTItNS4yNDItNS41NTR6bTcuMTgxIDMuODI1YTMxLjI0MSAzMS4yNDEgMCAwMC0xLjI0Ny0xLjE0OGwuODUtLjg2M2EzNi41MzcgMzYuNTM3IDAgMDExLjMzMSAxLjIxOGMuNjM4LS43NjQgMS4wMi0xLjgxMyAxLjAyLTMuMDQ2IDAtMi40OTMtMS41MTYtNC4zOS0zLjg5Ni00LjM5cy0zLjkxIDEuODk3LTMuOTEgNC4zOWMwIDIuNTY1IDEuNjU4IDQuMzYzIDMuOTEgNC4zNjMuNzI1IDAgMS4zNzUtLjE4NCAxLjk0Mi0uNTI0eiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface FoursquareLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function FoursquareLogo({ size = 40, radius = 10, alt = \"Foursquare\", style, ...props }: FoursquareLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

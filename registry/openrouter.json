@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "openrouter",
+  "type": "registry:component",
+  "title": "OpenRouter",
+  "description": "OpenRouter (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/openrouter.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZGRkZGRiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIwLjAwIDIwLjAwKSBzY2FsZSgwLjE3MTkpIiBmaWxsPSIjMTExMTExIj4KICAgIDxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF8yMDVfMykiPgogICAgPHBhdGgKICAgICAgZD0iTTMgMjQ4Ljk0NUMxOCAyNDguOTQ1IDc2IDIzNiAxMDYgMjE5QzEzNiAyMDIgMTM2IDIwMiAxOTggMTU4QzI3Ni40OTcgMTAyLjI5MyAzMzIgMTIwLjk0NSA0MjMgMTIwLjk0NSIKICAgICAgc3Ryb2tlLXdpZHRoPSI5MCIKICAgIC8+CiAgICA8cGF0aCBkPSJNNTExIDEyMS41TDM1Ny4yNSAyMTAuMjY4TDM1Ny4yNSAzMi43MzI0TDUxMSAxMjEuNVoiIC8+CiAgICA8cGF0aAogICAgICBkPSJNMCAyNDlDMTUgMjQ5IDczIDI2MS45NDUgMTAzIDI3OC45NDVDMTMzIDI5NS45NDUgMTMzIDI5NS45NDUgMTk1IDMzOS45NDVDMjczLjQ5NyAzOTUuNjUyIDMyOSAzNzcgNDIwIDM3NyIKICAgICAgc3Ryb2tlLXdpZHRoPSI5MCIKICAgIC8+CiAgICA8cGF0aCBkPSJNNTA4IDM3Ni40NDVMMzU0LjI1IDI4Ny42NzhMMzU0LjI1IDQ2NS4yMTNMNTA4IDM3Ni40NDVaIiAvPgogIDwvZz4KICA8L2c+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjEyNiIgaGVpZ2h0PSIxMjYiIHJ4PSIyNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRTJFOEYwIiBzdHJva2Utd2lkdGg9IjIiLz4KPC9zdmc+Cg==\";\n\nexport interface OpenrouterLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function OpenrouterLogo({ size = 40, radius = 10, alt = \"OpenRouter\", style, ...props }: OpenrouterLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

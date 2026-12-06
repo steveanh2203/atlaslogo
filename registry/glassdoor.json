@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "glassdoor",
+  "type": "registry:component",
+  "title": "Glassdoor",
+  "description": "Glassdoor (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/glassdoor.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwQTE2MiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xNC4xMDkzLjAwMDZjLS4wNzQ5LS4wMDc0LS4xMzQ4LjA1MjItLjEzNDguMTI3djMuNDUxYzAgLjA2NzMuMDUzNy4xMTk0LjEyMS4xMjcgMi42MTkuMTcyIDQuNjA5Mi45NTAxIDQuNjA5MiAzLjY4MTRIMTMuMDg2YS4xMzQzLjEzNDMgMCAwIDAtLjEzNDguMTM0N3Y4Ljk2NDRjMCAuMDc0OC4wNi4xMzQ3LjEzNDguMTM0N2gxMC4wMDM0Yy4wNzQ4IDAgLjEzNDctLjA1OTkuMTM0Ny0uMTM0N1Y3LjM0MmMwLTIuMjM3NC0uNzk5Ni00LjA1NTgtMi40MTU5LTUuMzI3OUMxOS4zMTkxLjg0NjkgMTcuMDg3NC4xNDI4IDE0LjEwOTMuMDAwNlpNLjkxMDcgNy4zODdhLjEzNDIuMTM0MiAwIDAgMC0uMTM0Ny4xMzQ3djguOTU2NmMwIC4wNzQ4LjA2LjEzNDcuMTM0Ny4xMzQ3aDUuNjE4OWMwIDIuNzMxMy0xLjk5MDIgMy41MDk0LTQuNjA5MSAzLjY4MTUtLjA2NzQuMDA3NS0uMTE5Mi4wNTk2LS4xMTkyLjEyN3YzLjQ1MWMwIC4wNzQ3LjA2LjEzNDMuMTM0OC4xMjY5IDIuOTc4MS0uMTQyMiA1LjIwNzgtLjg0NjMgNi42OTY5LTIuMDEzNiAxLjYxNjMtMS4yNzIgMi40MTU5LTMuMDkwNSAyLjQxNTktNS4zMjc4VjcuNTIxN2EuMTM0My4xMzQzIDAgMCAwLS4xMzQ4LS4xMzQ3eiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface GlassdoorLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function GlassdoorLogo({ size = 40, radius = 10, alt = \"Glassdoor\", style, ...props }: GlassdoorLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

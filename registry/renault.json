@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "renault",
+  "type": "registry:component",
+  "title": "Renault",
+  "description": "Renault (merchant, fr) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/renault.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZGQ0MzMyIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjMTExMTExIj4KICAgIDxwYXRoIGQ9Ik0xNy40NjMgMTEuOTlsLTQuMDk3LTcuNjkyLS45MjQgMS43MDcgMy4yMTMgNS45ODUtNS40ODMgMTAuMjgzTDQuNjkgMTEuOTkgMTEuMDk2IDBIOS4yN0wyLjg4MiAxMS45OSA5LjI2OSAyNGgxLjgwN3ptMy42NTUgMEwxNC43MTEgMGgtMS44MDdMNi41MTcgMTEuOTlsNC4xMTcgNy43MTIuOTA0LTEuNzA3LTMuMTkzLTYuMDA1IDUuNDYzLTEwLjI2M0wxOS4yOSAxMS45OSAxMi45MDQgMjRoMS44MDdaIi8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface RenaultLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function RenaultLogo({ size = 40, radius = 10, alt = \"Renault\", style, ...props }: RenaultLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

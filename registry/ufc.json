@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "ufc",
+  "type": "registry:component",
+  "title": "UFC",
+  "description": "UFC (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/ufc.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0QyMEEwQSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik02LjMwOCA3Ljg0M2gyLjc5N3MtMS44NiA2LjYzOS0xLjk1MSA2Ljk5OGMtLjE3Ny42OS0uMzUzIDEuMzE2LTIuMDQzIDEuMzE2LTIuMDM3IDAtMy4yMi0uMDA3LTMuNzc3IDAtLjY5OC4wMDctMS41MjEtLjYzMy0xLjI5Ni0xLjQ2NGwxLjkxLTYuODVINC44UzMuMiAxMy41NTMgMy4xNjYgMTMuN2MtLjAyOS4xNDgtLjE5LjU1Ny42OTguNTY0LjY0LjAxNC42OS0uMTU1LjgwMy0uNTY0LjI2OC0uOTIyIDEuNjQtNS44NTcgMS42NC01Ljg1N3ptMTAuMjcyIDBsLS41MDcgMS44MjRIOS45ODZsLjUwNy0xLjgyNHptLTguNDA0IDguMzE0bDEuNDU5LTUuMjQ0aDYuMDg2bC0uNTA3IDEuODIzaC0zLjI2MmwtLjk1IDMuNDIxem0xMS40Ny01LjM4NWMtLjI2Ljk1Ny0uNDkzIDEuNzc0LS43NTQgMi43MzgtLjA1LjE3LS4xNjIuNDE2LS4xMjcuNTcuMDc4LjM2NyAxLjI5LjIyNiAxLjcyNi4yMjZoMS45NDVjLS4xNTUuNjEyLS4zMyAxLjIxLS41IDEuODFoLTQuNjNjLS42NzYtLjA2NC0xLjU1Ny0uMzUzLTEuNDcyLTEuMjI2LjAyOC0uMjc0LjE1Ni0uNTg0LjI0LS44ODdhMTE4OS43IDExODkuNyAwIDAwMS4yNC00LjQ2M2MuMTc2LS42NDguMzE3LTEuMTk3LjgzLTEuNDU3LjMzMy0uMTcuODYxLS4yMTggMS4yNTUtLjI0SDI0Yy0uMTYyLjYwNi0uMzMxIDEuMjExLS41IDEuODFoLTIuNjQzYy0uMzE3IDAtLjY2OS0uMDM2LS44NDUuMDg0LS4xOS4xNDEtLjI5NS43NzUtLjM2NiAxLjAzNXoiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface UfcLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function UfcLogo({ size = 40, radius = 10, alt = \"UFC\", style, ...props }: UfcLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

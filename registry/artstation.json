@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "artstation",
+  "type": "registry:component",
+  "title": "ArtStation",
+  "description": "ArtStation (merchant, ca) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/artstation.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzEzQUZGMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjMTExMTExIj4KICAgIDxwYXRoIGQ9Ik0wIDE3LjcyM2wyLjAyNyAzLjUwNWguMDAxYTIuNDI0IDIuNDI0IDAgMCAwIDIuMTY0IDEuMzMzaDEzLjQ1N2wtMi43OTItNC44MzhIMHptMjQgLjAyNWMwLS40ODQtLjE0My0uOTM1LS4zODgtMS4zMTRMMTUuNzI4IDIuNzI4YTIuNDI0IDIuNDI0IDAgMCAwLTIuMTQyLTEuMjg5SDkuNDE5TDIxLjU5OCAyMi41NGwxLjkyLTMuMzI1Yy4zNzgtLjYzNy40ODItLjkxOS40ODItMS40Njd6bS0xMS4xMjktMy40NjJMNy40MjggNC44NThsLTUuNDQ0IDkuNDI4aDEwLjg4N3oiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface ArtstationLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function ArtstationLogo({ size = 40, radius = 10, alt = \"ArtStation\", style, ...props }: ArtstationLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

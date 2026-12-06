@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "zen-browser",
+  "type": "registry:component",
+  "title": "Zen Browser",
+  "description": "Zen Browser (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/zen-browser.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZGRkZGRiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIwLjAwIDIwLjAwKSBzY2FsZSgxLjM3NTApIiBmaWxsPSJub25lIj4KICAgIDxwYXRoIGZpbGw9IiMyMDIwMjAiIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTMyIDQ0LjMwOGM2Ljc5NyAwIDEyLjMwOC01LjUxIDEyLjMwOC0xMi4zMDggMC02Ljc5Ny01LjUxLTEyLjMwOC0xMi4zMDgtMTIuMzA4LTYuNzk3IDAtMTIuMzA4IDUuNTEtMTIuMzA4IDEyLjMwOCAwIDYuNzk3IDUuNTEgMTIuMzA4IDEyLjMwOCAxMi4zMDhaTTQxLjg0NiAzMmMwIDUuNDM4LTQuNDA4IDkuODQ2LTkuODQ2IDkuODQ2UzIyLjE1NCAzNy40MzggMjIuMTU0IDMyczQuNDA4LTkuODQ2IDkuODQ2LTkuODQ2IDkuODQ2IDQuNDA4IDkuODQ2IDkuODQ2WiIgY2xpcC1ydWxlPSJldmVub2RkIi8+PHBhdGggZmlsbD0iIzIwMjAyMCIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNNTMuMzMzIDMyYzAgMTEuNzgyLTkuNTUgMjEuMzMzLTIxLjMzMyAyMS4zMzMtMTEuNzgyIDAtMjEuMzMzLTkuNTUtMjEuMzMzLTIxLjMzMyAwLTExLjc4MiA5LjU1LTIxLjMzMyAyMS4zMzMtMjEuMzMzIDExLjc4MiAwIDIxLjMzMyA5LjU1IDIxLjMzMyAyMS4zMzNaTTMyIDQ5LjIzYzkuNTE2IDAgMTcuMjMtNy43MTQgMTcuMjMtMTcuMjNTNDEuNTE3IDE0Ljc3IDMyIDE0Ljc3IDE0Ljc3IDIyLjQ4MyAxNC43NyAzMiAyMi40ODMgNDkuMjMgMzIgNDkuMjNaIiBjbGlwLXJ1bGU9ImV2ZW5vZGQiLz48cGF0aCBmaWxsPSIjMjAyMDIwIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik02NCAzMmMwIDE3LjY3My0xNC4zMjcgMzItMzIgMzJDMTQuMzI3IDY0IDAgNDkuNjczIDAgMzIgMCAxNC4zMjcgMTQuMzI3IDAgMzIgMGMxNy42NzMgMCAzMiAxNC4zMjcgMzIgMzJaTTMyIDU4LjI1NmMxNC41MDEgMCAyNi4yNTYtMTEuNzU1IDI2LjI1Ni0yNi4yNTZTNDYuNTAxIDUuNzQ0IDMyIDUuNzQ0IDUuNzQ0IDE3LjQ5OSA1Ljc0NCAzMiAxNy40OTkgNTguMjU2IDMyIDU4LjI1NloiIGNsaXAtcnVsZT0iZXZlbm9kZCIvPgogIDwvZz4KICA8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMTI2IiBoZWlnaHQ9IjEyNiIgcng9IjI3IiBmaWxsPSJub25lIiBzdHJva2U9IiNFMkU4RjAiIHN0cm9rZS13aWR0aD0iMiIvPgo8L3N2Zz4K\";\n\nexport interface ZenBrowserLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function ZenBrowserLogo({ size = 40, radius = 10, alt = \"Zen Browser\", style, ...props }: ZenBrowserLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

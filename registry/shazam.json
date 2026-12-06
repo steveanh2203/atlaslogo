@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "shazam",
+  "type": "registry:component",
+  "title": "Shazam",
+  "description": "Shazam (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/shazam.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwODhGRiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMiAwQzUuMzczIDAtLjAwMSA1LjM3MS0uMDAxIDEyYzAgNi42MjUgNS4zNzQgMTIgMTIuMDAxIDEyczEyLTUuMzc1IDEyLTEyYzAtNi42MjktNS4zNzMtMTItMTItMTJNOS44NzIgMTYuNzM2Yy0xLjI4NyAwLTIuNTczLS40MjYtMy41NjEtMS4yODEtMS4yMTQtMS4wNDktMS45MzQtMi40NzktMi4wMjktNC4wMjQtLjA5LTEuNDk5LjQyLTIuOTQ0IDEuNDM2LTQuMDY3QzYuODYgNi4xMDEgOC45MDcgNC4xMzkgOC45OTMgNC4wNTVjLjU1NS0uNTMyIDEuNDM1LS41MTEgMS45NjYuMDQ1LjUzLjU1Ny41MTIgMS40MzktLjA0NCAxLjk3MS0uMDIxLjAyLTIuMDYxIDEuOTc2LTMuMTM3IDMuMTY0LS41MDguNTY0LS43NjQgMS4yODMtLjcxOSAyLjAyNy4wNDkuNzg5LjQyOCAxLjUyOSAxLjA3IDIuMDg2Ljg0NC43MyAyLjUxLjg5MSAzLjU1My0uMDQzLjYxOS0uNTU5IDEuMzcyLTEuMzc3IDEuMzgtMS4zODYuNTItLjU2NyAxLjQtLjYwMyAxLjk2NS0uMDgxLjU2NS41Mi42MDMgMS40MDIuMDgzIDEuOTY5LS4wMzUuMDM1LS44NTIuOTI0LTEuNTcyIDEuNTcyLTEuMDA1LjkwMi0yLjMzNiAxLjM1Ny0zLjY2NiAxLjM1N204LjQxLS4wOTljLTEuMTQzIDEuMjYyLTMuMTg5IDMuMjI1LTMuMjc2IDMuMzA5LS4yNy4yNTYtLjYxNS4zODUtLjk2LjM4NS0uMzY4IDAtLjczMi0uMTQ1LTEuMDA2LS40My0uNTMxLS41NTktLjUxMi0xLjQzOS4wNDQtMS45NzEuMDIxLS4wMiAyLjA2My0xLjk3NyAzLjEzNy0zLjE2Ni41MDgtLjU2My43NjQtMS4yODMuNzE5LTIuMDI3LS4wNDgtLjc4OS0uNDI4LTEuNTI5LTEuMDctMi4wODQtLjg0NC0uNzMtMi41MS0uODkzLTMuNTUyLjA0NC0uNjIxLjU1Ni0xLjM3MyAxLjM3Ni0xLjM4IDEuMzg0LS41MjEuNTY2LTEuMzk5LjYwNC0xLjk2Ni4wODQtLjU2NC0uNTIxLS42MDQtMS40MDQtLjA4Mi0xLjk3MS4wMzQtLjAzNy44NS0uOTI2IDEuNTcxLTEuNTczIDEuOTc5LTEuNzc4IDUuMjIxLTEuODEzIDcuMjI3LS4wNzcgMS4yMTQgMS4wNTEgMS45MzUgMi40OCAyLjAyOCA0LjAyNS4wOTIgMS40OTctLjQxOSAyLjk0NS0xLjQzNCA0LjA2OCIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface ShazamLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function ShazamLogo({ size = 40, radius = 10, alt = \"Shazam\", style, ...props }: ShazamLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "hitachi",
+  "type": "registry:component",
+  "title": "Hitachi",
+  "description": "Hitachi (merchant, jp) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/hitachi.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0U2MDAyNyIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xNy43ODcgMTEuNDFoLTEuMDI2YS44NTIuODUyIDAgMDAtLjA1Mi0uMjg0LjcxNC43MTQgMCAwMC0uNDU5LS40MjcgMS40MTcgMS40MTcgMCAwMC0uOTEzLjAxOS44OS44OSAwIDAwLS41MzUuNTQyIDIuMzE4IDIuMzE4IDAgMDAtLjA0IDEuNDI1Ljg4Ljg4IDAgMDAuNTM1LjU4NCAxLjQ5MiAxLjQ5MiAwIDAwLjk3Ny4wMjcuNzA1LjcwNSAwIDAwLjQyOC0uMzg0Ljk3Ni45NzYgMCAwMC4wOC0uMzk2aDEuMDMxYTIuMTk4IDIuMTk4IDAgMDEtLjA0OS4zNTFjLS4wOS4zNjUtLjM0Ni42NzItLjY4NC44MTRhMy4yNTQgMy4yNTQgMCAwMS0yLjI1MS4xMDRjLS40NzctLjE1LS44OS0uNDkzLTEuMDU0LS45NmEyLjM3NSAyLjM3NSAwIDAxLS4xMzMtLjc4OGMwLS4zODguMDY4LS43NjQuMjU0LTEuMDc3LjE5Mi0uMzIxLjQ4Ni0uNTY5Ljg0Mi0uNzAxYTMuMDYyIDMuMDYyIDAgMDEyLjMxOC4wNjMgMS4yIDEuMiAwIDAxLjY5OC44NTNjLjAxNy4wNzYuMDI4LjE1Ni4wMzMuMjM1em0tMy45NzkgMi40MzZIMTIuNzJsLS4zMi0uNzkzaC0xLjgzNGMtLjAwMS4wMDEtLjMxNS43OTQtLjMxOS43OTNoLTEuMDlsMS43MjctMy42OTNjMCAuMDAyIDEuMTk5IDAgMS4xOTkgMGwxLjcyNSAzLjY5M3ptNS40ODMuMDAxaC0uOTc3cy4wMDUtMy42OTMgMC0zLjY5M2guOTc3djEuNDc3aDEuOTc2YzAgLjAwNS0uMDAyLTEuNDc4IDAtMS40NzdoLjk3OXMuMDAzIDMuNjg2IDAgMy42OTNoLS45Nzl2LTEuNjI2YzAgLjAwNS0xLjk3NiAwLTEuOTc2IDAgLjAwMi4wMDcgMCAxLjYyNCAwIDEuNjI2em0tMTguMzEyIDBIMHMuMDA1LTMuNjkzIDAtMy42OTNoLjk3OXMtLjAwMiAxLjQ4NyAwIDEuNDc3aDEuOTc2YzAgLjAwNS0uMDA0LTEuNDc4IDAtMS40NzdoLjk3OHMuMDA0IDMuNjg2IDAgMy42OTNoLS45Nzh2LTEuNjI2YzAgLjAwNS0xLjk3NiAwLTEuOTc2IDAgMCAuMDA3LS4wMDIgMS42MjUgMCAxLjYyNnptNy41MzEtLjAwMWgtLjk3N3YtMy4wNjVINi4wMzZzLjAwMi0uNjI2IDAtLjYyN2MuMDAyLjAwMSAzLjk3MSAwIDMuOTcxIDB2LjYyN0g4LjUxdjMuMDY1em0tMy44MDEtMy42OTJoLjk3N3YzLjY5MmgtLjk3N3YtMy42OTJ6bTE4LjMxMiAwSDI0djMuNjkyaC0uOTc5di0zLjY5MnptLTExLjUzNy42MjdsLS42ODEgMS42OGgxLjM2MWwtLjY4LTEuNjh6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface HitachiLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function HitachiLogo({ size = 40, radius = 10, alt = \"Hitachi\", style, ...props }: HitachiLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

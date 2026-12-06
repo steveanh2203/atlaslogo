@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "citrix",
+  "type": "registry:component",
+  "title": "Citrix",
+  "description": "Citrix (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/citrix.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzQ1MjE3MCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMS45ODMgMGExLjc4IDEuNzggMCAwIDAtMS43OCAxLjc4IDEuNzggMS43OCAwIDAgMCAxLjc4IDEuNzggMS43OCAxLjc4IDAgMCAwIDEuNzgtMS43OEExLjc4IDEuNzggMCAwIDAgMTEuOTgzIDB6TTUuMTcgNS45OTFhMS4wMjYgMS4wMjYgMCAwIDAtMS4wOTUgMS4wMjdjMCAuMzA4LjEzNi42MTYuMzc2LjgyMmw2LjE2MiA3LjA4Ni02LjQwMSA3LjI1OGExLjA4NCAxLjA4NCAwIDAgMC0uMzA5Ljc4N2MwIC41ODIuNDggMS4wMjcgMS4wNjIgMS4wMjcuMzQyIDAgLjY4NC0uMTcuODktLjQ0NGw2LjEyOC03LjE5IDYuMTYyIDcuMTljLjIwNS4yNzQuNTQ3LjQ0NC44OS40NDQuNTgyLjAzNSAxLjA2Mi0uNDQ1IDEuMDYyLTEuMDI3YTEuMTQgMS4xNCAwIDAgMC0uMzA5LS43ODdsLTYuNDAyLTcuMjU4IDYuMTYyLTcuMDg2Yy4yNC0uMjA2LjM3Ny0uNTE0LjM3Ny0uODIydi0uMDM0YzAtLjU4Mi0uNTEzLTEuMDI3LTEuMDk1LS45OTMtLjM0MyAwLS42NS4xNzEtLjg1Ni40NDVsLTUuOTU3IDcuMDE4TDYuMDYgNi40MzZhMS4wNyAxLjA3IDAgMCAwLS44NTUtLjQ0NXoiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface CitrixLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function CitrixLogo({ size = 40, radius = 10, alt = \"Citrix\", style, ...props }: CitrixLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "windsurf",
+  "type": "registry:component",
+  "title": "Windsurf",
+  "description": "Windsurf (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/windsurf.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZGRkZGRiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIwLjAwIDIwLjAwKSBzY2FsZSgwLjA4NTkpIiBmaWxsPSJub25lIj4KICAgIDxwYXRoIGQ9Ik04OTcuMjQ2IDI4Ni44NjlIODg5LjgxOUM4NTAuNzM1IDI4Ni44MDggODE5LjAxNyAzMTguNDYgODE5LjAxNyAzNTcuNTM5VjUxNS41ODlDODE5LjAxNyA1NDcuMTUgNzkyLjkzIDU3Mi43MTYgNzYxLjg4MiA1NzIuNzE2Qzc0My40MzYgNTcyLjcxNiA3MjUuMDIgNTYzLjQzMyA3MTQuMDkzIDU0Ny44NUw1NTIuNjczIDMxNy4zMDRDNTM5LjI4IDI5OC4xNiA1MTcuNDg2IDI4Ni43NDcgNDkzLjg5NSAyODYuNzQ3QzQ1Ny4wOTQgMjg2Ljc0NyA0MjMuOTc2IDMxOC4wMzQgNDIzLjk3NiAzNTYuNjU3VjUxNS42MTlDNDIzLjk3NiA1NDcuMTgxIDM5OC4xMDMgNTcyLjc0NiAzNjYuODQyIDU3Mi43NDZDMzQ4LjMzNSA1NzIuNzQ2IDMyOS45NDkgNTYzLjQ2MyAzMTkuMDIxIDU0Ny44ODFMMTM4LjM5NSAyODkuODgyQzEzNC4zMTYgMjg0LjAzOCAxMjUuMTU0IDI4Ni45MyAxMjUuMTU0IDI5NC4wNTJWNDMxLjg5MkMxMjUuMTU0IDQzOC44NjIgMTI3LjI4NSA0NDUuNjE5IDEzMS4yNzIgNDUxLjM0TDMwOS4wMzcgNzA1LjJDMzE5LjUzOSA3MjAuMjA0IDMzNS4wMzMgNzMxLjM0NCAzNTIuOSA3MzUuMzkyQzM5Ny42MTYgNzQ1LjU1NyA0MzguNzcgNzExLjEzNSA0MzguNzcgNjY3LjI3OFY1MDguNDA2QzQzOC43NyA0NzYuODQ1IDQ2NC4zMzkgNDUxLjI3OSA0OTUuOTA0IDQ1MS4yNzlINDk1Ljk5NUM1MTUuMDIgNDUxLjI3OSA1MzIuODU3IDQ2MC41NjIgNTQzLjc4NSA0NzYuMTQ1TDcwNS4yMzUgNzA2LjY2MUM3MTguNjU5IDcyNS44MzUgNzM5LjMyNyA3MzcuMjE4IDc2My45ODMgNzM3LjIxOEM4MDEuNjA2IDczNy4yMTggODMzLjg0MSA3MDUuOSA4MzMuODQxIDY2Ny4zMDhWNTA4LjM3NkM4MzMuODQxIDQ3Ni44MTUgODU5LjQxIDQ1MS4yNDkgODkwLjk3NSA0NTEuMjQ5SDg5Ny4yNzZDOTAxLjIzMyA0NTEuMjQ5IDkwNC40MyA0NDguMDUzIDkwNC40MyA0NDQuMDk3VjI5NC4wMjFDOTA0LjQzIDI5MC4wNjUgOTAxLjIzMyAyODYuODY5IDg5Ny4yNzYgMjg2Ljg2OUg4OTcuMjQ2WiIgZmlsbD0iIzBiMTAwZiIvPgogIDwvZz4KICA8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMTI2IiBoZWlnaHQ9IjEyNiIgcng9IjI3IiBmaWxsPSJub25lIiBzdHJva2U9IiNFMkU4RjAiIHN0cm9rZS13aWR0aD0iMiIvPgo8L3N2Zz4K\";\n\nexport interface WindsurfLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function WindsurfLogo({ size = 40, radius = 10, alt = \"Windsurf\", style, ...props }: WindsurfLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

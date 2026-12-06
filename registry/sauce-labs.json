@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "sauce-labs",
+  "type": "registry:component",
+  "title": "Sauce Labs",
+  "description": "Sauce Labs (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/sauce-labs.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzNEREM5MSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjMTExMTExIj4KICAgIDxwYXRoIGQ9Ik0yMy40MzM3IDcuMzQ0Yy0uNTY0MS0uNzY2NC0xLjQ2OS0xLjIxOTctMi40MzQzLTEuMjE5N0gxMy45OTlMMTEuOTk5MyAxMmg0LjgzNzdsLTEuOTk5OCA1Ljg3NTVIOS45OTk1bC0xLjk5OTcgNS44NzU1aDkuMDAwMWMxLjI5MTIgMCAyLjQzOC0uODA4NiAyLjg0NjYtMi4wMDg4TDIzLjg0NiA5Ljk5MjJjLjMwNDktLjg5NTcuMTUxOC0xLjg4MDctLjQxMjMtMi42NDdabS0xMy40MzQgNC42NTVINy4xNjE4bDEuOTk5Ny01Ljg3NTZoNC44Mzc4bDIuMDAxLTUuODc0M0g3Yy0xLjI5MTIgMC0yLjQzOC44MDg2LTIuODQ2NiAyLjAwODlMLjE1NCAxNC4wMDc5Yy0uMzA0OS44OTU2LS4xNTE4IDEuODgwNy40MTIzIDIuNjQ3LjU2NDEuNzY2MyAxLjQ2OSAxLjIxOTYgMi40MzQzIDEuMjE5Nmg3LjAwMDRsMS45OTk4LTUuODc1NUgxMC4wMDF6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface SauceLabsLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function SauceLabsLogo({ size = 40, radius = 10, alt = \"Sauce Labs\", style, ...props }: SauceLabsLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

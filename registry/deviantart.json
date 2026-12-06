@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "deviantart",
+  "type": "registry:component",
+  "title": "DeviantArt",
+  "description": "DeviantArt (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/deviantart.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzA1Q0M0NyIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjMTExMTExIj4KICAgIDxwYXRoIGQ9Ik0xOS4yMDcgNC43OTRsLjIzLS40M1YwSDE1LjA3bC0uNDM2LjQ0LTIuMDU4IDMuOTI1LS42NDYuNDM2SDQuNTh2NS45OTNoNC4wNGwuMzYuNDM2LTQuMTc1IDcuOTgtLjI0LjQzVjI0SDguOTNsLjQzNi0uNDQgMi4wNy0zLjkyNS42NDQtLjQzNmg3LjM1di01Ljk5M2gtNC4wNWwtLjM2LS40MzggNC4xODYtNy45Nzd6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface DeviantartLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function DeviantartLogo({ size = 40, radius = 10, alt = \"DeviantArt\", style, ...props }: DeviantartLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

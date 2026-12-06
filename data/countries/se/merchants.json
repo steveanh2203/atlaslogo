@@ -16,5 +16,12 @@
   {"id":"swish","name":"Swish","mark":"SWIS","background":"#000000","foreground":"#FFFFFF","domain":"swish.nu","category":"transfers","mccs":["4829","6012"],"aliases":["swish betalning","swish"]},
   {"id":"husqvarna","name":"Husqvarna","mark":"HUSQ","background":"#273A60","foreground":"#FFFFFF","domain":"husqvarna.com","category":"housing","mccs":["5200","5712"],"aliases":["husqvarna","husqvarna.com"]},
   {"id":"norwegian","name":"Norwegian","mark":"NORW","background":"#D81939","foreground":"#FFFFFF","domain":"norwegian.com","category":"travel","mccs":["4511","4722"],"aliases":["norwegian","norwegian.com"]},
-  {"id":"jysk","name":"JYSK","mark":"JYSK","background":"#003087","foreground":"#FFFFFF","domain":"jysk.com","category":"housing","mccs":["5200","5712"],"aliases":["jysk","jysk.com"]}
+  {"id":"jysk","name":"JYSK","mark":"JYSK","background":"#003087","foreground":"#FFFFFF","domain":"jysk.com","category":"housing","mccs":["5200","5712"],"aliases":["jysk","jysk.com"]},
+  {"id":"volvo","name":"Volvo","mark":"VOLV","background":"#003057","foreground":"#FFFFFF","domain":"volvocars.com","category":"transport","mccs":["7512","5511"],"aliases":["volvo","volvocars.com"]},
+  {"id":"polestar","name":"Polestar","mark":"POLE","background":"#000000","foreground":"#FFFFFF","domain":"polestar.com","category":"transport","mccs":["7512","5511"],"aliases":["polestar","polestar.com"]},
+  {"id":"scania","name":"Scania","mark":"SCAN","background":"#041E42","foreground":"#FFFFFF","domain":"scania.com","category":"transport","mccs":["7512","5511"],"aliases":["scania","scania.com"]},
+  {"id":"nokia","name":"Nokia","mark":"NOKI","background":"#005AFF","foreground":"#FFFFFF","domain":"nokia.com","category":"shopping","mccs":["5311","5999"],"aliases":["nokia","nokia.com"]},
+  {"id":"ericsson","name":"Ericsson","mark":"ERIC","background":"#0082F0","foreground":"#FFFFFF","domain":"ericsson.com","category":"shopping","mccs":["5311","5999"],"aliases":["ericsson","ericsson.com"]},
+  {"id":"lovable","name":"Lovable","mark":"LOVA","background":"#111111","foreground":"#FFFFFF","domain":"lovable.dev","category":"software","mccs":["5734","7372"],"aliases":["lovable","lovable.dev"]},
+  {"id":"opera-browser","name":"Opera","mark":"OPER","background":"#FF1B2D","foreground":"#FFFFFF","domain":"opera.com","category":"software","mccs":["5734","7372"],"aliases":["opera","opera.com"]}
 ]

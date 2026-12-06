@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "tokyo-metro",
+  "type": "registry:component",
+  "title": "Tokyo Metro",
+  "description": "Tokyo Metro (merchant, jp) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/tokyo-metro.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzE0OUREMyIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMS45ODMyIDE4LjIxMDRjMi44Ni4wMDYgNC4wNC0uOTQ5IDQuMDQzLTIuMzkyLjAwMy0xLjcwMjEtMS42OTQtMy43ODIyLTIuOTIzLTUuMDczMiAyLjMxOC0yLjA4MiA1LjMyNTEtMy42MjIgNi41MDgyLTIuNDMyIDEuMzY3IDEuMzY3LjAyIDUuNDE4LTMuMjEzMSA5Ljg5MjJsNC4yNiAxLjIyMmMzLjYxMzItNi40MzAxIDQuMzgwMi0xMi43NjAzIDEuODkwMS0xNC40NzMzLTEuOTQ2LTEuMzI5LTYuODUyMSAxLjMzNy0xMC41NTAyIDQuNzIxLTMuNjg3MS0zLjM5OC04LjU4MDItNi4wOC0xMC41MzIzLTQuNzU5LTIuNSAxLjcwNC0xLjc0OCA4LjAzNzIgMS44NDEgMTQuNDgwM2w0LjI2NjItMS4yMDdDNC4zNSAxMy43MDMzIDMuMDIgOS42NDgyIDQuMzkzIDguMjg1YzEuMTg0LTEuMTg1IDQuMTg2MS4zNjUgNi41MDAyIDIuNDU2MS0xLjIzNyAxLjI4Ni0yLjk0MzEgMy4zNi0yLjk0NTEgNS4wNjIxLS4wMDMgMS40NDQgMS4xNzYgMi40MDIgNC4wMzUgMi40MDh6bS4wMDQtMi4zNGMtLjk0Ny0uMDAxLTEuNzQ1LS4yNDItMS43NDMtMS4wNTAxIDAtLjc0OC42MzctMS44OCAxLjc1LTMuMTA2IDEuMTEgMS4yMyAxLjczOSAyLjM2NCAxLjczOCAzLjExMy0uMDAxLjgwNy0uOCAxLjA0NS0xLjc0NSAxLjA0NHoiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface TokyoMetroLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function TokyoMetroLogo({ size = 40, radius = 10, alt = \"Tokyo Metro\", style, ...props }: TokyoMetroLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

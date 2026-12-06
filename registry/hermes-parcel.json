@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "hermes-parcel",
+  "type": "registry:component",
+  "title": "Hermes",
+  "description": "Hermes (merchant, de) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/hermes-parcel.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwOTFDRCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Im0yMS44MTggNC41MTYtMS4wNSA0LjE0OGgyLjE3NUwyNCA0LjUxNk0xOS40MSAxNC4wNGgyLjE3bDEuMDQtNC4wOGgtMi4xNzhtLTIuNDEgOS41MjNoMi4xNTRsMS4wNTYtNC4xNDdoLTIuMTZtLjE5My01LjM3N0g1LjU1di45MmwzLjM0MSAzLjE2MWg5LjM0OW0yLjQxLTkuNTI1SDB2MS4xMTZsMy4yMDYgMy4wMzJIMTkuNm0tOC4zNzIgNy41OCAzLjQzIDMuMjRoMi4yMDVsMS4wNS00LjE0N2gtNi42ODUiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface HermesParcelLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function HermesParcelLogo({ size = 40, radius = 10, alt = \"Hermes\", style, ...props }: HermesParcelLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

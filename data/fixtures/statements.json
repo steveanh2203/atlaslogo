@@ -5374,5 +5374,1247 @@
     "country": "us",
     "expectedId": "avis",
     "expectedAggregator": null
+  },
+  {
+    "statement": "BMW OFFICIAL *7312 DE",
+    "country": "de",
+    "expectedId": "bmw",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "MERCEDES-BENZ *7312 DE",
+    "country": "de",
+    "expectedId": "mercedes",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "AUDI *7312 DE",
+    "country": "de",
+    "expectedId": "audi",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PORSCHE *7312 DE",
+    "country": "de",
+    "expectedId": "porsche",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "VOLKSWAGEN *7312 DE",
+    "country": "de",
+    "expectedId": "volkswagen",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "OPEL *7312 DE",
+    "country": "de",
+    "expectedId": "opel",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "FERRARI *7312 IT",
+    "country": "it",
+    "expectedId": "ferrari",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "LAMBORGHINI *7312 IT",
+    "country": "it",
+    "expectedId": "lamborghini",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "MASERATI *7312 IT",
+    "country": "it",
+    "expectedId": "maserati",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ALFA ROMEO *7312 IT",
+    "country": "it",
+    "expectedId": "alfaromeo",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "FIAT *7312 IT",
+    "country": "it",
+    "expectedId": "fiat",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "DUCATI *7312 IT",
+    "country": "it",
+    "expectedId": "ducati",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "BUGATTI *7312 FR",
+    "country": "fr",
+    "expectedId": "bugatti",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "RENAULT *7312 FR",
+    "country": "fr",
+    "expectedId": "renault",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PEUGEOT *7312 FR",
+    "country": "fr",
+    "expectedId": "peugeot",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CITRON *7312 FR",
+    "country": "fr",
+    "expectedId": "citroen",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "DACIA *7312 FR",
+    "country": "fr",
+    "expectedId": "dacia",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "VOLVO *7312 SE",
+    "country": "se",
+    "expectedId": "volvo",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "POLESTAR *7312 SE",
+    "country": "se",
+    "expectedId": "polestar",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SCANIA *7312 SE",
+    "country": "se",
+    "expectedId": "scania",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TOYOTA *7312 JP",
+    "country": "jp",
+    "expectedId": "toyota",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "HONDA *7312 JP",
+    "country": "jp",
+    "expectedId": "honda",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "NISSAN *7312 JP",
+    "country": "jp",
+    "expectedId": "nissan",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "MAZDA *7312 JP",
+    "country": "jp",
+    "expectedId": "mazda",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SUBARU *7312 JP",
+    "country": "jp",
+    "expectedId": "subaru",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SUZUKI *7312 JP",
+    "country": "jp",
+    "expectedId": "suzuki",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "MITSUBISHI MOTORS *7312 JP",
+    "country": "jp",
+    "expectedId": "mitsubishi",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "YAMAHA MOTOR *7312 JP",
+    "country": "jp",
+    "expectedId": "yamaha-motor",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "HYUNDAI *7312 KR",
+    "country": "kr",
+    "expectedId": "hyundai",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "KIA OFFICIAL *7312 KR",
+    "country": "kr",
+    "expectedId": "kia",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "FORD *7312 US",
+    "country": "us",
+    "expectedId": "ford",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CHEVROLET *7312 US",
+    "country": "us",
+    "expectedId": "chevrolet",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CADILLAC *7312 US",
+    "country": "us",
+    "expectedId": "cadillac",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "JEEP *7312 US",
+    "country": "us",
+    "expectedId": "jeep",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CHRYSLER *7312 US",
+    "country": "us",
+    "expectedId": "chrysler",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "LUCID MOTORS *7312 US",
+    "country": "us",
+    "expectedId": "lucid-motors",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "BENTLEY *7312 GB",
+    "country": "gb",
+    "expectedId": "bentley",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ROLLS-ROYCE *7312 GB",
+    "country": "gb",
+    "expectedId": "rolls-royce",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ASTON MARTIN *7312 GB",
+    "country": "gb",
+    "expectedId": "aston-martin",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "JAGUAR *7312 GB",
+    "country": "gb",
+    "expectedId": "jaguar",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "LAND ROVER *7312 GB",
+    "country": "gb",
+    "expectedId": "land-rover",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "MCLAREN *7312 GB",
+    "country": "gb",
+    "expectedId": "mclaren",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "KODA *7312 DE",
+    "country": "de",
+    "expectedId": "skoda",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "KTM OFFICIAL *7312 DE",
+    "country": "de",
+    "expectedId": "ktm",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TATA *7312 IN",
+    "country": "in",
+    "expectedId": "tata-motors",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "BOEING *7312 US",
+    "country": "us",
+    "expectedId": "boeing",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "AIRBUS *7312 FR",
+    "country": "fr",
+    "expectedId": "airbus",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SPACEX *7312 US",
+    "country": "us",
+    "expectedId": "spacex",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TOKYO METRO *7312 JP",
+    "country": "jp",
+    "expectedId": "tokyo-metro",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "DEUTSCHE POST *7312 DE",
+    "country": "de",
+    "expectedId": "deutsche-post",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "HERMES *7312 DE",
+    "country": "de",
+    "expectedId": "hermes-parcel",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "WAZE *7312 US",
+    "country": "us",
+    "expectedId": "waze",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "FLIGHTAWARE *7312 US",
+    "country": "us",
+    "expectedId": "flightaware",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "FOURSQUARE *7312 US",
+    "country": "us",
+    "expectedId": "foursquare",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "AIR SERBIA *7312 US",
+    "country": "us",
+    "expectedId": "air-serbia",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "COCA-COLA *7312 US",
+    "country": "us",
+    "expectedId": "coca-cola",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "RED BULL *7312 DE",
+    "country": "de",
+    "expectedId": "red-bull",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "MONSTER ENERGY *7312 US",
+    "country": "us",
+    "expectedId": "monster-energy",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "UNILEVER *7312 GB",
+    "country": "gb",
+    "expectedId": "unilever",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CO-OP *7312 GB",
+    "country": "gb",
+    "expectedId": "co-op-uk",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ICELAND *7312 GB",
+    "country": "gb",
+    "expectedId": "iceland-foods",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "HELLOFRESH *7312 DE",
+    "country": "de",
+    "expectedId": "hellofresh",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "INTERMARCH *7312 FR",
+    "country": "fr",
+    "expectedId": "intermarche",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PICNIC *7312 NL",
+    "country": "nl",
+    "expectedId": "picnic-grocery",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "FARFETCH *7312 GB",
+    "country": "gb",
+    "expectedId": "farfetch",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "STOCKX *7312 US",
+    "country": "us",
+    "expectedId": "stockx",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "MACYS *7312 US",
+    "country": "us",
+    "expectedId": "macys",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SATURN *7312 DE",
+    "country": "de",
+    "expectedId": "saturn-de",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "BOULANGER *7312 FR",
+    "country": "fr",
+    "expectedId": "boulanger",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "DARTY *7312 FR",
+    "country": "fr",
+    "expectedId": "darty",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "MOTOROLA *7312 US",
+    "country": "us",
+    "expectedId": "motorola",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "NOKIA *7312 SE",
+    "country": "se",
+    "expectedId": "nokia",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ERICSSON *7312 SE",
+    "country": "se",
+    "expectedId": "ericsson",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "QUALCOMM *7312 US",
+    "country": "us",
+    "expectedId": "qualcomm",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "BROADCOM *7312 US",
+    "country": "us",
+    "expectedId": "broadcom",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "WESTERN DIGITAL *7312 US",
+    "country": "us",
+    "expectedId": "western-digital",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SEAGATE *7312 US",
+    "country": "us",
+    "expectedId": "seagate",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SANDISK *7312 US",
+    "country": "us",
+    "expectedId": "sandisk",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "KINGSTON *7312 US",
+    "country": "us",
+    "expectedId": "kingston",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SYNOLOGY *7312 TW",
+    "country": "tw",
+    "expectedId": "synology",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "QNAP *7312 TW",
+    "country": "tw",
+    "expectedId": "qnap",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "UBIQUITI *7312 US",
+    "country": "us",
+    "expectedId": "ubiquiti",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TP-LINK *7312 CN",
+    "country": "cn",
+    "expectedId": "tp-link",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "NETGEAR *7312 US",
+    "country": "us",
+    "expectedId": "netgear",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CISCO *7312 US",
+    "country": "us",
+    "expectedId": "cisco",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "AUDIO-TECHNICA *7312 JP",
+    "country": "jp",
+    "expectedId": "audio-technica",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "YAMAHA *7312 JP",
+    "country": "jp",
+    "expectedId": "yamaha-music",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PIONEER DJ *7312 JP",
+    "country": "jp",
+    "expectedId": "pioneer-dj",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "LEICA *7312 DE",
+    "country": "de",
+    "expectedId": "leica",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ELGATO *7312 DE",
+    "country": "de",
+    "expectedId": "elgato",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "MSI TECH *7312 TW",
+    "country": "tw",
+    "expectedId": "msi-tech",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SHARP *7312 JP",
+    "country": "jp",
+    "expectedId": "sharp-jp",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TOSHIBA *7312 JP",
+    "country": "jp",
+    "expectedId": "toshiba",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "HITACHI *7312 JP",
+    "country": "jp",
+    "expectedId": "hitachi",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "NEC JP *7312 JP",
+    "country": "jp",
+    "expectedId": "nec-jp",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "FUJITSU *7312 JP",
+    "country": "jp",
+    "expectedId": "fujitsu",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "EPSON *7312 JP",
+    "country": "jp",
+    "expectedId": "epson",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TOMTOM *7312 NL",
+    "country": "nl",
+    "expectedId": "tomtom",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "FAIRPHONE *7312 NL",
+    "country": "nl",
+    "expectedId": "fairphone",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "FRAMEWORK *7312 US",
+    "country": "us",
+    "expectedId": "framework-pc",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "FORMULA 1 *7312 GB",
+    "country": "gb",
+    "expectedId": "formula-1",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "NBA OFFICIAL *7312 US",
+    "country": "us",
+    "expectedId": "nba",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "MLB OFFICIAL *7312 US",
+    "country": "us",
+    "expectedId": "mlb",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "NHL OFFICIAL *7312 US",
+    "country": "us",
+    "expectedId": "nhl",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "UFC OFFICIAL *7312 US",
+    "country": "us",
+    "expectedId": "ufc",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "FIFA *7312 CH",
+    "country": "ch",
+    "expectedId": "fifa",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PREMIER LEAGUE *7312 GB",
+    "country": "gb",
+    "expectedId": "premier-league",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "HBO OFFICIAL *7312 US",
+    "country": "us",
+    "expectedId": "hbo",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SHOWTIME *7312 US",
+    "country": "us",
+    "expectedId": "showtime",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "STARZ *7312 US",
+    "country": "us",
+    "expectedId": "starz",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "WARNER BROS. *7312 US",
+    "country": "us",
+    "expectedId": "warner-bros",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "GAMELOFT *7312 FR",
+    "country": "fr",
+    "expectedId": "gameloft",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "NEXON *7312 KR",
+    "country": "kr",
+    "expectedId": "nexon",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ATARI *7312 FR",
+    "country": "fr",
+    "expectedId": "atari",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SHAZAM *7312 US",
+    "country": "us",
+    "expectedId": "shazam",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "GENIUS *7312 US",
+    "country": "us",
+    "expectedId": "genius-lyrics",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "DEVIANTART *7312 US",
+    "country": "us",
+    "expectedId": "deviantart",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ARTSTATION *7312 CA",
+    "country": "ca",
+    "expectedId": "artstation",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "BEHANCE *7312 US",
+    "country": "us",
+    "expectedId": "behance",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "DRIBBBLE *7312 CA",
+    "country": "ca",
+    "expectedId": "dribbble",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "UNSPLASH *7312 CA",
+    "country": "ca",
+    "expectedId": "unsplash",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SHUTTERSTOCK *7312 US",
+    "country": "us",
+    "expectedId": "shutterstock",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PEXELS *7312 DE",
+    "country": "de",
+    "expectedId": "pexels",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "FLICKR *7312 US",
+    "country": "us",
+    "expectedId": "flickr",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "500PX *7312 CA",
+    "country": "ca",
+    "expectedId": "500px",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "VSCO *7312 US",
+    "country": "us",
+    "expectedId": "vsco",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PINTEREST *7312 US",
+    "country": "us",
+    "expectedId": "pinterest",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "REDDIT *7312 US",
+    "country": "us",
+    "expectedId": "reddit",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SNAPCHAT *7312 US",
+    "country": "us",
+    "expectedId": "snapchat",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TELEGRAM *7312 AE",
+    "country": "ae",
+    "expectedId": "telegram",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "WHATSAPP *7312 US",
+    "country": "us",
+    "expectedId": "whatsapp",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SIGNAL *7312 US",
+    "country": "us",
+    "expectedId": "signal-app",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "VIBER *7312 JP",
+    "country": "jp",
+    "expectedId": "viber",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "LINE *7312 JP",
+    "country": "jp",
+    "expectedId": "line-app",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "KAKAOTALK *7312 KR",
+    "country": "kr",
+    "expectedId": "kakaotalk",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "WECHAT *7312 CN",
+    "country": "cn",
+    "expectedId": "wechat",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "WEIBO *7312 CN",
+    "country": "cn",
+    "expectedId": "weibo",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "XIAOHONGSHU *7312 CN",
+    "country": "cn",
+    "expectedId": "xiaohongshu",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ZHIHU *7312 CN",
+    "country": "cn",
+    "expectedId": "zhihu",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "DOUBAN *7312 CN",
+    "country": "cn",
+    "expectedId": "douban",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "INDEED *7312 US",
+    "country": "us",
+    "expectedId": "indeed",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "GLASSDOOR *7312 US",
+    "country": "us",
+    "expectedId": "glassdoor",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "UPWORK *7312 US",
+    "country": "us",
+    "expectedId": "upwork",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "FIVERR *7312 US",
+    "country": "us",
+    "expectedId": "fiverr",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "FREELANCER *7312 AU",
+    "country": "au",
+    "expectedId": "freelancer",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TOPTAL *7312 US",
+    "country": "us",
+    "expectedId": "toptal",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "WELLFOUND *7312 US",
+    "country": "us",
+    "expectedId": "wellfound",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PRODUCT HUNT *7312 US",
+    "country": "us",
+    "expectedId": "product-hunt",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "Y COMBINATOR *7312 US",
+    "country": "us",
+    "expectedId": "y-combinator",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SPLUNK *7312 US",
+    "country": "us",
+    "expectedId": "splunk",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PALO ALTO NETWORKS *7312 US",
+    "country": "us",
+    "expectedId": "palo-alto-networks",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "FORTINET *7312 US",
+    "country": "us",
+    "expectedId": "fortinet",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SNYK *7312 GB",
+    "country": "gb",
+    "expectedId": "snyk",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SONARQUBE *7312 CH",
+    "country": "ch",
+    "expectedId": "sonarqube",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "HASHICORP *7312 US",
+    "country": "us",
+    "expectedId": "hashicorp",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "RED HAT *7312 US",
+    "country": "us",
+    "expectedId": "red-hat",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CANONICAL *7312 GB",
+    "country": "gb",
+    "expectedId": "canonical",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SUSE *7312 DE",
+    "country": "de",
+    "expectedId": "suse",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "VMWARE *7312 US",
+    "country": "us",
+    "expectedId": "vmware",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CITRIX *7312 US",
+    "country": "us",
+    "expectedId": "citrix",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "HOSTINGER *7312 US",
+    "country": "us",
+    "expectedId": "hostinger",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "WP ENGINE *7312 US",
+    "country": "us",
+    "expectedId": "wp-engine",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "KINSTA *7312 US",
+    "country": "us",
+    "expectedId": "kinsta",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CPANEL *7312 US",
+    "country": "us",
+    "expectedId": "cpanel",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PLESK *7312 CH",
+    "country": "ch",
+    "expectedId": "plesk",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CIRCLECI *7312 US",
+    "country": "us",
+    "expectedId": "circleci",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TRAVIS CI *7312 DE",
+    "country": "de",
+    "expectedId": "travis-ci",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SAUCE LABS *7312 US",
+    "country": "us",
+    "expectedId": "sauce-labs",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "AIRBYTE *7312 US",
+    "country": "us",
+    "expectedId": "airbyte",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "DBT LABS *7312 US",
+    "country": "us",
+    "expectedId": "dbt-labs",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "LOOKER *7312 US",
+    "country": "us",
+    "expectedId": "looker",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "METABASE *7312 US",
+    "country": "us",
+    "expectedId": "metabase",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "RETOOL *7312 US",
+    "country": "us",
+    "expectedId": "retool",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "GLIDE *7312 US",
+    "country": "us",
+    "expectedId": "glide-apps",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CARRD *7312 US",
+    "country": "us",
+    "expectedId": "carrd",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TUTA *7312 DE",
+    "country": "de",
+    "expectedId": "tuta-mail",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ZOHO *7312 IN",
+    "country": "in",
+    "expectedId": "zoho",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "LIVECHAT *7312 PL",
+    "country": "pl",
+    "expectedId": "livechat",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "GREENHOUSE *7312 US",
+    "country": "us",
+    "expectedId": "greenhouse-hr",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "DOVETAIL *7312 AU",
+    "country": "au",
+    "expectedId": "dovetail",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "EXCALIDRAW *7312 US",
+    "country": "us",
+    "expectedId": "excalidraw",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PREZI *7312 US",
+    "country": "us",
+    "expectedId": "prezi",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "AUTODESK *7312 US",
+    "country": "us",
+    "expectedId": "autodesk",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "GSK OFFICIAL *7312 GB",
+    "country": "gb",
+    "expectedId": "gsk",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ABBOTT *7312 US",
+    "country": "us",
+    "expectedId": "abbott",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "GENERAL ELECTRIC *7312 US",
+    "country": "us",
+    "expectedId": "ge-health",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CATERPILLAR *7312 US",
+    "country": "us",
+    "expectedId": "caterpillar",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "JOHN DEERE *7312 US",
+    "country": "us",
+    "expectedId": "john-deere",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SCHNEIDER ELECTRIC *7312 FR",
+    "country": "fr",
+    "expectedId": "schneider-electric",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "GROK *7312 US",
+    "country": "us",
+    "expectedId": "grok",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "WINDSURF *7312 US",
+    "country": "us",
+    "expectedId": "windsurf",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "LOVABLE *7312 SE",
+    "country": "se",
+    "expectedId": "lovable",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SUNO *7312 US",
+    "country": "us",
+    "expectedId": "suno",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "RUNWAY *7312 US",
+    "country": "us",
+    "expectedId": "runway",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "GROQ *7312 US",
+    "country": "us",
+    "expectedId": "groq",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "COHERE *7312 CA",
+    "country": "ca",
+    "expectedId": "cohere",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TOGETHER AI *7312 US",
+    "country": "us",
+    "expectedId": "together-ai",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "OPENROUTER *7312 US",
+    "country": "us",
+    "expectedId": "openrouter",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "MIDJOURNEY *7312 US",
+    "country": "us",
+    "expectedId": "midjourney",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "METAMASK *7312 US",
+    "country": "us",
+    "expectedId": "metamask",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "WORKOS *7312 US",
+    "country": "us",
+    "expectedId": "workos",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "MINTLIFY *7312 US",
+    "country": "us",
+    "expectedId": "mintlify",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "INNGEST *7312 US",
+    "country": "us",
+    "expectedId": "inngest",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "AXIOM *7312 GB",
+    "country": "gb",
+    "expectedId": "axiom-cloud",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "WHOP *7312 US",
+    "country": "us",
+    "expectedId": "whop",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ZEN BROWSER *7312 US",
+    "country": "us",
+    "expectedId": "zen-browser",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "OPERA *7312 SE",
+    "country": "se",
+    "expectedId": "opera-browser",
+    "expectedAggregator": null
   }
 ]

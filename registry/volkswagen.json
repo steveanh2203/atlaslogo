@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "volkswagen",
+  "type": "registry:component",
+  "title": "Volkswagen",
+  "description": "Volkswagen (merchant, de) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/volkswagen.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzE1MUY1RCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMiAwQzUuMzYgMCAwIDUuMzYgMCAxMlM1LjM2IDI0IDEyIDI0IDI0IDE4LjY0IDI0IDEyIDE4LjY0IDAgMTIgME0xMiAxLjQxQzEzLjIgMS40MSAxNC4zNiAxLjYzIDE1LjQzIDJMMTIuMTMgOS4xM0MxMi4wOSA5LjE3IDEyLjA5IDkuMjYgMTIgOS4yNlMxMS45MSA5LjE3IDExLjg3IDkuMTNMOC41NyAyQzkuNjQgMS42MyAxMC44IDEuNDIgMTIgMS40Mk02LjkgMi43NEwxMC43MiAxMC45N0MxMC44IDExLjE0IDEwLjg5IDExLjE5IDExIDExLjE5SDEzQzEzLjEyIDExLjE5IDEzLjIgMTEuMTQgMTMuMjkgMTAuOTdMMTcuMDYgMi43NEMxOC42NCAzLjY0IDIwIDQuOTMgMjAuOTYgNi40N0wxNS42IDE2Ljg0QzE1LjU2IDE2LjkzIDE1LjUgMTYuOTcgMTUuNDcgMTYuOTdDMTUuMzkgMTYuOTcgMTUuMzkgMTYuODkgMTUuMzQgMTYuODRMMTMuMjkgMTIuM0MxMy4yIDEyLjEzIDEzLjEyIDEyLjA5IDEzIDEyLjA5SDExQzEwLjg5IDEyLjA5IDEwLjggMTIuMTMgMTAuNzEgMTIuM0w4LjY2IDE2Ljg0QzguNjEgMTYuODkgOC42MiAxNi45NyA4LjUzIDE2Ljk3QzguNDQgMTYuOTcgOC40NCAxNi44OSA4LjQgMTYuODRMMyA2LjQ3QzMuOTQgNC45MyA1LjMyIDMuNjQgNi45IDIuNzRNMi4wNiA4LjUzTDguMjMgMjAuNTNDOC4zMSAyMC43IDguNCAyMC44MyA4LjYyIDIwLjgzQzguODMgMjAuODMgOC45MSAyMC43IDkgMjAuNTNMMTEuODcgMTQuMTRDMTEuOTEgMTQuMDYgMTEuOTYgMTQgMTIgMTRDMTIuMDkgMTQgMTIuMDkgMTQuMSAxMi4xMyAxNC4xNEwxNS4wNCAyMC41M0MxNS4xMyAyMC43IDE1LjIxIDIwLjgzIDE1LjQzIDIwLjgzQzE1LjY0IDIwLjgzIDE1LjczIDIwLjcgMTUuODEgMjAuNTNMMjIgOC41M0MyMi4zNyA5LjYgMjIuNTkgMTAuNzYgMjIuNTkgMTJDMjIuNTQgMTcuNzkgMTcuNzkgMjIuNTkgMTIgMjIuNTlDNi4yMSAyMi41OSAxLjQ2IDE3Ljc5IDEuNDYgMTJDMS40NiAxMC44IDEuNjcgOS42NSAyLjA2IDguNTNaIi8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface VolkswagenLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function VolkswagenLogo({ size = 40, radius = 10, alt = \"Volkswagen\", style, ...props }: VolkswagenLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

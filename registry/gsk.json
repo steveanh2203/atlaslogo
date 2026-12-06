@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "gsk",
+  "type": "registry:component",
+  "title": "GSK",
+  "description": "GSK (merchant, gb) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/gsk.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0YzNjYzMyIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xNi43NjkgMTMuNXYyLjExNGgxLjQ5VjEyLjNjMC0uMTUuMTE1LS4xNzQuMi0uMDkzbDMuNTEyIDMuNDA4SDI0TDIwLjI3OSAxMiAyNCA4LjM4NGgtMi4wMzRsLTMuNTEyIDMuNDA4Yy0uMDgxLjA4MS0uMi4wNTgtLjItLjA5M1Y4LjM4NGgtMS40ODV2Mi4xMjVjMCAuNzYzLjUgMS4yMjUgMS4zODYgMS40NjguMDM1LjAxMS4wMzUuMDQ2IDAgLjA1Ny0uODkuMjQzLTEuMzg2LjcwNS0xLjM4NiAxLjQ2NlpNOC4zMjMgMTEuMTkxYzAgLjkyNC43NzQgMS41IDEuODI1IDEuNWgzLjUzNWEuMzg4LjM4OCAwIDAgMSAuNDE2LjQxNnYuNmEuMzg4LjM4OCAwIDAgMS0uNDE2LjQxNkg4Ljd2MS40OWg1LjAxNGExLjc5MyAxLjc5MyAwIDAgMCAxLjgzNy0xLjgzOHYtLjY1N2ExLjc5MSAxLjc5MSAwIDAgMC0xLjgzNi0xLjgzN0gxMC4yYS4zODguMzg4IDAgMCAxLS40MTYtLjQxNnYtLjcxN2EuMjU1LjI1NSAwIDAgMSAuMjc3LS4yNzdoNC45VjguMzg0SDEwLjc2YTEuMDExIDEuMDExIDAgMCAwLTEuMDE2IDFWOS44YS4wNjcuMDY3IDAgMCAxLS4wNjUuMDY5aC0uMDA1YTEuMjY5IDEuMjY5IDAgMCAwLTEuMzUxIDEuMzIyWk02LjY2NiAxMS4yODRINC4yNzR2LjQ0OGEuOTU3Ljk1NyAwIDAgMCAuOTUxLjk2MmguNTg1djEuMTU1YS4yNzguMjc4IDAgMCAxLS4yNzguMjc3SDEuOTA3YS40MTYuNDE2IDAgMCAxLS40MTYtLjQxNnYtMy40MmEuNDE1LjQxNSAwIDAgMSAuNDE1LS40MTZINS44di0xLjQ5aC00YTEuOCAxLjggMCAwIDAtMS44IDEuOHYzLjYzNWExLjggMS44IDAgMCAwIDEuOCAxLjhoMy4wMTdBMS4wMTggMS4wMTggMCAwIDAgNS44MzQgMTQuNnYtLjRhLjA2Ny4wNjcgMCAwIDEgLjA2NS0uMDdjLjgwOC0uMDIzIDEuMzI4LS40MTYgMS4zMjgtMS4xdi0xLjc0NloiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface GskLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function GskLogo({ size = 40, radius = 10, alt = \"GSK\", style, ...props }: GskLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

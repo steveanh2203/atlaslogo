@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "hostinger",
+  "type": "registry:component",
+  "title": "Hostinger",
+  "description": "Hostinger (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/hostinger.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzY3M0RFNiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xNi40MTUgMHY3LjE2bDUuNzg1IDMuMzg0VjIuOTQ5TDE2LjQxNSAwWk0xLjggMHYxMS4yMzdoMTguODE1TDE0Ljg5IDguMDlsLTcuNDU3LS4wMDNWMy4wMjRMMS44IDBabTE0LjYxNSAyMC44OTR2LTUuMDE5bC03LjUxNC0uMDA1Yy4wMDcuMDMzLTUuODItMy4xOTctNS44Mi0zLjE5N2wxOS4xMTkuMDkxVjI0bC01Ljc4NS0zLjEwNlpNMS44IDEzLjU1MXY3LjM0M2w1LjYzMyAyLjk0OXYtNi45ODhMMS44IDEzLjU1MVoiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface HostingerLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function HostingerLogo({ size = 40, radius = 10, alt = \"Hostinger\", style, ...props }: HostingerLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "fiverr",
+  "type": "registry:component",
+  "title": "Fiverr",
+  "description": "Fiverr (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/fiverr.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzFEQkY3MyIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjMTExMTExIj4KICAgIDxwYXRoIGQ9Ik0yMy4wMDQgMTUuNTg4YS45OTUuOTk1IDAgMSAwIC4wMDItMS45OS45OTUuOTk1IDAgMCAwLS4wMDIgMS45OXptLS45OTYtMy43MDVoLS44NWMtLjU0NiAwLS44NC40MS0uODQgMS4wOTJ2Mi40NjZoLTEuNjF2LTMuNTU4aC0uNjg0Yy0uNTQ3IDAtLjg0LjQxLS44NCAxLjA5MnYyLjQ2NmgtMS42MXYtNC44NzRoMS42MXYuNzRjLjI2NC0uNTc0LjYyNi0uNzQgMS4xNjMtLjc0aDEuOTcydi43NGMuMjY0LS41NzQuNjI1LS43NCAxLjE2Mi0uNzRoLjUyN3YxLjMxNnptLTYuNzg2IDEuNTAxaC0zLjM1OWMuMDg4LjU0Ni40My44NTggMS4wMDYuODU4LjQzIDAgLjczMi0uMTc1LjgzLS40ODdsMS40MjUuNGMtLjM1MS44NDgtMS4yMiAxLjM2NC0yLjI1NSAxLjM2NC0xLjc0OCAwLTIuNTQ5LTEuMzU1LTIuNTQ5LTIuNTE1IDAtMS4xNC43MDMtMi41MDUgMi40NS0yLjUwNSAxLjg1NiAwIDIuNDcxIDEuMzg0IDIuNDcxIDIuNDA4IDAgLjIyNC0uMDEuMzctLjAyLjQ3N3ptLTEuNTYyLS45NDVjLS4wNC0uNDItLjM0Mi0uODEtLjg4OS0uODEtLjUwOCAwLS44MS4yMjUtLjkwOC44MWgxLjc5N3pNNy41MDggMTUuNDRoMS40MTZsMS43NjctNC44NzRoLTEuNjJsLS44NiAyLjgzNy0uODc4LTIuODM3SDUuNzJsMS43ODcgNC44NzR6bS02LjYgMEgyLjUxdi0zLjU1OGgxLjUyNHYzLjU1OGgxLjU5MXYtNC44NzRIMi41MXYtLjMwMmMwLS4zMzIuMjM1LS41MzYuNjA2LS41MzZoLjkxOFY4LjQxMkgyLjg1Yy0xLjE2MiAwLTEuOTQzLjcxMi0xLjk0MyAxLjc1NXYuNEgwdjEuMzE2aC45MDh2My41NTh6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface FiverrLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function FiverrLogo({ size = 40, radius = 10, alt = \"Fiverr\", style, ...props }: FiverrLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

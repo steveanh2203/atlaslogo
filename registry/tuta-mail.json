@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "tuta-mail",
+  "type": "registry:component",
+  "title": "Tuta",
+  "description": "Tuta (merchant, de) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/tuta-mail.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzg1MDEyMiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Im0yMy45OTMgNy4wMzMtNS4xNiAxNi43NTUtLjA0My4xMmEuMTQ0LjE0NCAwIDAgMS0uMTEuMDkxSDEuNDI1YS4xNC4xNCAwIDAgMS0uMTMtLjE5MUw2LjQ0MSA2Ljk4YS40NzMuNDczIDAgMCAxIC4wMjQtLjA3Ni4xMzQuMTM0IDAgMCAxIC4xMjQtLjA5MUgyMy44MmMuMTQgMCAuMjAyLjA4Ni4xNzMuMjJ6TTIzLjk0IDQuMjUgMTkuODg1LjE0NmMtLjE3OC0uMTczLS4xOTItLjE0NC0uMzg0LS4xNDRIMi4wMDdhLjE0LjE0IDAgMCAwLS4xNC4xNGMwIC4wMDQtLjAwNC4wNjEuMDQ0LjExNGwuMDA0LjAwNUw2IDQuMzkzYy4wOTYuMDk2LjE5Mi4xMi4zMzYuMTJoMTcuNTMzYy4xMiAwIC4xODItLjE1My4wNzItLjI2M3pNNC4xMjcgNS44MDUuMjUgMS45NWMtLjA0OC0uMDQzLS4xMDUtLjAzOC0uMTEtLjAzOGEuMTQuMTQgMCAwIDAtLjE0LjE0djE2Ljk3NWMwIC4wNzcuMDYzLjE0LjE0LjE0YS4xNC4xNCAwIDAgMCAuMTMtLjA5MmMuMDA0LS4wMDUuMDA0LS4wMTQuMDA5LS4wMjQgMC0uMDA0LjAxLS4wMzguMDEtLjA0M0w0LjE5OSA2LjE2NGMuMDQ4LS4xNDQuMDQ4LS4yNC0uMDcyLS4zNnoiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface TutaMailLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function TutaMailLogo({ size = 40, radius = 10, alt = \"Tuta\", style, ...props }: TutaMailLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

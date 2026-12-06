@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "nexon",
+  "type": "registry:component",
+  "title": "Nexon",
+  "description": "Nexon (merchant, kr) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/nexon.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwMDAwMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMC43MTQgMTUuMzU4VjBMMCA1LjY5N3YxNS4zNThMMTMuMjkgMjQgMjQgMTguMzAzem0tOS40OTUtMS4yMTkgNy4yOTEgMS41NjgtNy4yOTEgMy44MzJ6bTExLjg5NSA4LjU3OEwyLjM1IDIwLjMyN2w3LjQ1NC0zLjkyNiAxMC44NDYgMi40MDZ6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface NexonLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function NexonLogo({ size = 40, radius = 10, alt = \"Nexon\", style, ...props }: NexonLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

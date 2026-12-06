@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "deutsche-post",
+  "type": "registry:component",
+  "title": "Deutsche Post",
+  "description": "Deutsche Post (merchant, de) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/deutsche-post.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZGQ0MwMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjMTExMTExIj4KICAgIDxwYXRoIGQ9Ik0xMS4wNTcgMTguMjIxIDcuODM5IDIxLjQ3SDQuNjUybDMuMjE5LTMuMjQ5em0tNC4yOTkgMEwzLjU0MSAyMS40N0guMzU0bDMuMjE5LTMuMjQ5em04LjIyNyAwIDMuMjE5IDMuMjQ5aC0zLjE4N2wtMy4yMi0zLjI0OXptNC4zIDAgMy4yMTcgMy4yNDloLTMuMTg3bC0zLjIxOC0zLjI0OXpNMTAuNDY1IDIuNTNjMy43NjUtLjAwMyA2Ljg4IDIuNzQgNi44NjUgNi42NzYuNTUzLTEuNTAyLjkzNy0zLjc4OSAxLjAxNi01LjM5TDI0IDUuMjJjLS40NTIgNi42MjEtNS40MyAxMi40Mi0xMi44MTUgMTIuNDE2QzIuODMyIDE3LjYzNS0uMzk3IDEwLjM4OS4wMzkgNC44OTlsMi40NTMtLjc3OWMtLjM5OSAzLjEyNS41NyA1LjM3OCAxLjIzOCA2LjQxLS43OTUtNC40MiAyLjU0OS03Ljk5OCA2LjczNS04bS4wMTEgMi4zMDFhNC41MTkgNC41MTkgMCAwIDAtNC41MjQgNC41MTQgNC41MTkgNC41MTkgMCAwIDAgNC41MjQgNC41MTQgNC41MTggNC41MTggMCAwIDAgNC41MjUtNC41MTQgNC41MTggNC41MTggMCAwIDAtNC41MjUtNC41MTQiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface DeutschePostLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function DeutschePostLogo({ size = 40, radius = 10, alt = \"Deutsche Post\", style, ...props }: DeutschePostLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

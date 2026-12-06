@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "shutterstock",
+  "type": "registry:component",
+  "title": "Shutterstock",
+  "description": "Shutterstock (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/shutterstock.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0VFMkIyNCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik05LjgzOSAxOC43NjFoNS4zMTNhMS41MyAxLjUzIDAgMCAwIDEuNTI3LTEuNTI4di01Ljc2aDUuMjM3djUuNzZBNi43NjcgNi43NjcgMCAwIDEgMTUuMTUyIDI0SDkuODM5di01LjIzOU0xNC4xNiA1LjIzN0g4Ljg1YTEuNTMgMS41MyAwIDAgMC0xLjUzIDEuNTI3djUuNzYxSDIuMDg1VjYuNzY0QTYuNzYzIDYuNzYzIDAgMCAxIDguODUgMGg1LjMxdjUuMjM3WiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface ShutterstockLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function ShutterstockLogo({ size = 40, radius = 10, alt = \"Shutterstock\", style, ...props }: ShutterstockLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

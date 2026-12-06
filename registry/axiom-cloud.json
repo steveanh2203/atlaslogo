@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "axiom-cloud",
+  "type": "registry:component",
+  "title": "Axiom",
+  "description": "Axiom (merchant, gb) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/axiom-cloud.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZGRkZGRiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIwLjAwIDI2LjAyKSBzY2FsZSgwLjI0NTgpIiBmaWxsPSJub25lIj4KICAgIDxnIGNsaXAtcGF0aD0idXJsKCNtLWF4aW9tLWNsb3VkLWEpIj48cGF0aCBmaWxsPSIjMDAwIiBkPSJNMzU0Ljc1IDIxNS42MDkgMjc4LjQxMiA4Ny44NDc1Yy0zLjUwMS01Ljg3Mi0xMi4xMjctMTAuNjc2MS0xOS4xNy0xMC42NzYxaC00Ny42NTljLTExLjA3NyAwLTE1LjYxOC03LjU0NzctMTAuMDkzLTE2Ljc3MjNsMjYuMTM2LTQzLjYyNjljMi4wNzQtMy40NjIzIDIuMDY5LTcuNzI0ODMtLjAxMS0xMS4xODM1QzIyNS41MzQgMi4xMzAwMyAyMjEuNjkxIDAgMjE3LjUzMyAwaC02Ni40ODVjLTcuMDQ0IDAtMTUuNjg4IDQuNzkzNDktMTkuMjEyIDEwLjY1MjRMMi42NDQ5IDIyNS40NDhjLTMuNTI0OTUzIDUuODU5LTMuNTI2MzA3IDE1LjQ0Ny0uMDA1NDEgMjEuMzA3TDM1Ljg4MTUgMzAyLjA4YzUuNTM5MiA5LjIxNyAxNC42MjIzIDkuMjI4IDIwLjE4NDYuMDIzbDI1Ljk3NDItNDIuOThjNS41NjM2LTkuMjA1IDE0LjY0NTItOS4xOTUgMjAuMTg0Ny4wMjNsMjMuNTQ4IDM5LjE5MmMzLjUyMSA1Ljg2IDEyLjE2NCAxMC42NTQgMTkuMjA3IDEwLjY1NGgxNTMuNjMzYzcuMDQgMCAxNS42ODUtNC43OTQgMTkuMjA2LTEwLjY1NGwzNi44OTItNjEuMzk3YzMuNTIxLTUuODYgMy41MzgtMTUuNDU5LjAzOS0yMS4zMzJabS0xMDMuMDk2LTYuMTQ5YzUuNTA1IDkuMjM2Ljk0NSAxNi43OTQtMTAuMTMyIDE2Ljc5NEgxMjIuMDIxYy0xMS4wNzcgMC0xNS42MDktNy41NDItMTAuMDctMTYuNzZsNTkuNzk2LTk5LjUxN2M1LjUzOS05LjIxOCAxNC42MDItOS4yMTcgMjAuMTQxLjAwMWw1OS43NjYgOTkuNDgyWiIvPjwvZz48ZGVmcz48Y2xpcFBhdGggaWQ9Im0tYXhpb20tY2xvdWQtYSI+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTAgMGgzNTh2MzA5SDB6Ii8+PC9jbGlwUGF0aD48L2RlZnM+CiAgPC9nPgogIDxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSIxMjYiIGhlaWdodD0iMTI2IiByeD0iMjciIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0UyRThGMCIgc3Ryb2tlLXdpZHRoPSIyIi8+Cjwvc3ZnPgo=\";\n\nexport interface AxiomCloudLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function AxiomCloudLogo({ size = 40, radius = 10, alt = \"Axiom\", style, ...props }: AxiomCloudLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

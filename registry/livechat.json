@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "livechat",
+  "type": "registry:component",
+  "title": "LiveChat",
+  "description": "LiveChat (merchant, pl) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/livechat.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZGNTEwMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0yMy44NDkgMTQuOTFjLS4yNCAyLjk0LTIuNzMgNS4yMi01LjcgNS4xOWgtMy4xNWwtNiAzLjl2LTMuOWw2LTMuOWgzLjE1Yy45My4wMyAxLjcxLS42NiAxLjgzLTEuNTkuMTgtMyAuMTgtNi0uMDYtOS0uMDYtLjg0LS43NS0xLjQ3LTEuNTYtMS41My0yLjA0LS4wOS00LjItLjE4LTYuMzYtLjE4cy00LjMyLjA2LTYuMzYuMjFjLS44NC4wNi0xLjUuNjktMS41NiAxLjUzLS4yMSAzLS4yNCA2LS4wNiA5IC4wOS45My45IDEuNTkgMS44MyAxLjU2aDMuMTV2My45aC0zLjE1YTUuNjQ0IDUuNjQ0IDAgMDEtNS43LTUuMTljLS4yMS0zLjIxLS4xOC02LjM5LjA2LTkuNmE1LjU3IDUuNTcgMCAwMTUuMTktNS4xYzIuMS0uMTUgNC4zNS0uMjEgNi42LS4yMXM0LjUuMDYgNi42My4yNGE1LjU3IDUuNTcgMCAwMTUuMTkgNS4xYy4yMSAzLjE4LjI0IDYuMzkuMDMgOS41N3oiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface LivechatLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function LivechatLogo({ size = 40, radius = 10, alt = \"LiveChat\", style, ...props }: LivechatLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

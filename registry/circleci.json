@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "circleci",
+  "type": "registry:component",
+  "title": "CircleCI",
+  "description": "CircleCI (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/circleci.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzM0MzQzNCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik04Ljk2MyAxMmMwLTEuNTg0IDEuMjg0LTIuODU1IDIuODU1LTIuODU1IDEuNTcyIDAgMi44NTYgMS4yODQgMi44NTYgMi44NTUgMCAxLjU3Mi0xLjI4NCAyLjg1Ni0yLjg1NiAyLjg1Ni0xLjU3IDAtMi44NTUtMS4yODQtMi44NTUtMi44NTZ6bTIuODU1LTEyQzYuMjE1IDAgMS41MjIgMy44NC4xOSA5LjAyNWMtLjAxLjAzNi0uMDEuMDctLjAxLjEyIDAgLjMxMy4yNTIuNTc2LjU3NS41NzZINS41OWMuMjMgMCAuNDMzLS4xMy41MTctLjMzMy45OTctMi4xNiAzLjE4LTMuNjcyIDUuNzEyLTMuNjcyIDMuNDY2IDAgNi4yODYgMi44MiA2LjI4NiA2LjI4NyAwIDMuNDctMi44MiA2LjI5LTYuMjkgNi4yOS0yLjUzIDAtNC43MTQtMS41LTUuNzEtMy42NzMtLjA5Ny0uMTktLjI5LS4zMzYtLjUxNy0uMzM2SC43NTVjLS4zMTIgMC0uNTc1LjI1My0uNTc1LjU3NiAwIC4wMzcuMDE0LjA3Mi4wMTQuMTJDMS41MTQgMjAuMTYgNi4yMTQgMjQgMTEuODE4IDI0YzYuNjI0IDAgMTItNS4zNzUgMTItMTIgMC02LjYyMy01LjM3Ni0xMi0xMi0xMnoiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface CircleciLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function CircleciLogo({ size = 40, radius = 10, alt = \"CircleCI\", style, ...props }: CircleciLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

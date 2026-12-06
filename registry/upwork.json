@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "upwork",
+  "type": "registry:component",
+  "title": "Upwork",
+  "description": "Upwork (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/upwork.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzZGREE0NCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjMTExMTExIj4KICAgIDxwYXRoIGQ9Ik0xOC41NjEgMTMuMTU4Yy0xLjEwMiAwLTIuMTM1LS40NjctMy4wNzQtMS4yMjdsLjIyOC0xLjA3Ni4wMDgtLjA0MmMuMjA3LTEuMTQzLjg0OS0zLjA2IDIuODM5LTMuMDYgMS40OTIgMCAyLjcwMyAxLjIxMiAyLjcwMyAyLjcwMy0uMDAxIDEuNDg5LTEuMjEyIDIuNzAyLTIuNzA0IDIuNzAyem0wLTguMTRjLTIuNTM5IDAtNC41MSAxLjY0OS01LjMxIDQuMzY2LTEuMjItMS44MzQtMi4xNDgtNC4wMzYtMi42ODctNS44OTJINy44Mjh2Ny4xMTJjLS4wMDIgMS40MDYtMS4xNDEgMi41NDYtMi41NDcgMi41NDgtMS40MDUtLjAwMi0yLjU0My0xLjE0My0yLjU0NS0yLjU0OFYzLjQ5MkgwdjcuMTEyYzAgMi45MTQgMi4zNyA1LjMwMyA1LjI4MSA1LjMwMyAyLjkxMyAwIDUuMjgzLTIuMzg5IDUuMjgzLTUuMzAzdi0xLjE5Yy41MjkgMS4xMDcgMS4xODIgMi4yMjkgMS45NzQgMy4yMjFsLTEuNjczIDcuODczaDIuNzk3bDEuMjEzLTUuNzFjMS4wNjMuNjc5IDIuMjg1IDEuMTA5IDMuNjg2IDEuMTA5IDMgMCA1LjQzOS0yLjQ1MiA1LjQzOS01LjQ1IDAtMy0yLjQzOS01LjQzOS01LjQzOS01LjQzOXoiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface UpworkLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function UpworkLogo({ size = 40, radius = 10, alt = \"Upwork\", style, ...props }: UpworkLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

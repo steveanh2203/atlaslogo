@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "retool",
+  "type": "registry:component",
+  "title": "Retool",
+  "description": "Retool (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/retool.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzNEM0QzRCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0wIDIuMkEyLjIgMi4yIDAgMCAxIDIuMiAwaDguNkEyLjIgMi4yIDAgMCAxIDEzIDIuMnYxLjdBMS4xIDEuMSAwIDAgMSAxMS45IDVIMS4xQTEuMSAxLjEgMCAwIDEgMCAzLjlWMi4yem0wIDYuOUExLjEgMS4xIDAgMCAxIDEuMSA4aDIwLjdhMi4yIDIuMiAwIDAgMSAyLjIgMi4ydjUuN2ExLjEgMS4xIDAgMCAxLTEuMSAxLjFIMi4yQTIuMiAyLjIgMCAwIDEgMCAxNC44VjkuMXptMTEgMTJhMS4xIDEuMSAwIDAgMSAxLjEtMS4xaDEwLjhhMS4xIDEuMSAwIDAgMSAxLjEgMS4xdi43YTIuMiAyLjIgMCAwIDEtMi4yIDIuMmgtOC42YTIuMiAyLjIgMCAwIDEtMi4yLTIuMnYtLjd6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface RetoolLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function RetoolLogo({ size = 40, radius = 10, alt = \"Retool\", style, ...props }: RetoolLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

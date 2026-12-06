@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "canonical",
+  "type": "registry:component",
+  "title": "Canonical",
+  "description": "Canonical (merchant, gb) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/canonical.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0U5NTQyMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik00LjQyNyAwdjI0aDE1LjE0NlYwWm05Ljk5NCAxMC4yNWExLjU2OCAxLjU2OCAwIDAgMSAxLjU2NyAxLjU2OCAxLjU2OCAxLjU2OCAwIDAgMS0xLjU2NyAxLjU2OCAxLjU2OCAxLjU2OCAwIDAgMS0xLjU2OC0xLjU2OCAxLjU2OCAxLjU2OCAwIDAgMSAxLjU2OC0xLjU2OHptLTIuMTU3LjE2Yy4xMjIgMCAuMjQ1LjAwNS4zNjkuMDE1YTIuMjY4IDIuMjY4IDAgMCAwLS40NzYgMS4yNzEgMy44MjUgMy44MjUgMCAwIDAtMy4wOCAxLjY0NyAyLjI0MyAyLjI0MyAwIDAgMC0xLjMwOC0uMzM1IDUuMTU5IDUuMTU5IDAgMCAxIDQuNDk1LTIuNTk5em00LjI0MiAyLjI5NmE1LjE0IDUuMTQgMCAwIDEgLjc0IDMuOTA1IDUuMTM5IDUuMTM5IDAgMCAxLS45OTcgMi4xMTMgMi4yNSAyLjI1IDAgMCAwLS43NS0xLjE2NyAzLjgzNyAzLjgzNyAwIDAgMCAuMTI1LTMuODE4IDIuMjYgMi4yNiAwIDAgMCAuODgyLTEuMDMzem0tOC42MTYuOTgyYTEuNTY4IDEuNTY4IDAgMCAxIDEuNTY4IDEuNTY4IDEuNTY4IDEuNTY4IDAgMCAxLTEuNTY4IDEuNTY4IDEuNTY4IDEuNTY4IDAgMCAxLTEuNTY3LTEuNTY4IDEuNTY4IDEuNTY4IDAgMCAxIDEuNTY3LTEuNTY4Wm0uOTMzIDMuNjE4YTMuODE4IDMuODE4IDAgMCAwIDIuNjA0IDEuOTg2Yy4xMjcuMDI3LjI1Ni4wNDguMzg1LjA2My4wMS40NzYuMTcuOTMyLjQ1OSAxLjMxYTUuMTYxIDUuMTYxIDAgMCAxLTEuMTE0LS4xMTQgNS4xMDUgNS4xMDUgMCAwIDEtMy42NzUtMy4wOCAyLjI2IDIuMjYgMCAwIDAgMS4zNC0uMTY1em01LjI0NC40MjdhMS41NjggMS41NjggMCAwIDEgMS41NjggMS41NjggMS41NjggMS41NjggMCAwIDEtMS41NjggMS41NjhBMS41NjggMS41NjggMCAwIDEgMTIuNSAxOS4zYTEuNTY4IDEuNTY4IDAgMCAxIDEuNTY4LTEuNTY4eiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface CanonicalLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function CanonicalLogo({ size = 40, radius = 10, alt = \"Canonical\", style, ...props }: CanonicalLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "qualcomm",
+  "type": "registry:component",
+  "title": "Qualcomm",
+  "description": "Qualcomm (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/qualcomm.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzMyNTNEQyIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMiAwQzYuMjI5MzMgMCAxLjU3NjEgNC40ODY0NSAxLjU3NjEgMTAuNDczOTRjMCA2LjAwNDE3IDQuNjUzMjMgMTAuNDczOTQgMTAuNDIzOSAxMC40NzM5NC45ODQwMiAwIDEuOTM0NjgtLjEzMzQzIDIuODM1My0uMzgzNmwxLjEzNDEyIDIuOTE4N2MuMTE2NzUuMzE2ODguMzUwMjUuNTE3MDIuNzY3Mi41MTcwMmgxLjgwMTI1Yy40MzM2NCAwIC43NTA1Mi0uMjgzNTMuNTUwMzgtLjgzMzkxbC0xLjQ2NzY4LTMuODE5MzJjMi44ODUzNC0xLjgxNzkzIDQuODAzMzMtNS4wMzY4MyA0LjgwMzMzLTguODg5NUMyMi40MjM5IDQuNDg2NDQgMTcuNzcwNjcgMCAxMiAwbTQuNTM2NDggMTYuNTYxNWwtMS4zMTc1OC0zLjQxOTA0Yy0uMTE2NzUtLjI4MzUzLS4zNTAyNC0uNTUwMzgtLjg1MDU5LS41NTAzOGgtMS43MTc4NmMtLjQzMzYzIDAtLjc2NzIuMjgzNTMtLjU2NzA2LjgzMzkxbDEuNzM0NTQgNC40ODY0NWMtLjU2NzA2LjE1MDEtMS4xODQxNi4yMTY4Mi0xLjgxNzkzLjIxNjgyLTQuMjE5NiAwLTcuMjIxNjgtMy4zMTg5Ny03LjIyMTY4LTcuNjU1MzJDNC43NzgzMiA2LjEzNzYgNy43ODA0IDIuODE4NjIgMTIgMi44MTg2MnM3LjIyMTY4IDMuMzE4OTggNy4yMjE2OCA3LjY1NTMyYzAgMi41MzUxLTEuMDE3MzcgNC43MDMyNy0yLjY4NTIgNi4wODc1NiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface QualcommLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function QualcommLogo({ size = 40, radius = 10, alt = \"Qualcomm\", style, ...props }: QualcommLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

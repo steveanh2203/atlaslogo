@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "showtime",
+  "type": "registry:component",
+  "title": "Showtime",
+  "description": "Showtime (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/showtime.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0IxMDAwMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xNi45OSAxMi4xNjdjMC00LjgwOCAxLjc3OS03Ljg0IDMuOTAzLTguMTZDMTguNzY5IDEuMzk3IDE1LjIyMSAwIDExLjk5OSAwIDguNDUxIDAgNS4yNjUgMS41NCAzLjA3IDMuOTg1YzIuMDk0LjQxNiAyLjgwNiAyLjE3NCAyLjgwNiA0Ljg5MkgzLjMxNGMwLTEuNjA1LS4zMzQtMi40MzYtMS4yODQtMi40MzYtLjQyNyAwLS43NTguMjE3LS45NTQuNTg3LS4wMjcuMDYtLjA1Ny4xMjItLjA4NC4xODRhMi4xMTUgMi4xMTUgMCAwIDAtLjExNC43MWMwIDMuMzI0IDUuNDYgMy4xNTkgNS40NiA4LjI3IDAgMS45OTUtMS41MyAzLjg1NS0zLjI1MiAzLjg1NUM1LjM1IDIyLjUyIDguNDQxIDI0IDEyIDI0YzMuNDYgMCA2LjU3Ny0xLjQ2NCA4Ljc2Ni0zLjgwOC0yLjAxOC0uNTA5LTMuNzc2LTMuNDEzLTMuNzc2LTguMDI1em0tMS4xNDIgNy45MjFoLTIuNzQ2VjEzLjI2aC0yLjk2N3Y2LjgzSDcuMzg0VjQuMzI3aDIuNzQ2djYuMzQ4aDIuOTcyVjQuMzI3aDIuNzQ2djE1Ljc2MXpNMi4zNzIgMTcuNThjLTEuMzIgMC0yLjM5OS0yLjMyLTIuMzcyLTUuOCAxLjkwNSAxLjcyIDMuNjgxIDIuMTEgMy42ODEgNC4xNDUgMCAuOTgxLS41NDMgMS42NTUtMS4zMDkgMS42NTV6TTI0IDEyLjAwMmMwIDIuODQ0LS44OTYgNS40MDktMi4xIDUuNDA5LTEuNDQ1IDAtMi4xODEtMi43MDMtMi4xODEtNS40OTggMC0yLjY1NC43NzEtNS4zMDggMi4xODEtNS4zMDggMS42NzYgMCAyLjEgNC4xMDIgMi4xIDUuMzk3eiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface ShowtimeLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function ShowtimeLogo({ size = 40, radius = 10, alt = \"Showtime\", style, ...props }: ShowtimeLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

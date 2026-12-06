@@ -45,5 +45,21 @@
   {"id":"superdrug","name":"Superdrug","mark":"SUPE","background":"#E6007E","foreground":"#FFFFFF","domain":"superdrug.com","category":"health","mccs":["5912","7997"],"aliases":["superdrug","superdrug.com"]},
   {"id":"nandos","name":"Nando's","mark":"NAND","background":"#111111","foreground":"#FFFFFF","domain":"nandos.co.uk","category":"dining","mccs":["5814","5812"],"aliases":["nandos","nandos.co.uk"]},
   {"id":"caffe-nero","name":"Caffè Nero","mark":"CAFF","background":"#1C2E4A","foreground":"#FFFFFF","domain":"caffenero.com","category":"coffee","mccs":["5814"],"aliases":["caff nero","caffnero","caffenero.com"]},
-  {"id":"skrill","name":"Skrill","mark":"SKRI","background":"#811E68","foreground":"#FFFFFF","domain":"skrill.com","category":"transfers","mccs":["4829","6012"],"aliases":["skrill","skrill.com"]}
+  {"id":"skrill","name":"Skrill","mark":"SKRI","background":"#811E68","foreground":"#FFFFFF","domain":"skrill.com","category":"transfers","mccs":["4829","6012"],"aliases":["skrill","skrill.com"]},
+  {"id":"bentley","name":"Bentley","mark":"BENT","background":"#333333","foreground":"#FFFFFF","domain":"bentleymotors.com","category":"transport","mccs":["7512","5511"],"aliases":["bentley","bentleymotors.com"]},
+  {"id":"rolls-royce","name":"Rolls-Royce","mark":"ROLL","background":"#281432","foreground":"#FFFFFF","domain":"rolls-roycemotorcars.com","category":"transport","mccs":["7512","5511"],"aliases":["rolls-royce","rolls-roycemotorcars.com"]},
+  {"id":"aston-martin","name":"Aston Martin","mark":"ASTO","background":"#00665E","foreground":"#FFFFFF","domain":"astonmartin.com","category":"transport","mccs":["7512","5511"],"aliases":["aston martin","astonmartin","astonmartin.com"]},
+  {"id":"jaguar","name":"Jaguar","mark":"JAGU","background":"#FFFFFF","foreground":"#111111","domain":"jaguar.com","category":"transport","mccs":["7512","5511"],"aliases":["jaguar","jaguar.com"]},
+  {"id":"land-rover","name":"Land Rover","mark":"LAND","background":"#005A2B","foreground":"#FFFFFF","domain":"landrover.com","category":"transport","mccs":["7512","5511"],"aliases":["land rover","landrover","landrover.com"]},
+  {"id":"mclaren","name":"McLaren","mark":"MCLA","background":"#FF0000","foreground":"#FFFFFF","domain":"mclaren.com","category":"transport","mccs":["7512","5511"],"aliases":["mclaren","mclaren.com"]},
+  {"id":"unilever","name":"Unilever","mark":"UNIL","background":"#1F36C7","foreground":"#FFFFFF","domain":"unilever.com","category":"groceries","mccs":["5411"],"aliases":["unilever","unilever.com"]},
+  {"id":"co-op-uk","name":"Co-op","mark":"COOP","background":"#00B1E7","foreground":"#111111","domain":"coop.co.uk","category":"groceries","mccs":["5411"],"aliases":["co-op","coop.co.uk"]},
+  {"id":"iceland-foods","name":"Iceland","mark":"ICEL","background":"#CC092F","foreground":"#FFFFFF","domain":"iceland.co.uk","category":"groceries","mccs":["5411"],"aliases":["iceland","iceland.co.uk"]},
+  {"id":"farfetch","name":"FARFETCH","mark":"FARF","background":"#000000","foreground":"#FFFFFF","domain":"farfetch.com","category":"shopping","mccs":["5311","5999"],"aliases":["farfetch","farfetch.com"]},
+  {"id":"formula-1","name":"Formula 1","mark":"FORM","background":"#E10600","foreground":"#FFFFFF","domain":"formula1.com","category":"entertainment","mccs":["7832","7922"],"aliases":["formula 1","formula1","formula1.com"]},
+  {"id":"premier-league","name":"Premier League","mark":"PREM","background":"#360D3A","foreground":"#FFFFFF","domain":"premierleague.com","category":"entertainment","mccs":["7832","7922"],"aliases":["premier league","premierleague","premierleague.com"]},
+  {"id":"snyk","name":"Snyk","mark":"SNYK","background":"#4C4A73","foreground":"#FFFFFF","domain":"snyk.io","category":"cloud","mccs":["7372","5734"],"aliases":["snyk","snyk.io"]},
+  {"id":"canonical","name":"Canonical","mark":"CANO","background":"#E95420","foreground":"#FFFFFF","domain":"canonical.com","category":"cloud","mccs":["7372","5734"],"aliases":["canonical","canonical.com"]},
+  {"id":"gsk","name":"GSK","mark":"GSK","background":"#F36633","foreground":"#FFFFFF","domain":"gsk.com","category":"health","mccs":["5912","7997"],"aliases":["gsk official","gsk.com"]},
+  {"id":"axiom-cloud","name":"Axiom","mark":"AXIO","background":"#111111","foreground":"#FFFFFF","domain":"axiom.co","category":"cloud","mccs":["7372","5734"],"aliases":["axiom","axiom.co"]}
 ]

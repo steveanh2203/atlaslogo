@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "boeing",
+  "type": "registry:component",
+  "title": "Boeing",
+  "description": "Boeing (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/boeing.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzFENDM5QyIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik02LjkwNDQgMTcuMjg2NmE2LjA1MTIgNi4wNTEyIDAgMDEtMy43NTk1LTEuMzAwOGMxLjIwNDgtMi43MTQ2IDMuNjU0NS02LjM1ODEgNi45OTgtOS45MTY2YTYuMDcwMiA2LjA3MDIgMCAwMTIuMjYxNyA3LjcyOWMtMS4wNTk5LS40OS0yLjA0OTctMS4xMDYtMi44ODc2LTEuODc5OGwxLjgzMDcgMy40Mzc1YTYuMDU4MiA2LjA1ODIgMCAwMS00LjQ0MzMgMS45MzA3TS44MjkyIDExLjIxMTVhNi4wNzUyIDYuMDc1MiAwIDAxNi4wNzYyLTYuMDc3MmMuODk5OCAwIDEuNzUyNy4xOTYgMi41MjI2LjU0Ni0zLjI5MzUgMi45MDk1LTUuODQzMiA2LjI5My03LjM1MyA5LjIxNzdhNi4wNTEyIDYuMDUxMiAwIDAxLTEuMjQ1OC0zLjY4NzVtMTIuMzQwMyAyLjkxMjZhNi44NjIgNi44NjIgMCAwMC42NDE5LTIuOTEyNmMwLTIuMzk5Ny0xLjIyNDgtNC41MTQ0LTMuMDg0Ni01Ljc1MzJhNDkuNjA3MiA0OS42MDcyIDAgMDEzLjU4MjUtMy4zNDE2QTMxLjE3MjcgMzEuMTcyNyAwIDAwMTAuMTEgNS4wOTAzYTYuOTA3IDYuOTA3IDAgMDAtOC40MzY4IDEwLjYyNjVDLjM0OTMgMTguNTc5NS4xMTkzIDIwLjg3ODEgMS4yODUgMjEuNjU0YzEuMjQ4OS44MzIgMy45NjI1LS42NzY5IDUuNTkwMy0zLjEzNDUgMCAwLTIuNTE3NyAyLjI3MzYtMy45MDE1IDEuNzUxNy0uODUxOS0uMzIyLS44NTQ5LTEuNjI0OC0uMTUyLTMuNDkyNWE2Ljg3MSA2Ljg3MSAwIDAwNC4wODM1IDEuMzM3OGMxLjg5MzcgMCAzLjYwNjUtLjc1OTkgNC44NTMzLTEuOTkxN2wuMjQ1LjQ2MmMzLjAwOTUtLjI0NSAxMS45OTYzLS40ODMgMTEuOTk2My0uNDgzIDAtLjQzMS01Ljk1MDItLjA0LTEwLjgzMjUtMS45Nzk3Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface BoeingLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function BoeingLogo({ size = 40, radius = 10, alt = \"Boeing\", style, ...props }: BoeingLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

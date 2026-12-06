@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "suno",
+  "type": "registry:component",
+  "title": "Suno",
+  "description": "Suno (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/suno.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZGRkZGRiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIwLjAwIDIwLjAwKSBzY2FsZSgwLjcyMTMpIiBmaWxsPSJub25lIj4KICAgIDxwYXRoIGZpbGw9ImN1cnJlbnRDb2xvciIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMS43NzMgOC44ODJDMCAxMi4zNjIgMCAxNi45MTYgMCAyNi4wMjd2NjkuOTQ2YzAgOS4xMTEgMCAxMy42NjYgMS43NzMgMTcuMTQ1YTE2LjI3IDE2LjI3IDAgMCAwIDcuMTA5IDcuMTA5QzEyLjM2MiAxMjIgMTYuOTE2IDEyMiAyNi4wMjcgMTIyaDY5Ljk0NmM5LjExMSAwIDEzLjY2NiAwIDE3LjE0NS0xLjc3M2ExNi4yNyAxNi4yNyAwIDAgMCA3LjEwOS03LjEwOUMxMjIgMTA5LjYzOSAxMjIgMTA1LjA4NCAxMjIgOTUuOTczVjI2LjAyN2MwLTkuMTEgMC0xMy42NjYtMS43NzMtMTcuMTQ1YTE2LjI3IDE2LjI3IDAgMCAwLTcuMTA5LTcuMTA5QzEwOS42MzkgMCAxMDUuMDg0IDAgOTUuOTczIDBIMjYuMDI3QzE2LjkxNyAwIDEyLjM2IDAgOC44ODIgMS43NzNhMTYuMjcgMTYuMjcgMCAwIDAtNy4xMDkgNy4xMDlNMTA1LjczMyA2MWMwLTI0LjcwNS0xMi41MTctNDQuNzMzLTI3Ljk1OC00NC43MzNTNDkuODE3IDM2LjI5NSA0OS44MTcgNjFoLTMzLjU1YzAgMjQuNzA2IDEyLjUxNyA0NC43MzMgMjcuOTU4IDQ0LjczM1M3Mi4xODMgODUuNzA1IDcyLjE4MyA2MXoiIGNsaXAtcnVsZT0iZXZlbm9kZCIvPgogIDwvZz4KICA8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMTI2IiBoZWlnaHQ9IjEyNiIgcng9IjI3IiBmaWxsPSJub25lIiBzdHJva2U9IiNFMkU4RjAiIHN0cm9rZS13aWR0aD0iMiIvPgo8L3N2Zz4K\";\n\nexport interface SunoLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function SunoLogo({ size = 40, radius = 10, alt = \"Suno\", style, ...props }: SunoLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "opel",
+  "type": "registry:component",
+  "title": "Opel",
+  "description": "Opel (merchant, de) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/opel.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0Y3RkYxNCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjMTExMTExIj4KICAgIDxwYXRoIGQ9Ik0xMi4yOTEgNC41N2E3LjQ2IDcuNDYgMCAwIDAtNy4zMzggNS4wMDZoLjU2OGE2LjkyNiA2LjkyNiAwIDAgMSA2LjQ4My00LjQ5NCA2LjkyMiA2LjkyMiAwIDAgMSA2LjkyMiA2LjkyNGMwIC4xMTYgMCAuMjM0LS4wMS4zNTFsLjUzMy4wNTljMC0uMTM0LjAxLS4yNzMuMDEtLjRhNy40NiA3LjQ2IDAgMCAwLTcuMTY4LTcuNDQ2ek0uODY5IDEwLjExMyAwIDEwLjU2NmwxMy4yNSAxLjQ0IDMuNjMtMS44OTNILjg3em0zLjY4MiAxLjQ4M3YuNDFhNy40NiA3LjQ2IDAgMCAwIDE0LjQ5OCAyLjQ0MWgtLjU3YTYuOTI0IDYuOTI0IDAgMCAxLTYuNDc1IDQuNDg3IDYuOTI4IDYuOTI4IDAgMCAxLTYuOTItNi45Mjh2LS4zNTJsLS41MzMtLjA1OHptNi4xOTMuNDE0LTMuNjMgMS44OThoMTYuMDExbC44NzMtLjQ1M3YtLjAwNmwtMTMuMjU0LTEuNDR6bTEzLjI1NCAxLjQ0SDI0bC0uMDAyLS4wMDd2LjAwNnoiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface OpelLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function OpelLogo({ size = 40, radius = 10, alt = \"Opel\", style, ...props }: OpelLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

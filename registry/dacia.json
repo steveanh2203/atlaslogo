@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "dacia",
+  "type": "registry:component",
+  "title": "Dacia",
+  "description": "Dacia (merchant, fr) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/dacia.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzY0NkI1MiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0wIDguNjQ2djIuMjNoOC4yNTJ2Mi4yNDhIMHYyLjIzaDkuMTEyYS42Mi42MiAwIDAwLjQ4OS0uMjAxTDEyIDEyLjgxOWwyLjM5OSAyLjMzNGEuNjIuNjIgMCAwMC40OS4yMDFIMjR2LTIuMjNoLTguMjUydi0yLjI0OEgyNHYtMi4yM2gtOS4xMTJhLjYyLjYyIDAgMDAtLjQ4OS4yMDFMMTIgMTEuMTgxIDkuNjAxIDguODQ3YS42Mi42MiAwIDAwLS40OS0uMjAxWiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface DaciaLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function DaciaLogo({ size = 40, radius = 10, alt = \"Dacia\", style, ...props }: DaciaLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

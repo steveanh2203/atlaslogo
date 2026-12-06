@@ -19,5 +19,10 @@
   {"id":"rumble","name":"Rumble","mark":"RUMB","background":"#85C742","foreground":"#111111","domain":"rumble.com","category":"entertainment","mccs":["7832","7922"],"aliases":["rumble","rumble.com"]},
   {"id":"obsidian","name":"Obsidian","mark":"OBSI","background":"#7C3AED","foreground":"#FFFFFF","domain":"obsidian.md","category":"software","mccs":["5734","7372"],"aliases":["obsidian","obsidian.md"]},
   {"id":"hootsuite","name":"Hootsuite","mark":"HOOT","background":"#FF4C46","foreground":"#FFFFFF","domain":"hootsuite.com","category":"software","mccs":["5734","7372"],"aliases":["hootsuite","hootsuite.com"]},
-  {"id":"manulife","name":"Manulife","mark":"MANU","background":"#00A758","foreground":"#FFFFFF","domain":"manulife.com","category":"finance","mccs":["6211","6012"],"aliases":["manulife","manulife.com"]}
+  {"id":"manulife","name":"Manulife","mark":"MANU","background":"#00A758","foreground":"#FFFFFF","domain":"manulife.com","category":"finance","mccs":["6211","6012"],"aliases":["manulife","manulife.com"]},
+  {"id":"artstation","name":"ArtStation","mark":"ARTS","background":"#13AFF0","foreground":"#111111","domain":"artstation.com","category":"entertainment","mccs":["7832","7922"],"aliases":["artstation","artstation.com"]},
+  {"id":"dribbble","name":"Dribbble","mark":"DRIB","background":"#EA4C89","foreground":"#FFFFFF","domain":"dribbble.com","category":"entertainment","mccs":["7832","7922"],"aliases":["dribbble","dribbble.com"]},
+  {"id":"unsplash","name":"Unsplash","mark":"UNSP","background":"#000000","foreground":"#FFFFFF","domain":"unsplash.com","category":"entertainment","mccs":["7832","7922"],"aliases":["unsplash","unsplash.com"]},
+  {"id":"500px","name":"500px","mark":"500P","background":"#222222","foreground":"#FFFFFF","domain":"500px.com","category":"entertainment","mccs":["7832","7922"],"aliases":["500px","500px.com"]},
+  {"id":"cohere","name":"Cohere","mark":"COHE","background":"#39594D","foreground":"#FFFFFF","domain":"cohere.com","category":"cloud","mccs":["7372","5734"],"aliases":["cohere","cohere.com"]}
 ]

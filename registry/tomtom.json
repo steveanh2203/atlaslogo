@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "tomtom",
+  "type": "registry:component",
+  "title": "TomTom",
+  "description": "TomTom (merchant, nl) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/tomtom.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0RGMUIxMiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMiAxMi41ODRhNC4zMjUgNC4zMjUgMCAwIDEtNC4zMi00LjMyQTQuMzI1IDQuMzI1IDAgMCAxIDEyIDMuOTQ0YTQuMzI1IDQuMzI1IDAgMCAxIDQuMzIgNC4zMiA0LjMyNSA0LjMyNSAwIDAgMS00LjMyIDQuMzJ6TTEyIDBDNy40NDMgMCAzLjczNiAzLjcwNyAzLjczNiA4LjI2NGMwIDQuNTU3IDMuNzA3IDguMjY0IDguMjY0IDguMjY0IDQuNTU3IDAgOC4yNjQtMy43MDcgOC4yNjQtOC4yNjRDMjAuMjY0IDMuNzA3IDE2LjU1NyAwIDEyIDBtMCAyNCAzLjE2Ny01LjQ4Nkg4LjgzM1oiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface TomtomLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function TomtomLogo({ size = 40, radius = 10, alt = \"TomTom\", style, ...props }: TomtomLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

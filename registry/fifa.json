@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "fifa",
+  "type": "registry:component",
+  "title": "FIFA",
+  "description": "FIFA (merchant, ch) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/fifa.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzMyNjI5NSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0wIDguMDY0djcuODcyaDIuNDg2di0yLjg0M2gxLjcyOGwuNjcxLTEuNzJIMi40ODZWOS43NzVoMi45MmwuNjM3LTEuNzExem02LjgwNCAwTDYuOCAxNS45MzZoMi40NTdWOC4wNjR6bTQuMTUgMHY3Ljg3MmgyLjQ4NHYtMi44NDNoMS43MjZsLjY3Ny0xLjcyaC0yLjQwM1Y5Ljc3NWgyLjkyMkwxNyA4LjA2NHptNy42NTggMGwtMi44MyA3Ljg3MmgyLjM3NWwuMzA2LTEuMDU4aDIuNzY5bC4zMiAxLjA1OEgyNGwtMi44MzctNy44NzJ6bTEuMjM1IDIuMDIzbC45ODEgMy4yNzdoLTEuOTI3eiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface FifaLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function FifaLogo({ size = 40, radius = 10, alt = \"FIFA\", style, ...props }: FifaLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

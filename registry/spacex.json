@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "spacex",
+  "type": "registry:component",
+  "title": "SpaceX",
+  "description": "SpaceX (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/spacex.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwMDAwMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0yNCA3LjQxN0M4Ljg4MiA4LjI4NyAxLjg5IDE0Ljc1LjMyMSAxNi4yOEwwIDE2LjU4M2gyLjc5N0MxMC4zNTYgOS4wMDUgMjEuMjIyIDcuNjYzIDI0IDcuNDE3em0tMTcuMDQ2IDYuMzVjLS40NzIuMzIxLS45NDUuNjgtMS4zOTggMS4wMmwyLjQ1NyAxLjc5NmgyLjc3OHpNMi45NDggMTAuOEguMTg5bDMuMjUgMi4zODFjLjQ3My0uMzIxIDEuMDItLjY2MSAxLjUxMi0uOTQ1WiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface SpacexLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function SpacexLogo({ size = 40, radius = 10, alt = \"SpaceX\", style, ...props }: SpacexLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

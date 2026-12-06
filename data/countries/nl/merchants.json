@@ -21,5 +21,8 @@
   {"id":"wetransfer","name":"WeTransfer","mark":"WETR","background":"#409FFF","foreground":"#FFFFFF","domain":"wetransfer.com","category":"software","mccs":["5734","7372"],"aliases":["wetransfer","wetransfer.com"]},
   {"id":"surfshark","name":"Surfshark","mark":"SURF","background":"#1EBFBF","foreground":"#111111","domain":"surfshark.com","category":"software","mccs":["5734","7372"],"aliases":["surfshark","surfshark.com"]},
   {"id":"sketch","name":"Sketch","mark":"SKET","background":"#F7B500","foreground":"#111111","domain":"sketch.com","category":"software","mccs":["5734","7372"],"aliases":["sketch","sketch.com"]},
-  {"id":"blender","name":"Blender","mark":"BLEN","background":"#E87D0D","foreground":"#FFFFFF","domain":"blender.org","category":"software","mccs":["5734","7372"],"aliases":["blender","blender.org"]}
+  {"id":"blender","name":"Blender","mark":"BLEN","background":"#E87D0D","foreground":"#FFFFFF","domain":"blender.org","category":"software","mccs":["5734","7372"],"aliases":["blender","blender.org"]},
+  {"id":"picnic-grocery","name":"Picnic","mark":"PICN","background":"#E1171E","foreground":"#FFFFFF","domain":"picnic.app","category":"groceries","mccs":["5411"],"aliases":["picnic","picnic.app"]},
+  {"id":"tomtom","name":"TomTom","mark":"TOMT","background":"#DF1B12","foreground":"#FFFFFF","domain":"tomtom.com","category":"shopping","mccs":["5311","5999"],"aliases":["tomtom","tomtom.com"]},
+  {"id":"fairphone","name":"Fairphone","mark":"FAIR","background":"#4495D1","foreground":"#FFFFFF","domain":"fairphone.com","category":"shopping","mccs":["5311","5999"],"aliases":["fairphone","fairphone.com"]}
 ]
