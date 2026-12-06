@@ -243,7 +243,11 @@ if (cmd === "add") {
     }
     writeFileSync(dest, code);
     written.push({ id: entry.id, kind: entry.kind, exportName, file: dest });
-    console.log(`Wrote ${dest}  ->  import { ${exportName} } from "./${filename.replace(/\.(tsx|jsx)$/, "")}"`);
+    // .vue and .svelte files export the component as their default; .tsx/.jsx use a named export.
+    const hint = /\.(vue|svelte)$/.test(filename)
+      ? `import ${exportName} from "./${filename}"`
+      : `import { ${exportName} } from "./${filename.replace(/\.(tsx|jsx)$/, "")}"`;
+    console.log(`Wrote ${dest}  ->  ${hint}`);
   }
   if (flags.json) console.log(JSON.stringify(written, null, 2));
   process.exit(0);

@@ -2,6 +2,15 @@
 
 All notable changes to the `atlaslogo` npm and PyPI packages. Versions follow [Semantic Versioning](https://semver.org/).
 
+## Unreleased
+
+### Fixed
+- **CLI:** `atlaslogo add --vue` / `--svelte` now prints a default import (`import ChaseLogo from "./ChaseLogo.vue"`);
+  the named import it printed before doesn't exist in a `.vue` or `.svelte` file.
+
+### Docs
+- The npm and Python install commands are separate blocks, and Python installs into a virtual environment.
+
 ## 0.1.2 — 2026-12-06
 
 ### Fixed
