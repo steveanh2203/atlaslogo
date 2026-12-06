@@ -57,8 +57,19 @@ jobs:
         with:
           node-version: 22
           registry-url: https://registry.npmjs.org
-      - run: npm install -g npm@latest # trusted publishing needs npm 11.5+
-      - run: npm publish --provenance --access public
+      # npm only accepts a trusted publisher for a package that exists, so the very first version is
+      # published by hand; skip a version that is already there instead of failing the release.
+      - name: Check whether this version is already on npm
+        id: published
+        run: |
+          if npm view "atlaslogo@${GITHUB_REF_NAME#v}" version >/dev/null 2>&1; then
+            echo "::notice::atlaslogo@${GITHUB_REF_NAME#v} is already on npm; skipping the publish."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          fi
+      - if: steps.published.outputs.skip != 'true'
+        run: npm install -g npm@latest # trusted publishing needs npm 11.5+
+      - if: steps.published.outputs.skip != 'true'
+        run: npm publish --provenance --access public
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
 
@@ -87,6 +98,7 @@ jobs:
       - uses: pypa/gh-action-pypi-publish@release/v1
         with:
           password: ${{ secrets.PYPI_API_TOKEN }}
+          skip-existing: true # a re-run of the same tag shouldn't fail
 
   ghcr:
     name: Container image (ghcr.io)
