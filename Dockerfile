@@ -28,6 +28,7 @@ COPY extra ./extra
 COPY skills ./skills
 COPY scripts ./scripts
 COPY python ./python
+COPY worker ./worker
 COPY web/package.json web/pnpm-lock.yaml ./web/
 
 RUN pnpm --dir web install --frozen-lockfile

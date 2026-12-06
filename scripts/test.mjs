@@ -97,4 +97,31 @@ for (const m of esm.merchants) {
   assert.deepEqual(lost, [], `logos/merchants/${m.id}.svg: ${lost.join(", ")} nearly vanishes into its ${bg} tile`);
 }
 
-console.log(`All JS core, 5 Country Packs, 5 City Atlas sets, ${fixtures.length} statement fixtures, and CLI tests passed.`);
+// 7. Derived bank monos print in one colour only (no gradient or brand colour left over), with ids of their own so a
+// page can inline them next to the colour logo.
+for (const [rel, src] of Object.entries(JSON.parse(readFileSync(join(root, "extra/sources.json"), "utf8")))) {
+  if (!src.derivedFrom) continue;
+  const mono = readFileSync(join(root, rel), "utf8");
+  const paints = [...mono.matchAll(/(?:fill|stroke)(?:="|:\s*)([^";}]+)/g)].map((p) => p[1].trim().toLowerCase());
+  const stray = paints.filter((p) => !["currentcolor", "none", "#fff", "#000"].includes(p) && !p.startsWith("url(#mono-") && !p.endsWith("-mono)"));
+  assert.deepEqual(stray, [], `${rel}: paints ${stray.join(", ")} are not one-colour`);
+  const colorIds = new Set([...readFileSync(join(root, src.derivedFrom), "utf8").matchAll(/\bid="([^"]+)"/g)].map((m) => m[1]));
+  const shared = [...mono.matchAll(/\bid="([^"]+)"/g)].map((m) => m[1]).filter((id) => colorIds.has(id));
+  assert.deepEqual(shared, [], `${rel}: ids ${shared.join(", ")} clash with ${src.derivedFrom}`);
+}
+
+// Worker: one canonical host, and a real 404 status for paths the site doesn't have.
+{
+  const { default: worker } = await import(join(root, "worker/index.js"));
+  const env = { ASSETS: { fetch: async () => new Response("<html></html>", { headers: { "content-type": "text/html" } }) } };
+  const go = (url, init) => worker.fetch(new Request(url, init), env);
+  let res = await go("https://www.atlaslogo.com/logos?q=chase");
+  assert.equal(res.status, 301);
+  assert.equal(res.headers.get("location"), "https://atlaslogo.com/logos?q=chase");
+  assert.equal((await go("https://www.atlaslogo.com/api/webhooks/polar", { method: "POST", body: "{}" })).status, 308);
+  assert.equal((await go("https://atlaslogo.com/docs/")).status, 200);
+  assert.equal((await go("https://atlaslogo.com/no-such-page")).status, 404);
+  assert.equal((await go("https://atlaslogo.com/api/health")).status, 200);
+}
+
+console.log(`All JS core, 5 Country Packs, 5 City Atlas sets, ${fixtures.length} statement fixtures, worker routing, and CLI tests passed.`);

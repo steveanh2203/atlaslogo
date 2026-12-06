@@ -483,6 +483,7 @@ const SIMPLE_ICON_MERCHANTS = {
 
 // The brand's own website, for logos no free source carries in their current form.
 // `file`: the logo file the site serves. `page` + `find`: the first <svg> on that page whose markup contains `find`.
+// `viewBox` crops a file drawn on a larger artboard to the logo itself.
 const OFFICIAL_SITE = {
   qonto: { kind: "bank", page: "https://qonto.com/en", find: 'class="logo logo"' },
   mercury: { kind: "bank", page: "https://mercury.com", find: "<title>Mercury logo" },
@@ -492,8 +493,13 @@ const OFFICIAL_SITE = {
   volksbank: { kind: "bank", file: "https://www.vr.de/content/dam/vr/favicons/favicon.svg" },
   costa: { kind: "merchant", page: "https://www.costa.co.uk", find: 'aria-label="Costa Coffee"', bg: "#FFFFFF", border: "#F3E3E8", pad: 18 },
   chipotle: { kind: "merchant", file: "https://www.chipotle.com/content/experience-fragments/chipotle/us/en/xf-header/master/_jcr_content/root/container_712714414/image_411084835.coreimg.svg/1689182077517/cmg-medallion-logo.svg", bg: "#FFFFFF", border: "#FEE2E2", pad: 12 },
-  trainline: { kind: "merchant", file: "https://static.trainlinecontent.com/content/vul/logos/trainline-mint.svg", bg: "#FFFFFF", border: "#CCF3EC", pad: 14 },
-  doutor: { kind: "merchant", file: "https://www.doutor.co.jp/assets/img/home/logo_brand01.svg", bg: "#FFFFFF", border: "#EDE4DE", pad: 16 },
+  trainline: { kind: "merchant", file: "https://static.trainlinecontent.com/content/vul/logos/trainline-mint.svg", bg: "#FFFFFF", border: "#CCF3EC", pad: 10 },
+  doutor: { kind: "merchant", file: "https://www.doutor.co.jp/assets/img/home/logo_brand01.svg", viewBox: "40 65.2637 190 49.4727", bg: "#FFFFFF", border: "#EDE4DE", pad: 14 },
+  // Greggs draws its wordmark in the header's text colour: white, on the brand blue.
+  greggs: { kind: "merchant", page: "https://www.greggs.com/", find: 'viewBox="0 0 144 28"', recolor: { "<path ": '<path fill="#FFFFFF" ' }, bg: "#00558F", border: null, pad: 14 },
+  // Answers scripted fetches with HTTP 403: the committed tile was framed from the bottle its header serves to a
+  // browser, and a failed sync leaves that file alone.
+  "blue-bottle": { kind: "merchant", page: "https://bluebottlecoffee.com/us/eng", find: 'viewBox="0 0 23 57"', bg: "#FFFFFF", border: "#CCEEF9", pad: 20 },
 };
 
 // ONLY=id1,id2 syncs just those ids (any kind) and leaves every other logo file untouched.
@@ -627,7 +633,8 @@ for (const [id, cfg] of Object.entries(OFFICIAL_SITE)) {
   const url = cfg.file ?? cfg.page;
   const rel = `logos/${cfg.kind === "bank" ? "banks" : "merchants"}/${id}.svg`;
   try {
-    const raw = inlineClassFills(cfg.file ? await fetchText(cfg.file) : findSvgInPage(await fetchText(cfg.page), cfg.find));
+    let raw = inlineClassFills(cfg.file ? await fetchText(cfg.file) : findSvgInPage(await fetchText(cfg.page), cfg.find));
+    if (cfg.viewBox) raw = raw.replace(/viewBox="[^"]*"/, `viewBox="${cfg.viewBox}"`);
     const out = cfg.kind === "bank"
       ? normalizeWordmarkSvg(raw, `bank-${id}`, 44, cfg.recolor)
       : frameColorSvgTile(raw, { background: cfg.bg, border: cfg.border, padding: cfg.pad, prefix: `m-${id}`, recolor: cfg.recolor });

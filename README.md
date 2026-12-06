@@ -56,6 +56,8 @@ import { BankLogo, MerchantTile, CategoryIcon } from "atlaslogo/react";
 const hit = matchMerchant("SQ *BLUE BOTTLE COFFEE SAN FRANCISCO CA", { country: "us" });
 // => { merchant: { id: "blue-bottle", ... }, aggregator: "square", category: { id: "coffee", ... }, confidence: 0.99 }
 ```
+Pass the cardholder's `country` whenever you know it. It ranks local brands first, and a local brand's 1–3 letter
+code (`au`, `DM`, `BT`, `ANA`) only matches when that country is given, so `AU BON PAIN` is never read as Japan's au.
 
 ### 3. Install Python SDK (100% offline parity)
 ```bash

@@ -8,8 +8,17 @@
     "binding": "ASSETS",
     // Client-side routes such as /logos fall back to index.html instead of 404.
     "not_found_handling": "single-page-application",
-    // …but the API is always the Worker's, even when opened directly in a browser tab.
-    "run_worker_first": ["/api/*"]
+    // Pages and the API go through the Worker (www redirect, real 404 status); static files are served directly.
+    "run_worker_first": [
+      "/*",
+      "!/assets/*",
+      "!/logos/*.svg",
+      "!/r/*.json",
+      "!/og.png",
+      "!/favicon.svg",
+      "!/robots.txt",
+      "!/sitemap.xml"
+    ]
   },
   // Keep the *.workers.dev address alive alongside the custom domains (a fallback while DNS moves).
   "workers_dev": true,

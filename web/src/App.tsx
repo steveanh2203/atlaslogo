@@ -95,6 +95,7 @@ function SponsorPage() {
   );
 }
 
+// Keep in step with PAGES in worker/index.js, which sends a 404 status for every other path.
 const PAGES = ["/", "/logos", "/docs", "/sponsor", "/pricing"];
 
 /** Any path the app doesn't know: a declined card, with the way back to the logos. */

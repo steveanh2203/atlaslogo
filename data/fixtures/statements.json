@@ -167,5 +167,13 @@
   { "statement": "DM DROGERIE MARKT 3872 BERLIN", "country": "de", "expectedId": "dm", "expectedAggregator": null },
   { "statement": "KDDI AU PAY YOKOHAMA", "country": "jp", "expectedId": "au", "expectedAggregator": null },
   { "statement": "BOOKING.COM HOTEL AMSTERDAM", "country": "fr", "expectedId": "booking", "expectedAggregator": null },
-  { "statement": "H&M 4225 LILLE", "country": "fr", "expectedId": "hm", "expectedAggregator": null }
+  { "statement": "H&M 4225 LILLE", "country": "fr", "expectedId": "hm", "expectedAggregator": null },
+  { "statement": "AU BON PAIN BOSTON MA", "country": null, "expectedId": null, "expectedAggregator": null },
+  { "statement": "ANA SUSHI BAR SEATTLE WA", "country": null, "expectedId": null, "expectedAggregator": null },
+  { "statement": "DM AUTO REPAIR LLC", "country": null, "expectedId": null, "expectedAggregator": null },
+  { "statement": "DM DROGERIE MARKT 3872 BERLIN", "country": null, "expectedId": "dm", "expectedAggregator": null },
+  { "statement": "BT GROUP PLC DD 4955 LEEDS", "country": null, "expectedId": "bt", "expectedAggregator": null },
+  { "statement": "KDDI AU PAY YOKOHAMA", "country": null, "expectedId": "au", "expectedAggregator": null },
+  { "statement": "AT&T *PAYMENT 800-288-2020 TX", "country": null, "expectedId": "att", "expectedAggregator": null },
+  { "statement": "H&M 4225 LILLE", "country": null, "expectedId": "hm", "expectedAggregator": null }
 ]

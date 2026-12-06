@@ -363,8 +363,11 @@
     "kind": "bank-mono",
     "id": "bnp-paribas",
     "region": "eu",
-    "status": "placeholder",
-    "website": "https://group.bnpparibas/"
+    "status": "official",
+    "website": "https://group.bnpparibas/",
+    "provider": "vectorlogo.zone",
+    "derivedFrom": "logos/banks/bnp-paribas.svg",
+    "sourceUrl": "https://www.vectorlogo.zone/logos/bnpparibas/bnpparibas-ar21.svg"
   },
   "logos/banks/deutsche-bank.svg": {
     "kind": "bank",
@@ -393,8 +396,11 @@
     "kind": "bank-mono",
     "id": "qonto",
     "region": "eu",
-    "status": "placeholder",
-    "website": "https://qonto.com/"
+    "status": "official",
+    "website": "https://qonto.com/",
+    "provider": "official-site",
+    "derivedFrom": "logos/banks/qonto.svg",
+    "sourceUrl": "https://qonto.com/en"
   },
   "logos/banks/klarna.svg": {
     "kind": "bank",
@@ -701,8 +707,11 @@
     "kind": "bank-mono",
     "id": "chime",
     "region": "us",
-    "status": "placeholder",
-    "website": "https://www.chime.com/"
+    "status": "official",
+    "website": "https://www.chime.com/",
+    "provider": "wikimedia",
+    "derivedFrom": "logos/banks/chime.svg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Chime_company_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
   },
   "logos/merchants/target.svg": {
     "kind": "merchant",
@@ -750,8 +759,10 @@
     "kind": "merchant",
     "id": "blue-bottle",
     "region": "us",
-    "status": "placeholder",
-    "domain": "bluebottlecoffee.com"
+    "status": "official",
+    "domain": "bluebottlecoffee.com",
+    "provider": "official-site",
+    "sourceUrl": "https://bluebottlecoffee.com/us/eng"
   },
   "logos/merchants/doordash.svg": {
     "kind": "merchant",
@@ -827,8 +838,11 @@
     "kind": "bank-mono",
     "id": "societe-generale",
     "country": "fr",
-    "status": "placeholder",
-    "website": "https://www.societegenerale.com/"
+    "status": "official",
+    "website": "https://www.societegenerale.com/",
+    "provider": "wikimedia",
+    "derivedFrom": "logos/banks/societe-generale.svg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Soci%C3%A9t%C3%A9_G%C3%A9n%C3%A9rale.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
   },
   "logos/banks/credit-agricole.svg": {
     "kind": "bank",
@@ -841,8 +855,11 @@
     "kind": "bank-mono",
     "id": "credit-agricole",
     "country": "fr",
-    "status": "placeholder",
-    "website": "https://www.credit-agricole.fr/"
+    "status": "official",
+    "website": "https://www.credit-agricole.fr/",
+    "provider": "wikimedia",
+    "derivedFrom": "logos/banks/credit-agricole.svg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Cr%C3%A9dit_Agricole_logo_2017.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
   },
   "logos/merchants/decathlon.svg": {
     "kind": "merchant",
@@ -907,8 +924,11 @@
     "kind": "bank-mono",
     "id": "smbc",
     "country": "jp",
-    "status": "placeholder",
-    "website": "https://www.smbc.co.jp/"
+    "status": "official",
+    "website": "https://www.smbc.co.jp/",
+    "provider": "wikimedia",
+    "derivedFrom": "logos/banks/smbc.svg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Sumitomo_Mitsui_Banking_Logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
   },
   "logos/banks/mizuho.svg": {
     "kind": "bank",
@@ -952,8 +972,11 @@
     "kind": "bank-mono",
     "id": "paypay",
     "country": "jp",
-    "status": "placeholder",
-    "website": "https://paypay.ne.jp/"
+    "status": "official",
+    "website": "https://paypay.ne.jp/",
+    "provider": "wikimedia",
+    "derivedFrom": "logos/banks/paypay.svg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1c/PayPay_Bank_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
   },
   "logos/merchants/seven-eleven.svg": {
     "kind": "merchant",
@@ -1878,8 +1901,11 @@
     "kind": "bank-mono",
     "id": "postbank",
     "country": "de",
-    "status": "placeholder",
-    "website": "https://www.postbank.de/"
+    "status": "official",
+    "website": "https://www.postbank.de/",
+    "provider": "wikimedia",
+    "derivedFrom": "logos/banks/postbank.svg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Postbank-Logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
   },
   "logos/banks/dkb-mono.svg": {
     "kind": "bank-mono",
@@ -1895,8 +1921,11 @@
     "kind": "bank-mono",
     "id": "comdirect",
     "country": "de",
-    "status": "placeholder",
-    "website": "https://www.comdirect.de/"
+    "status": "official",
+    "website": "https://www.comdirect.de/",
+    "provider": "wikimedia",
+    "derivedFrom": "logos/banks/comdirect.svg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Comdirect_Logo_10.2019.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
   },
   "logos/banks/trade-republic-mono.svg": {
     "kind": "bank-mono",
@@ -1921,8 +1950,11 @@
     "kind": "bank-mono",
     "id": "volksbank",
     "country": "de",
-    "status": "placeholder",
-    "website": "https://www.vr.de/"
+    "status": "official",
+    "website": "https://www.vr.de/",
+    "provider": "official-site",
+    "derivedFrom": "logos/banks/volksbank.svg",
+    "sourceUrl": "https://www.vr.de/content/dam/vr/favicons/favicon.svg"
   },
   "logos/merchants/lieferando.svg": {
     "kind": "merchant",
@@ -1965,15 +1997,21 @@
     "kind": "bank-mono",
     "id": "lcl",
     "country": "fr",
-    "status": "placeholder",
-    "website": "https://www.lcl.fr/"
+    "status": "official",
+    "website": "https://www.lcl.fr/",
+    "provider": "wikimedia",
+    "derivedFrom": "logos/banks/lcl.svg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/LCL_banque_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
   },
   "logos/banks/natwest-mono.svg": {
     "kind": "bank-mono",
     "id": "natwest",
     "country": "gb",
-    "status": "placeholder",
-    "website": "https://www.natwest.com/"
+    "status": "official",
+    "website": "https://www.natwest.com/",
+    "provider": "wikimedia",
+    "derivedFrom": "logos/banks/natwest.svg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/99/NatWest_wordmark.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
   },
   "logos/banks/santander-mono.svg": {
     "kind": "bank-mono",
@@ -2036,8 +2074,10 @@
     "kind": "merchant",
     "id": "greggs",
     "country": "gb",
-    "status": "placeholder",
-    "domain": "greggs.co.uk"
+    "status": "official",
+    "domain": "greggs.co.uk",
+    "provider": "official-site",
+    "sourceUrl": "https://www.greggs.com/"
   },
   "logos/merchants/trainline.svg": {
     "kind": "merchant",
@@ -2081,15 +2121,21 @@
     "kind": "bank-mono",
     "id": "us-bank",
     "country": "us",
-    "status": "placeholder",
-    "website": "https://www.usbank.com/"
+    "status": "official",
+    "website": "https://www.usbank.com/",
+    "provider": "wikimedia",
+    "derivedFrom": "logos/banks/us-bank.svg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/US_Bank_logo_2023_color.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
   },
   "logos/banks/pnc-mono.svg": {
     "kind": "bank-mono",
     "id": "pnc",
     "country": "us",
-    "status": "placeholder",
-    "website": "https://www.pnc.com/"
+    "status": "official",
+    "website": "https://www.pnc.com/",
+    "provider": "wikimedia",
+    "derivedFrom": "logos/banks/pnc.svg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7d/PNC_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
   },
   "logos/banks/ally-mono.svg": {
     "kind": "bank-mono",
@@ -2105,15 +2151,21 @@
     "kind": "bank-mono",
     "id": "sofi",
     "country": "us",
-    "status": "placeholder",
-    "website": "https://www.sofi.com/"
+    "status": "official",
+    "website": "https://www.sofi.com/",
+    "provider": "wikimedia",
+    "derivedFrom": "logos/banks/sofi.svg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/SoFi_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
   },
   "logos/banks/schwab-mono.svg": {
     "kind": "bank-mono",
     "id": "schwab",
     "country": "us",
-    "status": "placeholder",
-    "website": "https://www.schwab.com/"
+    "status": "official",
+    "website": "https://www.schwab.com/",
+    "provider": "wikimedia",
+    "derivedFrom": "logos/banks/schwab.svg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Charles_Schwab_Corporation_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
   },
   "logos/merchants/chipotle.svg": {
     "kind": "merchant",
