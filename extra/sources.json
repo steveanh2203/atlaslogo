@@ -2219,8 +2219,9 @@
   "logos/networks/wechat-pay.svg": {
     "kind": "network",
     "id": "wechat-pay",
-    "status": "placeholder",
-    "website": "https://pay.weixin.qq.com/"
+    "status": "official",
+    "provider": "vectorlogo.zone",
+    "sourceUrl": "https://www.vectorlogo.zone/logos/wechat/wechat-ar21.svg"
   },
   "logos/networks/samsung-pay.svg": {
     "kind": "network",
@@ -2615,8 +2616,10 @@
     "kind": "merchant",
     "id": "accor",
     "region": "global",
-    "status": "placeholder",
-    "domain": "accor.com"
+    "status": "official",
+    "domain": "accor.com",
+    "provider": "official-site",
+    "sourceUrl": "https://group.accor.com/_next/static/media/accor-logo.2_z53pbi7ds4u.svg"
   },
   "logos/merchants/ihg.svg": {
     "kind": "merchant",
@@ -2671,8 +2674,10 @@
     "kind": "merchant",
     "id": "bp",
     "region": "global",
-    "status": "placeholder",
-    "domain": "bp.com"
+    "status": "official",
+    "domain": "bp.com",
+    "provider": "official-site",
+    "sourceUrl": "https://www.bp.com/"
   },
   "logos/merchants/esso.svg": {
     "kind": "merchant",
@@ -2869,8 +2874,10 @@
     "kind": "merchant",
     "id": "luckin-coffee",
     "country": "cn",
-    "status": "placeholder",
-    "domain": "luckincoffee.com"
+    "status": "official",
+    "domain": "luckincoffee.com",
+    "provider": "official-site",
+    "sourceUrl": "https://web.luckincdn.com/default/assets/logo2-9d412147.svg"
   },
   "logos/merchants/mixue.svg": {
     "kind": "merchant",
@@ -2972,15 +2979,20 @@
     "kind": "bank",
     "id": "kotak",
     "country": "in",
-    "status": "placeholder",
-    "website": "https://www.kotak.com/"
+    "status": "official",
+    "website": "https://www.kotak.com/",
+    "provider": "official-site",
+    "sourceUrl": "https://www.kotak.bank.in/content/dam/Kotak/svg-icons/kotak-header-logo.svg"
   },
   "logos/banks/kotak-mono.svg": {
     "kind": "bank-mono",
     "id": "kotak",
     "country": "in",
-    "status": "placeholder",
-    "website": "https://www.kotak.com/"
+    "status": "official",
+    "website": "https://www.kotak.com/",
+    "provider": "official-site",
+    "derivedFrom": "logos/banks/kotak.svg",
+    "sourceUrl": "https://www.kotak.bank.in/content/dam/Kotak/svg-icons/kotak-header-logo.svg"
   },
   "logos/banks/idfc-first-bank.svg": {
     "kind": "bank",
@@ -3542,8 +3554,10 @@
     "kind": "merchant",
     "id": "transport-nsw",
     "country": "au",
-    "status": "placeholder",
-    "domain": "transportnsw.info"
+    "status": "official",
+    "domain": "transportnsw.info",
+    "provider": "official-site",
+    "sourceUrl": "https://transportnsw.info/"
   },
   "logos/merchants/hungry-jacks.svg": {
     "kind": "merchant",
@@ -3556,8 +3570,10 @@
     "kind": "merchant",
     "id": "ampol",
     "country": "au",
-    "status": "placeholder",
-    "domain": "ampol.com.au"
+    "status": "official",
+    "domain": "ampol.com.au",
+    "provider": "official-site",
+    "sourceUrl": "https://www.ampol.com.au/stardust/logos/ampol_nav_logo.svg"
   },
   "logos/merchants/myer.svg": {
     "kind": "merchant",
@@ -3712,9 +3728,9 @@
   "logos/merchants/loblaws.svg": {
     "kind": "merchant",
     "id": "loblaws",
-    "country": "ca",
-    "status": "placeholder",
-    "domain": "loblaws.ca"
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/d/db/Loblaw_Companies_Limited_logo_EN.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
   },
   "logos/merchants/shoppers-drug-mart.svg": {
     "kind": "merchant",
@@ -3928,8 +3944,10 @@
     "kind": "merchant",
     "id": "cold-storage",
     "country": "sg",
-    "status": "placeholder",
-    "domain": "coldstorage.com.sg"
+    "status": "official",
+    "domain": "coldstorage.com.sg",
+    "provider": "official-site",
+    "sourceUrl": "https://csp.coldstorage.com.sg//media/uploads/files/d8d74c6d1bd6be291de9a51b402668de.svg"
   },
   "logos/merchants/sheng-siong.svg": {
     "kind": "merchant",
@@ -3963,8 +3981,10 @@
     "kind": "merchant",
     "id": "starhub",
     "country": "sg",
-    "status": "placeholder",
-    "domain": "starhub.com"
+    "status": "official",
+    "domain": "starhub.com",
+    "provider": "official-site",
+    "sourceUrl": "https://www.starhub.com/etc.clientlibs/designs/starhub/clientlibs/resources/img/sh-logo.svg"
   },
   "logos/merchants/singapore-airlines.svg": {
     "kind": "merchant",
@@ -4094,15 +4114,20 @@
     "kind": "bank",
     "id": "yuh",
     "country": "ch",
-    "status": "placeholder",
-    "website": "https://www.yuh.com/"
+    "status": "official",
+    "website": "https://www.yuh.com/",
+    "provider": "official-site",
+    "sourceUrl": "https://www.yuh.com/en/"
   },
   "logos/banks/yuh-mono.svg": {
     "kind": "bank-mono",
     "id": "yuh",
     "country": "ch",
-    "status": "placeholder",
-    "website": "https://www.yuh.com/"
+    "status": "official",
+    "website": "https://www.yuh.com/",
+    "provider": "official-site",
+    "derivedFrom": "logos/banks/yuh.svg",
+    "sourceUrl": "https://www.yuh.com/en/"
   },
   "logos/merchants/migros.svg": {
     "kind": "merchant",
@@ -4115,8 +4140,10 @@
     "kind": "merchant",
     "id": "migrolino",
     "country": "ch",
-    "status": "placeholder",
-    "domain": "migrolino.ch"
+    "status": "official",
+    "domain": "migrolino.ch",
+    "provider": "official-site",
+    "sourceUrl": "https://www.migrolino.ch/"
   },
   "logos/merchants/coop-ch.svg": {
     "kind": "merchant",
@@ -4178,8 +4205,10 @@
     "kind": "merchant",
     "id": "k-kiosk",
     "country": "ch",
-    "status": "placeholder",
-    "domain": "kkiosk.ch"
+    "status": "official",
+    "domain": "kkiosk.ch",
+    "provider": "official-site",
+    "sourceUrl": "https://kkiosk.ch/de"
   },
   "logos/banks/intesa-sanpaolo.svg": {
     "kind": "bank",
@@ -4308,8 +4337,10 @@
     "kind": "merchant",
     "id": "conad",
     "country": "it",
-    "status": "placeholder",
-    "domain": "conad.it"
+    "status": "official",
+    "domain": "conad.it",
+    "provider": "official-site",
+    "sourceUrl": "https://www.conad.it/assets/icons/conad-logo.svg"
   },
   "logos/merchants/coop-italia.svg": {
     "kind": "merchant",
@@ -4433,15 +4464,20 @@
     "kind": "bank",
     "id": "asn-bank",
     "country": "nl",
-    "status": "placeholder",
-    "website": "https://www.asnbank.nl/"
+    "status": "official",
+    "website": "https://www.asnbank.nl/",
+    "provider": "official-site",
+    "sourceUrl": "https://static.asn.nl/illustration/logo-asn.svg"
   },
   "logos/banks/asn-bank-mono.svg": {
     "kind": "bank-mono",
     "id": "asn-bank",
     "country": "nl",
-    "status": "placeholder",
-    "website": "https://www.asnbank.nl/"
+    "status": "official",
+    "website": "https://www.asnbank.nl/",
+    "provider": "official-site",
+    "derivedFrom": "logos/banks/asn-bank.svg",
+    "sourceUrl": "https://static.asn.nl/illustration/logo-asn.svg"
   },
   "logos/banks/triodos.svg": {
     "kind": "bank",
@@ -5182,15 +5218,20 @@
     "kind": "bank",
     "id": "emirates-nbd",
     "country": "ae",
-    "status": "placeholder",
-    "website": "https://www.emiratesnbd.com/"
+    "status": "official",
+    "website": "https://www.emiratesnbd.com/",
+    "provider": "official-site",
+    "sourceUrl": "https://www.emiratesnbd.com/-/media/enbd/images/logos/horizontal_logo.svg"
   },
   "logos/banks/emirates-nbd-mono.svg": {
     "kind": "bank-mono",
     "id": "emirates-nbd",
     "country": "ae",
-    "status": "placeholder",
-    "website": "https://www.emiratesnbd.com/"
+    "status": "official",
+    "website": "https://www.emiratesnbd.com/",
+    "provider": "official-site",
+    "derivedFrom": "logos/banks/emirates-nbd.svg",
+    "sourceUrl": "https://www.emiratesnbd.com/-/media/enbd/images/logos/horizontal_logo.svg"
   },
   "logos/banks/adcb.svg": {
     "kind": "bank",
@@ -5269,15 +5310,20 @@
     "kind": "bank",
     "id": "wio-bank",
     "country": "ae",
-    "status": "placeholder",
-    "website": "https://www.wio.io/"
+    "status": "official",
+    "website": "https://www.wio.io/",
+    "provider": "official-site",
+    "sourceUrl": "https://wio.io/"
   },
   "logos/banks/wio-bank-mono.svg": {
     "kind": "bank-mono",
     "id": "wio-bank",
     "country": "ae",
-    "status": "placeholder",
-    "website": "https://www.wio.io/"
+    "status": "official",
+    "website": "https://www.wio.io/",
+    "provider": "official-site",
+    "derivedFrom": "logos/banks/wio-bank.svg",
+    "sourceUrl": "https://wio.io/"
   },
   "logos/merchants/lulu-hypermarket.svg": {
     "kind": "merchant",
@@ -5698,16 +5744,19 @@
   "logos/banks/stc-bank.svg": {
     "kind": "bank",
     "id": "stc-bank",
-    "country": "sa",
-    "status": "placeholder",
-    "website": "https://stcbank.com.sa/"
+    "status": "official",
+    "provider": "wikimedia",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e3/STC-01.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
   },
   "logos/banks/stc-bank-mono.svg": {
     "kind": "bank-mono",
     "id": "stc-bank",
     "country": "sa",
-    "status": "placeholder",
-    "website": "https://stcbank.com.sa/"
+    "status": "official",
+    "website": "https://stcbank.com.sa/",
+    "provider": "wikimedia",
+    "derivedFrom": "logos/banks/stc-bank.svg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e3/STC-01.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
   },
   "logos/merchants/stc.svg": {
     "kind": "merchant",
@@ -5741,8 +5790,10 @@
     "kind": "merchant",
     "id": "al-othaim",
     "country": "sa",
-    "status": "placeholder",
-    "domain": "othaimmarkets.com"
+    "status": "official",
+    "domain": "othaimmarkets.com",
+    "provider": "official-site",
+    "sourceUrl": "https://www.othaimmarkets.com/api/svgurl/l7jj78cw6vpe/5rvw3PGe0yeQuH85lj0yN9/2fe5bacdedc98cdade9acbea0b3b144c/othaim-logo.svg"
   },
   "logos/merchants/albaik.svg": {
     "kind": "merchant",
@@ -6068,15 +6119,20 @@
     "kind": "bank",
     "id": "yapi-kredi",
     "country": "tr",
-    "status": "placeholder",
-    "website": "https://www.yapikredi.com.tr/"
+    "status": "official",
+    "website": "https://www.yapikredi.com.tr/",
+    "provider": "official-site",
+    "sourceUrl": "https://assets.yapikredi.com.tr/WebSite/_assets/img/Yapikredi_logo.svg"
   },
   "logos/banks/yapi-kredi-mono.svg": {
     "kind": "bank-mono",
     "id": "yapi-kredi",
     "country": "tr",
-    "status": "placeholder",
-    "website": "https://www.yapikredi.com.tr/"
+    "status": "official",
+    "website": "https://www.yapikredi.com.tr/",
+    "provider": "official-site",
+    "derivedFrom": "logos/banks/yapi-kredi.svg",
+    "sourceUrl": "https://assets.yapikredi.com.tr/WebSite/_assets/img/Yapikredi_logo.svg"
   },
   "logos/banks/vakifbank.svg": {
     "kind": "bank",
@@ -6764,15 +6820,20 @@
     "kind": "bank",
     "id": "line-bk",
     "country": "th",
-    "status": "placeholder",
-    "website": "https://www.linebk.com/"
+    "status": "official",
+    "website": "https://www.linebk.com/",
+    "provider": "official-site",
+    "sourceUrl": "https://www.linebk.com/static/img/logo.svg"
   },
   "logos/banks/line-bk-mono.svg": {
     "kind": "bank-mono",
     "id": "line-bk",
     "country": "th",
-    "status": "placeholder",
-    "website": "https://www.linebk.com/"
+    "status": "official",
+    "website": "https://www.linebk.com/",
+    "provider": "official-site",
+    "derivedFrom": "logos/banks/line-bk.svg",
+    "sourceUrl": "https://www.linebk.com/static/img/logo.svg"
   },
   "logos/merchants/lotuss.svg": {
     "kind": "merchant",
@@ -6986,8 +7047,10 @@
     "kind": "merchant",
     "id": "px-mart",
     "country": "tw",
-    "status": "placeholder",
-    "domain": "pxmart.com.tw"
+    "status": "official",
+    "domain": "pxmart.com.tw",
+    "provider": "official-site",
+    "sourceUrl": "https://www.pxmart.com.tw/_next/static/media/logo-pxmart.890788ed.svg"
   },
   "logos/merchants/momo-tw.svg": {
     "kind": "merchant",
@@ -7028,8 +7091,10 @@
     "kind": "merchant",
     "id": "thsr",
     "country": "tw",
-    "status": "placeholder",
-    "domain": "thsrc.com.tw"
+    "status": "official",
+    "domain": "thsrc.com.tw",
+    "provider": "official-site",
+    "sourceUrl": "https://www.thsrc.com.tw/Common/assets/img/logo/logo.svg"
   },
   "logos/merchants/eva-air.svg": {
     "kind": "merchant",
@@ -7087,15 +7152,20 @@
     "kind": "bank",
     "id": "techcombank",
     "country": "vn",
-    "status": "placeholder",
-    "website": "https://techcombank.com/"
+    "status": "official",
+    "website": "https://techcombank.com/",
+    "provider": "official-site",
+    "sourceUrl": "https://techcombank.com/content/dam/techcombank/public-site/seo/techcombank_logo_svg_86201e50d1.svg"
   },
   "logos/banks/techcombank-mono.svg": {
     "kind": "bank-mono",
     "id": "techcombank",
     "country": "vn",
-    "status": "placeholder",
-    "website": "https://techcombank.com/"
+    "status": "official",
+    "website": "https://techcombank.com/",
+    "provider": "official-site",
+    "derivedFrom": "logos/banks/techcombank.svg",
+    "sourceUrl": "https://techcombank.com/content/dam/techcombank/public-site/seo/techcombank_logo_svg_86201e50d1.svg"
   },
   "logos/banks/bidv.svg": {
     "kind": "bank",

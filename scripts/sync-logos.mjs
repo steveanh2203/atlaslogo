@@ -96,8 +96,12 @@ function normalizeWordmarkSvg(raw, prefix, targetHeight = 48, recolor) {
   const outW = Math.round(targetHeight * aspect);
   let namespaced = namespaceSvgIds(inner, prefix);
   // `recolor` swaps single colours, e.g. a white wordmark made for dark headers that would vanish on a light plate.
-  for (const [from, to] of Object.entries(recolor ?? {})) namespaced = namespaced.replace(new RegExp(from, "gi"), to);
-  const fillAttr = rootFill ? ` fill="${rootFill}"` : "";
+  let outRootFill = rootFill;
+  for (const [from, to] of Object.entries(recolor ?? {})) {
+    namespaced = namespaced.replace(new RegExp(from, "gi"), to);
+    if (outRootFill) outRootFill = outRootFill.replace(new RegExp(from, "gi"), to);
+  }
+  const fillAttr = outRootFill ? ` fill="${outRootFill}"` : "";
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${outW}" height="${targetHeight}" viewBox="${x} ${y} ${w} ${h}"${fillAttr}>\n${namespaced}\n</svg>\n`;
 }
 
@@ -132,15 +136,17 @@ function frameColorSvgTile(raw, { background = "#FFFFFF", border = "#E2E8F0", pa
   const ty = (tile - h * k) / 2 - y * k;
   let namespaced = namespaceSvgIds(inner, prefix);
   // `recolor` swaps single colours, e.g. a dark letter that vanishes on the brand's own dark tile.
+  let outRootFill = rootFill;
   for (const [from, to] of Object.entries(recolor ?? {})) {
     namespaced = namespaced.replace(new RegExp(from, "gi"), to);
+    if (outRootFill) outRootFill = outRootFill.replace(new RegExp(from, "gi"), to);
   }
   if (foreground) {
     namespaced = namespaced
       .replace(/fill:\s*#[0-9a-fA-F]{3,6}/g, `fill:${foreground}`)
       .replace(/\bfill="(?!none)[^"]*"/g, `fill="${foreground}"`);
   }
-  const fillAttr = rootFill ? ` fill="${foreground ?? rootFill}"` : "";
+  const fillAttr = outRootFill ? ` fill="${foreground ?? outRootFill}"` : "";
   const borderRect = border
     ? `<rect x="1" y="1" width="126" height="126" rx="27" fill="none" stroke="${border}" stroke-width="2"/>`
     : "";
@@ -252,6 +258,7 @@ const WIKI_NETWORKS = {
 const VLZ_NETWORKS = {
   paypal: "https://www.vectorlogo.zone/logos/paypal/paypal-ar21.svg",
   stripe: "https://www.vectorlogo.zone/logos/stripe/stripe-ar21.svg",
+  "wechat-pay": "https://www.vectorlogo.zone/logos/wechat/wechat-ar21.svg",
 };
 
 const WIKI_BANKS = {
@@ -409,6 +416,7 @@ const WIKI_BANKS = {
   "mox-bank": "Mox logo.svg",
   bunq: "Bunq (bank) company logo 2017.svg",
   nubank: "Nubank logo 2021.svg",
+  "stc-bank": "STC-01.svg",
 };
 
 const VLZ_BANKS = {
@@ -729,6 +737,7 @@ const WIKI_MERCHANTS = {
   totalenergies: { file: "TotalEnergies wordmark (2021-present).svg", bg: "#FFFFFF", border: "#FEE2E2", pad: 14 },
   "99app": { file: "Logotipo da 99.svg", bg: "#FFFFFF", border: "#FEF08A", pad: 14 },
   blibli: { file: "Blibli (2023).svg", bg: "#FFFFFF", border: "#DBEAFE", pad: 14 },
+  loblaws: { file: "Loblaw Companies Limited logo EN.svg", bg: "#FFFFFF", border: "#E2E8F0", pad: 14 },
 };
 
 // Bold iconic single-color Simple Icons glyphs framed on authentic brand color tiles
@@ -926,6 +935,27 @@ const OFFICIAL_SITE = {
   wolt: { kind: "merchant", page: "https://wolt.com/en", find: "aria-label=\"Wolt\"", bg: "#FFFFFF", border: "#E0F2FE", pad: 18 },
   // The site paints this wordmark white through CSS on the <svg>, which the tile drops.
   "hbo-max": { kind: "merchant", page: "https://www.hbomax.com/", find: "aria-labelledby=\"bundle-logo-max-title\"", recolor: { 'class="cls-1"': 'fill="#FFFFFF"' }, bg: "#000000", border: null, pad: 14 },
+  kotak: { kind: "bank", file: "https://www.kotak.bank.in/content/dam/Kotak/svg-icons/kotak-header-logo.svg" },
+  techcombank: { kind: "bank", file: "https://techcombank.com/content/dam/techcombank/public-site/seo/techcombank_logo_svg_86201e50d1.svg" },
+  "asn-bank": { kind: "bank", file: "https://static.asn.nl/illustration/logo-asn.svg" },
+  "line-bk": { kind: "bank", file: "https://www.linebk.com/static/img/logo.svg" },
+  "emirates-nbd": { kind: "bank", file: "https://www.emiratesnbd.com/-/media/enbd/images/logos/horizontal_logo.svg", recolor: { "#fefefe": "#0033A0" } },
+  "yapi-kredi": { kind: "bank", file: "https://assets.yapikredi.com.tr/WebSite/_assets/img/Yapikredi_logo.svg" },
+  yuh: { kind: "bank", page: "https://www.yuh.com/en/", find: 'viewBox="0 0 74.002 52.115"', recolor: { currentColor: "#1A1A1A" } },
+  "wio-bank": { kind: "bank", page: "https://wio.io/", find: 'viewBox="0 0 64 26"' },
+  accor: { kind: "merchant", file: "https://group.accor.com/_next/static/media/accor-logo.2_z53pbi7ds4u.svg", bg: "#1B223C", border: null, pad: 22 },
+  bp: { kind: "merchant", page: "https://www.bp.com/", find: 'viewBox="0 0 34 34"', bg: "#FFFFFF", border: "#E2E8F0", pad: 16 },
+  "luckin-coffee": { kind: "merchant", file: "https://web.luckincdn.com/default/assets/logo2-9d412147.svg", bg: "#0022AB", border: null, pad: 14 },
+  ampol: { kind: "merchant", file: "https://www.ampol.com.au/stardust/logos/ampol_nav_logo.svg", bg: "#FFFFFF", border: "#E2E8F0", pad: 18 },
+  starhub: { kind: "merchant", file: "https://www.starhub.com/etc.clientlibs/designs/starhub/clientlibs/resources/img/sh-logo.svg", bg: "#111111", border: null, pad: 18 },
+  conad: { kind: "merchant", file: "https://www.conad.it/assets/icons/conad-logo.svg", bg: "#FFFFFF", border: "#E2E8F0", pad: 14 },
+  "al-othaim": { kind: "merchant", file: "https://www.othaimmarkets.com/api/svgurl/l7jj78cw6vpe/5rvw3PGe0yeQuH85lj0yN9/2fe5bacdedc98cdade9acbea0b3b144c/othaim-logo.svg", bg: "#FFFFFF", border: "#E2E8F0", pad: 14 },
+  "px-mart": { kind: "merchant", file: "https://www.pxmart.com.tw/_next/static/media/logo-pxmart.890788ed.svg", bg: "#FFFFFF", border: "#E2E8F0", pad: 10 },
+  thsr: { kind: "merchant", file: "https://www.thsrc.com.tw/Common/assets/img/logo/logo.svg", bg: "#FFFFFF", border: "#E2E8F0", pad: 14 },
+  migrolino: { kind: "merchant", page: "https://www.migrolino.ch/", find: 'viewBox="0 0 1539 393"', bg: "#FFFFFF", border: "#E2E8F0", pad: 12 },
+  "k-kiosk": { kind: "merchant", page: "https://kkiosk.ch/de", find: 'viewBox="0 0 381.7 83.01"', recolor: { currentColor: "#111111" }, bg: "#FFFFFF", border: "#E2E8F0", pad: 12 },
+  "transport-nsw": { kind: "merchant", page: "https://transportnsw.info/", find: 'viewBox="0 0 117 56"', bg: "#FFFFFF", border: "#E2E8F0", pad: 14 },
+  "cold-storage": { kind: "merchant", file: "https://csp.coldstorage.com.sg//media/uploads/files/d8d74c6d1bd6be291de9a51b402668de.svg", bg: "#006B3F", border: null, pad: 14 },
 };
 
 // ONLY=id1,id2 syncs just those ids (any kind) and leaves every other logo file untouched.
@@ -1034,7 +1064,7 @@ for (const [id, cfg] of Object.entries(WIKI_MERCHANTS)) {
   const url = wikiUrls[`merch:${id}`];
   if (!url) { failures.push(`merchant:${id} (wiki missing: ${cfg.file})`); continue; }
   try {
-    let raw = await fetchText(url);
+    let raw = inlineClassFills(await fetchText(url));
     if (cfg.viewBox) raw = raw.replace(/viewBox="[^"]*"/, `viewBox="${cfg.viewBox}"`);
     const out = frameColorSvgTile(raw, { background: cfg.bg, border: cfg.border, padding: cfg.pad, prefix: `m-${id}`, foreground: cfg.fg });
     const rel = `logos/merchants/${id}.svg`;

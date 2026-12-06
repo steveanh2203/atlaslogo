@@ -5,11 +5,16 @@ All notable changes to the `atlaslogo` npm and PyPI packages. Versions follow [S
 ## Unreleased
 
 ### Added
-- Official logos replace 14 monogram placeholders: RBC, CIBC, NAB, DBS, EQ Bank, bunq, Nubank, Lieferando,
-  Thuisbezorgd, Pyszne.pl, 99, Empik, Blibli and TotalEnergies.
+- Official logos replace 38 monogram placeholders across banks, networks and merchants:
+  - **Banks:** RBC, CIBC, NAB, DBS, EQ Bank, bunq, Nubank, stc bank, Kotak Mahindra Bank, Techcombank, ASN Bank,
+    LINE BK, Emirates NBD, Yapı Kredi, Yuh, Wio Bank (plus derived mono variants).
+  - **Networks:** WeChat Pay.
+  - **Merchants:** Lieferando, Thuisbezorgd, Pyszne.pl, 99, Empik, Blibli, TotalEnergies, Loblaws, Accor, bp,
+    Luckin Coffee, Ampol, StarHub, Conad, Al-Othaim, PX Mart, THSR, migrolino, k kiosk, Transport for NSW, Cold Storage.
 
 ### Fixed
 - Logo sync reads UTF-16 SVGs from Wikimedia Commons instead of rejecting them as invalid.
+- Logo sync applies `recolor` to root `<svg fill="...">` attributes and inlines `<style>` fill classes on Wikimedia merchant tiles so inlined SVGs never clash.
 
 ## 0.1.4 — 2026-12-06
 
