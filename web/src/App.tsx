@@ -296,7 +296,7 @@ export default function App() {
         </Section>
 
         <Section id="open" eyebrow="07 · Open by default" title="Nothing to sign up for. Nothing phoning home." intro="AtlasLogo is a library, not a service. Install it, vendor it or fork it.">
-          <OpenSource />
+          <OpenSource theme={theme} githubUrl={GITHUB_URL} />
         </Section>
 
         <Section id="faq" eyebrow="08 · FAQ" title="Questions, answered." intro={<>Still unsure? <a href={`${GITHUB_URL}/issues`} target="_blank" rel="noreferrer" className="font-bold text-ink underline decoration-accent underline-offset-4">Ask on GitHub</a>.</>}>

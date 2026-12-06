@@ -20,6 +20,7 @@
   <a href="https://github.com/steveanh2203/atlaslogo/actions/workflows/sandbox.yml"><img src="https://github.com/steveanh2203/atlaslogo/actions/workflows/sandbox.yml/badge.svg" alt="Docker Cloud Sandbox" /></a>
   <a href="https://github.com/steveanh2203/atlaslogo/actions/workflows/codeql.yml"><img src="https://github.com/steveanh2203/atlaslogo/actions/workflows/codeql.yml/badge.svg" alt="CodeQL" /></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT license" /></a>
+  <a href="https://github.com/steveanh2203/atlaslogo/stargazers"><img src="https://img.shields.io/github/stars/steveanh2203/atlaslogo?style=flat&color=ff4f00" alt="GitHub stars" /></a>
 </p>
 
 ---
@@ -160,6 +161,20 @@ AtlasLogo is **open core**: the core is MIT and stays free forever. Paid product
 | Support | Issues, pull requests, and sponsor tiers on Polar.sh / GitHub Sponsors | — |
 
 Two rules hold this together: anything released under MIT stays MIT, and Pro packs contain only original artwork made for AtlasLogo, never third-party marks or redrawn versions of them.
+
+---
+
+## Star History
+
+<a href="https://www.star-history.com/#steveanh2203/atlaslogo&Date">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=steveanh2203/atlaslogo&type=Date&theme=dark" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=steveanh2203/atlaslogo&type=Date" />
+   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=steveanh2203/atlaslogo&type=Date" />
+ </picture>
+</a>
+
+---
 
 ## License & Trademarks
 
