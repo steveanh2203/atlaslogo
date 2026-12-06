@@ -21,3 +21,8 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    ignore:
+      # Production images stay on an even-numbered LTS Node; majors are bumped by hand
+      # (Node 25+ also drops corepack, which the sandbox stage uses for pnpm).
+      - dependency-name: node
+        update-types: ["version-update:semver-major"]
