@@ -48,7 +48,7 @@
 | ~~`L-01`~~ | ~~Mua tên miền & trỏ DNS~~ ✅ `atlaslogo.com` (Spaceship → Cloudflare), custom domain trong `wrangler.jsonc` | | | |
 | ~~`L-02`~~ | ~~GitHub Secrets (Cloudflare, Docker) + branch protection cho `main`~~ ✅ auto-deploy + Docker Cloud Sandbox đã chạy thật | | | |
 | `L-03` | Tạo trang **Polar.sh** (`polar.sh/atlaslogo`) + sản phẩm *Any amount* & gắn `VITE_POLAR_DONATE_URL`, `VITE_WAITLIST_URL` | `P0` | `S` (1h) | Gắn `POLAR_WEBHOOK_SECRET` trên Cloudflare Worker để nhận webhook |
-| ~~`L-04`~~ | ~~Publish bản đầu lên **npm** & **PyPI**~~ ✅ npm `0.1.0`, trusted publisher trên npm + PyPI; `v0.1.1`, `v0.1.2` phát hành qua workflow | | | |
+| ~~`L-04`~~ | ~~Publish bản đầu lên **npm** & **PyPI**~~ ✅ npm `0.1.0`, trusted publisher trên npm + PyPI; `v0.1.1`–`v0.1.3` phát hành qua workflow | | | |
 | `L-05` | Thay logo `lieferando` còn là placeholder (website chặn tải tự động bằng Cloudflare) | `P2` | `XS` (30') | ✅ `blue-bottle`, `greggs` và 16 bản mono ngân hàng đã xong. Lieferando: tải tay SVG từ press kit Just Eat Takeaway, lưu file + ghi URL nguồn vào `extra/sources.json` |
 | ~~`L-06`~~ | ~~Ảnh Open Graph & meta `og:*`/`twitter:*`~~ ✅ `web/public/og.png` | | | |
 
