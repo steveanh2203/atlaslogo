@@ -9,14 +9,14 @@
 
 ### 1. Kiến trúc lõi, Dữ liệu & SDK đa nền tảng
 - [x] Khởi tạo kiến trúc **Single Source of Truth** (`data/` + `logos/`) với **0 runtime dependencies**.
-- [x] Xây dựng **5 Country Packs** hoàn chỉnh (`us`, `gb`, `fr`, `de`, `jp`) + `global`: **50 ngân hàng**, **167 thương hiệu**, **10 mạng thẻ & ví**, **169 mẫu sao kê** (`data/fixtures/statements.json`, phủ mọi thương hiệu).
+- [x] Xây dựng **27 Country Packs** hoàn chỉnh (`ae`, `au`, `br`, `ca`, `ch`, `cn`, `de`, `es`, `fr`, `gb`, `hk`, `id`, `in`, `it`, `jp`, `kr`, `mx`, `nl`, `pl`, `sa`, `se`, `sg`, `th`, `tr`, `tw`, `us`, `vn`) + `global`: **214 ngân hàng**, **506 thương hiệu**, **18 mạng thẻ & ví**, **579 mẫu sao kê** (`data/fixtures/statements.json`, phủ mọi thương hiệu).
 - [x] Viết engine làm giàu sao kê thẻ offline (`matchMerchant` / `match_merchant`) với tách tiền tố aggregator, chuẩn hoá token, khớp alias, gắn mã ISO 18245 MCC & parity 100% giữa **JS (ESM/CJS)** và **Python SDK**.
 - [x] Xây dựng wrapper cho **React**, **Vue 3**, **Svelte 5** và công cụ CLI `npx atlaslogo` hỗ trợ `--json` cho AI Agents.
 - [x] Tự động sinh **shadcn/ui Registry** (`registry.json` + component JSON trong `registry/`).
 - [x] Đóng gói bộ **AI Agent Skill** (`AGENTS.md`, `CLAUDE.md`, `skills/atlaslogo/SKILL.md`, `.claude-plugin/plugin.json`).
 
 ### 2. Kho tài sản SVG & Đồ hoạ MIT gốc
-- [x] Đồng bộ & làm sạch XML **276 SVG chính thức** từ Wikimedia Commons, VectorLogoZone, svgl.app, Simple Icons và website chính chủ của thương hiệu, kèm nhật ký nguồn `extra/sources.json` (mọi SVG hợp lệ XML, qua kiểm duyệt bảo mật SVG). Bản mono của ngân hàng không có trên Simple Icons được in một màu từ logo màu chính chủ (`scripts/derive-mono.mjs`: màu tối thành mực, chữ sáng thành lỗ khoét).
+- [x] Đồng bộ & làm sạch XML **665 SVG màu chính thức** (đạt ~90% trên tổng 738 thương hiệu/ngân hàng/mạng thẻ, chỉ còn 73 placeholder) từ Wikimedia Commons, VectorLogoZone, svgl.app, Simple Icons và website chính chủ, kèm nhật ký nguồn `extra/sources.json` (mọi SVG hợp lệ XML, qua kiểm duyệt bảo mật SVG). Bản mono của ngân hàng không có trên Simple Icons được in một màu từ logo màu chính chủ (`scripts/derive-mono.mjs`: 169 bản mono).
 - [x] Sửa độ tương phản logo `sweetgreen.svg` và giữ nguyên `fill` gốc của `stripe.svg`.
 - [x] Thiết kế **16 Fintech Category Icons** gốc (MIT) tại `logos/categories/`.
 - [x] Vẽ tay **15 tác phẩm City Atlas** gốc (MIT) cho 5 thành phố (`new-york`, `london`, `paris`, `berlin`, `tokyo` — mỗi thành phố 3 bản `line`, `duotone`, `seal`).
@@ -49,7 +49,7 @@
 | ~~`L-02`~~ | ~~GitHub Secrets (Cloudflare, Docker) + branch protection cho `main`~~ ✅ auto-deploy + Docker Cloud Sandbox đã chạy thật | | | |
 | `L-03` | Tạo trang **Polar.sh** (`polar.sh/atlaslogo`) + sản phẩm *Any amount* & gắn `VITE_POLAR_DONATE_URL`, `VITE_WAITLIST_URL` | `P0` | `S` (1h) | Gắn `POLAR_WEBHOOK_SECRET` trên Cloudflare Worker để nhận webhook |
 | ~~`L-04`~~ | ~~Publish bản đầu lên **npm** & **PyPI**~~ ✅ npm `0.1.0`, trusted publisher trên npm + PyPI; `v0.1.1`–`v0.1.4` phát hành qua workflow | | | |
-| `L-05` | Thay logo `lieferando` còn là placeholder (website chặn tải tự động bằng Cloudflare) | `P2` | `XS` (30') | ✅ `blue-bottle`, `greggs` và 16 bản mono ngân hàng đã xong. Lieferando: tải tay SVG từ press kit Just Eat Takeaway, lưu file + ghi URL nguồn vào `extra/sources.json` |
+| `L-05` | Thay nốt **73 logo màu placeholder** còn lại sau đợt mở rộng 27 quốc gia (đã thay 38 logo chính thức trên PR #18) | `P2` | `M` (0.5 ngày) | ✅ `lieferando`, `techcombank`, `kotak`, `emirates-nbd`, `bp`, `accor`, `wechat-pay` và 31 logo khác đã xong. Còn lại 73 thương hiệu (đa phần bị chặn Cloudflare hoặc chưa có SVG trên Commons) |
 | ~~`L-06`~~ | ~~Ảnh Open Graph & meta `og:*`/`twitter:*`~~ ✅ `web/public/og.png` | | | |
 
 ---
@@ -58,11 +58,9 @@
 
 | ID | Đầu việc | Ưu tiên | Dự toán | Giá trị mang lại |
 | :--- | :--- | :---: | :---: | :--- |
-| `B-01` | **Country Pack Wave 2 — South Korea (`kr`)** + Seoul Seal (Line/Duotone/Seal) | `P1` | `M` (1 ngày) | KakaoBank, Toss, KB, Shinhan, Coupang, Baemin, Naver Pay... |
-| `B-02` | **Country Pack Wave 2 — Singapore (`sg`)** + Marina Bay Seal | `P1` | `M` (1 ngày) | DBS, OCBC, UOB, Grab, FairPrice, PayNow, ShopBack... |
-| `B-03` | **Country Pack Wave 2 — Canada (`ca`)** + Toronto Seal | `P1` | `M` (1 ngày) | RBC, TD, Scotiabank, Wealthsimple, Tim Hortons, Loblaws... |
-| `B-04` | **Country Pack Wave 2 — Australia (`au`)** + Sydney Seal | `P1` | `M` (1 ngày) | CommBank, ANZ, Westpac, Up, Woolworths, Coles, Afterpay... |
-| `B-05` | ✅ Đã lên 169 mẫu (mỗi thương hiệu ít nhất 1 dòng). Còn lại: thu thập dòng sao kê **thật** từ người dùng & fuzzy confidence tuning | `P1` | `M` (0.5 ngày) | Tăng độ chính xác thực chiến khi gặp chuỗi viết tắt lạ từ thẻ Visa/Mastercard |
+| ~~`B-01`–`B-04`~~ | ~~Country Pack Wave 2 (`kr`, `sg`, `ca`, `au`) + Wave 3 (`vn`, `in`, `br`, `nl`, `ch`, ...)~~ ✅ Đã ship **27 Country Packs** ở `v0.1.4` (riêng bộ City Atlas Seals mới vẽ sau) | | | |
+| `B-01b` | Vẽ thêm bộ **City Atlas Seals** gốc (MIT) cho đợt thành phố mới (Seoul, Singapore, Toronto, Sydney, Ho Chi Minh City...) | `P2` | `L` (2–3 ngày) | Mở rộng bộ 5 thành phố hiện tại (`new-york`, `london`, `paris`, `berlin`, `tokyo`) |
+| `B-05` | ✅ Đã lên 579 mẫu sao kê (mỗi thương hiệu ≥1 dòng). Còn lại: thu thập dòng sao kê **thật** từ người dùng & fuzzy confidence tuning | `P1` | `M` (0.5 ngày) | Tăng độ chính xác thực chiến khi gặp chuỗi viết tắt lạ từ thẻ Visa/Mastercard |
 | `B-07` | Tích hợp dữ liệu sponsor thật từ **Polar API / Webhook** vào Founding Backers Wall | `P2` | `M` (0.5 ngày) | Tự động hiển thị logo/tên sponsor ngay khi họ thanh toán xong |
 | `B-08` | **Hosted Match API trả phí**: API key, hạn mức theo gói, đếm lượt gọi trong `worker/`, bán qua Polar.sh | `P1` | `L` (chưa ước lượng) | Nguồn thu chính từ công ty fintech; bản tự host vẫn miễn phí |
 | `B-09` | **Gói Pro icon đầu tiên**: bộ icon thanh toán vẽ theo phong cách riêng của AtlasLogo (SVG + Figma + React), giấy phép thương mại | `P2` | `XL` (chưa ước lượng) | Nguồn thu từ designer; không chứa logo thương hiệu hay bản vẽ lại của chúng |
