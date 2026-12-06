@@ -164,8 +164,8 @@ Workflow `.github/workflows/release.yml` tự verify, đăng npm + PyPI (OIDC, k
 
 ## 7. Các điểm tồn đọng nhỏ cần xử lý sớm
 
-- **3 logo màu vẫn là placeholder monogram**: `blue-bottle`, `lieferando`, `greggs` (không có trên Commons/Simple Icons/svgl/vectorlogo.zone, website chặn tải tự động).
-  → Tải SVG từ press kit chính chủ, thêm vào `OFFICIAL_SITE` trong `scripts/sync-logos.mjs` (hoặc lưu file + ghi URL nguồn vào `extra/sources.json`), chạy `npm run verify`.
-- **16 bản mono ngân hàng vẫn là placeholder** (logo gốc là khối màu hoặc chữ sáng, tô một màu sẽ thành mảng đặc): `bnp-paribas`, `qonto`, `chime`, `societe-generale`, `credit-agricole`, `smbc`, `paypay`, `postbank`, `comdirect`, `volksbank`, `lcl`, `natwest`, `us-bank`, `pnc`, `sofi`, `schwab`.
-- **10 logo lấy từ website chính chủ** (`provider: "official-site"`): `qonto`, `mercury`, `boursobank`, `nationwide`, `halifax`, `volksbank`, `costa`, `chipotle`, `trainline`, `doutor`. Nếu website đổi markup, `ONLY=<id> node scripts/sync-logos.mjs` sẽ báo lỗi và giữ nguyên file cũ.
+- **1 logo màu vẫn là placeholder monogram**: `lieferando` (không có trên Commons/Simple Icons/svgl/vectorlogo.zone; website chặn tải tự động bằng Cloudflare).
+  → Tải SVG từ press kit chính chủ (Just Eat Takeaway), lưu file + ghi URL nguồn vào `extra/sources.json`, chạy `npm run verify`.
+- **Bản mono ngân hàng** không có trên Simple Icons được dựng từ logo màu bằng `scripts/derive-mono.mjs`: màu tối thành mực, màu sáng (chữ trắng/vàng trên khối màu) thành lỗ khoét qua `<mask>`. Màu sáng thực ra là một phần logo (vd. lá xanh nhạt của SMBC) thì khai báo trong `LIGHT_IS_INK`. Sau khi đổi logo màu, xem lại bản mono bằng mắt.
+- **12 logo lấy từ website chính chủ** (`provider: "official-site"`): `qonto`, `mercury`, `boursobank`, `nationwide`, `halifax`, `volksbank`, `costa`, `chipotle`, `trainline`, `doutor`, `greggs`, `blue-bottle`. Nếu website đổi markup, `ONLY=<id> node scripts/sync-logos.mjs` sẽ báo lỗi và giữ nguyên file cũ. `bluebottlecoffee.com` trả 403 cho script, nên file đã commit được dựng từ SVG lấy bằng trình duyệt; sync sẽ luôn báo lỗi cho id này, đó là bình thường.
 - **Ảnh Open Graph**: `web/public/og.png` (1200×630) dựng bằng Chrome headless từ logo thật; muốn đổi thì dựng lại ảnh mới, meta nằm trong `web/index.html`.

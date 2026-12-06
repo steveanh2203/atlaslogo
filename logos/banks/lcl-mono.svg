@@ -1,6 +1,74 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="180" height="48" viewBox="0 0 180 48" fill="none">
-  <rect x="2" y="6" width="36" height="36" rx="10" fill="currentColor" fill-opacity="0.14" stroke="currentColor" stroke-width="2"/>
-  <circle cx="32" cy="12" r="4" fill="currentColor" fill-opacity="0.6"/>
-  <text x="20" y="29" text-anchor="middle" fill="currentColor" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="12" font-weight="800">LCL</text>
-  <text x="48" y="30" fill="currentColor" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.02em">LCL</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 88 88">
+<mask id="mono-lcl" maskUnits="userSpaceOnUse" x="0" y="0" width="88" height="88"><g fill="#fff">
+<defs
+     id="bank-lcl-defs1-mono">
+    <polygon
+       id="bank-lcl-path-1-mono"
+       points="5.1595566e-05 0.00222808155 59.0713651 0.00222808155 59.0713651 46 5.1595566e-05 46" />
+  </defs>
+  <g
+     id="bank-lcl-Page-1-mono"
+     stroke="none"
+     stroke-width="1"
+     fill="none"
+     fill-rule="evenodd">
+    <g
+       id="bank-lcl-Erreur-404-V2-mono"
+       transform="translate(-68.000000, -70.000000)">
+      <g
+         id="bank-lcl-Griffe-mono"
+         transform="translate(68.000000, 70.000000)">
+        <rect
+           id="bank-lcl-Rectangle-2-mono"
+           fill="#fff"
+           x="0"
+           y="0"
+           width="88"
+           height="88" />
+        <g
+           id="bank-lcl-Logo-mono/Logo_griffe"
+           transform="translate(12.000000, 22.000000)"
+           style="fill:#000;fill-opacity:1">
+          <path
+             d="M53.5500581,24.036036 L64,24.036036 L64,22.662806 L52.8482583,22.662806 L52.8482583,7.87387387 L48.4102564,7.87387387 L48.4102564,19.7504156 C48.4102564,23.1122007 50.1031631,24.036036 53.5500581,24.036036"
+             id="bank-lcl-Fill-1-mono"
+             fill="#000"
+             style="fill:#000;fill-opacity:1" />
+          <path
+             d="M35.7483454,7.87387387 C27.148451,7.87387387 22.1538462,11.4878332 22.1538462,16.7376345 C22.1538462,21.7614893 27.3347531,24.8648649 34.8327368,24.8648649 C37.4091627,24.8648649 40.0388547,24.4902174 41.8461538,23.8883076 L41.8461538,22.1479802 C40.370863,22.952018 38.1472606,23.5022115 36.0208818,23.5022115 C30.1943169,23.5022115 26.9009962,19.8943055 26.9009962,16.3740409 C26.9009962,12.1531712 30.4672412,9.22060437 35.9818372,9.22060437 C37.8932122,9.22060437 40.0892765,9.68920974 41.7175136,10.5096968 L41.7175136,8.67988563 C39.7695505,8.12600751 37.2538893,7.87387387 35.7483454,7.87387387"
+             id="bank-lcl-Fill-5-mono"
+             fill="#000"
+             style="fill:#000;fill-opacity:1" />
+          <path
+             d="M22.1538462,24.036036 L12.9656968,24.036036 C9.49773803,24.036036 7.79487179,23.1122007 7.79487179,19.7504156 L7.79487179,7.87387387 L12.2602512,7.87387387 L12.2602512,22.662806 L20.8419513,22.662806 C21.1510257,23.0587168 21.8247153,23.7800963 22.1538462,24.036036"
+             id="bank-lcl-Fill-3-mono"
+             fill="#000"
+             style="fill:#000;fill-opacity:1" />
+          <g
+             id="bank-lcl-Group-9-mono"
+             stroke-width="1"
+             style="fill:#000;fill-opacity:1">
+            <mask
+               id="bank-lcl-mask-2-mono"
+               fill="#000">
+              <use
+                 href="#bank-lcl-path-1-mono"
+                 id="bank-lcl-use1-mono" />
+            </mask>
+            <g
+               id="bank-lcl-Clip-8-mono"
+               style="fill:#000;fill-opacity:1" />
+            <path
+               d="M59.0625279,34.5298935 C59.015189,34.4587433 58.9043875,34.5884034 58.9043875,34.5884034 C52.952581,40.6787773 44.0177768,44.5908623 33.8876324,44.5908623 C15.9621719,44.5908623 1.43066765,32.4204091 1.43066765,17.4069473 C1.43066765,10.9215989 4.14304656,5.01366119 8.66939657,0.341207932 C8.66939657,0.341207932 8.80083628,0.209853824 8.80277111,0.103910482 C8.80612482,-0.0889507082 8.66939657,0.0517858357 8.66939657,0.0517858357 C3.40355311,4.88230708 5.1595566e-05,11.708681 5.1595566e-05,18.746681 C5.1595566e-05,34.5536102 14.3727704,46.0000521 32.3720126,46.0000521 C43.15497,46.0000521 52.9899878,41.504953 58.9540482,34.7562448 C58.9540482,34.7562448 59.1094799,34.6014346 59.0625279,34.5298935"
+               id="bank-lcl-Fill-7-mono"
+               fill="#000"
+               mask="url(#bank-lcl-mask-2-mono)"
+               style="fill:#000;fill-opacity:1" />
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</g></mask>
+<rect x="0" y="0" width="88" height="88" fill="currentColor" mask="url(#mono-lcl)"/>
 </svg>

@@ -97,6 +97,19 @@ for (const m of esm.merchants) {
   assert.deepEqual(lost, [], `logos/merchants/${m.id}.svg: ${lost.join(", ")} nearly vanishes into its ${bg} tile`);
 }
 
+// 7. Derived bank monos print in one colour only (no gradient or brand colour left over), with ids of their own so a
+// page can inline them next to the colour logo.
+for (const [rel, src] of Object.entries(JSON.parse(readFileSync(join(root, "extra/sources.json"), "utf8")))) {
+  if (!src.derivedFrom) continue;
+  const mono = readFileSync(join(root, rel), "utf8");
+  const paints = [...mono.matchAll(/(?:fill|stroke)(?:="|:\s*)([^";}]+)/g)].map((p) => p[1].trim().toLowerCase());
+  const stray = paints.filter((p) => !["currentcolor", "none", "#fff", "#000"].includes(p) && !p.startsWith("url(#mono-") && !p.endsWith("-mono)"));
+  assert.deepEqual(stray, [], `${rel}: paints ${stray.join(", ")} are not one-colour`);
+  const colorIds = new Set([...readFileSync(join(root, src.derivedFrom), "utf8").matchAll(/\bid="([^"]+)"/g)].map((m) => m[1]));
+  const shared = [...mono.matchAll(/\bid="([^"]+)"/g)].map((m) => m[1]).filter((id) => colorIds.has(id));
+  assert.deepEqual(shared, [], `${rel}: ids ${shared.join(", ")} clash with ${src.derivedFrom}`);
+}
+
 // Worker: one canonical host, and a real 404 status for paths the site doesn't have.
 {
   const { default: worker } = await import(join(root, "worker/index.js"));

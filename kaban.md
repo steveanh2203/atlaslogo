@@ -16,7 +16,7 @@
 - [x] Đóng gói bộ **AI Agent Skill** (`AGENTS.md`, `CLAUDE.md`, `skills/atlaslogo/SKILL.md`, `.claude-plugin/plugin.json`).
 
 ### 2. Kho tài sản SVG & Đồ hoạ MIT gốc
-- [x] Đồng bộ & làm sạch XML **258 SVG chính thức** từ Wikimedia Commons, VectorLogoZone, svgl.app, Simple Icons và website chính chủ của thương hiệu, kèm nhật ký nguồn `extra/sources.json` (mọi SVG hợp lệ XML, qua kiểm duyệt bảo mật SVG). Bản mono của ngân hàng không có trên Simple Icons được tô lại từ logo màu chính chủ (`scripts/derive-mono.mjs`).
+- [x] Đồng bộ & làm sạch XML **276 SVG chính thức** từ Wikimedia Commons, VectorLogoZone, svgl.app, Simple Icons và website chính chủ của thương hiệu, kèm nhật ký nguồn `extra/sources.json` (mọi SVG hợp lệ XML, qua kiểm duyệt bảo mật SVG). Bản mono của ngân hàng không có trên Simple Icons được in một màu từ logo màu chính chủ (`scripts/derive-mono.mjs`: màu tối thành mực, chữ sáng thành lỗ khoét).
 - [x] Sửa độ tương phản logo `sweetgreen.svg` và giữ nguyên `fill` gốc của `stripe.svg`.
 - [x] Thiết kế **16 Fintech Category Icons** gốc (MIT) tại `logos/categories/`.
 - [x] Vẽ tay **15 tác phẩm City Atlas** gốc (MIT) cho 5 thành phố (`new-york`, `london`, `paris`, `berlin`, `tokyo` — mỗi thành phố 3 bản `line`, `duotone`, `seal`).
@@ -49,7 +49,7 @@
 | ~~`L-02`~~ | ~~GitHub Secrets (Cloudflare, Docker) + branch protection cho `main`~~ ✅ auto-deploy + Docker Cloud Sandbox đã chạy thật | | | |
 | `L-03` | Tạo trang **Polar.sh** (`polar.sh/atlaslogo`) + sản phẩm *Any amount* & gắn `VITE_POLAR_DONATE_URL`, `VITE_WAITLIST_URL` | `P0` | `S` (1h) | Gắn `POLAR_WEBHOOK_SECRET` trên Cloudflare Worker để nhận webhook |
 | ~~`L-04`~~ | ~~Publish bản đầu lên **npm** & **PyPI**~~ ✅ npm `0.1.0`, trusted publisher trên npm + PyPI; `v0.1.1` phát hành qua workflow | | | |
-| `L-05` | Thay 3 logo màu còn là placeholder (`blue-bottle`, `lieferando`, `greggs`; website chặn tải tự động) và 16 bản mono ngân hàng có khối màu/chữ sáng | `P1` | `S` (1–2h) | Tải tay từ press kit, thêm vào `OFFICIAL_SITE` trong `scripts/sync-logos.mjs` hoặc vẽ bản một màu từ nguồn chính chủ |
+| `L-05` | Thay logo `lieferando` còn là placeholder (website chặn tải tự động bằng Cloudflare) | `P2` | `XS` (30') | ✅ `blue-bottle`, `greggs` và 16 bản mono ngân hàng đã xong. Lieferando: tải tay SVG từ press kit Just Eat Takeaway, lưu file + ghi URL nguồn vào `extra/sources.json` |
 | ~~`L-06`~~ | ~~Ảnh Open Graph & meta `og:*`/`twitter:*`~~ ✅ `web/public/og.png` | | | |
 
 ---
