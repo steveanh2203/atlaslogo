@@ -73,6 +73,7 @@ Country codes are `us`, `gb`, `fr`, `de`, `jp` (`uk` is accepted for `gb`).
 
 ### 3. Install Python SDK (100% offline parity)
 ```bash
+python3 -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install atlaslogo
 ```
 ```python

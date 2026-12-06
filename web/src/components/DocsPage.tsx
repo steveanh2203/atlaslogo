@@ -213,7 +213,13 @@ export function DocsPage() {
             <CodeBlock
               id="qs-npm"
               lang="bash"
-              code={`npm install atlaslogo\nnpx atlaslogo copy public/logos   # the SVGs the React, Vue & Svelte components load\n# or Python:\npip install atlaslogo`}
+              code={`npm install atlaslogo\nnpx atlaslogo copy public/logos   # the SVGs the React, Vue & Svelte components load`}
+            />
+            <p>For Python, install into a virtual environment (macOS and recent Linux block a global pip install):</p>
+            <CodeBlock
+              id="qs-pip"
+              lang="bash"
+              code={`python3 -m venv .venv && source .venv/bin/activate   # Windows: .venv\\Scripts\\activate\npip install atlaslogo`}
             />
             <CodeBlock
               id="qs-usage"
