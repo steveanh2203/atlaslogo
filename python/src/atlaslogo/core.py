@@ -213,6 +213,15 @@ def match_merchant(
         for alias in entry["aliases"]:
             a_words = alias["words"]
             joined = "".join(a_words)
+            # A bare 1-3 letter word (au, DM, BT, ANA) is ordinary text abroad ("AU BON PAIN", "DM AUTO REPAIR"),
+            # so a country brand's short alias only counts when the caller says which country the card is from.
+            if (
+                len(joined) <= 3
+                and m["country"] != "global"
+                and allowed_countries is None
+                and re.fullmatch(r"[A-Za-z0-9]+", alias["raw"])
+            ):
+                continue
             if len(joined) <= 2:
                 # Short aliases (H&M, BT, DM) only count as the statement's first words, where real descriptors put them.
                 start = 0 if words[: len(a_words)] == a_words else None

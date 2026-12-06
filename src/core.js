@@ -190,6 +190,9 @@ export function matchMerchant(statement, options = {}) {
 
     for (const alias of entry.aliases) {
       const joined = alias.words.join("");
+      // A bare 1–3 letter word (au, DM, BT, ANA) is ordinary text abroad ("AU BON PAIN", "DM AUTO REPAIR"),
+      // so a country brand's short alias only counts when the caller says which country the card is from.
+      if (joined.length <= 3 && m.country !== "global" && !allowedCountries && /^[a-z0-9]+$/i.test(alias.raw)) continue;
       let start;
       if (joined.length <= 2) {
         // Short aliases (H&M, BT, DM) only count as the statement's first words, where real descriptors put them.
