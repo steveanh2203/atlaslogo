@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "protonvpn",
+  "type": "registry:component",
+  "title": "Proton VPN",
+  "description": "Proton VPN (merchant, ch) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/protonvpn.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzY2REVCMSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjMTExMTExIj4KICAgIDxwYXRoIGQ9Im0xMC4xNzYgMjAuMDU4Ljg1OC0xLjI4IDYuNTEzLTkuODM4Yy41Ny0uODYuMDI2LTIuMDE0LTEuMDA1LTIuMTMxTC4zNzggNC45NWw4LjM3MyAxNS4wNTVhLjg0Ljg0IDAgMCAwIDEuNDI0LjA1MmguMDAxek0yMy41ODYgNy4xNGwtOS42NjIgMTQuNjFjLTEuMDM2IDEuNTY3LTMuMzggMS40NzgtNC4yOTMtLjE2MmwtLjA5My0uMTY4Yy4zLS4wMS41OTQtLjA4Ni44NTUtLjIzNWExLjg1IDEuODUgMCAwIDAgLjYxMi0uNTdsLjg2LTEuMjggNi41MTYtOS44NDRjLjQ2LS42OTQuNTI1LTEuNTYuMTczLTIuMzE0YTIuMzc1IDIuMzc1IDAgMCAwLTEuODk5LTEuMzY0TC40OTMgMy45NTZsLS40NzYtLjA1NEMtLjE2MyAyLjM5MiAxLjEwMS45NSAyLjc4NCAxLjE0M2wxOC45OTEgMi4xNmMxLjg1Ni4yMSAyLjgzNSAyLjI4OSAxLjgxMiAzLjgzOHoiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface ProtonvpnLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function ProtonvpnLogo({ size = 40, radius = 10, alt = \"Proton VPN\", style, ...props }: ProtonvpnLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

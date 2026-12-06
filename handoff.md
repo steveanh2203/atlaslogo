@@ -11,7 +11,7 @@
 ## 1. Tổng quan sản phẩm
 
 **AtlasLogo** là thư viện mã nguồn mở, **offline-first**, **0 runtime dependencies** cung cấp:
-1. **Logo chính thức (SVG/PNG)** của ngân hàng, mạng thẻ thanh toán & thương hiệu tiêu dùng, tổ chức theo **27 Country Packs** (`ae`, `au`, `br`, `ca`, `ch`, `cn`, `de`, `es`, `fr`, `gb`, `hk`, `id`, `in`, `it`, `jp`, `kr`, `mx`, `nl`, `pl`, `sa`, `se`, `sg`, `th`, `tr`, `tw`, `us`, `vn` + `global`: **214 ngân hàng**, **623 thương hiệu**, **18 mạng thẻ**).
+1. **Logo chính thức (SVG/PNG)** của ngân hàng, mạng thẻ thanh toán & thương hiệu tiêu dùng, tổ chức theo **27 Country Packs** (`ae`, `au`, `br`, `ca`, `ch`, `cn`, `de`, `es`, `fr`, `gb`, `hk`, `id`, `in`, `it`, `jp`, `kr`, `mx`, `nl`, `pl`, `sa`, `se`, `sg`, `th`, `tr`, `tw`, `us`, `vn` + `global`: **214 ngân hàng**, **823 thương hiệu**, **18 mạng thẻ**, **1.076 shadcn registry items**).
 2. **Engine làm giàu sao kê thẻ offline (`matchMerchant` / `match_merchant`)** đồng nhất 100% giữa JavaScript và Python — tự động bóc tiền tố aggregator (`SQ *`, `PAYPAL *`, `CRV*`, `TST*`, ...), khớp alias thương hiệu, gắn mã **ISO 18245 MCC**, danh mục chi tiêu và mã màu thương hiệu (0ms latency, không cần API key).
 3. **Tài sản đồ hoạ MIT gốc vẽ riêng cho AtlasLogo**:
    - **16 Fintech Category Icons** (`logos/categories/`)
@@ -33,7 +33,7 @@
 ├── data/
 │   ├── global/               # aggregators.json, networks.json, categories.json, merchants.json, atlas.json
 │   ├── countries/            # 27 quốc gia (country.json, banks.json, merchants.json)
-│   ├── fixtures/             # statements.json (696 mẫu sao kê, mỗi thương hiệu ≥1 dòng, test parity JS + Python)
+│   ├── fixtures/             # statements.json (896 mẫu sao kê, mỗi thương hiệu ≥1 dòng, test parity JS + Python)
 │   └── removed.json          # danh sách blocklist takedown bản quyền (CI fail nếu bị thêm lại)
 ├── logos/
 │   ├── brand/                # atlaslogo-mark.svg (logo chính thức của dự án)
@@ -164,7 +164,7 @@ Workflow `.github/workflows/release.yml` tự verify, đăng npm + PyPI (OIDC, k
 
 ## 7. Các điểm tồn đọng nhỏ cần xử lý sớm
 
-- **73 logo màu vẫn là placeholder monogram** (trên tổng 855 thương hiệu/ngân hàng/mạng thẻ; **782 logo màu đã là SVG chính thức đạt 91.5%**). Khi tìm được nguồn chính thức, thêm vào `scripts/sync-logos.mjs`, chạy `ONLY=<id> node scripts/sync-logos.mjs` rồi `npm run verify`.
+- **73 logo màu vẫn là placeholder monogram** (trên tổng 1.055 thương hiệu/ngân hàng/mạng thẻ; **982 logo màu đã là SVG chính thức đạt 93.1%**). Khi tìm được nguồn chính thức, thêm vào `scripts/sync-logos.mjs`, chạy `ONLY=<id> node scripts/sync-logos.mjs` rồi `npm run verify`.
 - **Bản mono ngân hàng** không có trên Simple Icons được dựng từ logo màu bằng `scripts/derive-mono.mjs`: màu tối thành mực, màu sáng (chữ trắng/vàng trên khối màu) thành lỗ khoét qua `<mask>`. Màu sáng thực ra là một phần logo (vd. lá xanh nhạt của SMBC) thì khai báo trong `LIGHT_IS_INK`. Sau khi đổi logo màu, xem lại bản mono bằng mắt.
 - **12 logo lấy từ website chính chủ** (`provider: "official-site"`): `qonto`, `mercury`, `boursobank`, `nationwide`, `halifax`, `volksbank`, `costa`, `chipotle`, `trainline`, `doutor`, `greggs`, `blue-bottle`. Nếu website đổi markup, `ONLY=<id> node scripts/sync-logos.mjs` sẽ báo lỗi và giữ nguyên file cũ. `bluebottlecoffee.com` trả 403 cho script, nên file đã commit được dựng từ SVG lấy bằng trình duyệt; sync sẽ luôn báo lỗi cho id này, đó là bình thường.
 - **Ảnh Open Graph**: `web/public/og.png` (1200×630) dựng bằng Chrome headless từ logo thật; muốn đổi thì dựng lại ảnh mới, meta nằm trong `web/index.html`.

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "unreal-engine",
+  "type": "registry:component",
+  "title": "Unreal Engine",
+  "description": "Unreal Engine (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/unreal-engine.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzBFMTEyOCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMiAwYTEyIDEyIDAgMTAxMiAxMkExMiAxMiAwIDAwMTIgMHptMCAyMy41MkExMS41MiAxMS41MiAwIDExMjMuNTIgMTIgMTEuNTIgMTEuNTIgMCAwMTEyIDIzLjUyem03LjEzLTkuNzkxYy0uMjA2Ljk5Ny0xLjEyNiAzLjU1Ny00LjA2IDQuOTQybC0xLjE3OS0xLjMyNS0xLjk4OCAyYTcuMzM4IDcuMzM4IDAgMDEtNS44MDQtMi45NzggMi44NTkgMi44NTkgMCAwMC42NS4xMjNjLjMyNi4wMDYuNjc4LS4xMTQuNjc4LS42NnYtNS4zOTRhLjg5Ljg5IDAgMDAtMS4xMTYtLjg5Yy0uOTIuMjEyLTEuNjU2IDIuNTA5LTEuNjU2IDIuNTA5YTcuMzA0IDcuMzA0IDAgMDEyLjUyOC01LjU5NyA3LjQwOCA3LjQwOCAwIDAxMy43My0xLjcyMWMtMS4wMDYuNTczLTEuNTcgMS41MDctMS41NyAyLjI5IDAgMS4yNjIuNzYgMS4xMDkuOTg0LjkyM3Y3LjI4YTEuMTU3IDEuMTU3IDAgMDAuMTQ4LjI1NiAxLjA3NSAxLjA3NSAwIDAwLjg4LjQ0NWMuNzYgMCAxLjc0Ny0uODY4IDEuNzQ3LS44NjhWOS4xNzJjMC0uNi0uNDUyLTEuMzI0LS45MDUtMS41NzIgMCAwIC44MzgtLjE0OSAxLjQ4NC4zNDZhNS41MzcgNS41MzcgMCAwMS4zODctLjQyNWMxLjUwOC0xLjQ4IDIuOTI5LTEuOTAyIDQuMTEyLTIuMTEyIDAgMC0yLjE1MSAxLjY5LTIuMTUxIDMuOTYgMCAxLjY4Ny4wNDMgNS44MDEuMDQzIDUuODAxLjc5OS43NzEgMS45ODYtLjM0MiAzLjA1OS0xLjQ0MVoiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface UnrealEngineLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function UnrealEngineLogo({ size = 40, radius = 10, alt = \"Unreal Engine\", style, ...props }: UnrealEngineLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "activision",
+  "type": "registry:component",
+  "title": "Activision",
+  "description": "Activision (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/activision.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwMDAwMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xLjg4IDguOTFMMCAxNC4yODRoLjk4NWwuMjctLjcxOGgxLjI1MmwuMjY5LjcxOGguOTg1em0zLjIyNC4zNTlsLS41MzcuOTg0aDIuMTV2NC4wM0g3Ljd2LTQuMDNoMS41MjJsMS44ODIgNC44MzcgMS43OTEtNC44MzdoNC41NjdsLS41MzctLjk4NEgxMi4xOGwtMS4wNzQgMi44NjVMOS45NCA5LjI2OXptMTYuMjEgMS4xNjN2My43NjJoLjk4NnYtMS41MjNsMS43IDEuNzAydi0zLjc2aC0uODk2djEuMzQyem0tMTUuOTQuMDljLTEuMDc1IDAtMS44ODEuODA3LTEuODgxIDEuODgxIDAgMS4wNzUuODA2IDEuODggMS44OCAxLjg4LjQ0OCAwIC44OTUtLjE3OSAxLjE2NC0uNDQ3TDYgMTIuOTRjLS4xOC4xOC0uMzU4LjI3LS42MjcuMjdhLjg5Ny44OTcgMCAwIDEtLjg5NS0uODk2YzAtLjQ0OC4zNTgtLjg5Ni44OTUtLjg5Ni4xOCAwIC40NDguMDg5LjUzNy4yNjhsLjYyNy0uNzE1Yy0uMjctLjI2OS0uNzE2LS40NDgtMS4xNjQtLjQ0OHptNy41MjIgMHYzLjY3MmguOTg1di0zLjY3MXptMi4xNDggMGMtLjM1OCAwLS44MDQuMTgtLjgwNC44OTYgMCAuODk2IDEuMDc0IDEuNDMzLjk4NSAxLjc5Mi0uMDkuMTc5LS4yNy4xNzgtLjM1OS4xNzhoLS42MjZ2LjgwNmgxLjA3NGMuNDQ4IDAgLjg5NS0uMjY5Ljg5NS0uODA2IDAtLjk4NS0xLjI1My0xLjYxMS0uOTg0LTEuOTcgMC0uMDkuMTc4LS4wOS4xNzgtLjA5aC42Mjh2LS44MDV6bTEuMjU1IDB2My42NzJoLjk4NHYtMy42NzF6bTMuMDQ1IDBjLTEuMDc1IDAtMS44OC44MDctMS44OCAxLjg4MSAwIC45ODUuODA1IDEuODggMS44OCAxLjg4IDEuMDc0IDAgMS44OC0uODA1IDEuODgtMS44OCAwLTEuMDc0LS44MDYtMS44OC0xLjg4LTEuODh6bS0xMS4wMTYuMDl2My42NzJoLjk4NnYtMy42NzJ6bTExLjAxNi44OTZjLjQ0OCAwIC44OTUuMzU4Ljg5NS44OTVhLjg5Ny44OTcgMCAwIDEtLjg5NS44OTZjLS41MzggMC0uOTg1LS4zNTgtLjg5Ni0uODk2IDAtLjQ0OC4zNTgtLjg5NS44OTYtLjg5NXptLTE3LjQ2NC4xNzhsLjI3Ljg5NmgtLjU0eiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface ActivisionLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function ActivisionLogo({ size = 40, radius = 10, alt = \"Activision\", style, ...props }: ActivisionLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

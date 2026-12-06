@@ -14,5 +14,12 @@
   {"id":"transavia","name":"Transavia","mark":"TRA","background":"#05CE78","foreground":"#000000","domain":"transavia.com","category":"travel","mccs":["4511"],"aliases":["transavia.com","transavia airlines"]},
   {"id":"miro","name":"Miro","mark":"MIRO","background":"#050038","foreground":"#FFFFFF","domain":"miro.com","category":"software","mccs":["5734","7372"],"aliases":["miro","miro.com"]},
   {"id":"framer","name":"Framer","mark":"FRAM","background":"#0055FF","foreground":"#FFFFFF","domain":"framer.com","category":"software","mccs":["5734","7372"],"aliases":["framer","framer.com"]},
-  {"id":"funda","name":"funda","mark":"FUND","background":"#60C5F8","foreground":"#111111","domain":"funda.nl","category":"housing","mccs":["5200","6513"],"aliases":["funda.nl","funda makelaar"]}
+  {"id":"funda","name":"funda","mark":"FUND","background":"#60C5F8","foreground":"#111111","domain":"funda.nl","category":"housing","mccs":["5200","6513"],"aliases":["funda.nl","funda makelaar"]},
+  {"id":"adyen","name":"Adyen","mark":"ADYE","background":"#0ABF53","foreground":"#111111","domain":"adyen.com","category":"finance","mccs":["6211","6012"],"aliases":["adyen","adyen.com"]},
+  {"id":"philips-hue","name":"Philips Hue","mark":"PHIL","background":"#0065D3","foreground":"#FFFFFF","domain":"philips-hue.com","category":"housing","mccs":["5200","5712"],"aliases":["philips hue","philipshue","philips-hue.com"]},
+  {"id":"elastic","name":"Elastic","mark":"ELAS","background":"#005571","foreground":"#FFFFFF","domain":"elastic.co","category":"cloud","mccs":["7372","5734"],"aliases":["elastic","elastic.co"]},
+  {"id":"wetransfer","name":"WeTransfer","mark":"WETR","background":"#409FFF","foreground":"#FFFFFF","domain":"wetransfer.com","category":"software","mccs":["5734","7372"],"aliases":["wetransfer","wetransfer.com"]},
+  {"id":"surfshark","name":"Surfshark","mark":"SURF","background":"#1EBFBF","foreground":"#111111","domain":"surfshark.com","category":"software","mccs":["5734","7372"],"aliases":["surfshark","surfshark.com"]},
+  {"id":"sketch","name":"Sketch","mark":"SKET","background":"#F7B500","foreground":"#111111","domain":"sketch.com","category":"software","mccs":["5734","7372"],"aliases":["sketch","sketch.com"]},
+  {"id":"blender","name":"Blender","mark":"BLEN","background":"#E87D0D","foreground":"#FFFFFF","domain":"blender.org","category":"software","mccs":["5734","7372"],"aliases":["blender","blender.org"]}
 ]

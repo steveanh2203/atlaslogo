@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "aer-lingus",
+  "type": "registry:component",
+  "title": "Aer Lingus",
+  "description": "Aer Lingus (merchant, gb) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/aer-lingus.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwNjI3MiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0yMy44NTcgMTMuNTExYy0uNDggMS41NDUtMi4wODEgMi45OTUtNC4wMDIgMy4yOTYuMzEuNDguNDUyIDEuMDc0LjM3NyAxLjczMy0uMjA4IDEuNzg5LTEuOTIxIDMuMjMtMy43NTggMy4yNDktMS4yNDMuMDA5LTIuOTI4LS41MjgtNC4xMTUtMi40MDItMS4wNjQtMS42NjYtMS4yMTUtNC4zMTMtMS4xNC01LjExMy0xLjI5OSAxLjMyOC0yLjEwOSAyLjYxOC0yLjQ5NSAzLjUxMi0uODY2IDIuMDI1LTEuMTk2IDQuNDkyLTEuMTc3IDUuNjUgMCAwLS4xNi4xNTEtLjMxLjE4LS40OC0uMDg1LS44OTUtLjI2NC0xLjIwNi0uNTM3LS4zNzYtLjM0LS40NjEtLjY2LS40NjEtLjY2LjU3NC0yLjg3MiAxLjQ4OC00LjY2IDIuODUzLTYuNzA0IDEuODM2LTIuNzYgNC42Ny00LjQ2NCA4LjAzMi01LjQ5IDIuNDMtLjc0NCA0Ljk1NC0uOTA0IDYuNjg2LjU2NS45MzMuNzcyLjk4OSAxLjg4My43MTYgMi43MjF6TTkuNTQ0IDExLjk4NmMtLjU3NS45Ni0yLjE0NyAyLjUwNS0zLjM5IDMuMzA1LTIuNTkgMS42NTctNC40NTQgMS43Ny01LjM4NyAxLjE3N2ExLjQ1MSAxLjQ1MSAwIDAgMS0uMjkyLS4yMzVjLS43MjUtLjc2My0uNjAyLTIuMTE5LjI0NS0zLjIzLjQxNS0uNTQ2Ljk1MS0uOTMyIDEuNDctMS4xMTEtLjQwNi0uMTg5LS42NzktLjU4NC0uNzM1LTEuMTQtLjExMy0xLjExLjcyNS0yLjU3IDEuODgzLTMuMTY0IDEuMDE3LS41MTggMy4yMTEtMS4wMzYgNC44MjEgMS4zNjYuNjMxLjkzMiAxLjE5NiAyLjI2IDEuMzg1IDMuMDMyek0yMC4xODQgMS44OWMtLjE0LTEuMzg0LTEuNjItMS44OTMtMy4yNDgtMS4xOTYtLjc3Mi4zMy0xLjQ1Ljg4NS0xLjkzIDEuNTE2LjA3NS0uNjMtLjEwNC0xLjE4Ni0uNTU2LTEuNTE2LS44OTUtLjY1LTIuNTI0LS4xNy0zLjYzNSAxLjAzNi0uMzg2LjQyNC0xLjY0OCAxLjk1LTEuNzE0IDQuMTktLjAyOCAxLjA4My40NTIgMy40ODUgMi4wMzQgNS4xNDIgNC4yMTktMS41OTEgNi40ODgtNC4wMyA3LjM1NC01LjAzOC45OTktMS4xNjggMS40MjItMi4xOTQgMS42MDEtMi45NDcuMTMyLS41OTQuMTEzLTEuMDE3LjA5NC0xLjE4N3oiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface AerLingusLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function AerLingusLogo({ size = 40, radius = 10, alt = \"Aer Lingus\", style, ...props }: AerLingusLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

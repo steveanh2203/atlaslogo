@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "rottentomatoes",
+  "type": "registry:component",
+  "title": "Rotten Tomatoes",
+  "description": "Rotten Tomatoes (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/rottentomatoes.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZBMzIwQSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik01Ljg2NiAwTDQuMzM1IDEuMjYybDIuMDgyIDEuOGMtMi42MjktLjk4OS00Ljg0MiAxLjQtNS4wMTIgMi4zMzggMS4zODQtLjMyMyAyLjI0LS40MjIgMy4zNDQtLjMzNS03LjA0MiA0LjYzNC00Ljk3OCAxMy4xNDgtMS40MzQgMTYuMDk0IDUuNzg0IDQuNjEyIDEzLjc3IDMuMjAyIDE3LjkxLTEuMzE2QzI3LjI2IDEzLjM2MyAyMi45OTMuNjUgMTAuODYgMi43NjZjLjEwNy0xLjE3LjYzMy0xLjUwMyAxLjI0My0xLjYwMi0uODktMS40OTMtMy42Ny0uNzM0LTQuNTU2IDEuMzc0QzcuNTIgMi42MDIgNS44NjYgMCA1Ljg2NiAwek00LjQyMiA3LjIxN0g2LjljMi42NzMgMCAyLjg5OC4wMTIgMy41NS4yMDIgMS4wNi4zMDcgMS44NjguOTczIDIuMzEzIDEuOTA0LjA1LjEwNi4wOTIuMjA2LjEzLjMwNWw3LjYyMy4wMDguMDI3IDIuOTEyLTIuNzQ1LS4wMjR2Ny41NDlsLTIuOTgyLS4wMTZ2LTcuNTIybC0yLjEyNy4wMTZhMi45MiAyLjkyIDAgMCAxLTEuMDU2IDEuMTM0Yy0uMjg3LjE3Ni0uMy4xOS0uMjU0LjI2NC4xMjcuMiAyLjEyNSAzLjY0MiAyLjEyNSAzLjY1OWwtMy4zOS4wMTktMi4wMTMtMy4zNzZjLS4wMzQtLjA0Ny0uMTIyLS4wNjgtLjM0NC0uMDg0bC0uMjk3LS4wMi4wMzcgMy40OC0zLjA3NS0uMDM4em0zLjAxNiAyLjI4OGwuMDI0LjMzOGMuMDE0LjE4Ni4wMjQuNzI5LjAyNCAxLjIwNnYuODY3bC41ODItLjAyNWMuMzItLjAxMy42OTUtLjA0OS44MzMtLjA3OC42OTQtLjE0NiAxLjA0OC0uNDc4IDEuMDg3LTEuMDE4LjAyNy0uMzc4LS4wNjMtLjYzNi0uMzAzLS44Ny0uMzE4LS4zMDktLjc2MS0uNDE2LTEuNzMzLS40MThaIi8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface RottentomatoesLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function RottentomatoesLogo({ size = 40, radius = 10, alt = \"Rotten Tomatoes\", style, ...props }: RottentomatoesLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

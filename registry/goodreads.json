@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "goodreads",
+  "type": "registry:component",
+  "title": "Goodreads",
+  "description": "Goodreads (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/goodreads.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzM3MjIxMyIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMS40MyAyMy45OTVjLTMuNjA4LS4yMDgtNi4yNzQtMi4wNzctNi40NDgtNS4wNzguNjk1LjAwNyAxLjM3NS0uMDEzIDIuMDctLjAwNi4yMjQgMS4zNDIgMS4wNjUgMi40MyAyLjY4MyAzLjAyNiAxLjU4My40OTYgMy43MzcuNDYgNS4wODItLjE3NCAxLjM1MS0uNjM2IDIuMTQ1LTEuODIyIDIuNTAzLTMuNTc3LjIxMi0xLjA0Mi4yMzYtMS43MzQuMjMxLTIuOTJsLS4wMDUtMS42MzFoLS4wNTljLTEuMjQ1IDIuNTY0LTMuMzE1IDMuNTMtNS41OSAzLjQ3NS01Ljc0LS4wNTQtNy42OC00LjUzNC03LjUyOC04LjYwNi4wMS01LjI0MSAzLjIyLTguNTM3IDcuNTU3LTguNDk1IDIuMzU0LS4xNCA0LjYwNSAxLjM2MiA1LjU1NCAzLjM3bC4wNTkuMDAyLjAwMi0yLjkxOCAyLjA5OS4wMDQtLjAwMiAxNS43MTdjLS4xOTMgNy4wNC00LjM3NiA3Ljg5LTguMjA5IDcuODExem02LjEtMTUuNjMzYy0uMDk2LTMuMjYtMS42MDEtNi42Mi01LjUwMy02LjY0NS0zLjk1NC0uMDE3LTUuNjI1IDMuNTkyLTUuNjA0IDYuODUtLjAxMyAzLjQzOSAxLjY0MyA2LjMwNSA0LjcwMyA2Ljc2MiA0LjUzMi41OTEgNi41NTEtMy40MTEgNi40MDQtNi45Njd6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface GoodreadsLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function GoodreadsLogo({ size = 40, radius = 10, alt = \"Goodreads\", style, ...props }: GoodreadsLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

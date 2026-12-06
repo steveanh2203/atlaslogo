@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "obsidian",
+  "type": "registry:component",
+  "title": "Obsidian",
+  "description": "Obsidian (merchant, ca) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/obsidian.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzdDM0FFRCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xOS4zNTUgMTguNTM4YTY4Ljk2NyA2OC45NTkgMCAwIDAgMS44NTgtMi45NTQuODEuODEgMCAwIDAtLjA2Mi0uOWMtLjUxNi0uNjg1LTEuNTA0LTIuMDc1LTIuMDQyLTMuMzYyLS41NTMtMS4zMjEtLjYzNi0zLjM3NS0uNjQtNC4zNzdhMS43MDcgMS43MDcgMCAwIDAtLjM1OC0xLjA1bC0zLjE5OC00LjA2NGEzLjc0NCAzLjc0NCAwIDAgMS0uMDc2LjU0M2MtLjEwNi41MDMtLjMwNyAxLjAwNC0uNTM2IDEuNS0uMTM0LjI5LS4yOS42LS40NDYuOTE0bC0uMzEuNjI2Yy0uNTE2IDEuMDY4LS45OTcgMi4yMjctMS4xMzIgMy41OS0uMTI0IDEuMjYuMDQ2IDIuNzMuODE1IDQuNDgxLjEyOC4wMTEuMjU3LjAyNS4zODYuMDQ0YTYuMzYzIDYuMzYzIDAgMCAxIDMuMzI2IDEuNTA1Yy45MTYuNzkgMS43NDQgMS45MjIgMi40MTUgMy41ek04LjE5OSAyMi41NjljLjA3My4wMTIuMTQ2LjAyLjIyLjAyLjc4LjAyNCAyLjA5NS4wOTIgMy4xNi4yOS44Ny4xNiAyLjU5My42NCA0LjAxIDEuMDU1IDEuMDgzLjMxNiAyLjE5OC0uNTQ4IDIuMzU1LTEuNjY0LjExNC0uODE0LjMzLTEuNzM1LjcyNS0yLjU4bC0uMDEuMDA1Yy0uNjctMS44Ny0xLjUyMi0zLjA3OC0yLjQxNi0zLjg0OWE1LjI5NSA1LjI5NSAwIDAgMC0yLjc3OC0xLjI1N2MtMS41NC0uMjE2LTIuOTUyLjE5LTMuODQuNDUuNTMyIDIuMjE4LjM2OCA0LjgyOS0xLjQyNSA3LjUzMXpNNS41MzMgOS45MzhjLS4wMjMuMS0uMDU2LjE5Ny0uMDk4LjI5TDIuODIgMTYuMDU5YTEuNjAyIDEuNjAyIDAgMCAwIC4zMTMgMS43NzJsNC4xMTYgNC4yNGMyLjEwMy0zLjEwMSAxLjc5Ni02LjAyLjgzNi04LjMtLjcyOC0xLjczLTEuODMyLTMuMDgxLTIuNTUtMy44MzF6TTkuMzIgMTQuMDFjLjYxNS0uMTgzIDEuNjA2LS40NjUgMi43NDUtLjUzNC0uNjgzLTEuNzI1LS44NDgtMy4yMzMtLjcxNi00LjU3Ny4xNTQtMS41NTIuNy0yLjg0NyAxLjIzNS0zLjk1LjExMy0uMjM1LjIyMy0uNDU0LjMyOC0uNjY0LjE0OS0uMjk3LjI4OC0uNTc3LjQxOS0uODYuMjE3LS40Ny4zNzktLjg4NS40Ni0xLjI3LjA4LS4zOC4wOC0uNzItLjAxNC0xLjA0My0uMDk1LS4zMjUtLjI5Ny0uNjc1LS42OC0xLjA2YTEuNiAxLjYgMCAwIDAtMS40NzUuMzZsLTQuOTUgNC40NTJhMS42MDIgMS42MDIgMCAwIDAtLjUxMy45NTJsLS40MjcgMi44M2MuNjcyLjU5IDIuMzI4IDIuMzE2IDMuMzM1IDQuNzExLjA5LjIxLjE3NS40My4yNTMuNjUzeiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface ObsidianLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function ObsidianLogo({ size = 40, radius = 10, alt = \"Obsidian\", style, ...props }: ObsidianLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

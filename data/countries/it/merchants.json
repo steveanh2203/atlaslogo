@@ -11,5 +11,6 @@
   {"id":"windtre","name":"WindTre","mark":"W3","background":"#FF6B00","foreground":"#1A1A1A","domain":"windtre.it","category":"utilities","mccs":["4814"],"aliases":["wind tre","windtre spa","windtre.it"]},
   {"id":"enilive","name":"Enilive","mark":"ENI","background":"#FFD100","foreground":"#1A1A1A","domain":"enilive.it","category":"transport","mccs":["5541","5542"],"aliases":["eni station","eni spa","enilive station","eni live","enistation"]},
   {"id":"mediaworld","name":"MediaWorld","mark":"MW","background":"#DF0000","foreground":"#FFFFFF","domain":"mediaworld.it","category":"shopping","mccs":["5732"],"aliases":["mediaworld.it","mediaworld italia"]},
-  {"id":"lavazza","name":"Lavazza","mark":"LAVA","background":"#182C54","foreground":"#FFFFFF","domain":"lavazza.it","category":"coffee","mccs":["5814"],"aliases":["lavazza","lavazza.it"]}
+  {"id":"lavazza","name":"Lavazza","mark":"LAVA","background":"#182C54","foreground":"#FFFFFF","domain":"lavazza.it","category":"coffee","mccs":["5814"],"aliases":["lavazza","lavazza.it"]},
+  {"id":"satispay","name":"Satispay","mark":"SATI","background":"#E53935","foreground":"#FFFFFF","domain":"satispay.com","category":"transfers","mccs":["4829","6012"],"aliases":["satispay","satispay.com"]}
 ]

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "adyen",
+  "type": "registry:component",
+  "title": "Adyen",
+  "description": "Adyen (merchant, nl) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/adyen.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzBBQkY1MyIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjMTExMTExIj4KICAgIDxwYXRoIGQ9Ik0xMS42NDcwMyA5Ljg4MjQ1djIuOTMzNzdjMCAuMTM0MDUuMTA4NjcuMjQyNzEuMjQyNzIuMjQyNzFoLjQ2MzE2VjkuODgyNDVoMS43NjQ3NHY1LjE1MDNjMCAuNDY5MTYtLjM4MDMzLjg0OTUtLjg0OTUuODQ5NUg5Ljk0MzAzdi0xLjIzNTA3aDIuNDA5OTF2LS41Mjk0MmgtMS42MjEwOGMtLjQ2OTE3IDAtLjg0OTUtLjM4MDMzLS44NDk1LS44NDk1VjkuODgyNDVoMS43NjQ2N1ptLTguMjYxMjQuMDAwMDFjLjQ2OTE3IDAgLjg0OTUuMzgwMzQuODQ5NS44NDk1djMuMzg1OEguODQ5NWMtLjQ2OTE2IDAtLjg0OTUtLjM4MDMzLS44NDk1LS44NDk1di0uOTQ4MDVjMC0uNDY5MTcuMzgwMzQtLjg0OTUuODQ5NS0uODQ5NWguOTE1MjF2MS4zNDU1YzAgLjEzNDA2LjEwODY3LjI0MjcyLjI0MjcyLjI0MjcyaC40NjMxNlYxMS4xODRjMC0uMTM0MDUtLjEwODY3LS4yNDI3MS0uMjQyNzItLjI0MjcxbC0yLjE2NzE5LS4wMDAwMlY5Ljg4MjQ2Wm01Ljc5MDY4LTEuNzY0NzF2Ni4wMDAwMUg1Ljc5MDY4Yy0uNDY5MTcgMC0uODQ5NS0uMzgwMzMtLjg0OTUtLjg0OTV2LTIuNTM2MzFjMC0uNDY5MTcuMzgwMzMtLjg0OTUuODQ5NS0uODQ5NWguOTE1MTV2Mi45MzM3N2MwIC4xMzQwNS4xMDg2Ny4yNDI3MS4yNDI3Mi4yNDI3MWguNDYzMTZsLjAwMDA1LTQuOTQxMThoMS43NjQ3MVptOS4wMzI4NiAxLjc2NDcxYS44NDk1Ljg0OTUgMCAwIDEgLjg0OTUuODQ5NXYuOTQ4MDVjMCAuNDY5MTctLjM4MDMzLjg0OTUtLjg0OTUuODQ5NWgtLjkxNTJ2LTEuMzQ1NWMwLS4xMzQwNC0uMTA4NjgtLjI0MjctLjI0MjcyLS4yNDI3aC0uNDYzMTd2MS44NzQ5YzAgLjEzNDA2LjEwODY3LjI0MjcyLjI0MjcyLjI0MjcyaDIuMTY3MTl2MS4wNTg4M2gtMy4zMjUxMWMtLjQ2OTE3IDAtLjg0OTUtLjM4MDMzLS44NDk1LS44NDk1di0zLjM4NThabTQuOTQxMTcgMGMuNDY5MTYgMCAuODQ5NS4zODAzNC44NDk1Ljg0OTV2My4zODU4aC0xLjc2NDdWMTEuMTg0Yy0uMDAwNC0uMTMzODgtLjEwODg0LS4yNDIzMi0uMjQyNzItLjI0MjcyaC0uNDYzMTZ2My4xNzY1SDE5Ljc2NDdWOS44ODI0NVoiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface AdyenLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function AdyenLogo({ size = 40, radius = 10, alt = \"Adyen\", style, ...props }: AdyenLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

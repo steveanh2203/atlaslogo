@@ -22,5 +22,14 @@
   {"id":"ovhcloud","name":"OVHcloud","mark":"OVHC","background":"#123F6D","foreground":"#FFFFFF","domain":"ovhcloud.com","category":"cloud","mccs":["7372","5734"],"aliases":["ovhcloud","ovh sas","ovh.com"]},
   {"id":"scaleway","name":"Scaleway","mark":"SCAL","background":"#4F0599","foreground":"#FFFFFF","domain":"scaleway.com","category":"cloud","mccs":["7372","5734"],"aliases":["scaleway","scaleway.com"]},
   {"id":"axa","name":"AXA","mark":"AXA","background":"#00008F","foreground":"#FFFFFF","domain":"axa.fr","category":"finance","mccs":["6211","6012"],"aliases":["axa assurance","axa insurance","axa fr"]},
-  {"id":"europcar","name":"Europcar","mark":"EURO","background":"#0E8102","foreground":"#FFFFFF","domain":"europcar.fr","category":"transport","mccs":["7512","4121"],"aliases":["europcar","europcar.fr"]}
+  {"id":"europcar","name":"Europcar","mark":"EURO","background":"#0E8102","foreground":"#FFFFFF","domain":"europcar.fr","category":"transport","mccs":["7512","4121"],"aliases":["europcar","europcar.fr"]},
+  {"id":"dailymotion","name":"Dailymotion","mark":"DAIL","background":"#0A0A0A","foreground":"#FFFFFF","domain":"dailymotion.com","category":"entertainment","mccs":["7832","7922"],"aliases":["dailymotion","dailymotion.com"]},
+  {"id":"dior","name":"Dior","mark":"DIOR","background":"#000000","foreground":"#FFFFFF","domain":"dior.com","category":"shopping","mccs":["5311","5999"],"aliases":["dior","dior.com"]},
+  {"id":"algolia","name":"Algolia","mark":"ALGO","background":"#003DFF","foreground":"#FFFFFF","domain":"algolia.com","category":"cloud","mccs":["7372","5734"],"aliases":["algolia","algolia.com"]},
+  {"id":"huggingface","name":"Hugging Face","mark":"HUGG","background":"#FFD21E","foreground":"#111111","domain":"huggingface.co","category":"cloud","mccs":["7372","5734"],"aliases":["hugging face","huggingface","huggingface.co"]},
+  {"id":"dashlane","name":"Dashlane","mark":"DASH","background":"#0E353D","foreground":"#FFFFFF","domain":"dashlane.com","category":"software","mccs":["5734","7372"],"aliases":["dashlane","dashlane.com"]},
+  {"id":"brevo","name":"Brevo","mark":"BREV","background":"#0B996E","foreground":"#FFFFFF","domain":"brevo.com","category":"software","mccs":["5734","7372"],"aliases":["brevo","brevo.com"]},
+  {"id":"strapi","name":"Strapi","mark":"STRA","background":"#4945FF","foreground":"#FFFFFF","domain":"strapi.io","category":"software","mccs":["5734","7372"],"aliases":["strapi","strapi.io"]},
+  {"id":"gandi","name":"Gandi","mark":"GAND","background":"#6640FE","foreground":"#FFFFFF","domain":"gandi.net","category":"software","mccs":["5734","7372"],"aliases":["gandi","gandi.net"]},
+  {"id":"doctolib","name":"Doctolib","mark":"DOCT","background":"#0596DE","foreground":"#FFFFFF","domain":"doctolib.fr","category":"health","mccs":["5912","7997"],"aliases":["doctolib","doctolib.fr"]}
 ]

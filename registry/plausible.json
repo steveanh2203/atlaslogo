@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "plausible",
+  "type": "registry:component",
+  "title": "Plausible",
+  "description": "Plausible (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/plausible.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzU4NTBFQyIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMi4xODM1LjAwMTdjLS42Mzc4LS4wMDk3LTEuMjg4NC4wMjItMS43MjQ2LjA5OTZDOC42MDEuNDI0IDcuMDM1IDEuMjExNiA1LjczODQgMi40NzgyIDQuNDA2IDMuNzgwNiAzLjU4MiA1LjI5OSAzLjE4MTggNy4xOTI5bC0uMTM4Ny42NDQ1Yy0uMDExOCA1LjM4NzItLjAyMzMgMTAuNzc0NC0uMDM1IDE2LjE2MTcuMjkxNC4wMDgxLjU5MS0uMDM5Mi44NDE2LS4wNjA2IDIuMzQ4LS4yODY4IDQuMzQ0Mi0xLjcwODMgNS40MzE1LTMuODY1MS4yNzQ5LS41NDk3LjQ3Mi0xLjE4Mi42MDk0LTEuOTcwNy4xMTM1LS42NjkxLjExOTUtLjg5MTUuMTAxNi00LjM4MDdsLS4wMTc2LTMuNjczNy4xNDI1LS4zNTc0Yy4xOTcyLS40OS43NDI1LTEuMDM1MiAxLjIzMjQtMS4yMzI0bC4zNTc0LS4xNDI2IDMuMzQ1Ny0uMDA1OGMxLjg0MDEgMCAzLjQ1NDUtLjAyNSAzLjU4LS4wNDg5LjU4NTQtLjExMzUgMS4yMTE4LS42MDI3IDEuNDYyOC0xLjE0NjQuMDcxNy0uMTQ5NC4xNjcxLS40NDE1LjIwOS0uNjM4Ny4wNjU3LS4zMjg2LjA2MDQtLjQxODYtLjAzNTItLjc4OS0uMjk4Ny0xLjA5OTMtMS4zNTAzLTIuNjIzNC0yLjQyNTctMy41MTM2QzE2LjYyNDcgMS4xNjM4IDE1LjI3OTguNDg4NyAxMy44MjguMTQ4MmMtLjM4MjQtLjA4NjYtMS4wMDY3LS4xMzY4LTEuNjQ0NS0uMTQ2NXptOC41MzY5IDYuODAwNmMtLjA1MDYuMTc5OC0uMDk4LjM2NjItLjE3Mi41MjE1LS4zMzU4LjcyNzgtMS4wMzgyIDEuMjc3Ni0xLjgyMjEgMS40Mjk2LTMuNjczNy4wNTY2LTIuNTM5Mi4wNTYxLTMuNjczNy4wNTY2bC0zLjI0OC4wMDU5LS4yNjk1LjEwNzRjLS4zMTM1LjEyNjItLjgyNy42Mzk3LS45NTMxLjk1MzFsLS4xMDc0LjI2NzYuMDE3NSAzLjU3NmMuMDE0OSAyLjg4ODguMDA3IDMuNTgyMS0uMDYwNSA0LjEyNWE4Ljk5MTggOC45OTE4IDAgMCAwIDEuNTY4My4xMzg2YzQuOTY2Mi4wMDAxIDguOTkyLTQuMDI1OCA4Ljk5Mi04Ljk5MmE4Ljk5MTggOC45OTE4IDAgMCAwLS4yNzE1LTIuMTg5M1oiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface PlausibleLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function PlausibleLogo({ size = 40, radius = 10, alt = \"Plausible\", style, ...props }: PlausibleLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

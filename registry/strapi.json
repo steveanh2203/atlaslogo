@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "strapi",
+  "type": "registry:component",
+  "title": "Strapi",
+  "description": "Strapi (merchant, fr) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/strapi.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzQ5NDVGRiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik04LjMyIDBjLTMuOTIyIDAtNS44ODIgMC03LjEgMS4yMTlDMCAyLjQzOCAwIDQuMzk5IDAgOC4zMnY3LjM2YzAgMy45MjIgMCA1Ljg4MiAxLjIxOSA3LjEwMUMyLjQzOCAyNCA0LjM5OSAyNCA4LjMyIDI0aDcuMzZjMy45MjIgMCA1Ljg4MiAwIDcuMTAxLTEuMjE5QzI0IDIxLjU2MiAyNCAxOS42MDEgMjQgMTUuNjhWOC4zMmMwLTMuOTIyIDAtNS44ODItMS4yMTktNy4xMDFDMjEuNTYyIDAgMTkuNjAxIDAgMTUuNjggMEg4LjMyem0uNDEgNy4yOGg3LjgzYS4xNi4xNiAwIDAgMSAuMTYuMTZ2Ny44M2gtMy44N3YtMy43MWEuNDEuNDEgMCAwIDAtLjMxMy0uMzk4bC0uMDg2LS4wMTJoLTMuNzJWNy4yOHptLS41LjI1djMuODdINC41NTNhLjA4LjA4IDAgMCAxLS4wNTctLjEzNkw4LjIzIDcuNTI5em0uMjUgNC4xMmgzLjg3djMuODdIOC42NGEuMTYuMTYgMCAwIDEtLjE2LS4xNnYtMy43MXptNC4xMiA0LjEyaDMuODdsLTMuNzM0IDMuNzM0YS4wOC4wOCAwIDAgMS0uMTM2LS4wNTdWMTUuNzd6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface StrapiLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function StrapiLogo({ size = 40, radius = 10, alt = \"Strapi\", style, ...props }: StrapiLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

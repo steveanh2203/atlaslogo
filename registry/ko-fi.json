@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "ko-fi",
+  "type": "registry:component",
+  "title": "Ko-fi",
+  "description": "Ko-fi (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/ko-fi.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZGNjQzMyIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMS4zNTEgMi43MTVjLTIuNyAwLTQuOTg2LjAyNS02LjgzLjI2QzIuMDc4IDMuMjg1IDAgNS4xNTQgMCA4LjYxYzAgMy41MDYuMTgyIDYuMTMgMS41ODUgOC40OTMgMS41ODQgMi43MDEgNC4yMzMgNC4xODIgNy42NjIgNC4xODJoLjgzYzQuMjA5IDAgNi40OTQtMi4yMzQgNy42MzctNGE5LjUgOS41IDAgMCAwIDEuMDkxLTIuMzM4QzIxLjc5MiAxNC42ODggMjQgMTIuMjIgMjQgOS4yMDh2LS40MTVjMC0zLjI0Ny0yLjEzLTUuNTA3LTUuNzkyLTUuODctMS41NTgtLjE1Ni0yLjY1LS4yMDgtNi44NTctLjIwOG0wIDEuOTQ3YzQuMjA4IDAgNS4wOS4wNTIgNi41NzEuMTgyIDIuNjI0LjMxMSA0LjEzIDEuNTg0IDQuMTMgNHYuMzljMCAyLjE1Ni0xLjc5MiAzLjg0NC0zLjg3IDMuODQ0aC0uOTM1bC0uMTU2LjY0OWMtLjIwOCAxLjAxMy0uNTk3IDEuODE4LTEuMDM5IDIuNTQ2LS45MDkgMS40MjgtMi41NDUgMy4wNjQtNS45MjIgMy4wNjRoLS44MDVjLTIuNTcxIDAtNC44MzEtLjg4My02LjA3OC0zLjE5NS0xLjA5LTItMS4yOTgtNC4xNTUtMS4yOTgtNy41MDYgMC0yLjE4MS44NTctMy40MDIgMy4wMTItMy43MTQgMS41MzMtLjIzMyAzLjU1OS0uMjYgNi4zOS0uMjZtNi41NDcgMi4yODdjLS40MTYgMC0uNjUuMjM0LS42NS41NDZ2Mi45MzVjMCAuMzExLjIzNC41NDUuNjUuNTQ1IDEuMzI0IDAgMi4wNTEtLjc1NCAyLjA1MS0ycy0uNzI3LTIuMDI2LTIuMDUyLTIuMDI2bS0xMC4zOS4xODJjLTEuODE4IDAtMy4wMTMgMS40OC0zLjAxMyAzLjE0MiAwIDEuNTMzLjg1OCAyLjg1NyAxLjk0OSAzLjg5Ny43MjcuNzAxIDEuODcgMS40MjkgMi42NDkgMS44OTZhMS40NyAxLjQ3IDAgMCAwIDEuNTA3IDBjLjc4LS40NjcgMS45MjItMS4xOTUgMi42MjMtMS44OTYgMS4xMTctMS4wMzkgMS45NzQtMi4zNjQgMS45NzQtMy44OTcgMC0xLjY2Mi0xLjI0Ny0zLjE0Mi0zLjAzOS0zLjE0Mi0xLjA2NSAwLTEuNzkyLjU0NS0yLjMzOCAxLjI5OC0uNDkzLS43NTMtMS4yNDYtMS4yOTgtMi4zMTItMS4yOTgiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface KoFiLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function KoFiLogo({ size = 40, radius = 10, alt = \"Ko-fi\", style, ...props }: KoFiLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

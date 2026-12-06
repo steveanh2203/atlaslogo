@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "kickstarter",
+  "type": "registry:component",
+  "title": "Kickstarter",
+  "description": "Kickstarter (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/kickstarter.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzA1Q0U3OCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjMTExMTExIj4KICAgIDxwYXRoIGQ9Ik03LjE2OCAwYy0zLjIgMC01Ljc5NyAyLjU3OS01Ljc5NyA1Ljc1OHYxMi40ODRDMS4zNzEgMjEuNDIgMy45NjggMjQgNy4xNjggMjRjMS45ODEgMCAzLjcxNi0uOTc4IDQuNzY4LTIuNDc5bC43OTQuNzljMi4yNiAyLjI0NSA1Ljk0MyAyLjI0NSA4LjIwMyAwYTUuNzI0IDUuNzI0IDAgMDAxLjY5Ni00LjA3NSA1LjcyNCA1LjcyNCAwIDAwLTEuNjk2LTQuMDc0bC0yLjE4Mi0yLjE2OCAyLjE4Mi0yLjE1NmE1LjcyNCA1LjcyNCAwIDAwMS42OTYtNC4wNzQgNS43MjQgNS43MjQgMCAwMC0xLjY5Ni00LjA3NGMtMi4yNi0yLjI0Ni01Ljk0Mi0yLjI0Ni04LjIwMyAwbC0uNzk0Ljc4OUE1Ljc5NyA1Ljc5NyAwIDAwNy4xNjggMFoiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface KickstarterLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function KickstarterLogo({ size = 40, radius = 10, alt = \"Kickstarter\", style, ...props }: KickstarterLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

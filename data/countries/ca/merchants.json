@@ -14,5 +14,10 @@
   {"id":"skipthedishes","name":"SkipTheDishes","mark":"SKIP","background":"#FF8000","foreground":"#1A1A1A","domain":"skipthedishes.com","category":"dining","mccs":["5812","5814"],"aliases":["skipthedishes","skip the dishes"]},
   {"id":"lcbo","name":"LCBO","mark":"LCBO","background":"#111111","foreground":"#FFFFFF","domain":"lcbo.com","category":"shopping","mccs":["5921"],"aliases":["lcbo","lcbo rao"]},
   {"id":"tailscale","name":"Tailscale","mark":"TAIL","background":"#242424","foreground":"#FFFFFF","domain":"tailscale.com","category":"software","mccs":["5734","7372"],"aliases":["tailscale","tailscale.com"]},
-  {"id":"interac","name":"Interac","mark":"INTE","background":"#FDB913","foreground":"#111111","domain":"interac.ca","category":"transfers","mccs":["4829","6012"],"aliases":["interac e-transfer","interac"]}
+  {"id":"interac","name":"Interac","mark":"INTE","background":"#FDB913","foreground":"#111111","domain":"interac.ca","category":"transfers","mccs":["4829","6012"],"aliases":["interac e-transfer","interac"]},
+  {"id":"rakuten-kobo","name":"Kobo","mark":"KOBO","background":"#BF0000","foreground":"#FFFFFF","domain":"kobo.com","category":"education","mccs":["8299","8220"],"aliases":["kobo","kobo.com"]},
+  {"id":"rumble","name":"Rumble","mark":"RUMB","background":"#85C742","foreground":"#111111","domain":"rumble.com","category":"entertainment","mccs":["7832","7922"],"aliases":["rumble","rumble.com"]},
+  {"id":"obsidian","name":"Obsidian","mark":"OBSI","background":"#7C3AED","foreground":"#FFFFFF","domain":"obsidian.md","category":"software","mccs":["5734","7372"],"aliases":["obsidian","obsidian.md"]},
+  {"id":"hootsuite","name":"Hootsuite","mark":"HOOT","background":"#FF4C46","foreground":"#FFFFFF","domain":"hootsuite.com","category":"software","mccs":["5734","7372"],"aliases":["hootsuite","hootsuite.com"]},
+  {"id":"manulife","name":"Manulife","mark":"MANU","background":"#00A758","foreground":"#FFFFFF","domain":"manulife.com","category":"finance","mccs":["6211","6012"],"aliases":["manulife","manulife.com"]}
 ]

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "trivago",
+  "type": "registry:component",
+  "title": "trivago",
+  "description": "trivago (merchant, de) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/trivago.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0UzMjg1MSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik03LjgxMTIgMGEuMjUzNy4yNTM3IDAgMCAwLS4xMzM2LjA0MTZMMi44MzExIDMuMTgwNGEuNDI2NS40MjY1IDAgMCAwLS4xOTQ3LjM1Nzl2OS4yODVjMCAuMTQxLjExNDQuMjU1NC4yNTU1LjI1NTRoNS4xODA4bDEwLjM1OC01LjcyNzRhLjQyNjMuNDI2MyAwIDAgMCAuMjItLjM3MzJWMS42Nzc0YzAtLjE5NDktLjIwOTItLjMxODItLjM3OTctLjIyMzlMOC4wNzI3IDcuMDkyM1YuMjU2M2MwLS4xNTIxLS4xMjY1LS4yNTg5LS4yNjE1LS4yNTYzem0uMDE3MiAxNC43MDcyLTQuOTMwNy4wMDAyYy0uMTQ1NyAwLS4yNjA3LjEyMTYtLjI1NTUuMjY3MkMyLjgyMiAxOS45ODk2IDYuOTQ0NSAyNCAxMi4wMDMyIDI0YzUuMDU5IDAgOS4xOC00LjAxIDkuMzYwMi05LjAyNDYuMDA1My0uMTQ2MS0uMTEwMi0uMjY4Mi0uMjU2NC0uMjY4MmgtNC45MzE5Yy0uMTMxMiAwLS4yNDQyLjEwNzMtLjI1NDUuMjM4LS4xNTkyIDIuMDI1LTEuODUxNyAzLjYxODUtMy45MTczIDMuNjE4NS0yLjQ3ODQgMC0zLjQ4MDYtMi4xMDQ2LTMuNDgwOC0yLjEwNS0uMzE5Ny0uNjAyNS0uNDEyOS0xLjE4OTgtLjQzOTQtMS41MTgzYS4yNTUuMjU1IDAgMCAwLS4yNTQ3LS4yMzMyWiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface TrivagoLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function TrivagoLogo({ size = 40, radius = 10, alt = \"trivago\", style, ...props }: TrivagoLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

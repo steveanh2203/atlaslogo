@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "tunein",
+  "type": "registry:component",
+  "title": "TuneIn",
+  "description": "TuneIn (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/tunein.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzE0RDhDQyIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjMTExMTExIj4KICAgIDxwYXRoIGQ9Ik03LjY2IDExLjM5OHYuNzQyYzAgLjEwNS0uMTEuMTA1LS4xMS4xMDVoLS44NDdzLS4xMSAwLS4xMS4xMXY0LjAzYzAgLjExLS4xMDUuMTEtLjEwNS4xMWgtLjg1NWMtLjEwNiAwLS4xMDYtLjExLS4xMDYtLjExdi00LjAzczAtLjExLS4xMDktLjExaC0uODQ0Yy0uMTA1IDAtLjEwNS0uMTA1LS4xMDUtLjEwNXYtLjc0MmMwLS4xMDYuMTA1LS4xMDYuMTA1LS4xMDZINy42NnYuMTA2bTE1LjQ1OC03LjUySDEyLjMwMWMtLjY4IDAtLjgzNi4xNi0uODM2LjgxNnYyLjQxNGMwIC40OTMgMCAuNDkzLS40OTIuNDkzSC44MTNDLjEzNyA3LjYgMCA3LjczNyAwIDguNDI1djUuNDFjMCAxLjc1NCAwIDMuNTA4LjAyMyA1LjI2NiAwIC45MjIuMTAyIDEuMDIgMS4wNCAxLjAySDkuODljLjY2NCAwIDEuMzIuMDEgMS45ODQtLjAxLjQ4LS4wMDYuNjY5LS4yMDIuNjY5LS42ODJ2LTIuNTZjMC0uNDY4IDAtLjQ2OC40NjktLjQ2OGgxMC4xOTVjLjYzMyAwIC43OTMtLjE1Mi43OTMtLjc4VjQuNzM2YzAtLjctLjE2NC0uODYtLjg4My0uODZ6bS0xMS42NCAxNC42MjVjMCAuNS0uMDEzLjUtLjUyNS41LTMuMTQ4IDAtNi4yOTMgMC05LjQ0NS4wMDgtLjMyIDAtLjQzLS4wNzgtLjQzLS40MTguMDE2LTMuMTYuMDA4LTYuMzI0IDAtOS40OC0uMDA4LS4zNC4wODYtLjQ0Ni40NDItLjQ0NiAzLjE4Ny4wMTIgNi4zNjMuMDA4IDkuNTUuMDA4LjExNyAwIC4yMy4wMTUuNC4wMjMgMCAuMTggMCAuMzIuMDEuNDQyLS4wMDMgMy4xMTMtLjAwMyA2LjI0Mi0uMDAzIDkuMzYzem03LjY5LTUuODQ0YzAgLjEwMi0uMTA0LjEwMi0uMTA0LjEwMmgtMi41N2MtLjEwNiAwLS4xMDYtLjEwMi0uMTA2LS4xMDJ2LS43MmMwLS4xLjEwNS0uMS4xMDUtLjFoLjYxN3MuMTAyIDAgLjEwMi0uMTAyVjguNjU5czAtLjEwMS0uMTAyLS4xMDFoLS41MTVjLS4xMDIgMC0uMTAyLS4xMDItLjEwMi0uMTAydi0uODJjMC0uMTA2LjEwMi0uMTA2LjEwMi0uMTA2aDIuMzY3Yy4xMDIgMCAuMTAyLjEwNi4xMDIuMTA2di43MTVjMCAuMTA1LS4xMDIuMTA1LS4xMDIuMTA1aC0uNTE2cy0uMTAxIDAtLjEwMS4xMDJ2My4wNzRzMCAuMTA1LjEuMTA1aC42MThjLjEwNiAwIC4xMDYuMTAyLjEwNi4xMDJ6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface TuneinLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function TuneinLogo({ size = 40, radius = 10, alt = \"TuneIn\", style, ...props }: TuneinLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

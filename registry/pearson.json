@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "pearson",
+  "type": "registry:component",
+  "title": "Pearson",
+  "description": "Pearson (merchant, gb) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/pearson.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwMDAwMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xOC4yMiAxLjU0NkMxMi41OTYtMS42NDggNS4yNTguMDg4IDIuMDk2IDYuOTI4Yy0yLjE3NiA0LjcxLTEuMTg4IDEyLjg5NiAzLjg4IDE1LjgzIDUuMDY2IDIuOTM0IDExLjg2Ni40NzIgMTQuOTgtNS4yOSAzLjU0Mi02LjU1NCAyLjM1Ni0xMy4wMzQtMi43MzYtMTUuOTIyem0tNi4yNDQgMTguNTI2YTEuMjEyIDEuMjEyIDAgMCAxLS43Ni4yNDggMS41OSAxLjU5IDAgMCAxLS40LS4wNTQgMS4wNzggMS4wNzggMCAwIDEtLjUyOC0uMzA2Ljk0Mi45NDIgMCAwIDEtLjIxLS40NzQgMS4xNSAxLjE1IDAgMCAxIC4yMDgtLjg1NGMuMi0uMjk4LjUzMi0uNDguODktLjQ5YTEgMSAwIDAgMSAuMTg2LjAxOGMuMTg4LjA0LjM2Ni4xMi41MTguMjQuMjg2LjIxNy40NTYuNTUzLjQ2Mi45MTJhLjk0NC45NDQgMCAwIDEtLjM2Ni43NnptNy42NTYtOS44MzRjLS4yMDIgMS41MTQtMS4xNCAyLjkxNC0yLjcgMy44NC0xLjIzNi43MzgtMi44NiAxLjAzMi00LjQ2IDEuMDQ2LS4wMTIuMjQ4LS4wNjIgMS4xLS4wODggMS4yMzZhLjg3Ljg3IDAgMCAxLS4xOTYuNDJjLS4xNzIuMjE4LS40Ny4zNi0uNzY2LjQ0YTIuNDkzIDIuNDkzIDAgMCAxLS42MzIuMDk2LjguOCAwIDAgMS0uNTY4LS4yMzQuOC44IDAgMCAxLS4yMDQtLjQ4MmwtLjAxMi0uMTdjLS4wMzQtLjE0NC0uMjItNy40OTYtLjE4NC03LjM2Ni4wMjgtLjg4IDEuNDgtMS4wMzQgMi4yNy0uODguNzkuMTU4LjU5IDEuMDk4LjU3IDIuMjUyIDAgMC0uMDQgMS41Mi0uMTEyIDMuMTI0YTYuMTc4IDYuMTc4IDAgMCAwIDIuNTU2LS42ODRjMS41MTItLjczMiAyLjMxMi0xLjg1NiAyLjMxMi0zLjUxMnMtMS42NDgtMy41MS00LjY4OC0zLjUxLTQuMzQ2Ljc1LTUuODE4IDEuOTRjLS4zMzIuMjctLjU4OC41NC0uODMuNzItLjI0LjE3OC0uODgyLjIwNC0xLjA1NC0uMjEyLS4yMDgtLjUwNC4xOC0xLjA2NC40MDYtMS4zMzQuMzYtLjQyNiAxLjI0LTEuMjg0IDIuMjE4LTEuNzhDOC43NzIgNC42MTYgMTAuMTQgNCAxMi4wNDggMy45NTRjMS43MjQtLjA0NCA0LjQ0OC4wOTQgNi40MSAyLjI2bC4wMTQuMDE0YzEuMDIgMS4wNjYgMS4zNCAyLjY4NCAxLjE2IDQuMDF6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface PearsonLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function PearsonLogo({ size = 40, radius = 10, alt = \"Pearson\", style, ...props }: PearsonLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

@@ -11,5 +11,9 @@
   {"id":"galaxus","name":"Galaxus","mark":"GLX","background":"#000000","foreground":"#FFFFFF","domain":"galaxus.ch","category":"shopping","mccs":["5399","5999"],"aliases":["galaxus ag","galaxus.ch","digitec galaxus"]},
   {"id":"k-kiosk","name":"k kiosk","mark":"KK","background":"#E30613","foreground":"#FFFFFF","domain":"kkiosk.ch","category":"shopping","mccs":["5994","5499"],"aliases":["k kiosk","kkiosk","k kiosk ag"]},
   {"id":"proton","name":"Proton","mark":"PROT","background":"#6D4AFF","foreground":"#FFFFFF","domain":"proton.me","category":"software","mccs":["5734","7372"],"aliases":["proton","proton.me"]},
-  {"id":"swiss-air","name":"SWISS","mark":"SWIS","background":"#E60005","foreground":"#FFFFFF","domain":"swiss.com","category":"travel","mccs":["4511","4722"],"aliases":["swiss intl air","swiss air lines","swiss.com"]}
+  {"id":"swiss-air","name":"SWISS","mark":"SWIS","background":"#E60005","foreground":"#FFFFFF","domain":"swiss.com","category":"travel","mccs":["4511","4722"],"aliases":["swiss intl air","swiss air lines","swiss.com"]},
+  {"id":"logitech","name":"Logitech","mark":"LOGI","background":"#00B8FC","foreground":"#111111","domain":"logitech.com","category":"shopping","mccs":["5311","5999"],"aliases":["logitech","logitech.com"]},
+  {"id":"protonvpn","name":"Proton VPN","mark":"PROT","background":"#66DEB1","foreground":"#111111","domain":"protonvpn.com","category":"software","mccs":["5734","7372"],"aliases":["proton vpn","protonvpn","protonvpn.com"]},
+  {"id":"nespresso","name":"Nespresso","mark":"NESP","background":"#111111","foreground":"#FFFFFF","domain":"nespresso.com","category":"coffee","mccs":["5814"],"aliases":["nespresso","nespresso.com"]},
+  {"id":"twint","name":"TWINT","mark":"TWIN","background":"#111111","foreground":"#FFFFFF","domain":"twint.ch","category":"transfers","mccs":["4829","6012"],"aliases":["twint","twint.ch"]}
 ]

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "washington-post",
+  "type": "registry:component",
+  "title": "The Washington Post",
+  "description": "The Washington Post (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/washington-post.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzIzMUYyMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0yNCAxNS4zNjZWNi45MjJsLTIuMTg4LTEuOTk4LTIuNDI2IDIuNTY5VjUuNjZoLS4zNTd2Mi4yMzZsLS41NzEuNTk1VjYuNTg5TDE2LjY1IDQuOTI0bC0yLjE2NCAyLjIxMi4yNjEuMjYxLjU0Ny0uNTQ3LjY5LjYxOXYyLjA5M2gtLjExOWMtMS4wNDYgMC0xLjY4OS43MTQtMS42ODkgMS42ODkgMCAuNS4wNzIuNzM3LjE0My45MDRoLjIzOGExLjAzMyAxLjAzMyAwIDAxMS4wMjMtLjgzM2guNDA0djMuNzgyYy0xLjI2LjQyOC0xLjk5OCAxLjUyMi0yLjE0IDMuMDJsLjE2Ni4wOTZjLjU3LS42OSAxLjMwOC0xLjExOCAxLjk3NC0xLjI4NHY1LjIwOWwuMDQ4LjAyMyAyLjI2LTIuMDY5IDEuMDcgMSAuMDQ3LS4wMjV2LTQuMDQzYy40NzYuMTQyLjkwNC40NzUgMS4yMTMuOTA0em0tMi40MjYuNTIzYy0uNTcxLS41Ny0xLjI2LS44OC0yLjE2NS0uOTk5VjcuODVsMS4wMjMtMS4wOTUgMS4xNDIgMS4wNDd6bS0yLjU0NSA0LjRsLS41NzEtLjUyM1Y4LjgyNWwuNTctLjU3MXptLTUuNzgtNi4wMTdWNy4wNEwxMS4wNiA0LjkgOC44IDcuMjU1IDYuMzk5IDQuOSA0LjExNSA3LjMwMnYtLjc4NWMwLTIuMDIxLTEuMjYtMS42ODgtMS4yNi0yLjk5NyAwLS44MzIuNTIzLTEuMjM3IDEuMTY1LTEuNTQ2bC0uMTQzLS4xNDJDMS45MjcgMi41MjIuODggMy41NDQuODggNC42NjJjMCAxIC43NjEgMS4wNDcuNzYxIDIuMjEydjIuOTczQy4yMTQgOS44NDcgMCAxMS4xOCAwIDExLjcwM2MwIC4zMDkuMDQ4LjU5NC4wOTUuNzM3aC4xOWMuMDcyLS40MDQuMzEtLjY5LjgxLS42OWguNTQ2djMuODA2bDIuODA3IDIuNDI2IDIuMDctMi4zMyAyLjcxIDIuMzN6bS0yLjQ1IDEuODc5bC0xLjkyNy0xLjY0MlY3LjczbC44MzMtLjgzMiAxLjA5NCAxLjA5NHptLTQuNDI0LS45MDRsLS41OTUuNjktMS42NjUtMS40MjhWNy44MDJsLjkwNC0uOTI4TDYuMzc1IDguMjNaIi8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface WashingtonPostLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function WashingtonPostLogo({ size = 40, radius = 10, alt = \"The Washington Post\", style, ...props }: WashingtonPostLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

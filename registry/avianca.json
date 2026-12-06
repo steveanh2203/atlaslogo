@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "avianca",
+  "type": "registry:component",
+  "title": "Avianca",
+  "description": "Avianca (merchant, mx) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/avianca.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZGMDAwMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0zLjgxMyAwcy0yLjMyNiAyLjA1Mi0yLjUxIDYuMzY3Yy0uMjA1IDQuNzE2IDIuMzI0IDkuNDcgMTAuNjU0IDEwLjA3Ni4wMjYuMDA1LjA1NS4wMDUuMDguMDA4QzcuODA2IDExLjUzNCA0Ljk1NSA1LjI0MSAzLjgxMiAwem04LjIyNCAxNi40NTFhMzAuNjU0IDMwLjY1NCAwIDAgMCAyLjIgMi4zMDNINS4yODJjLjEyLjI3OC41My40NzIgMS40NjMuNTI3IDUuNTkuMzMyIDYuMzggNC43MTkgMTQuMzgxIDQuNzE5LjcwMiAwIDEuMTQtLjA0MiAxLjU4Mi0uMTI1LTMuMTYtLjk3Mi02LTIuOC04LjQ3LTUuMTIxaDIuMjFjLjkxNyAwIDEuMzI1LjA3NiAxLjU4LjE5MS0uMzkyLTEuMjE4LTEuNjMxLTIuMTY4LTUuOTkyLTIuNDk0eiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface AviancaLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function AviancaLogo({ size = 40, radius = 10, alt = \"Avianca\", style, ...props }: AviancaLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

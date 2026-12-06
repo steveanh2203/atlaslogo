@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "posthog",
+  "type": "registry:component",
+  "title": "PostHog",
+  "description": "PostHog (merchant, gb) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/posthog.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwMDAwMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik05Ljg1NCAxNC41IDUgOS42NDcuODU0IDUuNUEuNS41IDAgMCAwIDAgNS44NTRWOC40NGEuNS41IDAgMCAwIC4xNDYuMzUzTDUgMTMuNjQ3bC4xNDcuMTQ2TDkuODU0IDE4LjVsLjE0Ni4xNDd2LS4wNDljLjA2NS4wMy4xMzQuMDQ5LjIwNy4wNDloMi41ODZhLjUuNSAwIDAgMCAuMzUzLS44NTRMOS44NTQgMTQuNXptMC01LTQtNGEuNDg3LjQ4NyAwIDAgMC0uNDA5LS4xNDQuNTE1LjUxNSAwIDAgMC0uMzU2LjIxLjQ5My40OTMgMCAwIDAtLjA4OS4yODhWOC40NGEuNS41IDAgMCAwIC4xNDcuMzUzbDkgOWEuNS41IDAgMCAwIC44NTMtLjM1NHYtMi41ODVhLjUuNSAwIDAgMC0uMTQ2LS4zNTRsLTUtNXptMS00YS41LjUgMCAwIDAtLjg1NC4zNTRWOC40NGEuNS41IDAgMCAwIC4xNDcuMzUzbDQgNGEuNS41IDAgMCAwIC44NTMtLjM1NFY5Ljg1NGEuNS41IDAgMCAwLS4xNDYtLjM1NGwtNC00em0xMi42NDcgMTEuNTE1YTMuODYzIDMuODYzIDAgMCAxLTIuMjMyLTEuMWwtNC43MDgtNC43MDdhLjUuNSAwIDAgMC0uODU0LjM1NHY2LjU4NWEuNS41IDAgMCAwIC41LjVIMjMuNWEuNS41IDAgMCAwIC41LS41di0uNmMwLS4yNzYtLjIyNS0uNDk3LS40OTktLjUzMnptLTUuMzk0LjAzMmEuOC44IDAgMSAxIDAtMS42LjguOCAwIDAgMSAwIDEuNnpNLjg1NCAxNS41YS41LjUgMCAwIDAtLjg1NC4zNTR2Mi4yOTNhLjUuNSAwIDAgMCAuNS41aDIuMjkzYy4yMjIgMCAuMzktLjEzNS40NjItLjMwOWEuNDkzLjQ5MyAwIDAgMC0uMTA5LS41NDVMLjg1NCAxNS41MDF6TTUgMTQuNjQ3Ljg1NCAxMC41YS41LjUgMCAwIDAtLjg1NC4zNTN2Mi41ODZhLjUuNSAwIDAgMCAuMTQ2LjM1M0w0Ljg1NCAxOC41bC4xNDYuMTQ3aDIuNzkzYS41LjUgMCAwIDAgLjM1My0uODU0TDUgMTQuNjQ3eiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface PosthogLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function PosthogLogo({ size = 40, radius = 10, alt = \"PostHog\", style, ...props }: PosthogLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

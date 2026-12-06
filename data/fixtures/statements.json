@@ -4174,5 +4174,1205 @@
     "country": "fr",
     "expectedId": "europcar",
     "expectedAggregator": null
+  },
+  {
+    "statement": "OKX.COM *9104 US",
+    "country": "us",
+    "expectedId": "okx",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "KUCOIN *9104 US",
+    "country": "us",
+    "expectedId": "kucoin",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "UPHOLD *9104 US",
+    "country": "us",
+    "expectedId": "uphold",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "KICKSTARTER *9104 US",
+    "country": "us",
+    "expectedId": "kickstarter",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "GOFUNDME *9104 US",
+    "country": "us",
+    "expectedId": "gofundme",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "BUY ME A COFFEE *9104 US",
+    "country": "us",
+    "expectedId": "buy-me-a-coffee",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "KO-FI *9104 US",
+    "country": "us",
+    "expectedId": "ko-fi",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "OPEN COLLECTIVE *9104 US",
+    "country": "us",
+    "expectedId": "opencollective",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "GUMROAD *9104 US",
+    "country": "us",
+    "expectedId": "gumroad",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PADDLE *9104 GB",
+    "country": "gb",
+    "expectedId": "paddle",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "LEMON SQUEEZY *9104 US",
+    "country": "us",
+    "expectedId": "lemon-squeezy",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ADYEN *9104 NL",
+    "country": "nl",
+    "expectedId": "adyen",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SAGE *9104 GB",
+    "country": "gb",
+    "expectedId": "sage",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "GUSTO *9104 US",
+    "country": "us",
+    "expectedId": "gusto",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "EXPENSIFY *9104 US",
+    "country": "us",
+    "expectedId": "expensify",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "COINMARKETCAP *9104 US",
+    "country": "us",
+    "expectedId": "coinmarketcap",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CRUNCHBASE *9104 US",
+    "country": "us",
+    "expectedId": "crunchbase",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PHILIPS HUE *9104 NL",
+    "country": "nl",
+    "expectedId": "philips-hue",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SONOS *9104 US",
+    "country": "us",
+    "expectedId": "sonos",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "IROBOT *9104 US",
+    "country": "us",
+    "expectedId": "irobot",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "BOSCH *9104 DE",
+    "country": "de",
+    "expectedId": "bosch",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SIEMENS *9104 DE",
+    "country": "de",
+    "expectedId": "siemens",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "HUSQVARNA *9104 SE",
+    "country": "se",
+    "expectedId": "husqvarna",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "OVERLEAF *9104 GB",
+    "country": "gb",
+    "expectedId": "overleaf",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ZOTERO *9104 US",
+    "country": "us",
+    "expectedId": "zotero",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SCRIBD *9104 US",
+    "country": "us",
+    "expectedId": "scribd",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "KOBO *9104 CA",
+    "country": "ca",
+    "expectedId": "rakuten-kobo",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "OREILLY *9104 US",
+    "country": "us",
+    "expectedId": "oreilly",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PACKT *9104 GB",
+    "country": "gb",
+    "expectedId": "packt",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PEARSON *9104 GB",
+    "country": "gb",
+    "expectedId": "pearson",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "WOLFRAM *9104 US",
+    "country": "us",
+    "expectedId": "wolfram",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "HACKERRANK *9104 US",
+    "country": "us",
+    "expectedId": "hackerrank",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CODEWARS *9104 US",
+    "country": "us",
+    "expectedId": "codewars",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "EXERCISM *9104 US",
+    "country": "us",
+    "expectedId": "exercism",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SOLOLEARN *9104 US",
+    "country": "us",
+    "expectedId": "sololearn",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "KAGGLE *9104 US",
+    "country": "us",
+    "expectedId": "kaggle",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SCRIMBA *9104 US",
+    "country": "us",
+    "expectedId": "scrimba",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PLATZI *9104 MX",
+    "country": "mx",
+    "expectedId": "platzi",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TREEHOUSE *9104 US",
+    "country": "us",
+    "expectedId": "treehouse",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "UNDER ARMOUR *9104 US",
+    "country": "us",
+    "expectedId": "under-armour",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "YELP *9104 US",
+    "country": "us",
+    "expectedId": "yelp",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "BANDCAMP *9104 US",
+    "country": "us",
+    "expectedId": "bandcamp",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "DISCOGS *9104 US",
+    "country": "us",
+    "expectedId": "discogs",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "MIXCLOUD *9104 GB",
+    "country": "gb",
+    "expectedId": "mixcloud",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "LAST.FM *9104 GB",
+    "country": "gb",
+    "expectedId": "lastfm",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "LETTERBOXD *9104 US",
+    "country": "us",
+    "expectedId": "letterboxd",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "GOODREADS *9104 US",
+    "country": "us",
+    "expectedId": "goodreads",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "IMDB *9104 US",
+    "country": "us",
+    "expectedId": "imdb",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ROTTEN TOMATOES *9104 US",
+    "country": "us",
+    "expectedId": "rottentomatoes",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "RUMBLE *9104 CA",
+    "country": "ca",
+    "expectedId": "rumble",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "VIMEO *9104 US",
+    "country": "us",
+    "expectedId": "vimeo",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "DAILYMOTION *9104 FR",
+    "country": "fr",
+    "expectedId": "dailymotion",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ONLYFANS *9104 GB",
+    "country": "gb",
+    "expectedId": "onlyfans",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "VALVE *9104 US",
+    "country": "us",
+    "expectedId": "valve",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "UNITY *9104 US",
+    "country": "us",
+    "expectedId": "unity",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "UNREAL ENGINE *9104 US",
+    "country": "us",
+    "expectedId": "unreal-engine",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ROCKSTAR GAMES *9104 US",
+    "country": "us",
+    "expectedId": "rockstar-games",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ACTIVISION *9104 US",
+    "country": "us",
+    "expectedId": "activision",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CD PROJEKT *9104 PL",
+    "country": "pl",
+    "expectedId": "cd-projekt",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "KONAMI *9104 JP",
+    "country": "jp",
+    "expectedId": "konami",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "FACEIT *9104 GB",
+    "country": "gb",
+    "expectedId": "faceit",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CURSEFORGE *9104 US",
+    "country": "us",
+    "expectedId": "curseforge",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "NEXUS MODS *9104 GB",
+    "country": "gb",
+    "expectedId": "nexus-mods",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PANDORA *9104 US",
+    "country": "us",
+    "expectedId": "pandora-music",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "IHEARTRADIO *9104 US",
+    "country": "us",
+    "expectedId": "iheartradio",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "POCKET CASTS *9104 AU",
+    "country": "au",
+    "expectedId": "pocket-casts",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "OVERCAST *9104 US",
+    "country": "us",
+    "expectedId": "overcast",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TUNEIN *9104 US",
+    "country": "us",
+    "expectedId": "tunein",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "NICONICO *9104 JP",
+    "country": "jp",
+    "expectedId": "niconico",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "NETEASE CLOUD MUSIC *9104 CN",
+    "country": "cn",
+    "expectedId": "netease-cloud-music",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CHANNEL 4 *9104 GB",
+    "country": "gb",
+    "expectedId": "channel-4",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "THE GUARDIAN *9104 GB",
+    "country": "gb",
+    "expectedId": "the-guardian",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "THE WASHINGTON POST *9104 US",
+    "country": "us",
+    "expectedId": "washington-post",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TECHCRUNCH *9104 US",
+    "country": "us",
+    "expectedId": "techcrunch",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SOUTHWEST AIRLINES *9104 US",
+    "country": "us",
+    "expectedId": "southwest-airlines",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "JETBLUE *9104 US",
+    "country": "us",
+    "expectedId": "jetblue",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "VIRGIN ATLANTIC *9104 GB",
+    "country": "gb",
+    "expectedId": "virgin-atlantic",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "AER LINGUS *9104 GB",
+    "country": "gb",
+    "expectedId": "aer-lingus",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "NORWEGIAN *9104 SE",
+    "country": "se",
+    "expectedId": "norwegian",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "AVIANCA *9104 MX",
+    "country": "mx",
+    "expectedId": "avianca",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "COPA AIRLINES *9104 MX",
+    "country": "mx",
+    "expectedId": "copa-airlines",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TRIVAGO *9104 DE",
+    "country": "de",
+    "expectedId": "trivago",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "FEDEX *9104 US",
+    "country": "us",
+    "expectedId": "fedex",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "USPS *9104 US",
+    "country": "us",
+    "expectedId": "usps",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "LENOVO *9104 CN",
+    "country": "cn",
+    "expectedId": "lenovo",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "DELL *9104 US",
+    "country": "us",
+    "expectedId": "dell",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ASUS *9104 TW",
+    "country": "tw",
+    "expectedId": "asus",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ACER *9104 TW",
+    "country": "tw",
+    "expectedId": "acer",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "XIAOMI *9104 CN",
+    "country": "cn",
+    "expectedId": "xiaomi",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "HUAWEI *9104 CN",
+    "country": "cn",
+    "expectedId": "huawei",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ONEPLUS *9104 CN",
+    "country": "cn",
+    "expectedId": "oneplus",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "OPPO *9104 CN",
+    "country": "cn",
+    "expectedId": "oppo",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "VIVO *9104 CN",
+    "country": "cn",
+    "expectedId": "vivo-tech",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PANASONIC *9104 JP",
+    "country": "jp",
+    "expectedId": "panasonic",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "NIKON *9104 JP",
+    "country": "jp",
+    "expectedId": "nikon",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "FUJIFILM *9104 JP",
+    "country": "jp",
+    "expectedId": "fujifilm",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "DJI.COM *9104 CN",
+    "country": "cn",
+    "expectedId": "dji",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "BOSE *9104 US",
+    "country": "us",
+    "expectedId": "bose",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SENNHEISER *9104 DE",
+    "country": "de",
+    "expectedId": "sennheiser",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "JBL.COM *9104 US",
+    "country": "us",
+    "expectedId": "jbl",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "LOGITECH *9104 CH",
+    "country": "ch",
+    "expectedId": "logitech",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "RAZER *9104 SG",
+    "country": "sg",
+    "expectedId": "razer",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CORSAIR *9104 US",
+    "country": "us",
+    "expectedId": "corsair",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "STEELSERIES *9104 US",
+    "country": "us",
+    "expectedId": "steelseries",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "NVIDIA *9104 US",
+    "country": "us",
+    "expectedId": "nvidia",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "INTEL *9104 US",
+    "country": "us",
+    "expectedId": "intel",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "AMD.COM *9104 US",
+    "country": "us",
+    "expectedId": "amd",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "NEW BALANCE *9104 US",
+    "country": "us",
+    "expectedId": "new-balance",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "REEBOK *9104 US",
+    "country": "us",
+    "expectedId": "reebok",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "THE NORTH FACE *9104 US",
+    "country": "us",
+    "expectedId": "north-face",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "DIOR *9104 FR",
+    "country": "fr",
+    "expectedId": "dior",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "NEWEGG *9104 US",
+    "country": "us",
+    "expectedId": "newegg",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PLANETSCALE *9104 US",
+    "country": "us",
+    "expectedId": "planetscale",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "UPSTASH *9104 US",
+    "country": "us",
+    "expectedId": "upstash",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TURSO *9104 US",
+    "country": "us",
+    "expectedId": "turso",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ALGOLIA *9104 FR",
+    "country": "fr",
+    "expectedId": "algolia",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TWILIO *9104 US",
+    "country": "us",
+    "expectedId": "twilio",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "RESEND *9104 US",
+    "country": "us",
+    "expectedId": "resend",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SENDGRID *9104 US",
+    "country": "us",
+    "expectedId": "sendgrid",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "AUTH0 *9104 US",
+    "country": "us",
+    "expectedId": "auth0",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CLERK *9104 US",
+    "country": "us",
+    "expectedId": "clerk",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "OKTA *9104 US",
+    "country": "us",
+    "expectedId": "okta",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SNOWFLAKE *9104 US",
+    "country": "us",
+    "expectedId": "snowflake",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "DATABRICKS *9104 US",
+    "country": "us",
+    "expectedId": "databricks",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ELASTIC *9104 NL",
+    "country": "nl",
+    "expectedId": "elastic",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "NEW RELIC *9104 US",
+    "country": "us",
+    "expectedId": "new-relic",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "GRAFANA *9104 US",
+    "country": "us",
+    "expectedId": "grafana",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PAGERDUTY *9104 US",
+    "country": "us",
+    "expectedId": "pagerduty",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CLOUDINARY *9104 US",
+    "country": "us",
+    "expectedId": "cloudinary",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "BACKBLAZE *9104 US",
+    "country": "us",
+    "expectedId": "backblaze",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "WASABI *9104 US",
+    "country": "us",
+    "expectedId": "wasabi-cloud",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "DOCKER *9104 US",
+    "country": "us",
+    "expectedId": "docker",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "HUGGING FACE *9104 FR",
+    "country": "fr",
+    "expectedId": "huggingface",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "REPLICATE *9104 US",
+    "country": "us",
+    "expectedId": "replicate",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ZAPIER *9104 US",
+    "country": "us",
+    "expectedId": "zapier",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "N8N.IO *9104 DE",
+    "country": "de",
+    "expectedId": "n8n",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TRELLO *9104 US",
+    "country": "us",
+    "expectedId": "trello",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "BASECAMP *9104 US",
+    "country": "us",
+    "expectedId": "basecamp",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CODA *9104 US",
+    "country": "us",
+    "expectedId": "coda",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "OBSIDIAN *9104 CA",
+    "country": "ca",
+    "expectedId": "obsidian",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "EVERNOTE *9104 US",
+    "country": "us",
+    "expectedId": "evernote",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TODOIST *9104 US",
+    "country": "us",
+    "expectedId": "todoist",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CALENDLY *9104 US",
+    "country": "us",
+    "expectedId": "calendly",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CAL.COM *9104 US",
+    "country": "us",
+    "expectedId": "cal-com",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TYPEFORM *9104 ES",
+    "country": "es",
+    "expectedId": "typeform",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SURVEYMONKEY *9104 US",
+    "country": "us",
+    "expectedId": "surveymonkey",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "WETRANSFER *9104 NL",
+    "country": "nl",
+    "expectedId": "wetransfer",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "MEGA *9104 US",
+    "country": "us",
+    "expectedId": "mega-nz",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SURFSHARK *9104 NL",
+    "country": "nl",
+    "expectedId": "surfshark",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PROTON VPN *9104 CH",
+    "country": "ch",
+    "expectedId": "protonvpn",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "LASTPASS *9104 US",
+    "country": "us",
+    "expectedId": "lastpass",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "DASHLANE *9104 FR",
+    "country": "fr",
+    "expectedId": "dashlane",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SKETCH *9104 NL",
+    "country": "nl",
+    "expectedId": "sketch",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "INVISION *9104 US",
+    "country": "us",
+    "expectedId": "invision",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "AFFINITY *9104 GB",
+    "country": "gb",
+    "expectedId": "affinity",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "BLENDER *9104 NL",
+    "country": "nl",
+    "expectedId": "blender",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "BREVO *9104 FR",
+    "country": "fr",
+    "expectedId": "brevo",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "KIT.COM *9104 US",
+    "country": "us",
+    "expectedId": "convertkit",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "GHOST *9104 US",
+    "country": "us",
+    "expectedId": "ghost-cms",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "WORDPRESS.COM *9104 US",
+    "country": "us",
+    "expectedId": "wordpress",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SANITY *9104 US",
+    "country": "us",
+    "expectedId": "sanity",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CONTENTFUL *9104 DE",
+    "country": "de",
+    "expectedId": "contentful",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "STRAPI *9104 FR",
+    "country": "fr",
+    "expectedId": "strapi",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "MIXPANEL *9104 US",
+    "country": "us",
+    "expectedId": "mixpanel",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "POSTHOG *9104 GB",
+    "country": "gb",
+    "expectedId": "posthog",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PLAUSIBLE *9104 US",
+    "country": "us",
+    "expectedId": "plausible",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "HOTJAR *9104 US",
+    "country": "us",
+    "expectedId": "hotjar",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SEMRUSH *9104 US",
+    "country": "us",
+    "expectedId": "semrush",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "HOOTSUITE *9104 CA",
+    "country": "ca",
+    "expectedId": "hootsuite",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "BUFFER *9104 US",
+    "country": "us",
+    "expectedId": "buffer",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PORKBUN *9104 US",
+    "country": "us",
+    "expectedId": "porkbun",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "GANDI *9104 FR",
+    "country": "fr",
+    "expectedId": "gandi",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "IONOS *9104 DE",
+    "country": "de",
+    "expectedId": "ionos",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "VIRGIN MEDIA *9104 GB",
+    "country": "gb",
+    "expectedId": "virgin-media",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SPECTRUM *9104 US",
+    "country": "us",
+    "expectedId": "spectrum",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TELEFNICA *9104 ES",
+    "country": "es",
+    "expectedId": "telefonica",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SPECSAVERS *9104 GB",
+    "country": "gb",
+    "expectedId": "specsavers",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SUPERDRUG *9104 GB",
+    "country": "gb",
+    "expectedId": "superdrug",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "DOCTOLIB *9104 FR",
+    "country": "fr",
+    "expectedId": "doctolib",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SHAKE SHACK *9104 US",
+    "country": "us",
+    "expectedId": "shake-shack",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "POPEYES *9104 US",
+    "country": "us",
+    "expectedId": "popeyes",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "BASKIN-ROBBINS *9104 US",
+    "country": "us",
+    "expectedId": "baskin-robbins",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "JOLLIBEE *9104 US",
+    "country": "us",
+    "expectedId": "jollibee",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "NANDOS *9104 GB",
+    "country": "gb",
+    "expectedId": "nandos",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "NESPRESSO *9104 CH",
+    "country": "ch",
+    "expectedId": "nespresso",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "DAIRY QUEEN *9104 US",
+    "country": "us",
+    "expectedId": "dairy-queen",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "NITORI *9104 JP",
+    "country": "jp",
+    "expectedId": "nitori",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "OBI.DE *9104 DE",
+    "country": "de",
+    "expectedId": "obi",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "JYSK *9104 SE",
+    "country": "se",
+    "expectedId": "jysk",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "CAFF NERO *9104 GB",
+    "country": "gb",
+    "expectedId": "caffe-nero",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "PEETS COFFEE *9104 US",
+    "country": "us",
+    "expectedId": "peets-coffee",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "FIDELITY *9104 US",
+    "country": "us",
+    "expectedId": "fidelity",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ACE HARDWARE *9104 US",
+    "country": "us",
+    "expectedId": "ace-hardware",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "AIA.COM *9104 HK",
+    "country": "hk",
+    "expectedId": "aia",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "MANULIFE *9104 CA",
+    "country": "ca",
+    "expectedId": "manulife",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SATISPAY *9104 IT",
+    "country": "it",
+    "expectedId": "satispay",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "TWINT *9104 CH",
+    "country": "ch",
+    "expectedId": "twint",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "SKRILL *9104 GB",
+    "country": "gb",
+    "expectedId": "skrill",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "ASIANA AIRLINES *9104 KR",
+    "country": "kr",
+    "expectedId": "asiana-airlines",
+    "expectedAggregator": null
+  },
+  {
+    "statement": "AVIS *9104 US",
+    "country": "us",
+    "expectedId": "avis",
+    "expectedAggregator": null
   }
 ]

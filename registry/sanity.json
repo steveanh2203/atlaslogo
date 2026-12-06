@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "sanity",
+  "type": "registry:component",
+  "title": "Sanity",
+  "description": "Sanity (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/sanity.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0YwM0UyRiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik03LjM5NCA3LjMxYTUuNzQ1IDUuNzQ1IDAgMCAxLS44MzMtLjY4Yy0uOTEzLS45MS0xLjM4LTIuMDY3LTEuMzgtMy41Njh2LS41NzVDNi42OTkuOTI5IDkuMDM5IDAgMTEuODI4IDBjNS4zOTQgMCA4LjUxNSAyLjggOS4yODUgNi43NEgxNi4yMmMtLjU0LTEuNTU0LTEuODktMi43NjQtNC4zNTItMi43NjQtMi40MjIgMC00LjEzNiAxLjI3Ni00LjQ3MyAzLjMzNGgtLjAwMlpNNC42ODMgMy4wNjJjMCAzLjIzNiAyLjAzNCA1LjE2MiA2LjEwNiA2LjE3N2w0LjMxNi45ODNjMy44NTQuODcgNi4yIDMuMDMgNi4yIDYuNTVhNi42MSA2LjYxIDAgMCAxLTEuNDM2IDQuMjM5YzAtMy41MTEtMS44NS01LjQwOS02LjMxLTYuNTVsLTQuMjM2LS45NDZjLTMuMzkzLS43Ni02LjAxMS0yLjUzNi02LjAxMS02LjM2YTYuNTc4IDYuNTc4IDAgMCAxIDEuMzctNC4wOTNaTTE3LjE4IDE2LjQ4NGMtLjI5MiAyLjIzNS0yLjA5MiAzLjQ5NS00LjY5OCAzLjQ5NS0yLjMxNCAwLTQuMDQ4LS45NDYtNC43MDMtMi45OUgyLjY5NEMzLjUxOCAyMS40NCA3LjIyNCAyNCAxMi41MTkgMjRjMi44MjggMCA1LjI3Ny0uODcgNi44NS0yLjQzOXYtLjU1YzAtMS42Ni0uNDMzLTIuODc2LTEuMzQyLTMuODE2YTUuNTA4IDUuNTA4IDAgMCAwLS44NDctLjcxdi0uMDAxWiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface SanityLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function SanityLogo({ size = 40, radius = 10, alt = \"Sanity\", style, ...props }: SanityLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

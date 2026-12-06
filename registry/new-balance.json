@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "new-balance",
+  "type": "registry:component",
+  "title": "New Balance",
+  "description": "New Balance (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/new-balance.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0NGMEEyQyIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMi4xNjkgMTAuMzA2bDEuMTExLTEuOTM3IDMuNzc0LS4yNDIuMTMyLS4yMzYtMy40ODgtLjI0Mi44Mi0xLjQxNGg2LjQ3YzEuOTkgMCAzLjQ2LjcxNSAyLjg4NyAyLjgtLjE3LjYzOC0uOTc5IDIuMjMzLTMuMzU2IDIuODk5LjUwNy4wNiAxLjc2LjYxNiAxLjU0IDIuMDU3LS4zODQgMi41NTgtMy42OSAzLjc3NC01LjUzMyAzLjc3NGwtNy42NDEuMDA2LS4zOC0xLjQ4IDQuMDA1LS4yOC4xMzctLjIzNy00LjM0Ni0uMjY0LS40NjctMS43NTUgNi4xNzgtLjM2My4xMzctLjIzMS0xMS4wOTYtLjY5My41MzQtLjkyNSAxMS45NDgtLjc3NS4xMzgtLjIzMS0zLjUwNC0uMjMxbTUgLjM4NWwxLjEtLjAwNmMuNzM4LS4wMDUgMS41MDItLjM0IDEuNzgzLTEuMDE4LjI1OS0uNjMyLS4wODgtMS4xNzEtLjU1LTEuMTY2aC0xLjA2N2wtMS4yNjYgMi4xOXptLTEuMjcgMi4xOTVsLTEuMzI2IDIuMzA1aDEuMjY1Yy41ODkgMCAxLjY0LS4yOTIgMS45NjQtMS4xMjguMzAyLS43ODEtLjI1My0xLjE3Ny0uNjM4LTEuMTc3aC0xLjI2NnpNNi4yNiAxNi40NDVsLS43NyAxLjMxNUwwIDE3Ljc3bC41MzQtLjkyMyA1LjcyNi0uNDAyem0uMzg1LTEwLjIxNmw0LjQxNy4wMDYuMzM2IDEuMjQ4LTUuMjc2LS4zMy41MjMtLjkyNHptNSAyLjI0NWwuNDg0IDEuODMyLTcuNTQyLS40OTUuNTI4LS45MiA2LjUzLS40MTd6bS0zLjg0IDUuMjgxbC0uOTU3IDEuNjYxLTUuMzItLjMwMi41MzQtLjkyNCA1Ljc0My0uNDM1eiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface NewBalanceLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function NewBalanceLogo({ size = 40, radius = 10, alt = \"New Balance\", style, ...props }: NewBalanceLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

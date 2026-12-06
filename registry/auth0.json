@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "auth0",
+  "type": "registry:component",
+  "title": "Auth0",
+  "description": "Auth0 (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/auth0.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0VCNTQyNCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0yMS45OCA3LjQ0OEwxOS42MiAwSDQuMzQ3TDIuMDIgNy40NDhjLTEuMzUyIDQuMzEyLjAzIDkuMjA2IDMuODE1IDEyLjAxNUwxMi4wMDcgMjRsNi4xNTctNC41NTJjMy43NTUtMi44MSA1LjE4Mi03LjY4OCAzLjgxNS0xMi4wMTVsLTYuMTYgNC41OCAyLjM0MyA3LjQ1LTYuMTU3LTQuNTk3LTYuMTU4IDQuNTggMi4zNTgtNy40MzMtNi4xODgtNC41NSA3LjYzLS4wNDVMMTIuMDA4IDBsMi4zNTYgNy40MDQgNy42MTUuMDQ0eiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface Auth0LogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function Auth0Logo({ size = 40, radius = 10, alt = \"Auth0\", style, ...props }: Auth0LogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

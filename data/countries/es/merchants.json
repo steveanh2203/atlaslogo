@@ -10,5 +10,7 @@
   {"id":"vueling","name":"Vueling","mark":"VY","background":"#FFCC00","foreground":"#504F4E","domain":"vueling.com","category":"travel","mccs":["4511"],"aliases":["vueling airlines","vueling.com"]},
   {"id":"renfe","name":"Renfe","mark":"RENFE","background":"#5B064B","foreground":"#FFFFFF","domain":"renfe.com","category":"transport","mccs":["4112","4111"],"aliases":["renfe viajeros","renfe operadora","renfe cercanias"]},
   {"id":"cabify","name":"Cabify","mark":"CAB","background":"#7145D6","foreground":"#FFFFFF","domain":"cabify.com","category":"transport","mccs":["4121"],"aliases":["cabify espana","maxi mobility"]},
-  {"id":"bizum","name":"Bizum","mark":"BIZU","background":"#05C0C7","foreground":"#111111","domain":"bizum.es","category":"transfers","mccs":["4829","6012"],"aliases":["bizum pago","bizum"]}
+  {"id":"bizum","name":"Bizum","mark":"BIZU","background":"#05C0C7","foreground":"#111111","domain":"bizum.es","category":"transfers","mccs":["4829","6012"],"aliases":["bizum pago","bizum"]},
+  {"id":"typeform","name":"Typeform","mark":"TYPE","background":"#262627","foreground":"#FFFFFF","domain":"typeform.com","category":"software","mccs":["5734","7372"],"aliases":["typeform","typeform.com"]},
+  {"id":"telefonica","name":"Telefónica","mark":"TELE","background":"#0066FF","foreground":"#FFFFFF","domain":"telefonica.com","category":"utilities","mccs":["4814","4899"],"aliases":["telefnica","telefonica.com"]}
 ]

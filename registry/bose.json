@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "bose",
+  "type": "registry:component",
+  "title": "Bose",
+  "description": "Bose (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/bose.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwMDAwMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xNC4wNTIgMTAuNTg5YS42OS42OSAwIDAgMC0uNTg4LjMzMmwtLjU0LjkxNWMtLjExNC4xOS4wMzYuMzk5LjIzNS4zOTloMS44NzNsLS4zMzYuNTY4YS4yNzQuMjc0IDAgMCAxLS4yNC4xMzloLS4yOWEuMTEzLjExMyAwIDAgMS0uMTAyLS4xNjRjLjAzNS0uMDYyLjExMi0uMTkuMTEyLS4xOWgtMS42OTlsLS4yNDYuNDE4Yy0uMTE1LjE5NC4wMzguNDA1LjIzMi40MDVoMy4xNzRhLjY5Mi42OTIgMCAwIDAgLjU5OC0uMzRjLjEyLS4yMDYuNDA1LS42OS41MjctLjg5Ni4xMjMtLjIwNS0uMDMyLS40MS0uMjI4LS40MWgtMS44NzNsLjM0Ny0uNTg2YS4yNzYuMjc2IDAgMCAxIC4yMzEtLjEyM2guMjkyYy4wOTUgMCAuMTM1LjEwMi4xMDUuMTU1LS4wMy4wNTMtLjExNy4xOTktLjExNy4xOTloMS42OTZsLjI1NC0uNDNjLjA5NC0uMTYtLjAyMy0uMzkyLS4yNC0uMzkyaC0zLjE4LjAwM3ptLTEuMzQ0IDBIOS41MzdjLS4yMyAwLS40Ny4xMi0uNTkyLjMyOS0uMTI0LjIwNy0xLjEzIDEuOTExLTEuMjQgMi4wOTYtLjEwOS4xODUuMDQyLjM5Ny4yMzYuMzk3aDMuMTc3Yy4yNTUgMCAuNDgtLjE0MS41OTItLjMzLjExMS0uMTg4IDEuMTMtMS45MTUgMS4yMzctMi4wOTQuMTA2LS4xOC0uMDMtLjQtLjI0LS40di4wMDJ6bS0xLjU5OC42MzZjLS4wNDUuMDc2LS44OSAxLjUwNS0uOTM2IDEuNTg1YS4yNzYuMjc2IDAgMCAxLS4yMzYuMTM0aC0uMjk1Yy0uMDk0IDAtLjEzOC0uMTAyLS4xMDItLjE2M2wuOTQtMS41OTJhLjI3NC4yNzQgMCAwIDEgLjIzNS0uMTNoLjI5NmMuMDg1IDAgLjE0My4wOTEuMDk3LjE2N2wuMDAxLS4wMDF6bS0yLjkxOS0uNjM2SDQuNjFsLTEuMzkgMi4zNTRIMHYuNDdoNi41OThhLjY5LjY5IDAgMCAwIC41OTYtLjMzNmwuNDEtLjY5N2MuMDg1LS4xNDUtLjAwNC0uMzMxLS4xNjQtLjM3OWEuNzAzLjcwMyAwIDAgMCAuNTgzLS4zMjljLjExNS0uMTkzLjI5OC0uNTA2LjQwMi0uNjgyYS4yNjYuMjY2IDAgMCAwLS4yMzQtLjR2LS4wMDF6TTYuMjkgMTIuNDAybC0uMjQzLjQxMWEuMjY3LjI2NyAwIDAgMS0uMjMzLjEzMmgtLjlsLjQxOS0uNzA4aC44NTdhLjExLjExIDAgMCAxIC4wOTkuMTY2em0uNjk0LTEuMTc4LS4yNDIuNDFhLjI2Ni4yNjYgMCAwIDEtLjIzMy4xMzFoLS45bC40MTgtLjcwOGguODU4Yy4wOSAwIC4xNC4wOTMuMDk4LjE2N2guMDAxem0xMS4xOTQtLjYzNS0xLjY2NyAyLjgyM2g0LjA0MmwuMjc2LS40NjloLTIuMzQ1bC40MTgtLjcwN2gyLjM0NWwuMjc4LS40N0gxOS4xOGwuNDE4LS43MDlIMjR2LS40NjhoLTUuODIyeiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface BoseLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function BoseLogo({ size = 40, radius = 10, alt = \"Bose\", style, ...props }: BoseLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

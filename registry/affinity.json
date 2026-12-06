@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "affinity",
+  "type": "registry:component",
+  "title": "Affinity",
+  "description": "Affinity (merchant, gb) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/affinity.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzIyMjMyNCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik05LjM2OCAxLjA4aDMuNzc4bC4zMTguNTVoMS4wODJMMjQgMTguMDA0di4wMDFsLTIuMDM2IDMuNDdIMTMuNjlsLjg0IDEuNDQ1aC0uMzY1bC0uODQtMS40NDZIMy4wNTdsLS41MjYtLjkyM2gtLjY1MkwwIDE3LjI5OGwuMDAyLS4wMDEgMi40MS00LjE3NiAyLjIzLTEuMjg4IDMuNjktNi4zOS0uNzQyLTEuMjg1TDkuMzY4IDEuMDh6bTIuMjI0IDUuNjUyTDUuMDY2IDE4LjAwOGg2LjI1bC0uNzIzLTEuMjQ2IDYuODA4LjAwNi01LjgwOS0xMC4wMzZaIi8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface AffinityLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function AffinityLogo({ size = 40, radius = 10, alt = \"Affinity\", style, ...props }: AffinityLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

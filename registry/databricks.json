@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "databricks",
+  "type": "registry:component",
+  "title": "Databricks",
+  "description": "Databricks (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/databricks.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZGMzYyMSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0uOTUgMTQuMTg0TDEyIDIwLjQwM2w5LjkxOS01LjU1djIuMjFMMTIgMjIuNjYybC0xMC40ODQtNS45Ni0uNTY1LjMwOHYuNzdMMTIgMjRsMTEuMDUtNi4yMTh2LTQuMzE3bC0uNTE1LS4zMDlMMTIgMTkuMTE4bC05Ljg2Ny01LjY1M3YtMi4yMUwxMiAxNi44MDVsMTEuMDUtNi4yMThWNi4zMmwtLjUxNS0uMzA4TDEyIDExLjk3NCAyLjY0NyA2LjY4MSAxMiAxLjM4OGw3Ljc2IDQuMzY4LjY2OC0uNDExdi0uNTY2TDEyIDAgLjk1IDYuMjd2LjcyTDEyIDEzLjIwN2w5LjkxOS01LjU1djIuMjZMMTIgMTUuNTIgMS41MTYgOS41NmwtLjU2NS4zMDhaIi8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface DatabricksLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function DatabricksLogo({ size = 40, radius = 10, alt = \"Databricks\", style, ...props }: DatabricksLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

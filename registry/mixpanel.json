@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "mixpanel",
+  "type": "registry:component",
+  "title": "Mixpanel",
+  "description": "Mixpanel (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/mixpanel.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzc4NTZGRiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik02Ljk2NyA5Ljk5NmgzLjA1M2MtLjc2My0uNDc3LTEuMDQ4LTEuMTQ1LTEuNDMxLTIuMzg0TDcuNDQzIDMuMzY2QzYuOTE5IDEuNDU4IDYuNDkuNTUxIDQuMzkuNTUxSC4wMDR2MS4xNDVoLjYyMWMxLjI4NiAwIDEuNDMxLjQ3NyAxLjgxNCAxLjkwOEwzLjQ0IDcuMzI2Yy41MjQgMS44MTQgMS4zMzcgMi42NyAzLjUzIDIuNjdoLS4wMDNabTcuMDYgMGgzLjA1M2MyLjE5NCAwIDIuOTU2LS44NiAzLjQ4NC0yLjY3bDEuMDAxLTMuNzIyYy4zODItMS40MzEuNTctMS45MDggMS44MTQtMS45MDhIMjRWLjU1MWgtNC4zNGMtMi4xNDYgMC0yLjU3Ni44Ni0zLjA1MyAyLjgxNWwtMS4xNDUgNC4yNDZjLS4zODQgMS4yODYtLjY3MyAxLjkwNy0xLjQzNSAyLjM4NFptLTQuMDA3IDQuMDA4aDQuMDA3VjkuOTk2SDEwLjAydjQuMDA4Wk0wIDIzLjQ0OWg0LjM5YzIuMSAwIDIuNTI5LS45MDcgMy4wNTMtMi44MTVsMS4xNDYtNC4yNDZjLjM4My0xLjIzOS42NjgtMS45MDcgMS40MzEtMi4zODRINi45NjdjLTIuMTk0IDAtMy4wMDcuODYtMy41MzEgMi42N2wtMS4wMDEgMy43MjJjLS4zODMgMS40MzEtLjUyNCAxLjkwNy0xLjgxNCAxLjkwN0gwdjEuMTQ2Wm0xOS42NSAwaDQuMzQzdi0xLjE0NmgtLjYyMmMtMS4yMzkgMC0xLjQzMS0uNDc2LTEuODE0LTEuOTA3bC0xLjAwMS0zLjcyMmMtLjUyNC0xLjgxNC0xLjI4Ni0yLjY3LTMuNDgzLTIuNjdoLTMuMDQ2Yy43NjIuNDc3IDEuMDQxIDEuMDk4IDEuNDI0IDIuMzg0bDEuMTQ1IDQuMjQ2Yy40NzcgMS45NTUuOTA3IDIuODE1IDMuMDU0IDIuODE1WiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface MixpanelLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function MixpanelLogo({ size = 40, radius = 10, alt = \"Mixpanel\", style, ...props }: MixpanelLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

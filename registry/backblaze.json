@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "backblaze",
+  "type": "registry:component",
+  "title": "Backblaze",
+  "description": "Backblaze (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/backblaze.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0UyMUUyOSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik05LjMxMDguMDAwM2MuNjUyNyAxLjM1MDIgMS41NjY2IDQuMDgxMi0xLjM4ODcgNy4xNzM4LTEuODA5NiAxLjg3OTYtMy4wNzggMy44NDg3LTIuMzQ5NiA2LjA2NDQuMzY0MiAxLjEwMzcgMS4xODY0IDIuNTA3OSAyLjg4NjcgMi43ODUyLjYxMDcuMTAwOCAxLjM0MjUtLjAwMDYgMS43NDAzLS4xNDA2IDIuNDUzOC0uODU0NCAyLjA5OC0zLjQxMzggMS41NTQ2LTUuMDQ2OS0uMDctLjIxMjktLjE5MTUtLjczMzMtLjIzNjMtLjkyMzgtLjM3MjYtMS42MDIzLjc3Ni0yLjY1NjIgMS4xMjktMy44MDQ3LjAyOC0uMDkyNS4wNTM0LS4xODE5LjA3MDItLjI3MTUuMDQyLS4yMS4wNjctLjQyMy4wNzgxLS42Mzg3IDAtMS44MjY0LS45ODgyLTIuNjMwMy0xLjc3NTQtMy41OTk2QzEwLjE3OTQuNTY0MyA5LjMxMDcuMDAwMyA5LjMxMDcuMDAwM1ptNi4yNzU0IDYuMDE3NXMtLjcwOS4zMzY2LTEuMjE4OC44ODI5Yy0uNDQ1NC40ODE4LS44NjM1Ljg3ODktMS4yOTQ5IDEuODU5My0uMDI4LjE0LS4wNTE4LjI4NjMtLjA3NDIuNDM3NS0uMjMyNSAxLjY0MTYgMS4xNDczIDMuMTQ0Ni43MTg3IDUuMTg5NS0uMTEyLjUzNS0uMzU1NC43MTIzLS43ODEyIDEuNjM2Ny0uNTA5OCAxLjEwNjUtLjM4MyAyLjU4OC4zNTk0IDMuNTI5My42NzIzLjg0ODggMS44NzkgMS4yMzIxIDMuMDUyNy45NDkyIDIuMTA2NS0uNTA0MiAzLjA2NDYtMi4yODIyIDIuODk2NS00LjI4NTEtLjEzMTctMS41OC0uODE1NC0yLjc1MzYtMi43NTQtNC45NjEtLjk2MDctMS4wOTI1LTEuNjA3Mi0yLjQwOS0xLjU2MjQtMy40MDYyLjEzNzMtMS4yMDc0LjY1ODItMS44MzIuNjU4Mi0xLjgzMnpNNC44OTI4IDE1LjE5MzZjLS4wMjIyLjAxNDUtLjA0MzkuMDYxNC0uMDU4Ni4xNjAyYS4wNDY5LjA0NjkgMCAwIDEtLjAwNTkuMDE5NXYuMDFjLS4xMTQ4LjU0MDYtLjE2NDkgMS44MjMuMTE1MyAyLjk2ODcuMzUzIDEuNDQyNyAxLjQxNzUgMy45MDIgNC40MTIgNS4xMjkgMi41MTg0IDEuMDMzNiA1LjcxOC41NDExIDcuODQ5Ny0xLjYyNy41Mjk0LS41NDM1LjQwOC0uNDg5Ny0uNDg4My0uMjAxMnYtLjAwMmMtMS4xMTIxLjM1NTgtMy41MTgyLjU0NjMtNC43Njc2LTEtMS41MjM5LTEuODg1Mi0uNDMwMi0zLjM2MzMtMS4zNTc0LTMuMTUwNC0zLjYxNjQuODM0OC01LjI2NjctMS40NjU3LTUuNTQ2OS0yLjEwMTYtLjAwMjMtLjAwMi0uMDg1Ny0uMjQ4Ny0uMTUyMy0uMjA1eiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface BackblazeLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function BackblazeLogo({ size = 40, radius = 10, alt = \"Backblaze\", style, ...props }: BackblazeLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

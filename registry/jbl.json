@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "jbl",
+  "type": "registry:component",
+  "title": "JBL",
+  "description": "JBL (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/jbl.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZGMzMwMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0wIDUuMjY0NWwyLjAyMjEgNC41ODkyIDIuMDIxNy00LjU4OTJ6bTIuMDIyMSA3LjYwMWMuNjk4MiAwIDEuMjY1Ni0uNTY1NSAxLjI2NTYtMS4yNjA2IDAtLjY5ODUtLjU2NzQtMS4yNjE4LTEuMjY1Ni0xLjI2MTgtLjcwMDMgMC0xLjI2NjEuNTYzMy0xLjI2NjEgMS4yNjE4IDAgLjY5NTEuNTY1OCAxLjI2MDcgMS4yNjYxIDEuMjYwN3ptLTEuMDkzNyAzLjM2MWMwIC45NTcyLjg2MiAyLjUwOSAzLjMxNDIgMi41MDkgMi40NTI5IDAgMy4zMTU0LTEuMTg3MiAzLjMxNTQtMi41MDlWNS4yNjQ1SDUuMzY5M2wuMDAxMSAxMS4zNDI4YzAgLjYxOTYtLjUwMzcgMS4xMzkyLTEuMTI2MSAxLjEzOTItLjYyMzEgMC0xLjEyNzktLjUwNDUtMS4xMjc5LTEuMTI0bC0uMDAxNi0yLjMxMDhILjkyODR6bTguMjg4NSAyLjMxMTlWNS4yNjQ1aDQuMzc0NWMuODQ0MSAwIDIuMTg3LjY5MyAyLjE4NyAyLjE2Mjh2Mi4yNjExYzAgLjY2MTItLjU3OTggMS44MzI4LTEuNDQxMiAxLjgzMjguODYxNCAwIDEuNDQxMi43NDIyIDEuNDQxMiAxLjMwNDV2My45Nzg4YzAgLjY3NjctLjU0NjMgMS43MzM5LTIuMTg3IDEuNzMzOXptMy4zODAyLTcuNTU5Yy43OTU1IDAgLjk5NDQtLjEzNC45OTQ0LTIuMjE0NyAwLTIuMDgwMS0uMTk5LTIuMjQ2LS45OTQ0LTIuMjQ2aC0xLjE5NDh2NC40NTc1em0uOTk0NCAzLjgxMDhjMC0yLjA4MTIgMC0yLjY5MDYtLjg2MzYtMi42OTA2aC0xLjMyNTZ2NS4zNDgybDEuMzI1NS4wMDI3Yy44NjM2IDAgLjg2MzYtLjU4MDcuODYzNi0yLjY2MDN6bTMuNzc5IDMuNzQ4MkgyNHYtNC4yMjY3aC0yLjE4ODZsLjAwMTYgMi4zMTA3YzAgLjYxOTYtLjUwNDcgMS4xMjQxLTEuMTI3MyAxLjEyNDEtLjYyMiAwLTEuMTI3My0uNTA0NS0xLjEyNzMtMS4xMjRWNS4yNjQ0aC0yLjE4OFoiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface JblLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function JblLogo({ size = 40, radius = 10, alt = \"JBL\", style, ...props }: JblLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

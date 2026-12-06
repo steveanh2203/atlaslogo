@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "scribd",
+  "type": "registry:component",
+  "title": "Scribd",
+  "description": "Scribd (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/scribd.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzFFN0I4NSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMS42MzUgMEM2LjYzMyAwIDMuMTM5IDMuMDY3IDMuMTM5IDcuNDU5di4wNmMuMDA4LjA4NS4wMDQuMTY5LjAwNC4yNTQgMCAxLjcyNS40MzggMy4wOSAxLjI1MyA0LjA1Ny44MTUuOTY3IDEuODg1IDEuNDUxIDMuMjEgMS40NTEgMS4xMDggMCAxLjk4LS4zMzYgMi42MTctMS4wMDhhMy4zODQgMy4zODQgMCAwIDAgLjk1NS0yLjQxMmMwLS45Ni0uMzA4LTEuNzE1LS45MjYtMi4yNjMtLjYxOC0uNTQ5LTEuMjc4LS44MjMtMS45NzktLjgyM2E0LjQ3IDQuNDcgMCAwIDAtLjg1OS4xMTJjLS4zNDQuMDg2LS41NzMuMTI5LS42ODcuMTI5LS41MSAwLS43NjQtLjMwOC0uNzY0LS45MjQgMC0xLjAzNS41MTYtMS45MjUgMS41NDctMi42Ny4zMDItLjIxOC42MTItLjQwNi45MjctLjU2OC45MDctLjQxMSAxLjk4OC0uNjM3IDMuMTk4LS42MzcgMi4zMyAwIDQuNDIzLjYxIDYuMjM4IDEuODE2bC0xLjAwNCAxLjYwMiAxLjg5MyAxLjI0OCAyLjIwNS0zLjMwMy0uNzk5LS42NDRDMTcuNzUuOTg3IDE0Ljg3OCAwIDExLjYzNSAwWm01LjY4MyAxMC42ODJjLTEuMTA4IDAtMS45OC4zMzYtMi42MTcgMS4wMDdhMy4zODQgMy4zODQgMCAwIDAtLjk1NSAyLjQxM2MwIC45Ni4zMSAxLjcxNS45MjggMi4yNjMuNjE3LjU0OCAxLjI3Ni44MjMgMS45NzYuODIzLjIxNyAwIC41MDMtLjAzOC44Ni0uMTEyLjM0NC0uMDg2LjU3Mi0uMTI5LjY4Ny0uMTI5LjUxIDAgLjc2NC4zMDguNzY0LjkyNCAwIC4yMjItLjAyNS40MzYtLjA3Mi42NDUtLjg0OSAyLjA3OS0zLjAyMiAzLjI2Ny02LjE2NiAzLjI2Ny0yLjY3MSAwLTUuMjMzLS44NDgtNy4zMTktMi40MDhsMS4yMzMtMS41Mi0xLjc4NS0xLjM5TDIuMjUgMTkuNjNsLjc4My43MDNDNS42NzMgMjIuNjk4IDkuMTE0IDI0IDEyLjcyMyAyNGMuNDAyIDAgLjc5MS0uMDE4IDEuMTcyLS4wNSAyLjA3Ny0uMDk0IDQuMTUtLjg3IDUuNjEtMi4xODggMS40OTctMS4zNSAyLjI0NS0zLjIxNSAyLjI0NS01LjU5MiAwLTEuNzI1LS40MDctMy4wNy0xLjIyMy00LjAzNy0uODE0LS45NjgtMS44ODQtMS40NTEtMy4yMDktMS40NTF6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface ScribdLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function ScribdLogo({ size = 40, radius = 10, alt = \"Scribd\", style, ...props }: ScribdLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

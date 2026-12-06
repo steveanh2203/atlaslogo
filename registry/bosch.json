@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "bosch",
+  "type": "registry:component",
+  "title": "Bosch",
+  "description": "Bosch (merchant, de) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/bosch.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0VBMDAxNiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMiAwQzUuMzczIDAgMCA1LjM3MyAwIDEyczUuMzczIDEyIDEyIDEyIDEyLTUuMzczIDEyLTEyQzIzLjk5NiA1LjM3NCAxOC42MjYuMDA0IDEyIDB6bTAgMjIuODhDNS45OTEgMjIuODggMS4xMiAxOC4wMDkgMS4xMiAxMlM1Ljk5MSAxLjEyIDEyIDEuMTIgMjIuODggNS45OTEgMjIuODggMTJjLS4wMDYgNi4wMDYtNC44NzQgMTAuODc0LTEwLjg4IDEwLjg4em00Ljk1NC0xOC4zNzRoLS44MjF2NC4xMDhoLTguMjRWNC41MDZoLS44NDdhOC45NzggOC45NzggMCAwIDAgMCAxNC45ODhoLjg0NnYtNC4xMDhoOC4yNHY0LjEwOGguODIyYTguOTc4IDguOTc4IDAgMCAwIDAtMTQuOTg4ek02Ljc0NyAxNy44NzZhNy44NiA3Ljg2IDAgMCAxIDAtMTEuNzUydjExLjc1MnptOS4zODYtMy42MzVoLTguMjRWOS43MzRoOC4yNHY0LjUwN3ptMS4xMiAzLjYxVjYuMTI0YTcuODgyIDcuODgyIDAgMCAxIDAgMTEuNzI3eiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface BoschLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function BoschLogo({ size = 40, radius = 10, alt = \"Bosch\", style, ...props }: BoschLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

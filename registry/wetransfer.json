@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "wetransfer",
+  "type": "registry:component",
+  "title": "WeTransfer",
+  "description": "WeTransfer (merchant, nl) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/wetransfer.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzQwOUZGRiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMy44NTUgMTEuODkxYzAtMy4zODIgMi40LTUuNCA1LjUxLTUuNEMyMi4xNDUgNi40OTEgMjQgNy45MSAyNCA5Ljg3M2MwIDEuODU1LTEuNTgyIDMuMDU1LTMuMzI4IDMuMDU1LS45ODIgMC0xLjY5LS4xNjQtMi4xODItLjU0Ni0uMTYzLS4xNjQtLjI3Mi0uMTA5LS4yNzIuMDU1IDAgLjcwOS4yNzIgMS4yNTQuNzA5IDEuNzQ1LjM4Mi4zODIgMS4wOS42NTUgMS43NDUuNjU1LjcxIDAgMS4zMS0uMTY0IDEuODU1LS40MzcuNTQ1LS4yNzIuOTgyLS4xNjMgMS4yNTQuMjczLjMyOC40OS0uMTA5IDEuMTQ1LS40OSAxLjU4Mi0uNzEuNzYzLTIuMDczIDEuMzA5LTMuODE5IDEuMzA5LTMuNTQ1LS4xMS01LjYxOC0yLjUxLTUuNjE4LTUuNjczem0tNy4yNTQgMi4yMzdjLjMyNyAwIC41NDUuMTYzLjc2My41NDVsLjk4MiAxLjU4MmMuMzgyLjYuNzA5IDEuMDM2IDEuNDE4IDEuMDM2LjcxIDAgMS4wOTEtLjI3MyAxLjQxOC0xLjA5YTIxLjExIDIxLjExIDAgMDAxLjMxLTMuODczYy40OS0xLjg1NS43MDktMi45NDYuNzA5LTMuODczcy0uMjczLTEuNDczLTEuMzEtMS42MzdjLTEuMzYzLS4yNzItMy4yNzItLjM4MS01LjI5LS4zODEtMi4wMTkgMC0zLjkyOC4xMDktNS4yOTEuMzI3Qy4yNzMgNi45ODIgMCA3LjUyOCAwIDguNDU0YzAgLjkyOC4yMTkgMi4wMTkuNjU1IDMuODc0YTI4LjcxNCAyOC43MTQgMCAwMDEuMzEgMy44NzJjLjM4MS44MTguNzA4IDEuMDkxIDEuNDE3IDEuMDkxLjcxIDAgMS4wMzctLjQzNiAxLjQxOS0xLjAzNmwuOTgxLTEuNTgyYy4yNzMtLjMyNy40OTEtLjU0NS44MTktLjU0NXoiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface WetransferLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function WetransferLogo({ size = 40, radius = 10, alt = \"WeTransfer\", style, ...props }: WetransferLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

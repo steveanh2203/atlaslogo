@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "coda",
+  "type": "registry:component",
+  "title": "Coda",
+  "description": "Coda (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/coda.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0Y0NkE1NCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0yMS4xOTQgMEgyLjgwNkEyLjAxIDIuMDEgMCAwIDAgLjggMnYyMGMwIDEuMS45MDMgMiAyLjAwNiAyaDE4LjM4OGEyLjAxIDIuMDEgMCAwIDAgMi4wMDYtMnYtLjkzM2MtLjAzMy0xLjItLjA2Ny0zLjctLjA2Ny00LjgzNCAwLS42MzMtLjQ2OC0xLjE2Ni0xLjA3LTEuMTY2LS42NjggMC0xLjEwMy40LTEuNDM3LjczMy0xLjAwMy45LTIuNTA4IDEuMDY3LTMuODEyLjgzMy0uNjAxLS4xMzMtMS4xNy0uMy0xLjYzOC0uNi0xLjQzOC0uODMzLTIuMzc0LTIuNC0yLjM3NC00LjA2NiAwLTEuNjY3LjkzNi0zLjIgMi4zNzQtNC4wNjcuNTAyLS4zIDEuMDctLjQ2NyAxLjYzOC0uNiAxLjI3LS4yMzMgMi44MDktLjA2NyAzLjgxMi44MzMuMzY3LjMzNC44MDIuNzM0IDEuNDM3LjczNC42MDIgMCAxLjA3LS41MzQgMS4wNy0xLjE2NyAwLTEuMS4wMzQtMy42MzMuMDY3LTQuODMzVjJjMC0xLjEtLjkwMy0yLTIuMDA2LTJaIi8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface CodaLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function CodaLogo({ size = 40, radius = 10, alt = \"Coda\", style, ...props }: CodaLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

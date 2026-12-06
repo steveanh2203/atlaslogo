@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "sendgrid",
+  "type": "registry:component",
+  "title": "SendGrid",
+  "description": "SendGrid (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/sendgrid.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzUxQTlFMyIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjMTExMTExIj4KICAgIDxwYXRoIGQ9Ik0uOCAyNGgxMy42Yy44OCAwIDEuNi0uNzIgMS42LTEuNnYtNC44YzAtLjg4LS43Mi0xLjYtMS42LTEuNkg5LjZjLS44OCAwLTEuNi0uNzItMS42LTEuNlY5LjZDOCA4LjcyIDcuMjggOCA2LjQgOEgxLjZDLjcyIDggMCA4LjcyIDAgOS42djEzLjZjMCAuNDQuMzYuOC44Ljh6TTIzLjIgMEg5LjZDOC43MiAwIDggLjcyIDggMS42djQuOEM4IDcuMjggOC43MiA4IDkuNiA4aDQuOGMuODggMCAxLjYuNzIgMS42IDEuNnY0LjhjMCAuODguNzIgMS42IDEuNiAxLjZoNC44Yy44OCAwIDEuNi0uNzIgMS42LTEuNlYuOGMwLS40NC0uMzYtLjgtLjgtLjhaIi8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface SendgridLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function SendgridLogo({ size = 40, radius = 10, alt = \"SendGrid\", style, ...props }: SendgridLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

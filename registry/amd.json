@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "amd",
+  "type": "registry:component",
+  "title": "AMD",
+  "description": "AMD (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/amd.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0VEMUMyNCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xOC4zMjQgOS4xMzdsMS41NTkgMS41NmgyLjU1NnYyLjU1N0wyNCAxNC44MTRWOS4xMzd6TTIgOS41MmwtMiA0Ljk2aDEuMzA5bC4zNy0uOTgySDMuOWwuNDA4Ljk4MmgxLjMzOEwzLjQzMiA5LjUyem00LjIwOSAwdjQuOTU1aDEuMjM4di0zLjA5MmwxLjMzOCAxLjU2MmguMTg4bDEuMzM4LTEuNTU2djMuMDkxaDEuMjM4VjkuNTJIMTAuNDdsLTEuNTkyIDEuODQ1TDcuMjg3IDkuNTJ6bTYuMjgzIDB2NC45NmgyLjA1N2MxLjk3OSAwIDIuODgtMS4wNDYgMi44OC0yLjQ3MiAwLTEuMzYtLjkzNy0yLjQ4OC0yLjc0Ny0yLjQ4OHptMS4yMzcuOTFoLjc5MmMxLjE3IDAgMS42My43MTEgMS42MyAxLjU3IDAgLjcyOC0uMzcyIDEuNTcyLTEuNjE2IDEuNTcyaC0uODA2em0tMTAuOTg1LjI3M2wuNzkxIDEuOTMySDIuMDA4em0xNy4xMzcuMzA3bC0xLjYwNCAxLjYwM3YyLjI1aDIuMjQ2bDEuNjA0LTEuNjA3aC0yLjI0NnoiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface AmdLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function AmdLogo({ size = 40, radius = 10, alt = \"AMD\", style, ...props }: AmdLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

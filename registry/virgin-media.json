@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "virgin-media",
+  "type": "registry:component",
+  "title": "Virgin Media",
+  "description": "Virgin Media (merchant, gb) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/virgin-media.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0VEMUEzNyIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik01LjIyNSA1LjAyMWMtMS4wOTggMC0yLjA2Ny4zNDYtMi44ODMgMS4wMjRDMS40MTYgNi44MTMgMCA4LjYzNSAwIDEyYzAgMy4zNjYgMS40MTYgNS4xODcgMi4zNDIgNS45NTUuODE2LjY3OCAxLjc4NSAxLjAyNCAyLjg4MyAxLjAyNCAxLjYyOSAwIDMuMjI5LS43NSA0LjI3MS0xLjQwMSAyLjgyOC0xLjc2OSA1LjA4Mi01LjE0MyA1LjA4Mi01LjE0MyAxLjA5MyAxLjUwMiAyLjA4MSAyLjQ5NCAzLjE5OSAzLjIxLjY4Ny40MTkgMS43MjMuOTE0IDIuNzg3LjkxNC43MjUgMCAxLjM3MS0uMjIgMS45MDQtLjY3N0MyMy40ODcgMTUuMDA4IDI0IDEzLjY1OCAyNCAxMnMtLjUxMy0zLjAwOC0xLjUzMi0zLjg4MmMtLjUzMi0uNDU3LTEuMTgtLjY3Ny0xLjkwNC0uNjc3LTEuMDY0IDAtMi4xLjQ5NS0yLjc4Ny45MTQtMS4xMTguNzE2LTIuMTA2IDEuNzA4LTMuMiAzLjIxIDAgMC0yLjI1My0zLjM3NC01LjA4LTUuMTQzLTEuMDQzLS42NTEtMi42NDMtMS40MDEtNC4yNzItMS40MDFabTAgLjUxM2MxLjUxIDAgMy4wMTEuNzIyIDQgMS4zMjQgMS42OSAxLjA4NCAzLjI1IDIuNjQ3IDUuMDM2IDUuMTQyLTEuNzg1IDIuNDk0LTMuMzQ2IDQuMDU3LTUuMDM3IDUuMTQyLS45ODguNjAyLTIuNDkgMS4zMjMtMy45OTkgMS4zMjMtLjk3NCAwLTEuODMzLS4zMDUtMi41NTQtLjkwNEMxLjA4NSAxNi4yNDMuNTE0IDEzLjkxNi41MTQgMTJzLjU3MS00LjI0MyAyLjE1Ny01LjU2MWMuNzIxLS42IDEuNTgtLjkwNSAyLjU1NC0uOTA1em0xNS4zNCAyLjQyYy42IDAgMS4xMy4xODggMS41NzUuNTU4Ljk5My44MjggMS4zNDcgMi4yNzMgMS4zNDcgMy40ODggMCAxLjIxNS0uMzU0IDIuNjYtMS4zNDcgMy40ODgtLjQ0NC4zNy0uOTc0LjU1Ny0xLjU3Ni41NTctLjk0NSAwLTEuODg5LS40NTQtMi41MTUtLjgzNS0xLjA2Ny0uNjg1LTIuMDEtMS42My0zLjE1NC0zLjIxIDEuMTQ0LTEuNTgxIDIuMDg3LTIuNTI2IDMuMTU0LTMuMjEuNjI2LS4zODEgMS41Ny0uODM2IDIuNTE1LS44MzZ6bS0xNy42IDMuNTA1LS4wMS4wMTMuMDEtLjAxdi0uMDAzeiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface VirginMediaLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function VirginMediaLogo({ size = 40, radius = 10, alt = \"Virgin Media\", style, ...props }: VirginMediaLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

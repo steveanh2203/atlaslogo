@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "blender",
+  "type": "registry:component",
+  "title": "Blender",
+  "description": "Blender (merchant, nl) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/blender.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0U4N0QwRCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMi41MSAxMy4yMTRjLjA0Ni0uOC40MzgtMS41MDYgMS4wMy0yLjAwNmEzLjQyNCAzLjQyNCAwIDAgMSAyLjIxMi0uNzljLjg1IDAgMS42MzEuMyAyLjIxMS43OS41OTIuNS45ODMgMS4yMDYgMS4wMjggMi4wMDUuMDQ1LjgyMy0uMjg1IDEuNTg2LS44NjUgMi4xNTNhMy4zODkgMy4zODkgMCAwIDEtMi4zNzQuOTM4IDMuMzkzIDMuMzkzIDAgMCAxLTIuMzc2LS45MzhjLS41OC0uNTY3LS45MS0xLjMzLS44NjUtMi4xNTJNNy4zNSAxNC44MzFjLjAwNi4zMTQuMTA2LjkyMi4yNTYgMS4zOThhNy4zNzIgNy4zNzIgMCAwIDAgMS41OTMgMi43NTcgOC4yMjcgOC4yMjcgMCAwIDAgMi43ODcgMi4wMDEgOC45NDcgOC45NDcgMCAwIDAgMy42Ni43NiA4Ljk2NCA4Ljk2NCAwIDAgMCAzLjY1Ny0uNzcyIDguMjg1IDguMjg1IDAgMCAwIDIuNzg1LTIuMDEgNy40MjggNy40MjggMCAwIDAgMS41OTItMi43NjIgNi45NjQgNi45NjQgMCAwIDAgLjI1LTMuMDc0IDcuMTIzIDcuMTIzIDAgMCAwLTEuMDE2LTIuNzc5IDcuNzY0IDcuNzY0IDAgMCAwLTEuODUyLTIuMDQzaC4wMDJMMTMuNTY2IDIuNTVsLS4wMi0uMDE1Yy0uNDkyLS4zNzgtMS4zMTktLjM3Ni0xLjg2LjAwMi0uNTQ3LjM4Mi0uNjA5IDEuMDE1LS4xMjMgMS40MTVsLS4wMDEuMDAxIDMuMTI2IDIuNTQzLTkuNTMuMDFoLS4wMTNjLS43ODguMDAxLTEuNTQ1LjUxOC0xLjY5NSAxLjE3Mi0uMTU0LjY2NS4zOCAxLjIxNyAxLjIgMS4yMlY4LjlsNC44My0uMDEtOC42MiA2LjYxNy0uMDM0LjAyNWMtLjgxMy42MjItMS4wNzUgMS42NTgtLjU2MyAyLjMxMy41Mi42NjcgMS42MjUuNjY4IDIuNDQ3LjAwNEw3LjQxNCAxNHMtLjA2OS41Mi0uMDYzLjgzMXptMTIuMDkgMS43NDFjLS45Ny45ODgtMi4zMjYgMS41NDgtMy43OTUgMS41NS0xLjQ3LjAwNC0yLjgyNy0uNTUyLTMuNzk3LTEuNTM4YTQuNTEgNC41MSAwIDAgMS0xLjAzNi0xLjYyMiA0LjI4MiA0LjI4MiAwIDAgMSAuMjgyLTMuNTE5IDQuNzAyIDQuNzAyIDAgMCAxIDEuMTUzLTEuMzcxYy45NDItLjc2OCAyLjE0MS0xLjE4MyAzLjM5Ni0xLjE4NSAxLjI1Ni0uMDAyIDIuNDU1LjQxIDMuMzk4IDEuMTc1LjQ4LjM5MS44Ny44NTQgMS4xNTIgMS4zNjdhNC4yOCA0LjI4IDAgMCAxIC41MjIgMS43MDYgNC4yMzYgNC4yMzYgMCAwIDEtLjIzOSAxLjgxMSA0LjU0IDQuNTQgMCAwIDEtMS4wMzUgMS42MjYiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface BlenderLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function BlenderLogo({ size = 40, radius = 10, alt = \"Blender\", style, ...props }: BlenderLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

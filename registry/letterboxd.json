@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "letterboxd",
+  "type": "registry:component",
+  "title": "Letterboxd",
+  "description": "Letterboxd (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/letterboxd.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzIwMjgzMCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik04LjIyNCAxNC4zNTJhNC40NDcgNC40NDcgMCAwIDEtMy43NzUgMi4wOTJDMS45OTIgMTYuNDQ0IDAgMTQuNDU0IDAgMTJzMS45OTItNC40NDQgNC40NS00LjQ0NGMxLjU5MiAwIDIuOTg4LjgzNiAzLjc3NCAyLjA5Mi0uNDI3LjY4Mi0uNjczIDEuNDg4LS42NzMgMi4zNTJzLjI0NiAxLjY3LjY3MyAyLjM1MnpNMTUuMTAxIDEyYzAtLjg2NC4yNDctMS42Ny42NzQtMi4zNTItLjc4Ni0xLjI1Ni0yLjE4My0yLjA5Mi0zLjc3NS0yLjA5MnMtMi45ODkuODM2LTMuNzc1IDIuMDkyYy40MjcuNjgyLjY3NCAxLjQ4OC42NzQgMi4zNTJzLS4yNDcgMS42Ny0uNjc0IDIuMzUyYy43ODYgMS4yNTYgMi4xODMgMi4wOTIgMy43NzUgMi4wOTJzMi45ODktLjgzNiAzLjc3NS0yLjA5MkE0LjQyIDQuNDIgMCAwIDEgMTUuMSAxMnptNC40NS00LjQ0NGE0LjQ0NyA0LjQ0NyAwIDAgMC0zLjc3NSAyLjA5MmMuNDI3LjY4Mi42NzMgMS40ODguNjczIDIuMzUycy0uMjQ2IDEuNjctLjY3MyAyLjM1MmE0LjQ0NyA0LjQ0NyAwIDAgMCAzLjc3NSAyLjA5MkMyMi4wMDggMTYuNDQ0IDI0IDE0LjQ1NCAyNCAxMnMtMS45OTItNC40NDQtNC40NS00LjQ0NHoiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface LetterboxdLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function LetterboxdLogo({ size = 40, radius = 10, alt = \"Letterboxd\", style, ...props }: LetterboxdLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

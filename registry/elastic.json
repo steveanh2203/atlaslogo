@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "elastic",
+  "type": "registry:component",
+  "title": "Elastic",
+  "description": "Elastic (merchant, nl) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/elastic.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwNTU3MSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0yMC4zNDUgMTYuMzNsLTMuOTU5LS45MjYtMS4wNS0yLjAxIDUuMTc3LTQuNTM1YTMuOTYyIDMuOTYyIDAgMDEyLjU1OSAzLjcwMiA0LjAwNiA0LjAwNiAwIDAxLTIuNzI3IDMuNzdtLTIuOTc2IDQuNjhjLS42MTYgMC0xLjIyLS4yMDctMS43MTQtLjU4N2wuNzgyLTQuMDc3IDMuNTk2Ljg0MWMuMTE1LjMxLjE3Mi42NDIuMTcyLjk4N2EyLjgzOSAyLjgzOSAwIDAxLTIuODM2IDIuODM2bS0yLjYzNy0uNTg2YTUuOTIgNS45MiAwIDAxLTQuOTA4IDIuNkE1Ljk0NyA1Ljk0NyAwIDAxNCAxNS45MDVsNS4xNjctNC42NyA1LjI3MiAyLjQwMyAxLjE2NyAyLjIzek0uOTI4IDExLjQ0M2E0LjAwNyA0LjAwNyAwIDAxMi43MjYtMy43N2wzLjk1LjkzMy45MjcgMS45OC01LjA1IDQuNTY1YTMuOTcgMy45NyAwIDAxLTIuNTUzLTMuNzA4bTUuNzAzLTguNDVhMi44NDEgMi44NDEgMCAwMTEuNzIzLjU4bC0uNzg5IDQuMDkyLTMuNTk4LS44NWEyLjg0MiAyLjg0MiAwIDAxLS4xNzItLjk4NkEyLjg0IDIuODQgMCAwMTYuNjMgMi45OTJtMi42Ni41OUE1LjkyIDUuOTIgMCAwMTIwLjEgNi45M2MwIC40LS4wMzguNzgxLS4xMTQgMS4xNjRsLTUuMjk5IDQuNjQzLTUuMjUxLTIuMzk0LTEuMDI2LTIuMTl6TTI0IDEyLjU3MWE0LjcyMyA0LjcyMyAwIDAwLTMuMTI0LTQuNDU0IDYuNjk1IDYuNjk1IDAgMDAuMTI2LTEuMjlBNi43ODkgNi43ODkgMCAwMDE0LjIyLjA0NyA2Ljc2OSA2Ljc2OSAwIDAwOC43MjcgMi44NmEzLjU4NiAzLjU4NiAwIDAwLTIuMjA0LS43NTRBMy42MDQgMy42MDQgMCAwMDMuMTUgNi45NTkgNC43ODYgNC43ODYgMCAwMDAgMTEuNDMxIDQuNzI3IDQuNzI3IDAgMDAzLjEzOSAxNS45YTYuODc2IDYuODc2IDAgMDAtLjEyNCAxLjI4OSA2Ljc3MyA2Ljc3MyAwIDAwNi43NjUgNi43NjVjMi4xOSAwIDQuMjItMS4wNTIgNS40OS0yLjgyNGEzLjU2OCAzLjU2OCAwIDAwMi4yMDcuNzY5IDMuNjAzIDMuNjAzIDAgMDAzLjM3NC00Ljg1NEE0Ljc4NSA0Ljc4NSAwIDAwMjQgMTIuNTcyIi8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface ElasticLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function ElasticLogo({ size = 40, radius = 10, alt = \"Elastic\", style, ...props }: ElasticLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

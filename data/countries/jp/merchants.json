@@ -22,5 +22,11 @@
   {"id":"jal","name":"Japan Airlines","mark":"JA","background":"#C00000","foreground":"#FFFFFF","domain":"jal.co.jp","category":"travel","mccs":["4511"],"aliases":["jal.co.jp","japan airlines"]},
   {"id":"square-enix","name":"Square Enix","mark":"SQUA","background":"#ED1C24","foreground":"#FFFFFF","domain":"square-enix.com","category":"entertainment","mccs":["7832","7922"],"aliases":["square enix","squareenix"]},
   {"id":"sega","name":"SEGA","mark":"SEGA","background":"#0089CF","foreground":"#FFFFFF","domain":"sega.com","category":"entertainment","mccs":["7832","7922"],"aliases":["sega","sega.com"]},
-  {"id":"capcom","name":"Capcom","mark":"CAPC","background":"#0C4DA2","foreground":"#FFFFFF","domain":"capcom.com","category":"entertainment","mccs":["7832","7922"],"aliases":["capcom","capcom.com"]}
+  {"id":"capcom","name":"Capcom","mark":"CAPC","background":"#0C4DA2","foreground":"#FFFFFF","domain":"capcom.com","category":"entertainment","mccs":["7832","7922"],"aliases":["capcom","capcom.com"]},
+  {"id":"konami","name":"Konami","mark":"KONA","background":"#B60014","foreground":"#FFFFFF","domain":"konami.com","category":"entertainment","mccs":["7832","7922"],"aliases":["konami","konami.com"]},
+  {"id":"niconico","name":"niconico","mark":"NICO","background":"#231815","foreground":"#FFFFFF","domain":"nicovideo.jp","category":"streaming","mccs":["4899","5815"],"aliases":["niconico","nicovideo.jp"]},
+  {"id":"panasonic","name":"Panasonic","mark":"PANA","background":"#0049AB","foreground":"#FFFFFF","domain":"panasonic.com","category":"shopping","mccs":["5311","5999"],"aliases":["panasonic","panasonic.com"]},
+  {"id":"nikon","name":"Nikon","mark":"NIKO","background":"#FFE100","foreground":"#111111","domain":"nikon.com","category":"shopping","mccs":["5311","5999"],"aliases":["nikon","nikon.com"]},
+  {"id":"fujifilm","name":"FUJIFILM","mark":"FUJI","background":"#FB0020","foreground":"#FFFFFF","domain":"fujifilm.com","category":"shopping","mccs":["5311","5999"],"aliases":["fujifilm","fujifilm.com"]},
+  {"id":"nitori","name":"Nitori","mark":"NITO","background":"#009E96","foreground":"#FFFFFF","domain":"nitori.co.jp","category":"housing","mccs":["5200","5712"],"aliases":["nitori","nitori.co.jp"]}
 ]

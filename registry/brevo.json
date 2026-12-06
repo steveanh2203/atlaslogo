@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "brevo",
+  "type": "registry:component",
+  "title": "Brevo",
+  "description": "Brevo (merchant, fr) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/brevo.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzBCOTk2RSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xMiAwQTEyIDEyIDAgMCAwIDAgMTJhMTIgMTIgMCAwIDAgMTIgMTIgMTIgMTIgMCAwIDAgMTItMTJBMTIgMTIgMCAwIDAgMTIgMHpNNy4yIDQuOGg1Ljc0N2MyLjM0IDAgMy44OTUgMS40MDYgMy44OTUgMy41MTYgMCAxLjAyMi0uMzQ4IDEuODYyLTEuMDkgMi41ODhDMTcuMTg5IDExLjgxMiAxOCAxMy4yMiAxOCAxNC43ODVjMCAyLjg2LTIuNjQgNS4wMTYtNi4xNjQgNS4wMTZINy4xOTl2LTE1em0yLjA4NSAxLjk1MnY1LjUzN2guMDdjLjIzMy0uNDMyLjg1OC0uNzk2IDIuMjQ5LTEuMjI2IDIuMDM5LS42NTkgMy4wMzctMS41MiAzLjAzNy0yLjY1NSAwLS45OTgtLjc2Ni0xLjY1Ni0xLjkyNC0xLjY1Nkg5LjI4NXptNC44NyA1LjI2NmMtLjc2Ni4zODUtMS42Ny43NDgtMi43NiAxLjExLTEuMjI5LjM4Ny0yLjExIDEuMzg2LTIuMTEgMi40MDd2Mi4zMTVoMi4zNjVjMi4zODcgMCA0LjE0OS0xLjM0IDQuMTQ5LTMuMTU1IDAtMS4wNjctLjYyNS0yLjA4Ny0xLjY0NS0yLjY3N3oiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface BrevoLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function BrevoLogo({ size = 40, radius = 10, alt = \"Brevo\", style, ...props }: BrevoLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

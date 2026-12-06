@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "kucoin",
+  "type": "registry:component",
+  "title": "KuCoin",
+  "description": "KuCoin (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/kucoin.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAxQkM4RCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjMTExMTExIj4KICAgIDxwYXRoIGQ9Im03LjkyOCAxMS45OTYgNy4xMjIgNy4xMjIgNC40OS00LjQ5YTIuMDA0IDIuMDA0IDAgMCAxIDIuODY1IDAgMi4wMDQgMi4wMDQgMCAwIDEgMCAyLjg2NWwtNS45MTggNS45MThhMi4wNTggMi4wNTggMCAwIDEtMi44ODMgMGwtOC41NDEtOC41NDJ2NS4wN2EyLjAzNCAyLjAzNCAwIDEgMS00LjA3IDBWNC4wNDNhMi4wMzQgMi4wMzQgMCAxIDEgNC4wNyAwdjUuMDg4TDEzLjYwNC41ODlhMi4wNTggMi4wNTggMCAwIDEgMi44ODMgMGw1LjkxOCA1LjkxOGMuNzg1LjgwMy43ODUgMi4wODggMCAyLjg2NS0uODA0Ljc4NS0yLjA4OS43ODUtMi44NjUgMGwtNC40OS00LjQ5ek0xNS4wNSA5Ljk2YTIuMDM4IDIuMDM4IDAgMCAwLTIuMDUzIDIuMDM1YzAgMS4xMzMuOTAyIDIuMDUyIDIuMDM1IDIuMDUyYTIuMDM4IDIuMDM4IDAgMCAwIDIuMDUzLTIuMDM1di0uMDE4YTIuMDcgMi4wNyAwIDAgMC0yLjAzNS0yLjAzNHoiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface KucoinLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function KucoinLogo({ size = 40, radius = 10, alt = \"KuCoin\", style, ...props }: KucoinLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

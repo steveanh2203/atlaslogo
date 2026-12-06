@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "dashlane",
+  "type": "registry:component",
+  "title": "Dashlane",
+  "description": "Dashlane (merchant, fr) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/dashlane.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzBFMzUzRCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0yMC44OSA3LjcxODljMC0uMTQ4OC0uMTQ4OC0uMjk3Ni0uMzU3NS0uMzU3MWwtMi41MDItLjkyMjFjLS40MTY2LS4xNzg2LS44OTMyLjAyOTctLjg5MzIuMzI3N1YxNy4yNWMwIC4xNDg3LjE0ODguMzI3My4yOTc3LjM4NjhsMi41NjE0LjkyMjJjLjM4NzIuMTQ4Ny44OTM2LS4wNTk2Ljg5MzYtLjM4NzN6bS00LjY3Ni0zLjY2M2MwLS4xNDkyLS4xNDg5LS4yOTgtLjM1NzYtLjM1NzVsLTIuNTAxNS0uOTIyMWMtLjQxNy0uMTc4Ni0uODkzNi4wMjk3LS44OTM2LjMyNzh2Ni4zNzIzYzAgLjE0ODguMTQ4Ny4zMjczLjI5NzYuMzg3M2wyLjU2MTQuOTIyMWMuMzg3My4xNDkyLjg5MzctLjA1OTUuODkzNy0uMzg2OXptMCAxMS40NjYzYzAtLjE0ODgtLjE0ODktLjI5NzUtLjM1NzYtLjM1NzFsLTIuNTAxNS0uOTIyMWMtLjQxNy0uMTc4Ni0uODkzNi4wMjk3LS44OTM2LjMyNzd2Ni4zNzI0YzAgLjE0ODguMTQ4Ny4zMjczLjI5NzYuMzg2OWwyLjU2MTQuOTIyYy4zODczLjE0OTMuODkzNy0uMDU5NC44OTM3LS4zODcyem0tNC42NzYxIDEuMjgxYzAtLjE0ODktLjE0ODgtLjI5OC0uMzU3NS0uMzU3NmwtMi41MDE1LS45MjIxYy0uNDE5Mi0uMTc4Ni0uODkzNy4wMjk3LS44OTM3LjMyNzd2Ni43OTAzYzAgLjE0ODcuMTQ4OC4zMjc3LjI5NzcuMzg3MmwyLjU2MTQuOTIyMmMuMzg3Mi4xNDkzLjg5MzYtLjA1OTUuODkzNi0uMzg3em0wLTE1LjQ1NzljMC0uMTQ4OC0uMTQ4OC0uMjk3Ni0uMzU3NS0uMzU3MUw4LjY3ODkuMDY2Yy0uNDE5Mi0uMTc4Ni0uODkzNy4wMjk3LS44OTM3LjMyNzd2Ni43OTAzYzAgLjE0OTIuMTQ4OC4zMjc3LjI5NzcuMzg3M2wyLjU2MTQuOTIyYy4zODcyLjE0ODguODkzNi0uMDU5NC44OTM2LS4zODcyem0tNC42NzUyLjI2ODNjMC0uMTQ4OC0uMTQ4OC0uMjk4LS4zNTc1LS4zNTc2TDQuMDAzNy4zMzRDMy41ODY3LjE1NTMgMy4xMS4zNjM2IDMuMTEuNjYxN3YyMS43NDA5YzAgLjE0ODcuMTQ4OC4zMjczLjI5OC4zODY4bDIuNTYxLjkyMjJjLjM4NzQuMTQ4OC44OTM3LS4wNTk1Ljg5MzctLjM4NzR6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface DashlaneLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function DashlaneLogo({ size = 40, radius = 10, alt = \"Dashlane\", style, ...props }: DashlaneLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

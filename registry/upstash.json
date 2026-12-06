@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "upstash",
+  "type": "registry:component",
+  "title": "Upstash",
+  "description": "Upstash (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/upstash.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzAwRTlBMyIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjMTExMTExIj4KICAgIDxwYXRoIGQ9Ik0xMy44MDI3IDBDMTEuMTkzIDAgOC41ODMuOTk1MiA2LjU5MTggMi45ODYzYy0zLjk4MjMgMy45ODIzLTMuOTgyMyAxMC40Mzk2IDAgMTQuNDIxOSAxLjk5MTEgMS45OTExIDUuMjE5OCAxLjk5MTEgNy4yMTEgMCAxLjk5MS0xLjk5MTEgMS45OTEtNS4yMTk4IDAtNy4yMTFMMTIgMTJjLjk5NTYuOTk1Ni45OTU2IDIuNjA5OCAwIDMuNjA1NS0uOTk1Ni45OTU1LTIuNjA5OS45OTU1LTMuNjA1NSAwLTIuOTg2Ni0yLjk4NjgtMi45ODY2LTcuODI5NyAwLTEwLjgxNjQgMi45ODY4LTIuOTg2OCA3LjgyOTctMi45ODY4IDEwLjgxNjQgMGwxLjgwMjgtMS44MDI4QzE5LjAyMjUuOTk1MiAxNi40MTI1IDAgMTMuODAyNyAwek0xMiAxMmMtLjk5NTYtLjk5NTYtLjk5NTYtMi42MDk4IDAtMy42MDU1Ljk5NTYtLjk5NTUgMi42MDk4LS45OTU1IDMuNjA1NSAwIDIuOTg2NyAyLjk4NjggMi45ODY3IDcuODI5NyAwIDEwLjgxNjQtMi45ODY3IDIuOTg2OC03LjgyOTcgMi45ODY4LTEwLjgxNjQgMGwtMS44MDI4IDEuODAyOGMzLjk4MjMgMy45ODIyIDEwLjQzOTYgMy45ODIyIDE0LjQyMTkgMCAzLjk4MjMtMy45ODI0IDMuOTgyMy0xMC40Mzk2IDAtMTQuNDIxOS0uOTk1Ni0uOTk1Ni0yLjMwMDYtMS40OTIyLTMuNjA1NS0xLjQ5MjItMS4zMDQ4IDAtMi42MDk5LjQ5NjYtMy42MDU0IDEuNDkyMi0xLjk5MTIgMS45OTEyLTEuOTkxMiA1LjIxOTggMCA3LjIxMXoiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface UpstashLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function UpstashLogo({ size = 40, radius = 10, alt = \"Upstash\", style, ...props }: UpstashLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

@@ -21,5 +21,13 @@
   {"id":"hetzner","name":"Hetzner","mark":"HETZ","background":"#D50C2D","foreground":"#FFFFFF","domain":"hetzner.com","category":"cloud","mccs":["7372","5734"],"aliases":["hetzner","hetzner.com"]},
   {"id":"allianz","name":"Allianz","mark":"ALLI","background":"#003781","foreground":"#FFFFFF","domain":"allianz.de","category":"finance","mccs":["6211","6012"],"aliases":["allianz","allianz.de"]},
   {"id":"hornbach","name":"HORNBACH","mark":"HORN","background":"#F7911A","foreground":"#111111","domain":"hornbach.de","category":"housing","mccs":["5200","6513"],"aliases":["hornbach","hornbach.de"]},
-  {"id":"tchibo","name":"Tchibo","mark":"TCHI","background":"#003F8A","foreground":"#FFFFFF","domain":"tchibo.de","category":"coffee","mccs":["5814"],"aliases":["tchibo","tchibo.de"]}
+  {"id":"tchibo","name":"Tchibo","mark":"TCHI","background":"#003F8A","foreground":"#FFFFFF","domain":"tchibo.de","category":"coffee","mccs":["5814"],"aliases":["tchibo","tchibo.de"]},
+  {"id":"bosch","name":"Bosch","mark":"BOSC","background":"#EA0016","foreground":"#FFFFFF","domain":"bosch.com","category":"housing","mccs":["5200","5712"],"aliases":["bosch","bosch.com"]},
+  {"id":"siemens","name":"Siemens","mark":"SIEM","background":"#009999","foreground":"#FFFFFF","domain":"siemens.com","category":"housing","mccs":["5200","5712"],"aliases":["siemens","siemens.com"]},
+  {"id":"trivago","name":"trivago","mark":"TRIV","background":"#E32851","foreground":"#FFFFFF","domain":"trivago.com","category":"travel","mccs":["4511","4722"],"aliases":["trivago","trivago.com"]},
+  {"id":"sennheiser","name":"Sennheiser","mark":"SENN","background":"#000000","foreground":"#FFFFFF","domain":"sennheiser.com","category":"shopping","mccs":["5311","5999"],"aliases":["sennheiser","sennheiser.com"]},
+  {"id":"n8n","name":"n8n","mark":"N8N","background":"#EA4B71","foreground":"#FFFFFF","domain":"n8n.io","category":"software","mccs":["5734","7372"],"aliases":["n8n","n8n.io"]},
+  {"id":"contentful","name":"Contentful","mark":"CONT","background":"#2478CC","foreground":"#FFFFFF","domain":"contentful.com","category":"software","mccs":["5734","7372"],"aliases":["contentful","contentful.com"]},
+  {"id":"ionos","name":"IONOS","mark":"IONO","background":"#003D8F","foreground":"#FFFFFF","domain":"ionos.com","category":"software","mccs":["5734","7372"],"aliases":["ionos","ionos.com"]},
+  {"id":"obi","name":"OBI","mark":"OBI","background":"#FF6600","foreground":"#FFFFFF","domain":"obi.de","category":"housing","mccs":["5200","5712"],"aliases":["obi","obi.de"]}
 ]

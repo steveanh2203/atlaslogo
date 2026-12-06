@@ -13,5 +13,13 @@
   {"id":"china-mobile","name":"China Mobile","mark":"CMCC","background":"#0085D0","foreground":"#FFFFFF","domain":"chinamobile.com","category":"utilities","mccs":["4814"],"aliases":["china mobile","chinamobile"]},
   {"id":"haidilao","name":"Haidilao","mark":"HDL","background":"#E60012","foreground":"#FFFFFF","domain":"haidilao.com","category":"dining","mccs":["5812"],"aliases":["haidilao hot pot","hai di lao"]},
   {"id":"bilibili","name":"Bilibili","mark":"BILI","background":"#00A1D6","foreground":"#FFFFFF","domain":"bilibili.com","category":"streaming","mccs":["4899","5815"],"aliases":["bilibili","bilibili.com"]},
-  {"id":"alibaba-cloud","name":"Alibaba Cloud","mark":"ALIB","background":"#FF6A00","foreground":"#FFFFFF","domain":"alibabacloud.com","category":"cloud","mccs":["7372","5734"],"aliases":["alibaba cloud","alibabacloud"]}
+  {"id":"alibaba-cloud","name":"Alibaba Cloud","mark":"ALIB","background":"#FF6A00","foreground":"#FFFFFF","domain":"alibabacloud.com","category":"cloud","mccs":["7372","5734"],"aliases":["alibaba cloud","alibabacloud"]},
+  {"id":"netease-cloud-music","name":"NetEase Cloud Music","mark":"NETE","background":"#D43C33","foreground":"#FFFFFF","domain":"music.163.com","category":"streaming","mccs":["4899","5815"],"aliases":["netease cloud music","neteasecloudmusic","music.163.com"]},
+  {"id":"lenovo","name":"Lenovo","mark":"LENO","background":"#E2231A","foreground":"#FFFFFF","domain":"lenovo.com","category":"shopping","mccs":["5311","5999"],"aliases":["lenovo","lenovo.com"]},
+  {"id":"xiaomi","name":"Xiaomi","mark":"XIAO","background":"#FF6900","foreground":"#FFFFFF","domain":"mi.com","category":"shopping","mccs":["5311","5999"],"aliases":["xiaomi","mi.com"]},
+  {"id":"huawei","name":"Huawei","mark":"HUAW","background":"#FF0000","foreground":"#FFFFFF","domain":"huawei.com","category":"shopping","mccs":["5311","5999"],"aliases":["huawei","huawei.com"]},
+  {"id":"oneplus","name":"OnePlus","mark":"ONEP","background":"#F5010C","foreground":"#FFFFFF","domain":"oneplus.com","category":"shopping","mccs":["5311","5999"],"aliases":["oneplus","oneplus.com"]},
+  {"id":"oppo","name":"OPPO","mark":"OPPO","background":"#2D683D","foreground":"#FFFFFF","domain":"oppo.com","category":"shopping","mccs":["5311","5999"],"aliases":["oppo","oppo.com"]},
+  {"id":"vivo-tech","name":"vivo","mark":"VIVO","background":"#415FFF","foreground":"#FFFFFF","domain":"vivo.com","category":"shopping","mccs":["5311","5999"],"aliases":["vivo","vivo.com"]},
+  {"id":"dji","name":"DJI","mark":"DJI","background":"#000000","foreground":"#FFFFFF","domain":"dji.com","category":"shopping","mccs":["5311","5999"],"aliases":["dji","dji.com"]}
 ]

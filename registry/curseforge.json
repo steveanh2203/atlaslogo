@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "curseforge",
+  "type": "registry:component",
+  "title": "CurseForge",
+  "description": "CurseForge (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/curseforge.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0YxNjQzNiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xOC4zMjYgOS4yMTQ1UzIzLjIyNjEgOC40NDE4IDI0IDYuMTg4MmgtNy41MDY2VjQuNEgwbDIuMDMxOCAyLjM1NzZWOS4xNzNzNS4xMjY3LS4yNjY1IDcuMTA5OCAxLjIzNzJjMi43MTQ2IDIuNTE2LTMuMDUzIDUuOTE3LTMuMDUzIDUuOTE3TDUuMDk5NSAxOS42YzEuNTQ2NS0xLjQ3MjYgNC40OTQtMy4zNzc1IDkuODk4My0zLjI4NTctMi4wNTY1LjY1LTQuMTI0NSAxLjY2NTEtNS43MzQ0IDMuMjg1N2gxMC45MjQ4bC0xLjAyODgtMy4yNzI2cy03LjkxOC00LjY2ODgtLjgzMzYtNy4xMTI3eiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface CurseforgeLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function CurseforgeLogo({ size = 40, radius = 10, alt = \"CurseForge\", style, ...props }: CurseforgeLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

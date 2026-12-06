@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "oppo",
+  "type": "registry:component",
+  "title": "OPPO",
+  "description": "OPPO (merchant, cn) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/oppo.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzJENjgzRCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0yLjg1IDEyLjc4NmgtLjAwMUMxLjYzOSAxMi43NzQuODU4IDEyLjIuODU4IDExLjMyMXMuNzgxLTEuNDUyIDEuOTktMS40NjVjMS4yMS4wMTMgMS45OTIuNTg4IDEuOTkyIDEuNDY1cy0uNzgyIDEuNDUzLTEuOTkgMS40NjV6bS4wMzQtMy42MzhoLS4wNzNDMS4xNTYgOS4xNzUgMCAxMC4wNjggMCAxMS4zMnMxLjE1NiAyLjE0NyAyLjgxMSAyLjE3NGguMDczYzEuNjU1LS4wMjcgMi44MTEtLjkyMSAyLjgxMS0yLjE3NFM0LjU0IDkuMTc1IDIuODg1IDkuMTQ4em0xOC4yNyAzLjYzOGMtMS4yMS0uMDEyLTEuOTkyLS41ODctMS45OTItMS40NjVzLjc4Mi0xLjQ1MiAxLjk5MS0xLjQ2NWMxLjIxLjAxMyAxLjk5MS41ODggMS45OTEgMS40NjVzLS43ODEgMS40NTMtMS45OSAxLjQ2NXptLjAzNS0zLjYzOGgtLjA3M2MtMS42NTUuMDI3LTIuODExLjkyLTIuODExIDIuMTczczEuMTU2IDIuMTQ3IDIuODEgMi4xNzRoLjA3NEMyMi44NDQgMTMuNDY4IDI0IDEyLjU3NCAyNCAxMS4zMnMtMS4xNTYtMi4xNDYtMi44MTEtMi4xNzN6bS02LjEyNiAzLjYzOGMtMS4yMS0uMDEyLTEuOTktLjU4Ny0xLjk5LTEuNDY1cy43OC0xLjQ1MiAxLjk5LTEuNDY1YzEuMjEuMDEzIDEuOTkxLjU4OCAxLjk5MSAxLjQ2NXMtLjc4MSAxLjQ1My0xLjk5IDEuNDY1em0uMDM2LTMuNjM4aC0uMDczYy0uNzg5LjAxMy0xLjQ2NC4yMjItMS45NTUuNTc0di0uMzdoLS44NTd2NS41aC44NTd2LTEuOTMxYy40OS4zNTEgMS4xNjYuNTYgMS45NTQuNTc0aC4wNzRjMS42NTUtLjAyNyAyLjgxLS45MjEgMi44MS0yLjE3NHMtMS4xNTUtMi4xNDYtMi44MS0yLjE3M3ptLTYuMTQ0IDMuNjM4Yy0xLjIxLS4wMTItMS45OS0uNTg3LTEuOTktMS40NjVzLjc4LTEuNDUyIDEuOTktMS40NjVjMS4yMS4wMTMgMS45OTEuNTg4IDEuOTkxIDEuNDY1cy0uNzgxIDEuNDUzLTEuOTkgMS40NjV6bS4wMzctMy42MzhIOC45MmMtLjc4OS4wMTMtMS40NjQuMjIyLTEuOTU1LjU3NHYtLjM3aC0uODU2djUuNWguODU2di0xLjkzMWMuNDkxLjM1MSAxLjE2Ni41NiAxLjk1NS41NzRhMy43MjggMy43MjggMCAwIDAgLjA3MyAwYzEuNjU1LS4wMjcgMi44MTEtLjkyMSAyLjgxMS0yLjE3NHMtMS4xNTYtMi4xNDYtMi44MS0yLjE3M3oiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface OppoLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function OppoLogo({ size = 40, radius = 10, alt = \"OPPO\", style, ...props }: OppoLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

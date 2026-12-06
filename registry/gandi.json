@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "gandi",
+  "type": "registry:component",
+  "title": "Gandi",
+  "description": "Gandi (merchant, fr) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/gandi.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzY2NDBGRSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xNi43MiA1LjkwOGExLjQ5NiAxLjQ5NiAwIDEgMSAyLjQ0MiAxLjcyOWMtLjg3MSAxLjIzLTEuOTA2IDIuMTc2LTMuMDgyIDIuODItLjY2MS40MzYtMS40MTQuODQ0LTIuMjA5IDEuMjc0LS42ODkuMzczLTEuNDAxLjc1OC0yLjA2NSAxLjE3MS0xLjU2NS45NzQtMi40NiAxLjg3LTIuODE0IDIuODItLjQ3MyAxLjI2Ni0uMjYgMi4zMjIuMDAyIDIuOTg1YTMuOCAzLjggMCAwIDAgMS43OSAyLjAwNmMuODA4LjQxMyAxLjkzMS4zOSAyLjkzLS4wNi45MjQtLjQxNSAxLjU0Mi0xLjExIDEuNjEyLTEuODEzLjA3LS43MS0uMjQtMS4xMTQtLjU1My0xLjI1NS0uMzY4LS4xNjUtLjc4OC4wMDYtMS4xNTIuNDY3YTEuNDk1IDEuNDk1IDAgMSAxLTIuMzQ5LTEuODU0YzEuMjI3LTEuNTU0IDMuMDgyLTIuMDggNC43MjYtMS4zNDIgMS41ODguNzEzIDIuNDkzIDIuMzkyIDIuMzA1IDQuMjgtLjE3OSAxLjc5Mi0xLjQzNSAzLjM4LTMuMzYgNC4yNDYtMS44MzYuODI2LTMuODk5LjgyNC01LjUyLS4wMDVhNi44IDYuOCAwIDAgMS0zLjIxMi0zLjU3MmMtLjY0Mi0xLjYyNS0uNjUtMy40NDYtLjAyMi01LjEzLjYwNS0xLjYyIDEuODY5LTIuODAzIDMuMDM3LTMuNjQ3YTggOCAwIDAgMS0uODI4LS4zM2MtMS4zNzYtLjYzOC0yLjU3My0xLjY2OC0zLjU2LTMuMDYxQTEuNDk2IDEuNDk2IDAgMCAxIDcuMjggNS45MDhjLjY5Ljk3NiAxLjQ2NyAxLjY1NCAyLjM3NiAyLjA3NS42OS4zMTkgMS40NTcuNDg3IDIuMzQ0LjUxNC44ODgtLjAyNyAxLjY1Ni0uMTk1IDIuMzQ1LS41MTRxLjA5OC0uMDQ1LjE5NC0uMDk2LjEwNi0uMDUzLjIwOC0uMTEyYy43MzgtLjQyNCAxLjM4Ny0xLjAzOCAxLjk3Mi0xLjg2N00xMS4yIDQuMTdjLjE5MS4xOTIuNDQ3LjI5Ny43MTcuMjk3LjI3MSAwIC41MjYtLjEwNS43MTgtLjI5N3MuMjk3LS40NDYuMjk3LS43MTdhMSAxIDAgMCAwLS4yOTgtLjcxOCAxIDEgMCAwIDAtLjcxNy0uMjk3Yy0uMjcgMC0uNTI2LjEwNS0uNzE3LjI5N2ExIDEgMCAwIDAtLjI5Ny43MThjMCAuMjcuMTA1LjUyNS4yOTcuNzE3TTkuNDc2IDEuMDExQTMuNDMgMy40MyAwIDAgMSAxMS45MTcgMGMuOTIyIDAgMS43OS4zNTkgMi40NDIgMS4wMWEzLjQzIDMuNDMgMCAwIDEgMS4wMSAyLjQ0M2MwIC45MjItLjM1OCAxLjc4OS0xLjAxIDIuNDRhMy40MyAzLjQzIDAgMCAxLTIuNDQyIDEuMDEyIDMuNDMgMy40MyAwIDAgMS0yLjQ0LTEuMDExIDMuNDMgMy40MyAwIDAgMS0xLjAxMy0yLjQ0MWMwLS45MjMuMzYtMS43OSAxLjAxMi0yLjQ0MiIvPgogIDwvZz4KPC9zdmc+Cg==\";\n\nexport interface GandiLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function GandiLogo({ size = 40, radius = 10, alt = \"Gandi\", style, ...props }: GandiLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

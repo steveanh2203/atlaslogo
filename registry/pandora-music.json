@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "pandora-music",
+  "type": "registry:component",
+  "title": "Pandora",
+  "description": "Pandora (merchant, us) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/pandora-music.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzIyNDA5OSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0xLjg4MiAwdjI0SDguMzJhMS4wODUgMS4wODUgMCAwMDEuMDg1LTEuMDg1di00LjYxaDEuNjEyYzcuODggMCAxMS4xMDMtNC40NDIgMTEuMTAzLTkuNjM2QzIyLjExOSAyLjI1NyAxNy4yNDcgMCAxMi42NjIgMEgxLjg4MloiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface PandoraMusicLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function PandoraMusicLogo({ size = 40, radius = 10, alt = \"Pandora\", style, ...props }: PandoraMusicLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

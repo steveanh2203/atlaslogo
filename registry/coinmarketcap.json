@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "coinmarketcap",
+  "type": "registry:component",
+  "title": "CoinMarketCap",
+  "description": "CoinMarketCap (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/coinmarketcap.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzE3MTgxQiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0yMC43MzggMTQuMzQxYy0uNDE5LjI2NS0uOTEyLjI5OC0xLjI4Ni4wODctLjQ3Ni0uMjctLjczOC0uODk4LS43MzgtMS43NzR2LTIuNjE4YzAtMS4yNjQtLjUtMi4xNjQtMS4zMzYtMi40MDctMS40MTYtLjQxMy0yLjQ4MiAxLjMyLTIuODgyIDEuOTcybC0yLjQ5OCA0LjA1di00Ljk1Yy0uMDI4LTEuMTQtLjM5OC0xLjgyMS0xLjEtMi4wMjctLjQ2Ni0uMTM1LTEuMTYxLS4wODEtMS44MzcuOTUzbC01LjU5NyA4Ljk4N0E5Ljg3NSA5Ljg3NSAwIDAgMSAyLjMyNiAxMmMwLTUuNDE0IDQuMzM5LTkuODE4IDkuNjcyLTkuODE4IDUuMzMyIDAgOS42NyA0LjQwNCA5LjY3IDkuODE4LjAwNC4wMTguMDAyLjAzNC4wMDMuMDUzLjA1IDEuMDQ5LS4yOSAxLjg4My0uOTMzIDIuMjl6bTMuMDgtMi4zNC0uMDAxLS4wNTVDMjMuNzg3IDUuMzUzIDE4LjQ5NyAwIDExLjk5NyAwIDUuNDggMCAuMTc3IDUuMzgzLjE3NyAxMmMwIDYuNjE2IDUuMzAzIDEyIDExLjgyIDEyIDIuOTkxIDAgNS44NDYtMS4xMzcgOC4wMzctMy4yLjQzNS0uNDEuNDYtMS4xLjA1Ny0xLjU0MWExLjA2NCAxLjA2NCAwIDAgMC0xLjUxOS0uMDU5IDkuNTYgOS41NiAwIDAgMS02LjU3NCAyLjYxOGMtMi44NTYgMC01LjQyNS0xLjI2My03LjE5Ny0zLjI2OGw1LjA0OC04LjEwNXYzLjczN2MwIDEuNzk0LjY5NiAyLjM3NCAxLjI4IDIuNTQ0LjU4NC4xNyAxLjQ3Ni4wNTQgMi40MTMtMS40NjguOTk4LTEuNjE0IDIuMDI1LTMuMjk3IDMuMDIzLTQuODh2Mi4yNzZjMCAxLjY3OC42NzIgMy4wMiAxLjg0MyAzLjY4IDEuMDU2LjU5NyAyLjM4NC41NDMgMy40NjUtLjE0IDEuMzEyLS44MjggMi4wMTgtMi4zNTQgMS45NDQtNC4xOTN6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface CoinmarketcapLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function CoinmarketcapLogo({ size = 40, radius = 10, alt = \"CoinMarketCap\", style, ...props }: CoinmarketcapLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

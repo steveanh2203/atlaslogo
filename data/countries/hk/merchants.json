@@ -11,5 +11,6 @@
   {"id":"smartone","name":"SmarTone","mark":"SMT","background":"#CC0000","foreground":"#FFFFFF","domain":"smartone.com","category":"utilities","mccs":["4814"],"aliases":["smartone","smartone mobile","smartone hk"]},
   {"id":"hkt","name":"HKT","mark":"HKT","background":"#00418E","foreground":"#FFFFFF","domain":"hkt.com","category":"utilities","mccs":["4814","4899"],"aliases":["hkt limited","csl mobile","netvigator","pccw hkt"]},
   {"id":"clp-power","name":"CLP Power","mark":"CLP","background":"#075CA9","foreground":"#FFFFFF","domain":"clp.com.hk","category":"utilities","mccs":["4900"],"aliases":["clp power","clp hong kong","china light and power"]},
-  {"id":"klook","name":"Klook","mark":"KLOO","background":"#FF5722","foreground":"#FFFFFF","domain":"klook.com","category":"travel","mccs":["4511","4722"],"aliases":["klook","klook.com"]}
+  {"id":"klook","name":"Klook","mark":"KLOO","background":"#FF5722","foreground":"#FFFFFF","domain":"klook.com","category":"travel","mccs":["4511","4722"],"aliases":["klook","klook.com"]},
+  {"id":"aia","name":"AIA","mark":"AIA","background":"#D31145","foreground":"#FFFFFF","domain":"aia.com","category":"finance","mccs":["6211","6012"],"aliases":["aia","aia.com"]}
 ]

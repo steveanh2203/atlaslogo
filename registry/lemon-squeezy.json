@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "lemon-squeezy",
+  "type": "registry:component",
+  "title": "Lemon Squeezy",
+  "description": "Lemon Squeezy (merchant, global) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/lemon-squeezy.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0ZGQzIzMyIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjMTExMTExIj4KICAgIDxwYXRoIGQ9Im03LjQ5MTYgMTAuODM1IDIuMzc0OC02LjUxMTRhMy4xNDk3IDMuMTQ5NyAwIDAgMC0uMDY1LTIuMzQxOEM5LjAzMTUuMTgzIDYuOTQyNy0uMzk4IDUuMjkyOC4yNjUgMy42NDMuOTI5IDIuNzEgMi40MzQ4IDMuNTEyIDQuMzA0NmwyLjgxOTcgNi41NjE1Yy4yMTkuNTA5Ljk3LjQ4OSAxLjE2LS4wM20xLjY3OTggMS4wOTY5IDYuNTMzNC0yLjc3NThjMi4xNjk5LS45MjE5IDIuNzIxOC0zLjY5MDcgMS4wMjItNS4yOTA1bC0uMDY4LS4wNjNjLTEuNjY2OS0xLjU0NjktNC40MjE3LTEuMDAyLTUuMzcwNiAxLjAzNTlMOC4zNTY2IDExLjEzNWMtLjIzNC41MDMuMjk1IDEuMDE5OS44MTU5Ljc5NzltLjM3My44NyA2LjY0NTQtMi41MTE5YzIuMjA3OC0uODM0OSA0LjYyMDYuNzQ1IDQuNTg4NiAzLjAzOThsLS4wMDIuMDljLS4wNDggMi4yMzU4LTIuMzkzOCAzLjczNzYtNC41NTM2IDIuOTQ2N2wtNi42NzI0LTIuNDQxOGEuNTk1LjU5NSAwIDAgMS0uMDA2LTEuMTIyOW0tLjM4NiAxLjkyNjkgNi40Mzc1IDIuOTc2N2EzLjI5OTcgMy4yOTk3IDAgMCAxIDEuNjY1OCAxLjY5ODljLjc2OSAxLjc5OTgtLjI4MyAzLjYzOTYtMS45MzI4IDQuMzAxNi0xLjY0OTkuNjYyLTMuNDA5Ny4yMzUtNC4yMDk3LTEuNjM1OWwtMi44MDI3LTYuNTY5NGMtLjIxNy0uNTA5LjMyOC0xLjAwOS44NDE5LS43NzIiLz4KICA8L2c+Cjwvc3ZnPgo=\";\n\nexport interface LemonSqueezyLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function LemonSqueezyLogo({ size = 40, radius = 10, alt = \"Lemon Squeezy\", style, ...props }: LemonSqueezyLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "overleaf",
+  "type": "registry:component",
+  "title": "Overleaf",
+  "description": "Overleaf (merchant, gb) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/overleaf.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzQ3QTE0MSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjRkZGRkZGIj4KICAgIDxwYXRoIGQ9Ik0yMi4zNTE1Ljc0ODRDMTkuMTEwOS0uNTEwMSA3LjM2NS0uOTgyIDcuMzQ1MiA2LjAyNjZjLTMuNDI3MiAyLjE5NC01LjY5NjcgNS43NjgtNS42OTY3IDkuNTk4YTguMzczIDguMzczIDAgMCAwIDEzLjEyMjUgNi44OTggOC4zNzMgOC4zNzMgMCAwIDAtMS43NjY4LTE0LjcxOTRjLS42MDYyLS4yMzM5LTEuOTIzNC0uNjQ4MS0yLjk3NTMtLjU1OS0xLjUwMDcuOTU0NC0zLjMzMDggMi45MTU1LTQuMTk0OSA0Ljg2OTMgMi41ODk0LTMuMDgyIDcuNTA0Ni0yLjQyNSA5LjE5MzcgMS4yMjg3IDEuNjg5MiAzLjY1MzgtLjk5NDQgNy44MjM3LTUuMDE5OCA3Ljc5OThhNS40OTk1IDUuNDk5NSAwIDAgMS00LjE5NDktMS45MzI4Yy0xLjQ4NS0xLjc0ODMtMS44Njc4LTMuNjQ0NC0xLjU2MTUtNS40OTc1IDEuMDU3LTYuNDk0NyA4Ljc1OS0xMC4xODk0IDE0LjQ4Ni0xMS42MDk0LTEuODY3Ny45ODktNS4yMzczIDIuNjEzNC03LjU5NDggNC4zODM3QzE4LjAxNSA5LjEzODIgMTkuMTMwOCAzLjM0NSAyMi4zNTE1Ljc0ODR6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface OverleafLogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function OverleafLogo({ size = 40, radius = 10, alt = \"Overleaf\", style, ...props }: OverleafLogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}

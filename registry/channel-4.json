@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "channel-4",
+  "type": "registry:component",
+  "title": "Channel 4",
+  "description": "Channel 4 (merchant, gb) component from AtlasLogo.",
+  "files": [
+    {
+      "path": "components/logos/channel-4.tsx",
+      "type": "registry:component",
+      "content": "import type { ImgHTMLAttributes } from \"react\";\n\nconst SRC = \"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI0FBRkY4OSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4LjE2IDI4LjE2KSBzY2FsZSgyLjk4NjcpIiBmaWxsPSIjMTExMTExIj4KICAgIDxwYXRoIGQ9Im0xNC4zMDkgMC0uMzMuNDEydjQuMjAxbDIuMzgyLTIuOTV6bS0xLjE1NSAxLjIwMUwxMC43MDcgNC4yMnY4LjY3NGgyLjQ0N3ptMy4yNjggMS43MDEtMi40NDMgMy4wMnYxNC44MWgyLjQ0M3pNOS44ODcgNS4yMzZsLTYuMjAxIDcuNjU3aDMuMTQyTDkuODg3IDkuMTJabS02Ljc2NiA4LjQ4djIuNDQ0aDEwLjAzM3YtMi40NDNabTE0LjEyNSAwdjIuNDQ0aDMuNjMzdi0yLjQ0M1ptLTYuNTM5IDMuMjY4VjI0aDIuNDQzdi03LjAxNlptLTMuMjcxIDQuNTczVjI0aDIuNDQzdi0yLjQ0M3ptNi41NDMgMFYyNGg1LjE4OXYtMi40NDN6Ii8+CiAgPC9nPgo8L3N2Zz4K\";\n\nexport interface Channel4LogoProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, \"src\"> {\n  size?: number;\n  radius?: number;\n}\n\nexport function Channel4Logo({ size = 40, radius = 10, alt = \"Channel 4\", style, ...props }: Channel4LogoProps) {\n  return (\n    <img\n      src={SRC}\n      alt={alt}\n      width={size}\n      height={size}\n      style={{ width: size, height: size, borderRadius: radius, objectFit: \"cover\", display: \"inline-block\", ...style }}\n      {...props}\n    />\n  );\n}\n"
+    }
+  ]
+}
