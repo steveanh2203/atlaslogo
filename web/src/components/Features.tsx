@@ -1,10 +1,11 @@
 // Landing feature sections from concept E: library, category icons, open source, FAQ and closing CTA.
 import { useEffect, useState } from "react";
-import { ArrowRight, Plus } from "lucide-react";
+import { ArrowRight, ExternalLink, Plus } from "lucide-react";
 import { data } from "../lib/matcher";
 import { COUNTRY_LABEL, KIND_LABEL, allItems, itemByKey, type UnifiedItem } from "../lib/catalog";
 import { prefersReducedMotion, useInView } from "../lib/motion";
 import { Link } from "../lib/route";
+import { GitHubStar } from "./GitHubStar";
 import { LogoMark } from "./LogoMark";
 import { MARKS } from "./Hero";
 
@@ -194,17 +195,82 @@ const PILLARS = [
   ["Sourced", "Official marks come from owners' press kits, Wikimedia Commons, or Simple Icons, with every source URL recorded. Owners can ask for changes or removal."],
 ];
 
-export function OpenSource() {
-  const [ref, inView] = useInView<HTMLUListElement>(0.2);
+export function OpenSource({ theme, githubUrl }: { theme: "dark" | "light"; githubUrl: string }) {
+  const [ref, inView] = useInView<HTMLDivElement>(0.15);
+  const repoSlug = githubUrl.match(/github\.com\/([^/]+\/[^/#?]+)/)?.[1] ?? "steveanh2203/atlaslogo";
+  const chartUrl =
+    theme === "dark"
+      ? `https://api.star-history.com/svg?repos=${repoSlug}&type=Date&theme=dark`
+      : `https://api.star-history.com/svg?repos=${repoSlug}&type=Date`;
+  const starHistoryPageUrl = `https://www.star-history.com/#${repoSlug}&Date`;
+  const [chartFailed, setChartFailed] = useState(false);
+
+  useEffect(() => {
+    setChartFailed(false);
+  }, [chartUrl]);
+
   return (
-    <ul ref={ref} className={`grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4 ${inView ? "in" : ""}`}>
-      {PILLARS.map(([title, body], i) => (
-        <li key={title} className="ma-reveal rounded-xl border border-line bg-sheet p-6" style={{ ["--d" as string]: `${i * 80}ms` }}>
-          <p className="font-display text-3xl font-bold tracking-tight">{title}</p>
-          <p className="mt-3 text-sm leading-relaxed text-ink-2">{body}</p>
-        </li>
-      ))}
-    </ul>
+    <div ref={ref} className={inView ? "in" : ""}>
+      <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
+        {PILLARS.map(([title, body], i) => (
+          <li key={title} className="ma-reveal rounded-xl border border-line bg-sheet p-6" style={{ ["--d" as string]: `${i * 80}ms` }}>
+            <p className="font-display text-3xl font-bold tracking-tight">{title}</p>
+            <p className="mt-3 text-sm leading-relaxed text-ink-2">{body}</p>
+          </li>
+        ))}
+      </ul>
+
+      <div className="ma-reveal mt-6 overflow-hidden rounded-xl border border-line bg-sheet" style={{ ["--d" as string]: "320ms" }}>
+        <div className="flex flex-wrap items-center justify-between gap-4 border-b border-line px-5 py-4 sm:px-6">
+          <div>
+            <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-accent">Star history · Live from GitHub</p>
+            <h3 className="mt-1 font-display text-lg font-bold tracking-tight">{repoSlug}</h3>
+            <p className="text-xs text-ink-2">GitHub star growth over time, updated automatically.</p>
+          </div>
+          <div className="flex flex-wrap items-center gap-2.5">
+            <GitHubStar href={githubUrl} />
+            <a
+              href={starHistoryPageUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex min-h-9 items-center gap-1.5 border border-line-strong px-3 text-xs font-bold text-ink-2 transition-colors hover:border-ink hover:text-ink"
+            >
+              star-history.com
+              <ExternalLink className="h-3.5 w-3.5" />
+            </a>
+          </div>
+        </div>
+
+        <div className={`p-4 transition-colors sm:p-6 ${theme === "dark" ? "bg-[#0d1117]" : "bg-white"}`}>
+          {!chartFailed ? (
+            <a href={starHistoryPageUrl} target="_blank" rel="noreferrer" className="block">
+              <img
+                src={chartUrl}
+                alt="AtlasLogo GitHub Star History chart"
+                width={800}
+                height={533}
+                loading="lazy"
+                onError={() => setChartFailed(true)}
+                className="mx-auto block h-auto w-full max-w-[800px]"
+              />
+            </a>
+          ) : (
+            <div className="flex min-h-48 flex-col items-center justify-center gap-2 text-center">
+              <p className="text-sm text-ink-2">Star History chart is temporarily unavailable.</p>
+              <a
+                href={starHistoryPageUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-1.5 text-xs font-bold text-accent underline underline-offset-4"
+              >
+                View on star-history.com
+                <ExternalLink className="h-3.5 w-3.5" />
+              </a>
+            </div>
+          )}
+        </div>
+      </div>
+    </div>
   );
 }
 
