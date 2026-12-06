@@ -10,6 +10,6 @@
   {"id":"latam","name":"LATAM Airlines","mark":"LATAM","background":"#1B0088","foreground":"#FFFFFF","domain":"latamairlines.com","category":"travel","mccs":["4511"],"aliases":["latam air","tam linhas aereas","latam.com"]},
   {"id":"gol","name":"GOL Linhas Aéreas","mark":"GOL","background":"#FC7020","foreground":"#111111","domain":"voegol.com.br","category":"travel","mccs":["4511"],"aliases":["gol linhas","gol transportes aereos","voegol"]},
   {"id":"azul","name":"Azul Linhas Aéreas","mark":"AZUL","background":"#041C40","foreground":"#FFFFFF","domain":"voeazul.com.br","category":"travel","mccs":["4511"],"aliases":["voeazul","azul linhas","azul viagens"]},
-  {"id":"pix","name":"Pix","mark":"PIX","background":"#77B6A8","foreground":"#111111","domain":"bcb.gov.br","category":"transfers","mccs":["4829","6012"],"aliases":["pix transfer","pix pagamento","pix br"]},
-  {"id":"picpay","name":"PicPay","mark":"PICP","background":"#21C25E","foreground":"#111111","domain":"picpay.com","category":"transfers","mccs":["4829","6012"],"aliases":["picpay","picpay.com"]}
+  {"id":"pix","name":"Pix","mark":"PIX","background":"#77B6A8","foreground":"#FFFFFF","domain":"bcb.gov.br","category":"transfers","mccs":["4829","6012"],"aliases":["pix transfer","pix pagamento","pix br"]},
+  {"id":"picpay","name":"PicPay","mark":"PICP","background":"#21C25E","foreground":"#FFFFFF","domain":"picpay.com","category":"transfers","mccs":["4829","6012"],"aliases":["picpay","picpay.com"]}
 ]

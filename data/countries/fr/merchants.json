@@ -43,5 +43,5 @@
   {"id":"darty","name":"Darty","mark":"DART","background":"#EB1B23","foreground":"#FFFFFF","domain":"darty.com","category":"shopping","mccs":["5311","5999"],"aliases":["darty","darty.com"]},
   {"id":"gameloft","name":"Gameloft","mark":"GAME","background":"#000000","foreground":"#FFFFFF","domain":"gameloft.com","category":"entertainment","mccs":["7832","7922"],"aliases":["gameloft","gameloft.com"]},
   {"id":"atari","name":"Atari","mark":"ATAR","background":"#E4202E","foreground":"#FFFFFF","domain":"atari.com","category":"entertainment","mccs":["7832","7922"],"aliases":["atari","atari.com"]},
-  {"id":"schneider-electric","name":"Schneider Electric","mark":"SCHN","background":"#3DCD58","foreground":"#111111","domain":"se.com","category":"utilities","mccs":["4900","4814"],"aliases":["schneider electric","schneiderelectric","se.com"]}
+  {"id":"schneider-electric","name":"Schneider Electric","mark":"SCHN","background":"#3DCD58","foreground":"#FFFFFF","domain":"se.com","category":"utilities","mccs":["4900","4814"],"aliases":["schneider electric","schneiderelectric","se.com"]}
 ]

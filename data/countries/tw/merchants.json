@@ -12,8 +12,8 @@
   {"id":"taipower","name":"Taipower","mark":"TPC","background":"#0054A7","foreground":"#FFFFFF","domain":"taipower.com.tw","category":"utilities","mccs":["4900"],"aliases":["taipower","taiwan power","台灣電力"]},
   {"id":"din-tai-fung","name":"Din Tai Fung","mark":"DTF","background":"#B5121B","foreground":"#FFFFFF","domain":"dintaifung.com.tw","category":"dining","mccs":["5812"],"aliases":["din tai fung","dintaifung","鼎泰豐"]},
   {"id":"asus","name":"ASUS","mark":"ASUS","background":"#000000","foreground":"#FFFFFF","domain":"asus.com","category":"shopping","mccs":["5311","5999"],"aliases":["asus","asus.com"]},
-  {"id":"acer","name":"Acer","mark":"ACER","background":"#83B81A","foreground":"#111111","domain":"acer.com","category":"shopping","mccs":["5311","5999"],"aliases":["acer","acer.com"]},
-  {"id":"synology","name":"Synology","mark":"SYNO","background":"#B5B5B6","foreground":"#111111","domain":"synology.com","category":"shopping","mccs":["5311","5999"],"aliases":["synology","synology.com"]},
+  {"id":"acer","name":"Acer","mark":"ACER","background":"#83B81A","foreground":"#FFFFFF","domain":"acer.com","category":"shopping","mccs":["5311","5999"],"aliases":["acer","acer.com"]},
+  {"id":"synology","name":"Synology","mark":"SYNO","background":"#B5B5B6","foreground":"#FFFFFF","domain":"synology.com","category":"shopping","mccs":["5311","5999"],"aliases":["synology","synology.com"]},
   {"id":"qnap","name":"QNAP","mark":"QNAP","background":"#0C2E82","foreground":"#FFFFFF","domain":"qnap.com","category":"shopping","mccs":["5311","5999"],"aliases":["qnap","qnap.com"]},
   {"id":"msi-tech","name":"MSI","mark":"MSI","background":"#FF0000","foreground":"#FFFFFF","domain":"msi.com","category":"shopping","mccs":["5311","5999"],"aliases":["msi tech","msi.com"]}
 ]

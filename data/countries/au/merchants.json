@@ -13,9 +13,9 @@
   {"id":"hungry-jacks","name":"Hungry Jack's","mark":"HJ","background":"#D0021B","foreground":"#FFFFFF","domain":"hungryjacks.com.au","category":"dining","mccs":["5814"],"aliases":["hungry jacks","hungry jack s"]},
   {"id":"ampol","name":"Ampol","mark":"AMP","background":"#D6001C","foreground":"#FFFFFF","domain":"ampol.com.au","category":"transport","mccs":["5541","5542"],"aliases":["ampol","ampol foodary"]},
   {"id":"myer","name":"Myer","mark":"MYR","background":"#000000","foreground":"#FFFFFF","domain":"myer.com.au","category":"shopping","mccs":["5311"],"aliases":["myer","myer online"]},
-  {"id":"xero","name":"Xero","mark":"XERO","background":"#13B5EA","foreground":"#111111","domain":"xero.com","category":"finance","mccs":["6211","6012"],"aliases":["xero","xero.com"]},
+  {"id":"xero","name":"Xero","mark":"XERO","background":"#13B5EA","foreground":"#FFFFFF","domain":"xero.com","category":"finance","mccs":["6211","6012"],"aliases":["xero","xero.com"]},
   {"id":"afterpay","name":"Afterpay","mark":"AFTE","background":"#B2FCE4","foreground":"#111111","domain":"afterpay.com","category":"finance","mccs":["6211","6012"],"aliases":["afterpay","afterpay.com"]},
   {"id":"pocket-casts","name":"Pocket Casts","mark":"POCK","background":"#F43E37","foreground":"#FFFFFF","domain":"pocketcasts.com","category":"streaming","mccs":["4899","5815"],"aliases":["pocket casts","pocketcasts","pocketcasts.com"]},
-  {"id":"freelancer","name":"Freelancer","mark":"FREE","background":"#29B2FE","foreground":"#111111","domain":"freelancer.com","category":"software","mccs":["5734","7372"],"aliases":["freelancer","freelancer.com"]},
+  {"id":"freelancer","name":"Freelancer","mark":"FREE","background":"#29B2FE","foreground":"#FFFFFF","domain":"freelancer.com","category":"software","mccs":["5734","7372"],"aliases":["freelancer","freelancer.com"]},
   {"id":"dovetail","name":"Dovetail","mark":"DOVE","background":"#190041","foreground":"#FFFFFF","domain":"dovetail.com","category":"software","mccs":["5734","7372"],"aliases":["dovetail","dovetail.com"]}
 ]

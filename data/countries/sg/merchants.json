@@ -13,5 +13,5 @@
   {"id":"shopee","name":"Shopee","mark":"SHP","background":"#EE4D2D","foreground":"#FFFFFF","domain":"shopee.sg","category":"shopping","mccs":["5399","5999"],"aliases":["shopee","shopee sg","shopee singapore"]},
   {"id":"lazada","name":"Lazada","mark":"LZD","background":"#0F146D","foreground":"#FFFFFF","domain":"lazada.sg","category":"shopping","mccs":["5399","5999"],"aliases":["lazada","lazada sg","lazada singapore"]},
   {"id":"comfortdelgro","name":"ComfortDelGro","mark":"CDG","background":"#1673E6","foreground":"#FFFFFF","domain":"comfortdelgro.com","category":"transport","mccs":["4121"],"aliases":["comfortdelgro","comfort delgro","cdg taxi","cdg zig","comfortdelgro taxi"]},
-  {"id":"razer","name":"Razer","mark":"RAZE","background":"#00FF00","foreground":"#111111","domain":"razer.com","category":"shopping","mccs":["5311","5999"],"aliases":["razer","razer.com"]}
+  {"id":"razer","name":"Razer","mark":"RAZE","background":"#111111","foreground":"#44D62C","domain":"razer.com","category":"shopping","mccs":["5311","5999"],"aliases":["razer","razer.com"]}
 ]

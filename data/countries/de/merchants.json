@@ -41,7 +41,7 @@
   {"id":"deutsche-post","name":"Deutsche Post","mark":"DEUT","background":"#FFCC00","foreground":"#111111","domain":"deutschepost.de","category":"transport","mccs":["7512","5511"],"aliases":["deutsche post","deutschepost","deutschepost.de"]},
   {"id":"hermes-parcel","name":"Hermes","mark":"HERM","background":"#0091CD","foreground":"#FFFFFF","domain":"myhermes.de","category":"transport","mccs":["7512","5511"],"aliases":["hermes","myhermes.de"]},
   {"id":"red-bull","name":"Red Bull","mark":"REDB","background":"#DB0A40","foreground":"#FFFFFF","domain":"redbull.com","category":"dining","mccs":["5814","5812"],"aliases":["red bull","redbull","redbull.com"]},
-  {"id":"hellofresh","name":"HelloFresh","mark":"HELL","background":"#99CC33","foreground":"#111111","domain":"hellofresh.com","category":"groceries","mccs":["5411"],"aliases":["hellofresh","hellofresh.com"]},
+  {"id":"hellofresh","name":"HelloFresh","mark":"HELL","background":"#99CC33","foreground":"#FFFFFF","domain":"hellofresh.com","category":"groceries","mccs":["5411"],"aliases":["hellofresh","hellofresh.com"]},
   {"id":"saturn-de","name":"Saturn","mark":"SATU","background":"#EB680B","foreground":"#FFFFFF","domain":"saturn.de","category":"shopping","mccs":["5311","5999"],"aliases":["saturn","saturn.de"]},
   {"id":"leica","name":"Leica","mark":"LEIC","background":"#E20612","foreground":"#FFFFFF","domain":"leica-camera.com","category":"shopping","mccs":["5311","5999"],"aliases":["leica","leica-camera.com"]},
   {"id":"elgato","name":"Elgato","mark":"ELGA","background":"#101010","foreground":"#FFFFFF","domain":"elgato.com","category":"shopping","mccs":["5311","5999"],"aliases":["elgato","elgato.com"]},

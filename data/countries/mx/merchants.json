@@ -12,7 +12,7 @@
   {"id":"volaris","name":"Volaris","mark":"VOL","background":"#A12885","foreground":"#FFFFFF","domain":"volaris.com","category":"travel","mccs":["4511"],"aliases":["vuela compania de aviacion","volaris.com"]},
   {"id":"rappi","name":"Rappi","mark":"RAPPI","background":"#FC441C","foreground":"#FFFFFF","domain":"rappi.com.mx","category":"dining","mccs":["5812","5814"],"aliases":["rappi mexico","rappi pro","rappi turbo"]},
   {"id":"cinepolis","name":"Cinépolis","mark":"CINP","background":"#1F60B5","foreground":"#FFFFFF","domain":"cinepolis.com","category":"entertainment","mccs":["7832","7922"],"aliases":["cinepolis","cinépolis"]},
-  {"id":"platzi","name":"Platzi","mark":"PLAT","background":"#98CA3F","foreground":"#111111","domain":"platzi.com","category":"education","mccs":["8299","8220"],"aliases":["platzi","platzi.com"]},
+  {"id":"platzi","name":"Platzi","mark":"PLAT","background":"#98CA3F","foreground":"#FFFFFF","domain":"platzi.com","category":"education","mccs":["8299","8220"],"aliases":["platzi","platzi.com"]},
   {"id":"avianca","name":"Avianca","mark":"AVIA","background":"#FF0000","foreground":"#FFFFFF","domain":"avianca.com","category":"travel","mccs":["4511","4722"],"aliases":["avianca","avianca.com"]},
   {"id":"copa-airlines","name":"Copa Airlines","mark":"COPA","background":"#0032A0","foreground":"#FFFFFF","domain":"copaair.com","category":"travel","mccs":["4511","4722"],"aliases":["copa airlines","copaairlines","copaair.com"]}
 ]

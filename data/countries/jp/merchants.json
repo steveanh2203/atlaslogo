@@ -41,12 +41,12 @@
   {"id":"audio-technica","name":"Audio-Technica","mark":"AUDI","background":"#000000","foreground":"#FFFFFF","domain":"audio-technica.com","category":"shopping","mccs":["5311","5999"],"aliases":["audio-technica","audio-technica.com"]},
   {"id":"yamaha-music","name":"Yamaha","mark":"YAMA","background":"#4B1E78","foreground":"#FFFFFF","domain":"yamaha.com","category":"shopping","mccs":["5311","5999"],"aliases":["yamaha","yamaha.com"]},
   {"id":"pioneer-dj","name":"Pioneer DJ","mark":"PION","background":"#1A1928","foreground":"#FFFFFF","domain":"pioneerdj.com","category":"shopping","mccs":["5311","5999"],"aliases":["pioneer dj","pioneerdj","pioneerdj.com"]},
-  {"id":"sharp-jp","name":"Sharp","mark":"SHAR","background":"#99CC00","foreground":"#111111","domain":"global.sharp","category":"shopping","mccs":["5311","5999"],"aliases":["sharp","global.sharp"]},
+  {"id":"sharp-jp","name":"Sharp","mark":"SHAR","background":"#99CC00","foreground":"#FFFFFF","domain":"global.sharp","category":"shopping","mccs":["5311","5999"],"aliases":["sharp","global.sharp"]},
   {"id":"toshiba","name":"Toshiba","mark":"TOSH","background":"#FF0000","foreground":"#FFFFFF","domain":"global.toshiba","category":"shopping","mccs":["5311","5999"],"aliases":["toshiba","global.toshiba"]},
   {"id":"hitachi","name":"Hitachi","mark":"HITA","background":"#E60027","foreground":"#FFFFFF","domain":"hitachi.com","category":"shopping","mccs":["5311","5999"],"aliases":["hitachi","hitachi.com"]},
   {"id":"nec-jp","name":"NEC","mark":"NEC","background":"#1414A0","foreground":"#FFFFFF","domain":"nec.com","category":"shopping","mccs":["5311","5999"],"aliases":["nec jp","nec.com"]},
   {"id":"fujitsu","name":"Fujitsu","mark":"FUJI","background":"#FF0000","foreground":"#FFFFFF","domain":"fujitsu.com","category":"shopping","mccs":["5311","5999"],"aliases":["fujitsu","fujitsu.com"]},
   {"id":"epson","name":"Epson","mark":"EPSO","background":"#003399","foreground":"#FFFFFF","domain":"epson.com","category":"shopping","mccs":["5311","5999"],"aliases":["epson","epson.com"]},
   {"id":"viber","name":"Viber","mark":"VIBE","background":"#7360F2","foreground":"#FFFFFF","domain":"viber.com","category":"software","mccs":["5734","7372"],"aliases":["viber","viber.com"]},
-  {"id":"line-app","name":"LINE","mark":"LINE","background":"#00C300","foreground":"#111111","domain":"line.me","category":"software","mccs":["5734","7372"],"aliases":["line","line.me"]}
+  {"id":"line-app","name":"LINE","mark":"LINE","background":"#00C300","foreground":"#FFFFFF","domain":"line.me","category":"software","mccs":["5734","7372"],"aliases":["line","line.me"]}
 ]

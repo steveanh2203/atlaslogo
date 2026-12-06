@@ -14,7 +14,7 @@
   {"id":"lavazza","name":"Lavazza","mark":"LAVA","background":"#182C54","foreground":"#FFFFFF","domain":"lavazza.it","category":"coffee","mccs":["5814"],"aliases":["lavazza","lavazza.it"]},
   {"id":"satispay","name":"Satispay","mark":"SATI","background":"#E53935","foreground":"#FFFFFF","domain":"satispay.com","category":"transfers","mccs":["4829","6012"],"aliases":["satispay","satispay.com"]},
   {"id":"ferrari","name":"Ferrari","mark":"FERR","background":"#D40000","foreground":"#FFFFFF","domain":"ferrari.com","category":"transport","mccs":["7512","5511"],"aliases":["ferrari","ferrari.com"]},
-  {"id":"lamborghini","name":"Lamborghini","mark":"LAMB","background":"#B6A272","foreground":"#111111","domain":"lamborghini.com","category":"transport","mccs":["7512","5511"],"aliases":["lamborghini","lamborghini.com"]},
+  {"id":"lamborghini","name":"Lamborghini","mark":"LAMB","background":"#B6A272","foreground":"#FFFFFF","domain":"lamborghini.com","category":"transport","mccs":["7512","5511"],"aliases":["lamborghini","lamborghini.com"]},
   {"id":"maserati","name":"Maserati","mark":"MASE","background":"#0C2340","foreground":"#FFFFFF","domain":"maserati.com","category":"transport","mccs":["7512","5511"],"aliases":["maserati","maserati.com"]},
   {"id":"alfaromeo","name":"Alfa Romeo","mark":"ALFA","background":"#981E32","foreground":"#FFFFFF","domain":"alfaromeo.com","category":"transport","mccs":["7512","5511"],"aliases":["alfa romeo","alfaromeo","alfaromeo.com"]},
   {"id":"fiat","name":"Fiat","mark":"FIAT","background":"#941711","foreground":"#FFFFFF","domain":"fiat.com","category":"transport","mccs":["7512","5511"],"aliases":["fiat","fiat.com"]},
