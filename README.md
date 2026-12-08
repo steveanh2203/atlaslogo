@@ -2,7 +2,7 @@
 
 AtlasLogo is a global collection of verified logos for banks, merchants, and payment networks. Use the original artwork in transaction lists, merchant directories, payment interfaces, and design files.
 
-[Browse the website](https://atlaslogo.com/logos) · [Download the collection](https://github.com/steveanh2203/atlaslogo/archive/refs/heads/main.zip) · [Read the JSON catalog](data/catalog.json) · [Star history](#star-history)
+[Browse the website](https://atlaslogo.com/logos) · [Install from npm](#install-from-npm) · [Download the collection](https://github.com/steveanh2203/atlaslogo/archive/refs/heads/main.zip) · [Read the JSON catalog](data/catalog.json) · [Star history](#star-history)
 
 [![AtlasLogo homepage with its Browse the library button and logo gallery](docs/images/atlaslogo-home.jpg)](https://atlaslogo.com/)
 
@@ -27,12 +27,12 @@ The catalog and asset screenshots show the current AtlasLogo preview build.
 
 ## For developers
 
-### Install the preview from GitHub
+### Install from npm
 
-Use Node.js 20 or newer. Install the verified catalog and component generator from GitHub:
+Use Node.js 20 or newer. Install the verified SVGs, catalog, and component CLI from the [npm package](https://www.npmjs.com/package/atlaslogo-assets).
 
 ```bash
-npm install github:steveanh2203/atlaslogo
+npm install atlaslogo-assets
 npx atlaslogo-assets add openai claude-ai --react --ts
 ```
 
@@ -43,15 +43,15 @@ import openaiLogo from "atlaslogo-assets/logos/merchants/openai.svg";
 import catalog from "atlaslogo-assets/catalog.json";
 ```
 
-These imports work with bundlers that support SVG and JSON imports. For an exact snapshot, pin the GitHub install to a commit using `github:steveanh2203/atlaslogo#<commit>`.
+These imports work with bundlers that support SVG and JSON imports. To pin the catalog to this release, use `npm install atlaslogo-assets@0.1.0`.
 
 ### Use a single logo
 
-Open a file under [`logos/`](logos/) and download it into your app, or use the SVG URL directly. This example pins the asset to a specific Git commit so later catalog updates leave the URL's content stable.
+Open a file under [`logos/`](logos/) and download it into your app, or use the SVG URL directly. This CDN URL pins the logo to npm release `0.1.0`.
 
 ```html
 <img
-  src="https://cdn.jsdelivr.net/gh/steveanh2203/atlaslogo@0f41769ab825d3eeebc29f384deadaa6d3943eb0/logos/merchants/openai.svg"
+  src="https://cdn.jsdelivr.net/npm/atlaslogo-assets@0.1.0/logos/merchants/openai.svg"
   alt="OpenAI"
   width="140"
   height="40"
@@ -99,7 +99,7 @@ To report a missing or outdated logo, [open an issue](https://github.com/stevean
 
 ## Star history
 
-[See current stars on GitHub](https://github.com/steveanh2203/atlaslogo/stargazers) · [Open the interactive chart](https://www.star-history.com/?repos=steveanh2203%2Fatlaslogo&type=date)
+[See the star count on GitHub](https://github.com/steveanh2203/atlaslogo) · [Open the interactive chart](https://www.star-history.com/?repos=steveanh2203%2Fatlaslogo&type=date)
 
 <details>
 <summary>View the star history chart</summary>
