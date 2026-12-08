@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="28" fill="#FFFFFF"/>
+  <g transform="translate(20.00 20.00) scale(0.3438)">
+    <defs>
+        <circle id="m-moon-path-1" cx="128" cy="128" r="128"></circle>
+        <radialGradient cx="50%" cy="50%" fx="50%" fy="50%" r="49.7893875%" id="m-moon-moonRadialGradient-1">
+            <stop stop-color="#4600D1" offset="0%"></stop>
+            <stop stop-color="#4600D1" offset="49.2852329%"></stop>
+            <stop stop-color="#35009F" offset="100%"></stop>
+        </radialGradient>
+        <radialGradient cx="50%" cy="50%" fx="50%" fy="50%" r="49.6030859%" id="m-moon-moonRadialGradient-2">
+            <stop stop-color="#35019E" offset="0%"></stop>
+            <stop stop-color="#320194" offset="18.7296056%"></stop>
+            <stop stop-color="#220066" offset="100%"></stop>
+        </radialGradient>
+    </defs>
+    <g>
+        <g>
+            <circle fill="#5805FF" cx="128" cy="128" r="128"></circle>
+            <mask id="m-moon-mask-2" fill="white">
+                <use href="#m-moon-path-1"></use>
+            </mask>
+            <circle fill="url(#m-moon-moonRadialGradient-1)" mask="url(#m-moon-mask-2)" cx="199.694484" cy="105.369165" r="128"></circle>
+            <circle fill="url(#m-moon-moonRadialGradient-2)" mask="url(#m-moon-mask-2)" cx="275.371994" cy="82.3762376" r="128"></circle>
+        </g>
+    </g>
+  </g>
+  <rect x="1" y="1" width="126" height="126" rx="27" fill="none" stroke="#E2E8F0" stroke-width="2"/>
+</svg>
