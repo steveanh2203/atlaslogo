@@ -27,6 +27,24 @@ The catalog and asset screenshots show the current AtlasLogo preview build.
 
 ## For developers
 
+### Install the preview from GitHub
+
+Use Node.js 20 or newer. Install the verified catalog and component generator from GitHub:
+
+```bash
+npm install github:steveanh2203/atlaslogo
+npx atlaslogo-assets add openai claude-ai --react --ts
+```
+
+The CLI writes standalone components with the original artwork embedded. Use `--vue` or `--svelte` for those frameworks, or `--dir` to select the output folder. Existing files are preserved unless you pass `--overwrite`.
+
+```js
+import openaiLogo from "atlaslogo-assets/logos/merchants/openai.svg";
+import catalog from "atlaslogo-assets/catalog.json";
+```
+
+These imports work with bundlers that support SVG and JSON imports. For an exact snapshot, pin the GitHub install to a commit using `github:steveanh2203/atlaslogo#<commit>`.
+
 ### Use a single logo
 
 Open a file under [`logos/`](logos/) and download it into your app, or use the SVG URL directly. This example pins the asset to a specific Git commit so later catalog updates leave the URL's content stable.

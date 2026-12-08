@@ -1,0 +1,18 @@
+{
+  "name": "atlaslogo-assets",
+  "version": "0.1.0-preview.0",
+  "description": "Verified AtlasLogo SVGs, catalog data, and standalone component generator",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "repository": { "type": "git", "url": "git+https://github.com/steveanh2203/atlaslogo.git" },
+  "homepage": "https://atlaslogo.com/logos",
+  "bin": { "atlaslogo-assets": "./bin/atlaslogo-assets.js" },
+  "exports": {
+    "./catalog.json": "./data/catalog.json",
+    "./sources.json": "./extra/sources.json",
+    "./verified-logos.json": "./extra/verified-logos.json",
+    "./logos/*": "./logos/*"
+  },
+  "files": ["bin", "data", "extra", "logos", "TRADEMARKS.md"]
+}
