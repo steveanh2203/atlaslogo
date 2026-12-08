@@ -17,11 +17,13 @@ AtlasLogo is a global collection of verified logos for banks, merchants, and pay
 
 The catalog covers **27 countries** and includes a global collection. Artwork counts include available variants, such as verified monochrome bank marks.
 
-| [Techcombank](logos/banks/techcombank.svg) | [n8n](logos/merchants/n8n.svg) | [Telegram](logos/merchants/telegram.svg) | [Visa](logos/networks/visa.svg) |
-| --- | --- | --- | --- |
-| <img src="logos/banks/techcombank.svg" width="100" alt="Techcombank"> | <img src="logos/merchants/n8n.svg" width="100" alt="n8n"> | <img src="logos/merchants/telegram.svg" width="36" alt="Telegram"> | <img src="logos/networks/visa.svg" width="65" alt="Visa"> |
+![Verified OpenAI, Claude, Gemini, and Perplexity artwork](docs/images/global-ai-brands.png)
 
-[![AtlasLogo catalog filtered to Vietnamese banks](docs/images/atlaslogo-catalog.jpg)](https://atlaslogo.com/logos?country=vn&type=bank)
+[OpenAI SVG](logos/merchants/openai.svg) · [Claude SVG](logos/merchants/claude-ai.svg) · [Gemini SVG](logos/merchants/gemini.svg) · [Perplexity SVG](logos/merchants/perplexity.svg)
+
+[![AtlasLogo preview of global AI brands, including OpenAI, Anthropic, and Perplexity](docs/images/atlaslogo-catalog.jpg)](https://atlaslogo.com/logos?country=global&category=software&type=merchant)
+
+The catalog and asset screenshots show the current AtlasLogo preview build.
 
 ## For developers
 
@@ -31,10 +33,10 @@ Open a file under [`logos/`](logos/) and download it into your app, or use the S
 
 ```html
 <img
-  src="https://cdn.jsdelivr.net/gh/steveanh2203/atlaslogo@0f41769ab825d3eeebc29f384deadaa6d3943eb0/logos/banks/techcombank.svg"
-  alt="Techcombank"
-  width="150"
-  height="21"
+  src="https://cdn.jsdelivr.net/gh/steveanh2203/atlaslogo@0f41769ab825d3eeebc29f384deadaa6d3943eb0/logos/merchants/openai.svg"
+  alt="OpenAI"
+  width="140"
+  height="40"
   style="object-fit: contain"
 />
 ```
@@ -50,12 +52,12 @@ const repo = "https://raw.githubusercontent.com/steveanh2203/atlaslogo/main/";
 const response = await fetch(new URL("data/catalog.json", repo));
 if (!response.ok) throw new Error(`AtlasLogo catalog returned ${response.status}`);
 
-const { banks } = await response.json();
-const bank = banks.find(({ id, country }) => id === "techcombank" && country === "vn");
-if (!bank) throw new Error("Techcombank is missing from the catalog");
+const { merchants } = await response.json();
+const brand = merchants.find(({ id }) => id === "openai");
+if (!brand) throw new Error("OpenAI is missing from the catalog");
 
-const logo = new URL(`logos/${bank.logos.color.file}`, repo).href;
-console.log({ label: bank.name, logo });
+const logo = new URL(`logos/${brand.logo.file}`, repo).href;
+console.log({ label: brand.name, logo });
 ```
 
 Fetch the catalog once and reuse it across logo lookups. Keep the catalog and asset paths on the same Git ref when pinning a snapshot.
@@ -67,7 +69,7 @@ Fetch the catalog once and reuse it across logo lookups. Keep the catalog and as
 3. Download the SVG. Drag the file onto your Figma canvas to keep its vectors, or use **Copy SVG** in the preview and paste it into the canvas. For raster deliverables, export the imported artwork at the desired size in your design tool.
 4. Keep the original proportions and use the appropriate official variant for your background. Check the source before using an asset in a published design.
 
-[![Techcombank asset preview showing background controls, downloads, and palette](docs/images/atlaslogo-asset.jpg)](https://atlaslogo.com/logos?q=Techcombank&logo=bank%3Atechcombank)
+[![Claude AI asset preview showing background controls, downloads, and palette](docs/images/atlaslogo-asset.jpg)](https://atlaslogo.com/logos?q=Claude%20AI&logo=merchant%3Aclaude-ai)
 
 ## Sources and trademark terms
 
