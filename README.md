@@ -2,7 +2,7 @@
 
 AtlasLogo is a global collection of verified logos for banks, merchants, and payment networks. Use the original artwork in transaction lists, merchant directories, payment interfaces, and design files.
 
-[Browse the website](https://atlaslogo.com/logos) · [Download the collection](https://github.com/steveanh2203/atlaslogo/archive/refs/heads/main.zip) · [Read the JSON catalog](data/catalog.json)
+[Browse the website](https://atlaslogo.com/logos) · [Download the collection](https://github.com/steveanh2203/atlaslogo/archive/refs/heads/main.zip) · [Read the JSON catalog](data/catalog.json) · [Star history](#star-history)
 
 [![AtlasLogo homepage with its Browse the library button and logo gallery](docs/images/atlaslogo-home.jpg)](https://atlaslogo.com/)
 
@@ -78,3 +78,17 @@ Fetch the catalog once and reuse it across logo lookups. Keep the catalog and as
 AtlasLogo's original catalog material is covered by the [MIT license](LICENSE). Third-party logos remain the property of their owners and are included for identification. Follow the applicable brand guidelines and [trademark terms](TRADEMARKS.md).
 
 To report a missing or outdated logo, [open an issue](https://github.com/steveanh2203/atlaslogo/issues/new) with the brand name, country, and a link to its official artwork or brand guidelines.
+
+## Star history
+
+[See current stars on GitHub](https://github.com/steveanh2203/atlaslogo/stargazers) · [Open the interactive chart](https://www.star-history.com/?repos=steveanh2203%2Fatlaslogo&type=date)
+
+<details>
+<summary>View the star history chart</summary>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=steveanh2203/atlaslogo&amp;type=date&amp;theme=dark">
+  <img alt="AtlasLogo GitHub star history chart" width="700" src="https://api.star-history.com/svg?repos=steveanh2203/atlaslogo&amp;type=date&amp;theme=light">
+</picture>
+
+</details>
