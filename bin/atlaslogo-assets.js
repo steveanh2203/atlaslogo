@@ -3,7 +3,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseArgs } from 'node:util';
-import { renderComponent } from './component.js';
+import { componentFileStems, renderComponent } from './component.js';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const usage = 'Usage: atlaslogo-assets add <id...> [--react|--vue|--svelte] [--ts|--js] [--dir <path>] [--overwrite]';
@@ -46,6 +46,7 @@ function main() {
 
   const catalog = JSON.parse(readFileSync(join(root, 'data/catalog.json'), 'utf8'));
   const entries = new Map([...catalog.banks, ...catalog.merchants, ...catalog.networks].map(item => [item.id, item]));
+  const fileStems = componentFileStems(entries.keys());
   const defaults = projectDefaults(process.cwd());
   const directory = resolve(values.dir ?? defaults.directory);
   const framework = choices[0] ?? defaults.framework;
@@ -53,7 +54,7 @@ function main() {
   const outputs = [...new Set(ids)].map(id => {
     const item = entries.get(id);
     if (!item) throw new Error(`Unknown logo ID: ${id}. Find IDs in catalog.json.`);
-    return renderComponent({ item, root, framework, typescript });
+    return renderComponent({ item, root, framework, typescript, fileStem: fileStems.get(id) });
   });
 
   mkdirSync(directory, { recursive: true });
