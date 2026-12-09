@@ -8,7 +8,27 @@ function componentName(id) {
   return `${/^\d/.test(base) ? 'Brand' : ''}${base}Logo`;
 }
 
-export function renderComponent({ item, root, framework, typescript }) {
+// Resolve names against the whole catalog, not just this invocation: adding
+// the same ID in separate runs must always select the same destination.
+export function componentFileStems(ids) {
+  const stems = new Map();
+  const counts = new Map();
+  for (const id of ids) {
+    const stem = componentName(id);
+    stems.set(id, stem);
+    const key = stem.toLowerCase();
+    counts.set(key, (counts.get(key) ?? 0) + 1);
+  }
+  for (const [id, stem] of stems) {
+    if (counts.get(stem.toLowerCase()) > 1) {
+      // Catalog IDs are lowercase kebab-case; plain stems never contain '_'.
+      stems.set(id, `${stem}_${id.replaceAll('-', '_')}`);
+    }
+  }
+  return stems;
+}
+
+export function renderComponent({ item, root, framework, typescript, fileStem }) {
   const name = componentName(item.id);
   const asset = item.logo ?? item.logos.color;
   const bytes = readFileSync(join(root, 'logos', asset.file));
@@ -22,7 +42,7 @@ export function renderComponent({ item, root, framework, typescript }) {
       ? `const props = withDefaults(defineProps<{ height?: number; alt?: string }>(), { height: 32, alt: ${label} });`
       : `const props = defineProps({ height: { type: Number, default: 32 }, alt: { type: String, default: ${label} } });`;
     return {
-      filename: `${name}.vue`,
+      filename: `${fileStem}.vue`,
       code: `<script setup${language}>\nconst SRC = "${src}";\n${props}\n</script>\n\n<template>\n  <img :src="SRC" :alt="props.alt" :height="props.height" style="width: auto; object-fit: contain;" />\n</template>\n`,
     };
   }
@@ -30,7 +50,7 @@ export function renderComponent({ item, root, framework, typescript }) {
   if (framework === 'svelte') {
     const props = typescript ? ': { height?: number; alt?: string }' : '';
     return {
-      filename: `${name}.svelte`,
+      filename: `${fileStem}.svelte`,
       code: `<script${language}>\n  const SRC = "${src}";\n  const LABEL = ${label};\n  let { height = 32, alt = LABEL }${props} = $props();\n</script>\n\n<img src={SRC} {alt} {height} style="width: auto; object-fit: contain;" />\n`,
     };
   }
